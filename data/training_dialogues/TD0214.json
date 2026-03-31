@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Aaliyah, thank you for coming in today. I'm wondering how you're feeling right now, being here in this space with me.",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I guess I'm okay, though I'm not really sure why I'm here. My sister kept saying I should talk to someone, but honestly I don't think there's much point. I mean, talking isn't going to bring my mom back or make me feel less like a complete mess. But here I am anyway, so I suppose we might as well try.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "I'm just going through the motions because everyone expects me to"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear that you're here partly because your sister encouraged you, and also that you're feeling some doubt about whether this will help. It sounds like you're carrying a lot of pain around your mother's death, and that feels really heavy right now.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Yeah, it's been over a year now and everyone keeps telling me I should be 'moving on' or 'healing' or whatever. But the truth is, I feel worse now than I did right after she died. Back then at least people understood why I was falling apart. Now they just look at me like I'm broken beyond repair, and maybe they're right.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Everyone's patience with my grief has run out and they see me as pathetic"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're experiencing pressure from others about how your grief should look or how quickly you should heal, and that's adding another layer of pain on top of missing your mother. There's no timeline for grief, Aaliyah.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I appreciate you saying that, but honestly it doesn't change how I feel. I wake up every morning in the same house where she used to be, sleeping in the same room I've had since I was a kid, and I just feel like such a failure. I'm 38 and still living with my dad, working at a warehouse, no relationship, no kids. Mom always said she wanted to see me settled down and happy, and now she never will.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I've disappointed her even in death"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I can feel how much love you had for your mother, and how much her hopes and dreams for you mattered to you. It seems like you're measuring yourself against what you imagine she wanted, and finding yourself coming up short.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Exactly, and the worst part is that I know she loved me anyway, but that almost makes it worse somehow. Like, she deserved a daughter who had her life together, not someone who hides at home and can barely function around other people. I tried dating a few times over the years, but I always end up sabotaging things because deep down I know they'll leave eventually anyway. Why put myself through that?",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Even unconditional love feels like a burden when you're this inadequate"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You're describing this pattern where you protect yourself from potential hurt by pulling away first. And underneath that, there's this deep belief that you're somehow not worthy of love or that people will inevitably leave you.",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Well, aren't they? I mean, look at the evidence. My mom is gone, my ex-boyfriend from years ago left me for someone more outgoing and confident, most of my coworkers barely know I exist. Even my sister, who loves me, gets frustrated with me because I won't just 'snap out of it' and be the person I used to be. Except I don't think I was ever really that person to begin with.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "The pattern is too clear to ignore - I'm just fundamentally unlovable"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're collecting evidence to support this belief that you're unlovable or that people will always leave. I'm curious about what it's like for you to sit here with me right now, sharing these deeply personal thoughts.",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Honestly? It feels weird and kind of pointless. Like, you're paid to sit here and listen to me complain, so it's not like this is real connection or anything. And even if you genuinely cared, which you probably do in a professional way, it's not going to change the fact that I'll leave here and go back to my empty life. I don't know what I expected therapy to be like, but I guess I thought there would be more... answers or something.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "This is just another thing I'll fail at"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You're being really honest about your skepticism, and I appreciate that. It makes sense that you'd question whether this connection is 'real' when you're feeling so isolated. There's something brave about continuing to share even when you're doubting the process.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I don't feel brave, I feel desperate. And that's embarrassing too, because what kind of person gets desperate enough to pay someone to pretend to care about their problems? I keep thinking about how my mom would react if she could see me now, sitting here whining about my life instead of actually doing something to change it. She was always so strong, even when she was sick. I can't even handle basic social situations without wanting to disappear.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I'm weak compared to everyone who matters to me"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You're holding yourself to the standard of your mother's strength, but I wonder if you're seeing the full picture. Even strong people need support, and seeking help when you're struggling isn't weakness - it's human.",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Maybe that's true for other people, but I feel like I've used up my quota of needing help. I lived at home to take care of mom during her illness, I leaned on my sister after the funeral, I've been a burden to my dad who's dealing with his own grief. At some point, don't you have to just figure it out on your own? I feel like I'm taking up space that someone who could actually get better deserves more than me.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I'm a drain on everyone around me and don't deserve help"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I'm struck by how you see yourself as a burden, as someone who has used up their right to support and care. That sounds like such a lonely and heavy way to move through the world, carrying all of this by yourself.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "It is lonely, but what's the alternative? Continuing to drag everyone down with me? At least when I keep to myself, I'm only hurting me. My dad has been through enough losing mom, he doesn't need to worry about his mess of a daughter too. And my sister has her own family and her own life. I just wish I could figure out how to be okay on my own, but every day feels like I'm failing at even the most basic things.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "Isolation feels like protection but it's also killing me slowly"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "You're trying so hard to protect the people you love from what you see as your pain and struggle. I can feel how much you care about them, and also how much you're suffering in that isolation.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I do care about them, maybe too much. Sometimes I think it would be easier for everyone if I just wasn't around anymore, but then I think about how that would hurt them and I feel even more trapped. I can't live for myself because I don't see the point, but I can't not live because I don't want to cause them more pain. So I just exist in this weird middle space where nothing really matters but I have to keep going anyway.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 2,
+        "engagement": 7
+      },
+      "internal_thought": "I'm stuck between wanting to disappear and not wanting to hurt others"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "Thank you for trusting me with something so painful and important. That feeling of being trapped between not wanting to live for yourself but not wanting to hurt others by leaving - that's an incredibly difficult place to be. As we wrap up today, I want you to know that what you've shared matters.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I guess it felt okay to say it out loud, even though I don't really believe anything will change. Maybe I'll come back next week, though I can't promise I won't just cancel at the last minute like I do with most things. Thank you for listening, even if I'm probably a hopeless case. At least now I can tell my sister I tried therapy, right?",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "This was better than expected but I still don't think it will actually help"
+    }
+  ],
+  "persona_id": "P046",
+  "severity": "mild",
+  "therapist_orientation": "person_centered",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0214",
+  "method": "claude_generated"
+}

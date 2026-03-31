@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good afternoon, Sofia. Thank you for coming in today. I know it took some courage to reach out and schedule this appointment. How are you feeling right now, being here?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I guess I'm here, aren't I? Though I'm not sure why I bothered. This probably won't help anyway, just like everything else I try.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "Here I am wasting another person's time"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear that you're feeling skeptical about therapy right now, and that makes complete sense given what you've been going through. Can you tell me what's been happening in your life recently that brought you to this point?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My boyfriend left me three months ago. Said he couldn't handle my 'issues' anymore. Typical, really - I should have seen it coming.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Why am I even talking about this"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds like it was really painful to hear those words from someone you cared about. When you say you should have seen it coming, what makes you think that?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Because that's what always happens. People get tired of dealing with me and my problems. I'm exhausting to be around - even I can't stand myself half the time. My ex just figured out what everyone else already knows.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "At least I'm being honest about how awful I am"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're carrying a lot of painful beliefs about yourself. When you say 'everyone knows' you're exhausting, can you think of specific evidence that supports this belief?",
+      "therapist_move": "examining evidence for beliefs"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Well, there's the breakup obviously. And my teenage daughter barely talks to me anymore unless she needs money. Even at work, people don't really include me in conversations. They're all just being polite because they have to be.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "See, the evidence is right there"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I'm curious about your daughter. You mentioned she's a teenager - that's typically a time when kids naturally pull away from parents as part of developing independence. What's your relationship with her been like historically?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "We used to be close when she was younger, but now... I don't know. Maybe I've been too needy since the breakup. She probably thinks I'm pathetic too. I keep trying to talk to her but she just rolls her eyes and goes to her room.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I'm failing as a mother too"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're interpreting her typical teenage behavior as evidence that you're failing her. Let's explore this pattern - when you notice yourself thinking 'she thinks I'm pathetic,' what feelings come up for you?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Scared, I guess. And really sad. Like I'm losing the only person who ever really needed me. But maybe it's better for her if I just... step back. She'd probably be happier without having to deal with my mess.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "At least I can protect her from me"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "Sofia, I hear how much pain you're in about potentially losing this connection with your daughter. But I'm wondering if stepping back is really protecting her, or if it might actually be driven by your depression telling you that you're not worth being around. What do you think?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I... I don't know. Maybe you're right, but it feels true either way. Even if it's the depression talking, that doesn't change the fact that I'm a burden. Look at me - 54 years old and falling apart over a breakup like some teenager.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "Nice try, but you can't logic away reality"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "What I'm hearing is that you're judging yourself very harshly for having human emotions after a significant loss. If a friend came to you at 54, heartbroken after a three-year relationship ended, what would you tell them?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I'd probably tell them it's normal to be hurt and that they deserve better. But that's different - they wouldn't be as... broken as I am. They'd actually be worth caring about.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I can give good advice but I'm beyond help"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I notice you can extend compassion to others but not to yourself. This double standard is something we see often in depression. What would it look like to treat yourself with even half the kindness you'd show a friend?",
+      "therapist_move": "psychoeducation about depression"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I don't know how to do that. It feels fake, like I'd be lying to myself. Besides, what's the point? Even if I try to be nicer to myself, it won't change the fact that I'm alone and probably always will be.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "This self-compassion stuff is just feel-good nonsense"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "It sounds like the thought of being alone forever feels very frightening and certain to you right now. But I'm wondering - have there been times in your life when you felt connected to others, even briefly?",
+      "therapist_move": "examining evidence against beliefs"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Maybe when my daughter was little, and in the early days with my ex. But those didn't last, did they? I always end up pushing people away or being too much for them. It's like I'm cursed or something.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Even the good times prove how hopeless I am"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "Sofia, we're coming toward the end of our session today. I want to acknowledge how difficult it was to share these painful feelings with me. For next week, would you be willing to try keeping track of one small interaction each day where someone shows you kindness, even briefly?",
+      "therapist_move": "homework assignments"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I suppose I could try, but I doubt there will be much to write down. People are just being polite, not kind. Still, if you think it might help... though I'm not holding my breath.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "I'll go through the motions but this won't change anything"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "I appreciate your willingness to try, even with your doubts. That actually takes courage. We've covered a lot of ground today, and I can see how much you're struggling with feelings of worthlessness and fear of abandonment. These are things we can continue working on together.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "Thanks, I guess. I still don't really believe this will work, but... maybe it's worth showing up next week. Though you'll probably get tired of me too eventually.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "At least I survived this session, but I'm sure they're already regretting taking me on"
+    }
+  ],
+  "persona_id": "P040",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0267",
+  "method": "claude_generated"
+}

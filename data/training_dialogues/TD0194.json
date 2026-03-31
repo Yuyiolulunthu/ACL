@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Maria, thank you for coming in today. I know it can be difficult to take that first step. How are you feeling right now, being here?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here. Don't really know why.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "This is pointless, I'm just wasting her time"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like part of you is uncertain about this process, and that's completely understandable. Sometimes we find ourselves in places we're not sure we want to be. What brought you here today?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My sister made the appointment. Said I needed to talk to someone.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "She probably just wants me out of her hair"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "So your sister was concerned about you and wanted you to have support. That suggests she cares about you. How do you feel about her making this appointment for you?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "She thinks she's helping but... I'm fine. Just tired.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "I'm not fine at all but I can't burden anyone else with this"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You say you're fine, but also that you're tired. That tired feeling - can you tell me more about what that's like for you?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Just... everything feels heavy. Getting up, going to work. The house is too quiet now.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I shouldn't have said that, now she'll want to dig deeper"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "The house feeling too quiet... that sounds like there's been a significant change in your life. Everything feeling heavy sounds exhausting. You mentioned this started after some kind of change?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "My kids left for college. Both of them. Last month.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Now the house is empty and I have nothing left to offer anyone"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "That's a huge transition, Maria. Having both children leave at the same time... that must feel overwhelming. What has it been like for you, this new quiet in your home?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I was supposed to be happy for them. Good mothers are supposed to be proud. But I just feel... empty.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I'm a terrible mother for feeling this way"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're putting a lot of pressure on yourself to feel a certain way, when the truth is you're experiencing a profound loss. You can be proud of them and still feel the emptiness of their absence. Both feelings can exist together.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I don't know what I'm supposed to do now. My whole life was... taking care of them.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "Without them, I'm nothing"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You devoted yourself completely to caring for them, and now that role has changed dramatically. It makes complete sense that you'd feel lost right now. What was it like, being their mother?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "It was the only thing I was good at. Now I just go to work, come home to silence. What's the point?",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "There really isn't any point to any of this anymore"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You're questioning the point of things right now, and in the midst of such a major life change, that questioning makes sense. You said being their mother was something you were good at - that suggests you have capacity for care, for love, for nurturing.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Had. I had those things. Now they don't need me anymore.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Nobody needs me anymore, I'm completely useless"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're feeling that your worth was entirely tied to being needed by your children. That must feel terrifying, to think that part of you is gone. We're coming to the end of our time today, but I'm wondering if you might be willing to continue exploring these feelings next week?",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I suppose. Though I don't see what good it'll do.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "She'll probably give up on me soon enough anyway"
+    }
+  ],
+  "persona_id": "P045",
+  "severity": "severe",
+  "therapist_orientation": "person_centered",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0194",
+  "method": "claude_generated"
+}

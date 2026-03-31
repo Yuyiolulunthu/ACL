@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good afternoon, Keiko. I'm glad you could make it today. How are you feeling right now, in this moment?",
+      "therapist_move": "opening check-in"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, aren't I? Though I'm not sure why I keep doing this to myself. My back is killing me today, and I barely slept last night because I kept thinking about how I'm just wasting everyone's time - yours included. I feel like I'm going through the motions, but nothing ever really changes.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 4,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "Another session where I'll just complain and nothing will get better"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear you expressing some frustration about being here, and also some physical pain. When you say you're 'wasting everyone's time,' I'm curious about where that voice comes from. Is this something you've felt in other relationships as well?",
+      "therapist_move": "exploring patterns across relationships"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Of course it is. I mean, look at my track record. I lost my job because I couldn't handle the workload anymore with this pain, my ex-boyfriend got tired of me being 'negative' all the time, and now I'm back living with my parents like some kind of failure. Everyone eventually realizes I'm more trouble than I'm worth. It's like I have this talent for driving people away.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "See? Even the therapist is probably already getting tired of my complaints"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like you've experienced a series of losses - your job, your relationship, your independence. And you're making sense of these losses by concluding that you're 'more trouble than you're worth.' I wonder if we might explore what it was like growing up when you needed something from the people close to you?",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "My parents were always busy with work, and my older sister was the 'easy' one who never caused problems. When I needed help or attention, I always felt like I was interrupting something more important. My mom would get this look on her face, like I was being needy or dramatic. I learned pretty quickly that it was better to just handle things myself, even when I couldn't.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 7
+      },
+      "internal_thought": "I hate talking about this, but maybe if I explain it right they'll understand why I'm so messed up"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "So you learned early that expressing needs meant risking that look of disappointment or annoyance from your mother. And now, when you're in pain - both physical and emotional - that same fear comes up. Perhaps what feels like 'driving people away' is actually you protecting yourself from that familiar rejection?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Maybe, but what's the difference? The end result is the same - I end up alone anyway. And honestly, I don't blame them. Who wants to be around someone who's always in pain and can't even hold down a job? I used to be capable, you know? I used to manage an entire office. Now I can barely manage getting dressed some days.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Even if the therapist is right, it doesn't change the fact that I'm still a burden"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I notice how quickly you moved from considering that possibility to dismissing it - 'what's the difference?' It seems like there's something protective about holding onto the belief that you're the problem. If it's your fault, then maybe you have some control over it?",
+      "therapist_move": "identifying defense mechanisms"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I... I don't know. Maybe? But if I'm not the problem, then what? Then it's just random bad luck that I got sick, that my body decided to betray me, that life just fell apart for no good reason? At least if it's my fault, it makes some kind of sense. The alternative is that I'm just powerless against everything that happens to me.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 7
+      },
+      "internal_thought": "This is getting too close to something I don't want to think about"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You've just touched on something profound - the terror of powerlessness. It's almost as if taking the blame protects you from facing how vulnerable and helpless you felt when your body and your life changed so dramatically. Can you stay with that feeling of powerlessness for a moment?",
+      "therapist_move": "exploring unconscious motivations"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I don't want to. It's terrifying. When the doctor told me about the chronic pain diagnosis, I felt like everything I thought I knew about my future just... disappeared. I couldn't control my body anymore, couldn't predict when I'd have good days or bad days. And then watching everything else crumble because I couldn't be the person I used to be - it was like being trapped in quicksand.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 8
+      },
+      "internal_thought": "I shouldn't be admitting how scared I am - that just proves how weak I really am"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "That image of quicksand is powerful - the more you struggle, the deeper you sink. And yet, I notice that even as you're sharing this vulnerable experience with me right now, part of you seems to be watching yourself, judging your fear as weakness. Where do you think that critical voice learned to be so harsh?",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Probably from my mother. She always said crying or complaining wouldn't solve anything, that I needed to just push through and be stronger. Even when I was really little and got hurt, she'd say things like 'big girls don't make such a fuss.' I guess I internalized that voice, and now it's louder than ever because I really am failing at being strong.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "Great, now I'm blaming my mother too - I really am just making excuses for everything"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I hear that critical voice right now - 'I really am failing at being strong.' But what if that voice, your mother's voice, was wrong? What if having feelings about devastating changes in your life isn't weakness but a normal human response to loss and uncertainty?",
+      "therapist_move": "challenging internalized messages"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I want to believe that, but it feels like giving myself permission to be even weaker than I already am. If I accept that it's okay to feel this way, then what's to stop me from just completely falling apart? At least this self-criticism keeps me somewhat functional, even if I hate myself for it. Without it, I might just give up entirely.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 6
+      },
+      "internal_thought": "The therapist doesn't understand - if I stop being hard on myself, I'll become completely pathetic"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "So that harsh inner critic, as painful as it is, feels like the only thing standing between you and complete collapse. It's interesting - you're describing the same dynamic we talked about earlier. Taking the blame, being hard on yourself, it's a way of maintaining some sense of control when everything else feels chaotic.",
+      "therapist_move": "identifying patterns across relationships"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Yeah, but knowing that doesn't make it feel any less true. I keep coming back to the same thoughts over and over - that I'm a burden, that I've failed at everything that mattered, that I'll never be the person I used to be. Even when I try to think differently, it feels fake, like I'm lying to myself. The negative thoughts feel more honest somehow.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "See? Even therapy can't fix this broken way of thinking"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "The negative thoughts feel more 'honest' because they're familiar - they match the template you learned so early about what happens when you need something from others. But I wonder if we might think about our work together as slowly creating space for other possibilities, rather than trying to force different thoughts right away.",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I suppose that makes sense in theory, but I've been stuck in these patterns for so long. Sometimes I wonder if this is just who I am now - the sick, unemployed woman who lives with her parents and pushes everyone away. Maybe some people just don't get to be happy or successful, and I'm one of them. It's depressing, but it might just be realistic.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I should probably just accept that this is my life now and stop hoping for something better"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I hear how exhausted you are by the struggle, and how appealing it might feel to just accept defeat. But I'm struck by the fact that you keep showing up here, week after week. Something in you is still reaching out, still hoping, even when your conscious mind has given up. What do you think brings you back?",
+      "therapist_move": "exploring unconscious motivations"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I honestly don't know anymore. Maybe it's just habit, or maybe my parents expect it. Or maybe there's some tiny, stupid part of me that still thinks things could be different, even though all the evidence points to the contrary. But that part feels so small and naive compared to everything else. I guess I'll keep coming, but I'm not expecting miracles.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I want to believe things could change, but I'm probably just setting myself up for more disappointment"
+    }
+  ],
+  "persona_id": "P013",
+  "severity": "mild",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0313",
+  "method": "claude_generated"
+}

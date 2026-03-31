@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good afternoon, Mei. Thank you for coming in today. I'm wondering how you're feeling right now, in this moment.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here. That's about it.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 9,
+        "engagement": 4
+      },
+      "internal_thought": "They probably think I'm pathetic already"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear that you're here, and I can sense there's a heaviness to how you're feeling. Sometimes just being here takes a lot of effort.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Yeah, well... I failed that exam again. So there's that.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "Here we go again, I'm going to mess this up"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds really difficult. Failing an exam that was important to you... I can imagine that brings up a lot of painful feelings.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "It's just... I keep thinking about it. Over and over. Like, what's wrong with me that I can't even pass a stupid test?",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "They probably think I'm pathetic for obsessing over this"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "Those thoughts seem to be going around and around in your mind - that questioning of yourself, wondering what's wrong with you. That must be exhausting.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I'm just... I'm a burden. My ex was right about that. My kids probably think so too.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "I already know this won't help"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "Mei, I hear you saying that you feel like a burden to the people in your life. That sounds like such a lonely and painful place to be.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "It is what it is. People leave. That's just... that's what happens.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "If I trust someone, they will inevitably let me down"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You've experienced people leaving, and that's created this understanding that people will always leave. I can hear how much that hurts.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I don't know why I'm even here. This isn't going to change anything.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 9,
+        "engagement": 2
+      },
+      "internal_thought": "They're just being nice, they don't actually care"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "Right now it feels pointless to you, like nothing could possibly change. And yet, some part of you chose to come here today.",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "My daughter... she said I should try. But I already know how this ends.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "If something good happens, it won't last"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "Your daughter encouraged you to come, and that matters to you even though you're feeling hopeless about the outcome. There's love there, even in the midst of all this pain.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Maybe. But I'll just... I'll mess it up with her too eventually. That's what I do.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "I am a burden to everyone around me"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I hear how convinced you are that you'll mess things up, that you'll lose her too. That fear must make it hard to even enjoy the connection you have with her right now.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I just... I'm tired. So tired of thinking about all this.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I will always end up alone"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "The tiredness you're feeling... it sounds like you've been carrying this weight for a long time. Just being here today, sharing this with me, that takes courage even when you're exhausted.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess. I don't know if I'll be back next week though.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "They probably think I'm pathetic"
+    }
+  ],
+  "persona_id": "P049",
+  "severity": "severe",
+  "therapist_orientation": "person_centered",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0150",
+  "method": "claude_generated"
+}

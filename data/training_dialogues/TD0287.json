@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Maria. I'm glad you could make it today. How are you feeling as we start this session?",
+      "therapist_move": "opening rapport building"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I guess that's something. Though honestly, I'm not sure why I keep coming. It feels like we just go in circles and nothing really changes. I'm still unemployed, still struggling to make ends meet, still feeling like I'm failing at everything.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "Another session where I'll just complain and nothing will actually improve"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear the frustration in your voice about feeling stuck. You mention feeling like you're failing at everything - that sounds like a heavy burden to carry. Can you tell me more about what's been weighing on you this week?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "It's just the same old story. I had another job interview on Tuesday and I could tell within five minutes that I'd blown it. The interviewer kept asking about the gap in my employment and I just stumbled over my words like an idiot. I'm supposed to be this competent person who managed an office for three years, but I can't even string together a coherent sentence anymore.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "They're probably thinking how pathetic I am that I can't even handle a simple interview"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like that interview experience really shook your confidence. You describe yourself as stumbling over words 'like an idiot,' but I'm curious - what do you think might have been happening internally during that moment when you felt you couldn't speak coherently?",
+      "therapist_move": "exploring internal experience"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I don't know, I just froze up. It's like my brain shut down when I saw that look on his face - you know, that polite but distant expression that says 'this person is damaged goods.' Maybe I'm reading too much into it, but I've seen that look before. People can sense when you're broken, and once they do, they start pulling away.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "He probably thinks I'm being dramatic, but I know what I saw in that interviewer's eyes"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You mention seeing a look that suggests people can 'sense when you're broken' and then pull away. This seems like a pattern you've noticed before. Can you think of other times in your life when you've felt people pulling away after seeing something in you?",
+      "therapist_move": "identifying patterns across relationships"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Well, there's Jake's father, obviously. He left when things got complicated, when I needed him most. And my ex-boyfriend before that - he said I was 'too much work' when I was going through a rough patch with my mom's illness. Even my sister has been distant since I lost my job. She used to call every week, now it's maybe once a month, and the conversations are so surface-level.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "See, there's the pattern - everyone leaves when I'm not perfect anymore"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "There's real pain in what you're describing - a series of relationships where you felt abandoned when you needed support most. I'm wondering about your earliest experiences of this pattern. What was it like in your family when you were younger if you needed help or showed vulnerability?",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "My dad was never really around emotionally, even when he was physically present. And my mom, she was always so overwhelmed with work and taking care of everyone else. If I had problems, I learned pretty quickly to just handle them myself or risk being seen as another burden. I remember once when I was maybe eight, I was really upset about something at school, and she just said 'Maria, I can't deal with this right now, figure it out.'",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I shouldn't be complaining about my mother, she did her best, but it still hurts"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "That eight-year-old Maria learned something important about relationships from that experience - that showing your pain might make you a burden. I can see how that lesson might influence how you interpret people's reactions to you now, like the interviewer's expression or your sister's changed calling pattern.",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I suppose that makes sense, but knowing it doesn't really change anything, does it? I still feel like I'm too much for people to handle. And maybe I am - look at my track record. Even when I try to be strong and independent, I still end up pushing people away somehow. It's like I'm destined to mess up every relationship I have.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "The therapist is trying to help me see patterns, but it just confirms how broken I am"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You say 'knowing it doesn't change anything,' and I hear some hopelessness there. But I'm also noticing something - you mention trying to be 'strong and independent,' which sounds like a defense you developed to protect yourself from being seen as a burden. What do you think might happen if you didn't have to be strong all the time?",
+      "therapist_move": "examining defense mechanisms"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "If I'm not strong, then what am I? I'd just be this needy, broken person that everyone wants to avoid. At least when I try to be independent, I have some dignity left. Sure, it doesn't work perfectly, but the alternative is being completely pathetic. I can't be the kind of person who falls apart and expects others to pick up the pieces. That's not who I want to be.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 6
+      },
+      "internal_thought": "They're trying to get me to be more vulnerable, but that's exactly what gets me abandoned"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I hear how important it is for you to maintain your dignity and not be seen as 'pathetic.' There's something protective about staying strong, even when it's exhausting. I'm wondering if there's a part of you that's afraid of what might happen in our relationship here if you let that guard down, even a little?",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I mean, you're paid to be here and listen to me complain, so it's different. But yeah, sometimes I worry that if I really let you see how much of a mess I am, you'll start looking at me the way everyone else does. Or maybe you'll realize that I'm beyond help and suggest I see someone else. I've been through enough therapists to know that sometimes people just give up on you.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 7
+      },
+      "internal_thought": "I shouldn't have admitted that - now they know how scared I am of being abandoned here too"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Thank you for sharing that fear with me. It takes courage to voice the worry that I might give up on you like others have. That fear of abandonment seems to be with you even here in this room. As we think about continuing this work together, what feels most important for you right now?",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I guess I want to believe that things can be different, but I'm not sure I do. Every time I start to hope that maybe this time will be different - whether it's a relationship, a job, or even therapy - something happens to remind me that I'm just setting myself up for disappointment. I don't know how to get out of this cycle, and honestly, I'm tired of trying.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I want to believe them, but hope just leads to more pain when things inevitably go wrong"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That exhaustion from repeatedly hoping and being disappointed makes so much sense. The part of you that keeps trying despite the pain shows tremendous resilience, even when it doesn't feel that way. What would it look like for you to take the smallest possible step forward without requiring yourself to have hope about the outcome?",
+      "therapist_move": "validating while exploring small steps"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I don't know. Maybe just showing up here each week without expecting some magical breakthrough? Or applying for jobs without convincing myself that this one will be different? It sounds reasonable when you put it that way, but it also feels like giving up in another way. Like accepting that this is just how my life is going to be - mediocre and disappointing.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "They're trying to help me find a middle ground, but it still feels like settling for less"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "It's interesting how showing up without demanding hope feels like 'giving up' to you - as if the only alternative to disappointment is resignation. Perhaps there's something in between those extremes that we haven't fully explored yet. I'd like to continue examining these patterns with you next week.",
+      "therapist_move": "summarizing and planning"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Yeah, okay. I'll be here next week, assuming nothing else falls apart in my life between now and then. I can't promise I'll have any great insights or breakthroughs, but I'll show up. That's about all I can commit to right now. Maybe that's enough for now, even if it doesn't feel like much.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "At least I didn't completely shut down today, though I still don't see how any of this will actually change anything"
+    }
+  ],
+  "persona_id": "P041",
+  "severity": "mild",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0287",
+  "method": "claude_generated"
+}

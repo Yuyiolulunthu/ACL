@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Daniel, thank you for coming in today. I know this is our first session since you moved to the city. How are you feeling right now, being here?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know. Tired, I guess. Haven't been sleeping much since the move.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "Another therapist to disappoint. This won't work either."
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like the move has been really difficult for you, and the lack of sleep is making everything feel even harder. That exhaustion must be weighing on you heavily.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Yeah, well, I should have expected this. Every time something changes in my life, I fall apart. It's like I'm too weak to handle anything new.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 4
+      },
+      "internal_thought": "I'm proving once again that I can't cope with basic life changes."
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "I hear you describing yourself as weak, and I can sense how much pain you're in right now. Moving to a new city is actually one of life's major stressors - it's completely understandable that you're struggling.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Everyone else seems to handle these things fine. My girlfriend adapted within weeks, made new friends, loves her new job. And here I am, can't even get a decent night's sleep.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I'm the only one who can't handle this. There's something wrong with me."
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're comparing your inner experience to what you see on the outside with others. That must feel isolating, like you're the only one struggling while everyone else has it figured out.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I keep thinking about how I used to have my photography studio back home, had clients who trusted me. Now I'm starting over and I just... I can't stop thinking about how I'll probably mess this up too. It's all I think about, over and over.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Here we go again, I'm going to mess this up just like everything else."
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "Those thoughts seem to be on a loop, playing over and over in your mind. It must be exhausting to carry that constant worry about failing, especially when you're already dealing with so much change.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Sometimes I just sit there staring at my camera equipment, thinking about all the ways I could screw up a shoot. What if the client hates my work? What if word gets around that I'm not good enough? Then I just... give up for the day.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I'm exposing how pathetic I really am."
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "There's so much fear there - fear of not being good enough, of being judged, of failing. And when those fears feel overwhelming, it makes sense that you'd want to protect yourself by not trying at all.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "But that's the thing - not trying is just proving that I'm weak, right? It's this endless cycle and I don't see any way out of it.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Even when I try to explain it, it just sounds like I'm making excuses."
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You're describing feeling trapped in this cycle, where not trying feels like proof of weakness, but trying feels too risky because of the possibility of failure. That sounds incredibly painful and exhausting.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I mean, I guess that makes sense when you put it like that. But knowing that doesn't really change anything, does it? I still can't sleep, still can't bring myself to actively pursue new clients.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "They probably think I'm pathetic for not being able to just fix this."
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You're right that understanding doesn't automatically make the feelings go away or the struggles disappear. It sounds frustrating to recognize the pattern but still feel stuck in it.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Exactly. And my girlfriend keeps trying to be supportive, but I can see it in her eyes - she's getting tired of this. She probably wonders why she's with someone who can't handle basic adult responsibilities.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "She'll give up on me like everyone else eventually."
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're not only struggling with your own expectations of yourself, but also imagining what she might be thinking. That fear of disappointing her or losing her support must add another layer of pressure.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I don't want to talk about her right now. She's... she's one of the few good things I have left and thinking about losing that too is just...",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "I can't handle thinking about losing her too."
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I understand. That feels too vulnerable right now. You don't have to go there if it doesn't feel safe. What you're sharing takes courage, and I want you to know I'm here with you in whatever you're feeling.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I just... I don't know if this is helping. I mean, you seem nice enough, but I've tried therapy before and nothing really changed. Maybe I'm just one of those people who can't be helped.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Here I go again, disappointing another therapist who's trying to help."
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "It makes complete sense that you'd feel skeptical, especially if previous therapy experiences didn't feel helpful. That disappointment and doubt about whether anything can change - those feelings are valid and important.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I suppose... maybe it's worth trying again. I don't have many other options left. But I'm not holding my breath for some miraculous breakthrough.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I want to hope, but I know better than to expect anything to actually change."
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "I hear both the willingness to try and the protective skepticism. Both make sense given what you've been through. There's no pressure for breakthroughs - just space for you to be exactly where you are right now.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I guess we'll see. Same time next week? Though I can't promise I'll be any more hopeful by then.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "At least they don't seem to expect me to be fixed overnight."
+    }
+  ],
+  "persona_id": "P023",
+  "severity": "moderate",
+  "therapist_orientation": "person_centered",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0085",
+  "method": "claude_generated"
+}

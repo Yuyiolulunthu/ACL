@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Olivia. I'm glad you could make it in today. How are you feeling right now, being here?",
+      "therapist_move": "opening check-in"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Fine, I guess.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "I don't want to be here but I have to say something"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I notice you seem a bit reserved today. Sometimes coming to therapy can bring up mixed feelings. What's it like for you to be sitting here right now?",
+      "therapist_move": "exploring immediate experience"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "It's whatever. I'm here because my husband said I should be.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "They're going to push me and I don't have the energy for this"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "So your husband suggested you come. It sounds like maybe this wasn't entirely your choice. I'm curious about what that's like - being here for someone else rather than for yourself.",
+      "therapist_move": "exploring motivations and autonomy"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "He thinks talking will fix everything. It won't.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "Nothing ever works, why would this be different"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You sound quite certain that talking won't help. That belief itself is worth exploring. When you think about your husband suggesting you come here, what feelings come up? Perhaps there's something familiar about someone else deciding what's best for you?",
+      "therapist_move": "connecting to relationship patterns"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I don't know. He's just... he's trying to help, I guess.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "I don't want to talk badly about him but I feel so tired"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "There's something in your voice when you say 'he's trying to help' - almost like you're not quite convinced. Tell me about your relationship with your husband. How long have you been married?",
+      "therapist_move": "exploring relationship dynamics"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Twenty-three years. He's... he puts up with me.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "He could do so much better than me"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "Puts up with you - that's a very particular way to describe a marriage. It suggests you see yourself as a burden to him. Where do you think that belief comes from? Have there been other relationships where you felt people were just 'putting up' with you?",
+      "therapist_move": "examining core beliefs and patterns"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Everyone does. That's just how it is.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Why are they making me explain the obvious"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "That sounds like a very painful way to experience relationships - feeling that people merely tolerate you rather than genuinely care for you. I wonder if this goes back to early experiences. What was it like growing up in your family? How did your parents show care or affection?",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "They did their job. Fed me, kept me alive.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "I don't want to go there, it hurts too much"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "Just the basics - food, shelter, survival. But what about emotional warmth, affection, being valued for who you were? It sounds like perhaps those needs weren't met in the way a child deserves.",
+      "therapist_move": "validating unmet needs"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I don't deserve that attention. Never did.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I was always too much trouble, too difficult"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You say you never deserved attention, never deserved care. That little girl inside you learned very early that her needs didn't matter. But I'm wondering - when you look at other children, do you think they deserve love and care?",
+      "therapist_move": "challenging self-worth through perspective taking"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Other kids, sure. But I was different.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "They don't understand, I really was the problem"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Different how? What made you so different from other children that you alone didn't deserve care and love? I notice how strongly you hold onto this belief about yourself - it's almost like you're protecting something by maintaining it.",
+      "therapist_move": "examining defense mechanisms"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I just... I don't know. This is pointless.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "I want this to be over, it's too hard"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I can see this is difficult for you, Olivia. The part of you that says 'this is pointless' might be the same part that learned long ago to shut down when things got emotionally challenging. We're going to need to take this slowly. What feels most important for you to focus on between now and when we meet next week?",
+      "therapist_move": "working with resistance and planning"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I don't know. Just getting through, I guess.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Same as always, just survive another day"
+    }
+  ],
+  "persona_id": "P027",
+  "severity": "severe",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0228",
+  "method": "claude_generated"
+}

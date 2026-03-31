@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Jennifer, thank you for coming in today. I can see this might not be easy for you right now. How are you feeling about being here?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here because my daughter thinks I need to be. I don't really see the point.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "She's just going to try to fix me like everyone else"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like coming here wasn't your choice, and that can feel frustrating. Your daughter cares about you, and I'm wondering what she might be seeing that concerns her.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "She says I'm not myself anymore. That I sleep too much and don't return calls.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "I already know this won't help"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "Your daughter notices changes in you - the sleeping, not returning calls. When did you start noticing these changes in yourself?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "After Mark left. Three months ago now. Everything just feels... heavy.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "I drive everyone away eventually"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "Three months since Mark left, and everything feels heavy. That sounds like you're carrying a lot of weight right now. Can you tell me more about what happened with Mark?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Same story as always. I get too needy, too clingy. He said he needed space and then... gone.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "Here we go again, I'm going to mess this up"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You're describing yourself as needy and clingy - those are pretty harsh words to use about yourself. I'm curious about what needing someone actually looked like in your relationship.",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I wanted to spend time together. Text during the day. Normal stuff, I thought.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Everyone else handles this fine, what's wrong with me"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "Those sound like very normal things to want in a relationship - spending time together, staying connected during the day. Yet you're calling yourself needy for wanting those things.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Maybe. But it always ends the same way, doesn't it? My ex-husband, now Mark. I'm the common denominator.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I am a burden to everyone around me"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You're seeing a pattern - relationships ending, and you being the common factor. That must feel really painful, to carry that weight. What does it mean to you that you're the 'common denominator'?",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "That it's my fault. That there's something fundamentally wrong with me that drives people away.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "I drive everyone away eventually"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You believe there's something fundamentally wrong with you. That's such a heavy burden to carry, Jennifer. I'm sitting here with you, and I don't see someone who's fundamentally flawed.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "You don't know me yet. Give it time.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "If I let people get close, they'll discover I'm unlovable"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You're warning me that if I get to know you better, I'll see what others have seen and leave too. That sounds like you're trying to protect yourself from more hurt.",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "What's the point of opening up if it always ends the same way? I'm tired of trying.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "I'm too tired to even think about this"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "You're exhausted from trying, from opening up and getting hurt. That tiredness makes complete sense given what you've been through. Right now, even being here takes courage.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Courage? I'm here because I have to be. My daughter's worried, my supervisor's asking questions about my performance.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "I shouldn't have come here today"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "Even if others are concerned and that brought you here, you're still the one who walked through that door today. You're still the one choosing to stay and talk with me right now.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I guess. But I don't see how talking about it changes anything.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "I already know this won't help"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "You don't see how this could help, and that skepticism makes sense given how much pain you're in. I'd like to continue meeting with you, if you're willing. Sometimes healing happens slowly, in ways we don't expect.",
+      "therapist_move": "sitting with silence"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I suppose I can come back. My daughter will ask anyway.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "If I trust someone, they will inevitably let me down"
+    }
+  ],
+  "persona_id": "P019",
+  "severity": "severe",
+  "therapist_orientation": "person_centered",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0123",
+  "method": "claude_generated"
+}

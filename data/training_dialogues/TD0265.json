@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good afternoon, Kevin. Thank you for coming in today. I know it's been a few weeks since we last met. How have you been feeling since our last session?",
+      "therapist_move": "opening check-in"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I've been okay, I guess. Nothing really changes though, does it? I mean, I'm still here talking about the same problems week after week. I keep thinking maybe I'm just wasting your time with all this.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 6,
+        "hopefulness": 4,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Here I go again, complaining about the same things. They probably think I'm pathetic."
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear you expressing some doubt about whether therapy is helpful for you. That feeling of being stuck can be really frustrating. You mentioned that you failed an important exam recently - how has that been affecting you day to day?",
+      "therapist_move": "empathic reflection and assessment"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "The exam failure just confirmed what I already knew about myself - that I'm not cut out for advancement. I studied for months, really tried this time, but it didn't matter. It's like no matter what I do, I always fall short when it really counts. My wife always believed I could do more with my career, but she's not here to see how right she was about my limitations.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Even Sarah saw my potential, but I've proven her wrong too. I can't even succeed for her memory."
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "I notice you're connecting this exam result to some very global conclusions about yourself. You mentioned your wife - it sounds like her belief in you was important, and losing that support has been difficult. Can you help me understand what thoughts went through your mind right after you got the exam results?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "When I saw that I failed, my first thought was 'of course you did, you always do.' Then I just felt this wave of... I don't know, confirmation I guess? Like the universe was reminding me that I don't deserve good things. Sarah used to say I was too hard on myself, but maybe she just couldn't see who I really was underneath.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "I miss having someone who believed in me, even if she was wrong to do so."
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "Those thoughts - 'of course you did, you always do' and 'you don't deserve good things' - sound like they carry a lot of weight for you. Let's explore this pattern. Can you think of other times when you've had similar thoughts after setbacks?",
+      "therapist_move": "pattern identification"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Oh, constantly. When I didn't get that promotion three years ago, when Sarah got sick and I couldn't fix it, when I mess up presentations at work - it's always the same voice telling me I'm not enough. I try to push through it sometimes, but honestly, the voice is usually right. I have a pretty consistent track record of disappointment.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "Why am I even trying to challenge this? The evidence speaks for itself."
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I'm hearing this pattern where you interpret setbacks as confirmation of negative beliefs about yourself. You mentioned not being able to 'fix' your wife's illness - that sounds particularly painful. What was that experience like for you?",
+      "therapist_move": "exploring core experiences"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "That was probably the worst failure of all. She needed me to be strong, to find solutions, to fight for her. But I just felt so helpless watching her suffer. I researched treatments, drove her to appointments, tried to stay positive, but in the end none of it mattered. I couldn't save the most important person in my life. What kind of husband does that make me?",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 8
+      },
+      "internal_thought": "I failed her when she needed me most. That's the truth I have to live with."
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "Kevin, I can hear the deep pain and love you have for Sarah. The belief that you 'failed' her seems to be at the core of how you're viewing yourself. But I'm wondering - was it really your responsibility to save her from her illness?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I know logically that cancer isn't something I could control, but that doesn't change how it felt. Maybe I'm being unreasonable, but when someone you love is dying, logic doesn't help much. I should have done more, found better doctors, been more supportive. Even if I couldn't cure her, I could have been better at being what she needed.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 7
+      },
+      "internal_thought": "They're trying to help, but they don't understand the weight of knowing you could have done more."
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're carrying an enormous burden of responsibility. Let's examine this belief that you 'should have done more.' What evidence do you have that you weren't supportive enough during Sarah's illness?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Well, I suppose I was there for most of her appointments and treatments. I took time off work, tried to keep her spirits up, held her when she was scared. But there were times I felt overwhelmed and needed breaks, times I cried when she needed me to be strong. A truly good husband wouldn't have had those moments of weakness, wouldn't have needed to step away to collect himself.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 7,
+        "engagement": 6
+      },
+      "internal_thought": "Even when I try to be fair to myself, I can see all the ways I fell short."
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I notice you acknowledge all the support you provided, but then immediately dismiss it because you had human moments of being overwhelmed. What do you think Sarah would say about those moments when you needed to step away to collect yourself?",
+      "therapist_move": "perspective taking"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "She... she actually used to tell me it was okay to take breaks, that she worried I was burning myself out. Sometimes she'd even insist I go for walks or call my brother when I was getting too stressed. But I always felt guilty about it, like I was abandoning her when she needed me most. Maybe she was just being kind because she knew I wasn't strong enough to handle it properly.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 7
+      },
+      "internal_thought": "Even her compassion feels like evidence of my inadequacy."
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "So Sarah encouraged you to take care of yourself and was concerned about your wellbeing. Is it possible that her response came from love and understanding rather than pity for your weakness?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I want to believe that, I really do. But it's hard to separate what she said from what I know about myself. Even if she meant it kindly, it doesn't change the fact that I needed those breaks when she didn't get any breaks from her suffering. This exam failure just brings it all back - I'm the type of person who gives up when things get hard.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "No matter how they frame it, I keep coming back to the same conclusion about who I am."
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I can see how much you're struggling with these thoughts about yourself. You've connected the exam failure to this deeper belief about giving up when things get hard. For our remaining time today, I'd like to explore whether there might be some small behavioral experiment we could try this week.",
+      "therapist_move": "behavioral activation"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I suppose I'm willing to try something, though I'm not sure what good it would do. I've tried self-improvement before and it never really sticks. But I'm here, so I might as well listen to what you're suggesting. Just don't expect too much - I have a pretty reliable track record of starting things and not following through.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I should at least pretend to be open to their suggestions, even though I know how this will end."
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I appreciate your willingness to consider it. Given what we've discussed about the exam, would you be open to scheduling a small study session for just 15 minutes this week? Not to retake the exam, but just to re-engage with learning something new?",
+      "therapist_move": "graded task assignment"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Fifteen minutes doesn't sound too overwhelming, I guess. Though I have to be honest - part of me wonders what the point is. Even if I study for fifteen minutes, it's not going to change who I fundamentally am. But sure, I can try it. At least when I don't follow through, it'll be a small disappointment instead of a major one.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I'm setting myself up for another failure, but maybe a small one is manageable."
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "I hear you're already anticipating not following through, which shows how strong these negative predictions are for you. Let's plan to check in about this next week, along with continuing to explore these patterns of thinking we've identified today.",
+      "therapist_move": "session wrap-up and planning"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "Okay, we can talk about it next week. I'll probably have some new way I've disappointed myself to discuss by then anyway. Thank you for listening today, even though I know these sessions must feel repetitive for you. Same problems, same thoughts, same person who can't seem to get better despite all your efforts.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "Another session where I've proven I'm stuck in the same patterns. At least they're patient with my lack of progress."
+    }
+  ],
+  "persona_id": "P024",
+  "severity": "mild",
+  "therapist_orientation": "cbt",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0265",
+  "method": "claude_generated"
+}

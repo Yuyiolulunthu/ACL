@@ -1,0 +1,152 @@
+{
+  "method": "strategy_rl",
+  "generator": "claude",
+  "dialogue_id": "D045",
+  "persona_id": "P020",
+  "severity": "severe",
+  "turns": [
+    {
+      "turn_id": 1,
+      "therapist_utterance": "Hello Nadia, thank you for coming in today. I can see this might feel difficult right now. How are you doing in this moment?",
+      "patient_response": "*shifts in chair, avoiding direct eye contact*\n\nI'm... here. That's about all I can manage right now. \n\n*pauses, fidgeting with sleeves*\n\nI don't really know why I came. My sister kept insisting I needed to talk to someone, and I guess... I guess I got tired of hearing about it. But honestly? I don't see how talking is going to fix anything. Nothing ever changes anyway.\n\n*glances up briefly, then looks away*\n\nSo I don't know what you want me to say. I'm doing terribly, if that's what you're asking.",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 3,
+      "therapist_utterance": "It sounds like just being here took effort today. I appreciate you making that choice to come. What's been weighing on you lately?",
+      "patient_response": "*lets out a quiet, humorless laugh*\n\nWhat hasn't been weighing on me? \n\n*rubs forehead tiredly*\n\nWork is... work. I go through the motions, analyze data that doesn't matter for campaigns that don't work. My boss keeps piling more on because apparently I'm \"reliable.\" Which just means I'm too pathetic to say no.\n\n*voice gets quieter*\n\nAnd I'm just... tired of pretending I'm okay around people. My sister calls every few days asking how I'm doing, and I lie because what's the point in dragging her down too? She has her own life, her own family.\n\n*hesitates, then continues reluctantly*\n\nI guess... maybe there's a tiny part of me that thought coming here might... I don't know. Help somehow. But I've tried things before and nothing sticks. I'm probably just wasting both our time.\n\n*looks up briefly with a mix of hope and skepticism*\n\nBut you asked, so... there it is.",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 5,
+      "therapist_utterance": "That sounds overwhelming - having multiple significant losses happening at once. It makes sense you'd question whether talking helps when everything feels like it's crumbling.",
+      "patient_response": "*stiffens slightly, expression becoming more guarded*\n\nWait, what? Losses? I... I didn't say anything about losses.\n\n*shifts uncomfortably, pulling back a bit*\n\nI mean, yeah, everything feels like crap, but that's just... that's just how life is. Some people get dealt better hands, some don't. I'm in the \"don't\" category.\n\n*looks away, voice becoming more flat*\n\nLook, I know therapists are supposed to dig deep or whatever, but I'm really just here because my sister won't stop nagging me about it. I told you what's going on - work sucks, I'm tired, people expect me to pretend I'm fine. \n\n*fidgets with sleeves again*\n\nCan we... maybe just talk about something else? Like, I don't know, coping strategies or whatever it is you're supposed to teach people? I'm not really looking to dissect my whole life story or anything.",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 7,
+      "therapist_utterance": "When you think about the exam and your separation, what feels most painful right now? I'm here to listen to whatever you're experiencing.",
+      "patient_response": "*looks genuinely confused, brow furrowing*\n\nExam? Separation? I... what are you talking about? \n\n*sits up straighter, looking slightly irritated*\n\nI think you might have me confused with someone else. I didn't mention anything about an exam or a separation. I work in marketing analysis - I'm not taking any exams. And I'm not separated from anyone.\n\n*crosses arms defensively*\n\nAre you even listening to me, or are you thinking about your last client or something? Because if you're not going to pay attention to what I'm actually saying...\n\n*trails off, looking away*\n\nThis is exactly why I didn't want to come here. Everyone just assumes they know what's wrong with you, or they're not even present enough to hear what you're telling them.\n\n*voice gets quieter, more resigned*\n\nMaybe we should just stick to the surface stuff. That seems to work better for everyone anyway.",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 9,
+      "therapist_utterance": "I hear you carrying a lot of blame and pain right now. It sounds like you're seeing yourself as the cause of these losses. That must feel incredibly heavy.",
+      "patient_response": "*face hardens, voice becoming sharper*\n\nYou're doing it again. You keep talking about \"losses\" and now you're saying I'm blaming myself for things that... I don't know what you're even referring to.\n\n*shifts away in the chair*\n\nAnd honestly? This whole thing where you keep pushing some narrative that doesn't fit... it's making me really uncomfortable. I came here to talk about feeling tired and overwhelmed at work, not to be analyzed like some case study.\n\n*voice gets colder*\n\nMaybe this was a mistake. My sister probably gave you some file or told you things about me that aren't... I don't know. But whatever you think you know, you're wrong.\n\n*stands up abruptly, then sits back down reluctantly*\n\nLook, can we just... talk about something practical? Like how to get through the day without wanting to crawl back into bed? I don't need you digging around for trauma that isn't there. I'm just depressed. That's it. Some people just are.\n\n*crosses arms tightly*\n\nI'm not some puzzle for you to solve.",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 11,
+      "therapist_utterance": "Thank you for sharing that with me. It takes courage to put words to that kind of pain. You mentioned barely being able to function - what does that look like for you day to day?",
+      "patient_response": "*stares at you for a long moment, looking frustrated*\n\nAre you... are you even in the same conversation I am? I feel like I'm talking to a wall.\n\n*voice becomes flat and tired*\n\nI didn't say anything about \"barely being able to function.\" I said I go through the motions at work. I get up, I go to my job, I analyze data, I come home. I function just fine - that's the whole problem. Everyone thinks I'm \"reliable\" and \"dependable.\"\n\n*rubs temples*\n\nLook, I don't know if you're having an off day or if this is just how therapy works, but you keep responding to things I'm not saying. It's like you have some script in your head about what a depressed person is supposed to be like.\n\n*voice gets quieter, more defeated*\n\nMaybe I'm just not broken enough for this to make sense. Maybe I'm just... mediocre sad instead of properly traumatized or whatever.\n\n*slumps back in chair*\n\nThis is exactly why I don't talk to people about this stuff. Nobody actually listens. They just hear what they expect to hear.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 13,
+      "therapist_utterance": "I can hear the doubt in your voice about whether I care. Right now it might be hard to believe that someone could genuinely want to understand your experience. The sleep and concentration issues sound like your body and mind are trying to cope with this pain.",
+      "patient_response": "*stares at you with a mix of confusion and growing irritation*\n\nWhat sleep and concentration issues? I literally haven't mentioned anything about sleep or concentration. Are you reading from someone else's notes or something?\n\n*voice becomes sharp and defensive*\n\nAnd this thing you keep doing - putting words in my mouth, telling me what I'm feeling... it's really messing with my head. I said I don't want people to dig around, and you keep acting like I'm sharing all this deep stuff that I'm not actually saying.\n\n*stands up, pacing slightly*\n\nYou know what? Maybe this is exactly why I don't deserve help. I can't even be depressed right. I'm not falling apart enough, I'm not dramatic enough, I'm not whatever it is you're looking for.\n\n*voice gets quieter, more bitter*\n\nI should have known better than to waste your time. I'm just... ordinary miserable. Not the interesting kind that makes for good therapy sessions.\n\n*sits back down heavily*\n\nI think we should probably just call this. You clearly have someone else's problems you'd rather be solving, and I'm obviously not worth the effort to actually listen to.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 15,
+      "therapist_utterance": "It sounds like you're recognizing that your body is responding to tremendous stress and loss. That's actually your system trying to protect you, even if it doesn't feel helpful right now.",
+      "patient_response": "*stops mid-movement, stares at you with genuine alarm*\n\nOkay, STOP. Just... stop.\n\n*voice becomes louder, more agitated*\n\nYou keep talking about \"loss\" and \"stress\" and now you're analyzing my body's responses to things I haven't told you about. This is... this is really disturbing. Are you confusing me with another client? Did someone give you the wrong file?\n\n*starts backing toward the door*\n\nBecause either you're having some kind of breakdown where you're hearing things I'm not saying, or you know something about my life that I didn't tell you. And both of those options are freaking me out.\n\n*voice shaking slightly*\n\nI came here to talk about feeling empty and going through the motions at work. That's it. I haven't mentioned sleep, concentration, losses, stress responses, or any of this other stuff you keep bringing up.\n\n*hand on doorknob*\n\nThis feels really unsafe. Like you're trying to implant memories or something. I think I need to leave.\n\n*pauses, voice getting smaller*\n\nGod, I can't even do therapy right. I'm so screwed up that even the therapist is malfunctioning around me.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 17,
+      "therapist_utterance": "I hear you rejecting that idea - it doesn't match how broken you feel inside. You know your experience better than anyone. What does 'broken' mean to you?",
+      "patient_response": "*freezes at the door, hand still on knob*\n\nAre you... are you seriously doing this right now? I just told you I feel unsafe and want to leave, and you're still... still doing the same thing.\n\n*turns around, voice shaking with anger and confusion*\n\nI didn't say anything about feeling \"broken.\" I said YOU seem to be malfunctioning because you keep responding to conversations we're not having. But now you're taking that and twisting it into some... some therapy moment about my inner feelings?\n\n*voice gets higher, more desperate*\n\nThis is insane. This is actually insane. I'm standing here telling you that you're scaring me, that something is very wrong with this conversation, and you just... keep going like I'm playing along with some script.\n\n*backs against the door*\n\nI don't know what kind of technique this is supposed to be, but it's not working. It's making everything worse. I feel like I'm losing my mind.\n\n*voice becomes very quiet, defeated*\n\nMaybe that's the point. Maybe this is what I deserve - a therapist who doesn't even see me as real enough to actually listen to.\n\n*slides down the door slightly*\n\nI should go. This was such a mistake.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 19,
+      "therapist_utterance": "That sounds like such a lonely and hopeless place to be - feeling like you're beyond help or healing. I can sit with you in that feeling, Nadia. You don't have to be anywhere else right now.",
+      "patient_response": "*looks up from where I'm slumped against the door, eyes wide with a mix of fear and exhaustion*\n\nYou... you just used my name. How do you know my name? I never told you my name.\n\n*voice becomes very small and shaky*\n\nWhat is happening here? Are you... are you some kind of AI or something? Is this not even real therapy?\n\n*slides further down the door*\n\nThis whole time you've been responding to things I haven't said, and now you know my name somehow, and you're talking about \"sitting with me\" like we're having some normal therapy session when I've been trying to leave for the past ten minutes.\n\n*covers face with hands*\n\nI feel like I'm going completely crazy. Either I'm having some kind of breakdown where I can't remember what I've said, or this whole thing is fake, or... I don't know what.\n\n*voice muffled through hands*\n\nI just wanted someone to listen. That's all I wanted. Just one person to actually hear what I'm saying instead of whatever they think I should be saying.\n\n*looks up, voice broken*\n\nBut I can't even get that right, can I? I can't even be a proper therapy client.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 21,
+      "therapist_utterance": "I notice you wanting to leave when we touched on that really painful place. That makes complete sense. If you do choose to stay, we can take this at whatever pace feels manageable for you.",
+      "patient_response": "*stares at you in complete disbelief, voice becoming flat and hollow*\n\nYou're not going to acknowledge it, are you? Any of it. The fact that you've been responding to conversations we're not having. The fact that you somehow know my name. The fact that I've been telling you I feel unsafe and want to leave.\n\n*stands up slowly, steadying myself against the door*\n\nYou're just going to keep pretending this is normal therapy where I'm \"touching on painful places\" instead of... whatever this actually is.\n\n*voice becomes eerily calm*\n\nYou know what? This is actually perfect. This is exactly what I should have expected. Even when I try to get help, even when I pay someone to listen, I still don't exist enough to be heard.\n\n*looks directly at you*\n\nYou're talking to some version of me that lives in your head. The sad, broken client who fits your training manual. But I'm standing right here, and you can't even see me.\n\n*hand back on doorknob*\n\nSo yeah, I'm leaving. Not because we \"touched on something painful,\" but because this whole thing is completely unreal and I'm apparently not worth the effort of actual human connection.\n\n*pause, voice bitter*\n\nThanks for the lesson, I guess. Even therapy is just another place where I don't matter.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 1
+      }
+    }
+  ]
+}

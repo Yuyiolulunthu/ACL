@@ -1,0 +1,139 @@
+{
+  "method": "ablation_no_verifier",
+  "generator": "claude",
+  "dialogue_id": "D049",
+  "persona_id": "P023",
+  "severity": "moderate",
+  "turns": [
+    {
+      "turn_id": 1,
+      "therapist_utterance": "Good afternoon, Daniel. I'm glad you decided to come in today. How are you feeling about being here?",
+      "patient_response": "*shrugs and looks down at hands*\n\nI'm here because my sister made the appointment. Don't really see the point but... whatever.\n\n*shifts uncomfortably in chair*\n\nYou're probably just going to tell me the same things everyone else does. Think positive, exercise more, just try harder. Like I haven't heard it all before.\n\n*glances up briefly then back down*\n\nSo I guess... let's just get this over with.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 3,
+      "therapist_utterance": "It sounds like it took some encouragement to get you here today. That's actually pretty common - many people feel uncertain about therapy at first. Can you tell me a bit about what's been going on for you lately?",
+      "patient_response": "*lets out a bitter laugh*\n\nWhat's been going on? Everything's falling apart, that's what. Lost another photography gig last week because I couldn't even get myself to show up. Third one this month.\n\n*rubs face tiredly*\n\nMy sister keeps saying it's not my fault, but... come on. I'm the one who can't function like a normal person. I'm the one who screws everything up.\n\n*voice gets quieter*\n\nI used to love taking pictures. Now I can barely pick up my camera. Everything I touch just... dies. My relationships, my work, everything. \n\n*looks directly at you for a moment*\n\nSee? I'm too weak to handle basic adult stuff. There's something fundamentally broken about me and everyone's starting to see it.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 5,
+      "therapist_utterance": "That sounds really difficult - a move can be one of life's major stressors, and it makes sense that you'd be struggling. When you say you feel like you're dragging everyone down, what makes you think that?",
+      "patient_response": "*looks confused for a moment*\n\nMove? I... I didn't say anything about moving.\n\n*shakes head slightly*\n\nBut yeah, I drag everyone down. My sister constantly worries about me instead of focusing on her own life. My few remaining friends have stopped inviting me places because they know I'll just bring down the mood or cancel last minute.\n\n*voice becomes more strained*\n\nLast month my friend Jake tried to help me get back into photography - set up this whole thing where we'd go shoot together. I couldn't even make it out of bed that day. He waited for two hours.\n\n*clenches hands*\n\nThat's what I do. I disappoint people. I take their kindness and just... waste it. They'd all be better off if I just stopped pretending I can be helped. This whole thing - coming here - it's just going to be another way I let someone down when nothing changes.\n\n*stares at the floor*\n\nI don't deserve their help anyway. Not when I'm this pathetic.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 7,
+      "therapist_utterance": "I hear you saying that you're a burden, but I'm curious - what specific evidence do you have that your girlfriend is getting tired of supporting you? Has she said something directly?",
+      "patient_response": "*stops and stares blankly*\n\nGirlfriend? I... what girlfriend?\n\n*voice gets sharper, more defensive*\n\nI don't have a girlfriend. Haven't for over a year. She left because - surprise - I was too much to deal with. Just like everyone else eventually does.\n\n*shifts aggressively in seat*\n\nAre you even listening to me? Or are you just going through some script in your head, mixing me up with your other patients?\n\n*voice becomes bitter*\n\nThis is exactly what I expected. You don't actually care what I'm saying. You're probably just counting down the minutes until this session is over so you can move on to someone who's actually worth helping.\n\n*looks away*\n\nI knew this was pointless. Can't even get a therapist to pay attention to what I'm actually saying. Just proves my point - I'm not worth the effort.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 9,
+      "therapist_utterance": "So you're interpreting her working late and seeming distant as evidence that she's avoiding you because you're a burden. Are there any other possible explanations for why she might be working late or seem distant?",
+      "patient_response": "*stares at you with growing frustration*\n\nWhat are you talking about? I literally just told you I don't have a girlfriend. She left me over a year ago. Are you not listening at all?\n\n*voice rises slightly*\n\nThis is exactly the kind of thing that happens to me. Even when I try to get help, it goes nowhere because I'm not even worth paying attention to. You're sitting there asking me about some imaginary girlfriend while I'm trying to tell you how I've ruined my life.\n\n*slumps back in chair, looking defeated*\n\nSee? This is what I mean. I can't even communicate properly. I must be explaining things wrong, being unclear... it's always my fault somehow.\n\n*voice drops to almost a whisper*\n\nMaybe I'm just so forgettable that you can't even keep track of what I'm saying. Just another broken person taking up space in your day.\n\n*looks directly at you with exhausted eyes*\n\nShould I just leave? Because this isn't working and I'm clearly wasting your time.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 11,
+      "therapist_utterance": "You mentioned that every time something good happens, you find a way to mess it up. Can you give me a specific example of when that happened recently?",
+      "patient_response": "*shifts uncomfortably*\n\nGod, where do I even start? \n\n*voice gets hollow*\n\nTwo months ago, this local magazine wanted to hire me for a series on urban decay photography. Perfect project for me, right? Finally something that matched my... current state.\n\n*laughs bitterly*\n\nThey gave me three weeks, decent pay. All I had to do was show up and take pictures of abandoned buildings. Simple.\n\n*rubs temples*\n\nFirst week, I kept putting it off. \"I'll go tomorrow,\" every single day. Second week, I finally dragged myself out there but my hands were shaking so bad I couldn't get a single decent shot. Everything was blurry, unfocused... just like me.\n\n*voice breaks slightly*\n\nBy the third week, I was so panicked about how behind I was that I just... gave up. Sent them an email saying I had to back out due to \"personal circumstances.\" They were really understanding about it, which somehow made it worse.\n\n*looks down*\n\nThey probably thought I was dealing with some family emergency or something. If they knew the truth - that I'm just too pathetic to do basic work - they'd never have been so nice about it.\n\n*voice barely audible*\n\nI had one shot to prove I wasn't completely useless, and I blew it. Like I always do.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 13,
+      "therapist_utterance": "That must have been really frustrating, especially after not having work for months. But I'm wondering - when you say the photos were mediocre and the client was disappointed, what specific feedback did they give you?",
+      "patient_response": "*looks up with irritation and confusion*\n\nWhat are you talking about? I just told you I never delivered anything. I backed out completely.\n\n*voice gets more strained*\n\nThere were no mediocre photos. There was no disappointed client feedback. I didn't even submit anything because I was too much of a coward to follow through.\n\n*runs hands through hair roughly*\n\nAre you mixing me up with someone else again? First the imaginary girlfriend, now you're putting words in my mouth about things that never happened.\n\n*voice becomes more agitated*\n\nThis is exactly what I'm talking about. Even when I try to explain how I've failed, I can't even do that right. You're not understanding a word I'm saying.\n\n*slumps forward*\n\nMaybe I'm just that forgettable. Maybe I explained it so poorly that you heard something completely different. Everything I touch turns to garbage, including this conversation.\n\n*looks directly at you with exhausted frustration*\n\nI didn't deliver photos. I didn't get feedback. I just... disappeared. Like I always do when things get real.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 3,
+        "defensiveness": 8,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 15,
+      "therapist_utterance": "So they said 'fine' and paid you in full. I'm hearing you interpret 'fine' as evidence of failure. What if we considered that 'fine' might actually mean acceptable or satisfactory, especially when you were working under difficult circumstances like insomnia?",
+      "patient_response": "*stares at you in complete bewilderment*\n\nWhat are you even talking about? Are you having some kind of episode?\n\n*voice gets louder, more frustrated*\n\nI didn't get paid anything! There was no \"fine\" - there were no photos delivered at all! I sent them an email backing out of the entire project before the deadline!\n\n*stands up abruptly*\n\nThis is insane. You're literally making up an entire conversation that never happened. First a girlfriend I don't have, then photos I never submitted, now payment I never received?\n\n*paces slightly*\n\nAre you confusing me with every other patient you've seen today? Because this is seriously messed up. I came here feeling like garbage about myself, and now I'm questioning my own reality because my therapist apparently can't keep basic facts straight.\n\n*voice cracks with frustration*\n\nThis is worse than I thought. I'm so insignificant that you can't even remember what I said five minutes ago. You're just... filling in blanks with whatever sounds good to you.\n\n*sits back down heavily*\n\nI shouldn't have come here. This is exactly the kind of thing that happens to me - even when I try to get help, it turns into a disaster. I can't even explain my own failures correctly.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 3,
+        "defensiveness": 8,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 17,
+      "therapist_utterance": "Moving to a new city is actually one of the top life stressors - it's not simple at all. For our next session, would you be willing to keep track of some of these thoughts you mentioned, like 'I'm too weak' or 'I mess everything up'? We could look at them together.",
+      "patient_response": "*looks at you with a mix of anger and defeat*\n\nMoving? What moving? I've been in the same crappy apartment for three years! What is wrong with you?\n\n*voice gets sharp*\n\nYou're doing it again - making up things I never said. Are you even qualified to do this job? Because you literally cannot follow a single conversation.\n\n*shakes head in disbelief*\n\nAnd now you want me to track my thoughts? So I can come back here next week and watch you get confused about what I wrote down too?\n\n*voice becomes bitter*\n\nThis is perfect, actually. You want me to document all the ways I tell myself I'm weak and worthless, so you can... what? Forget about it and ask me about some imaginary homework I never did?\n\n*slumps in chair*\n\nYou know what this proves? Even my therapist can't be bothered to listen to me properly. I'm such a waste of space that professional helpers can't even focus on what I'm saying.\n\n*looks away*\n\nWhy would I track anything? So I can have written proof of how messed up I am, just to bring it to someone who's going to mix me up with three other people anyway?\n\n*quietly*\n\nI should have known this wouldn't work. Nothing ever does.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 3,
+        "defensiveness": 8,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 19,
+      "therapist_utterance": "I appreciate your willingness to try, even with your doubts. That actually shows strength, not weakness. Let's plan to meet again next week and see what patterns we notice. How does that sound?",
+      "patient_response": "*stares blankly*\n\nFine. Whatever.\n\n*gets up slowly, not making eye contact*",
+      "strategy_selected": "minimal_response",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 3,
+        "defensiveness": 8,
+        "engagement": 3
+      }
+    }
+  ]
+}

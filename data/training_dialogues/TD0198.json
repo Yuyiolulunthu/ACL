@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hi Ian, good to see you again. How have you been feeling since our last session?",
+      "therapist_move": "check-in"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I've been... I don't know, okay I guess. Things feel kind of heavy lately. I keep thinking about Marcus moving away and it's just been really hard to shake that feeling. I know I should probably be handling this better than I am.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I should be stronger than this, but maybe talking will help a little"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like Marcus's move is still weighing heavily on you. When you say you 'should be handling this better,' what does that voice in your head tell you about how you're coping?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "It tells me I'm being pathetic, honestly. Like, he's my best friend but people move away all the time, right? I should just be happy for him and move on. Instead I'm sitting here feeling sorry for myself like some kind of child. My wife keeps asking what's wrong and I can't even explain it properly.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 7
+      },
+      "internal_thought": "I'm proving how weak I am just by talking about this"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "I notice you're using some pretty harsh words about yourself - 'pathetic,' 'child.' It sounds like there's a part of you that believes you shouldn't have these feelings about your friend moving. What evidence do you have that grieving this loss makes you weak?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I mean, look at me. I'm 22, married with two kids, I should have my act together by now. Other people don't fall apart when their friends move. I should be focused on my family, my job, not moping around because I miss hanging out with Marcus. It just proves I can't handle adult responsibilities properly.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "Everything I say just confirms how immature I am"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You mentioned that 'other people don't fall apart' when friends move. How do you know that? Have you talked to others about similar experiences, or is this an assumption you're making?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Well, no, I haven't really talked to anyone about it. That would just make me look even more ridiculous. But I mean, you don't see grown men crying about their buddies moving away, do you? I feel like I'm the only one who gets this attached to friendships. Everyone else just seems to handle these things better than me.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "Talking to others would just expose how weak I really am"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It sounds like you have this belief that showing emotions about friendships isn't acceptable for men. Where do you think that belief comes from? And what might happen if you did reach out to someone about this?",
+      "therapist_move": "exploring core beliefs"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I guess... growing up, my dad never really showed much emotion about anything. Men in my family just kind of dealt with things quietly. If I reached out to someone, they'd probably think I was being dramatic or needy. They'd realize I'm not as put-together as I pretend to be, and then what? They'd start treating me differently, like I can't handle things.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 7
+      },
+      "internal_thought": "I'm already saying too much, revealing too much weakness"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "That fear of being seen as 'not put-together' seems really powerful. Let's examine this prediction that people would treat you differently if they knew you were struggling. Has there been a time when someone showed vulnerability to you? How did you respond to them?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Actually, when Marcus told me he was struggling with the decision to move, I tried to be supportive. I listened and told him it was normal to feel conflicted. But that's different - he had a real reason to be upset. My situation is just me being unable to cope with normal life changes. I'm supposed to be the stable one in my relationships.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "I'm making excuses for my weakness by comparing it to legitimate problems"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I'm hearing a double standard here. When Marcus was struggling, you showed him compassion and understanding. But when you're struggling with the loss of that same important friendship, you're telling yourself it's not a 'real reason.' What would happen if you applied the same compassion to yourself that you showed Marcus?",
+      "therapist_move": "highlighting cognitive distortions"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I... I don't know. It feels wrong somehow, like I'd be making excuses for myself. If I start thinking it's okay to feel this way, then what's to stop me from falling apart every time something goes wrong? I need to be strong for my wife and kids. They depend on me, and if I can't even handle a friend moving away, how can I handle real problems?",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 6
+      },
+      "internal_thought": "If I give myself permission to be weak, I'll just become completely useless"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "It sounds like you see strength and vulnerability as opposites - that acknowledging your feelings would somehow make you less capable of handling 'real problems.' What if we considered that processing this loss now might actually help you be more resilient for future challenges?",
+      "therapist_move": "reframing"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Maybe... but it doesn't feel that way. Right now I just feel like I'm failing at everything. I'm distracted at work, I'm not fully present with my family because I'm stuck in my head about this. I keep thinking Marcus probably doesn't even miss me the same way. He's probably already making new friends and moving on with his life while I'm here obsessing over it.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "Even my grief is probably one-sided and pathetic"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You're making some assumptions about how Marcus feels and what he's doing. Have you been in touch with him since he moved? What actual evidence do you have about whether he misses the friendship?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "We've texted a few times, nothing deep though. He seems busy getting settled. But I don't want to be that clingy friend who can't let go. I should just give him space and let him build his new life. It's probably better for both of us if I just accept that chapter is over and stop bothering him.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I'm probably already being too needy by missing him this much"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "It seems like you're making the decision for both of you about what the friendship should look like now. For homework this week, what would it look like to test out one small way of maintaining the connection - maybe a brief text or call - and see what actually happens versus what you're predicting?",
+      "therapist_move": "behavioral experiment suggestion"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess I could try texting him something casual. But I'm pretty sure it'll just confirm what I already know - that I care more about maintaining the friendship than he does. And then I'll feel even worse about myself. But maybe... maybe I should at least try to see if my predictions are right.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "This will probably just prove how pathetic I am, but maybe I should test it"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I appreciate your willingness to try that experiment, even though you're predicting it won't go well. Let's also work on noticing when you're being harsh with yourself this week. When you catch yourself using words like 'pathetic' or 'clingy,' just notice it. We'll talk about what you discover next session.",
+      "therapist_move": "homework assignment"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Okay, I can try to pay attention to that. Though honestly, I'll probably notice it constantly because that's just how I think about myself most of the time. But I'll give it a shot. I guess at minimum it might help me realize just how negative I really am about everything. See you next week.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "This homework will probably just show me how hopeless my thinking really is"
+    }
+  ],
+  "persona_id": "P008",
+  "severity": "mild",
+  "therapist_orientation": "cbt",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0198",
+  "method": "claude_generated"
+}

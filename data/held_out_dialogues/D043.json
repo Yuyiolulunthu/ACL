@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Nadia. Thank you for coming in today. How are you feeling right now, in this moment?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Oh, you know, I'm here. That's something, I suppose. I almost didn't make it - kept thinking about all the things I should be doing instead, like actually being productive for once. But then I remembered I'm paying for this, so I figured I should show up and at least pretend I'm trying to get better. Though honestly, I'm not sure there's much point.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I'm already talking too much and probably boring them"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear you questioning whether there's a point, and also that part of you that made the effort to be here despite those doubts. That sounds like it took some real strength to show up when you're feeling this way.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Strength? I don't know about that. More like desperation, really. I mean, what else am I going to do? I can't keep spiraling like this, especially with my daughter watching. She's already dealing with enough without having to worry about her mess of a mother. I just feel like I'm failing at everything - work, parenting, even basic human functioning. Some days I wonder if everyone would be better off without me around.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 2,
+        "engagement": 7
+      },
+      "internal_thought": "I shouldn't have said that last part - now they'll think I'm suicidal"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "Nadia, I can hear how much pain you're carrying right now, and how much you care about your daughter. When you say everyone would be better off without you, that sounds like you're in a really dark place. Can you tell me more about what that feels like?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "It's like... I don't know how to explain it without sounding completely pathetic. It's this constant weight, you know? Like I'm dragging everyone down with me. My ex-boyfriend figured it out after three years - that I'm just too much work, too complicated, too broken. And I can see it starting with other people too, the way they look at me when I can't keep up with conversations or when I zone out because my brain is just... scattered.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "They're probably analyzing everything I say and finding all the ways I'm messed up"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You're describing yourself as 'too much work' and 'broken' - those are really harsh words. I'm wondering if those are words that feel true to you, or if they might be echoes of what you imagine others think about you?",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Well, I mean, my ex didn't use those exact words, but when someone leaves you because they 'need space to figure things out' and then starts dating someone else two weeks later, the message is pretty clear, isn't it? And it's not just him. I see it at work too - people being polite but not really wanting to engage. Maybe it's the ADHD making me read too much into things, but I don't think so. I think I'm just genuinely exhausting to be around.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I'm overthinking this but I can't stop myself from explaining"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It sounds like the breakup really reinforced some painful beliefs you had about yourself. That must have been incredibly hurtful, especially when someone you cared about seemed to move on so quickly.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "It was, but honestly, I can't even blame him entirely. I was probably suffocating him without realizing it. When I get anxious, I tend to over-communicate, over-analyze everything, ask too many questions. And then when he'd pull away, I'd get more anxious and do it even more. It's like I create these self-fulfilling prophecies where I push people away by trying so hard not to lose them. I'm my own worst enemy, really.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "At least I'm self-aware about how toxic I am"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I notice you're taking a lot of responsibility for the relationship ending, perhaps more than belongs to you alone. What would it be like to consider that relationships involve two people, and that sometimes things don't work out for reasons that aren't about anyone being 'wrong'?",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I suppose that makes logical sense, but it doesn't feel true, you know? I mean, if I were easier to love, wouldn't someone want to stick around? I watch other people in relationships and they make it look so effortless. They don't seem to constantly worry about saying the wrong thing or being too needy. But maybe that's just another way I'm defective - I can't even do relationships normally. Sometimes I think there's just something fundamentally wrong with me that I can't fix.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "They're trying to help but they don't understand how deep this goes"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "Nadia, I can feel how deeply you believe there's something fundamentally wrong with you. That belief seems to color how you see everything - your relationships, your worth, your future. What would it be like to sit with the possibility that this belief might not be an absolute truth?",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I want to believe that, I really do. But every time I try to think differently, reality just smacks me back down. Like, I'll have a good day where I think maybe I'm not so bad, and then something happens - I forget an important deadline, or I say something awkward, or my daughter gets frustrated with me - and it's like, see? There's the proof. I'm almost 60 and I still can't get my life together. At what point do I just accept that this is who I am?",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I want to hope but it feels dangerous to even try"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You're describing this pattern where any small mistake becomes evidence of something larger and more permanent about who you are. I'm curious - when your daughter makes a mistake, do you see it as proof that she's fundamentally flawed?",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "No, of course not. She's amazing, and when she struggles with something, I just want to help her and tell her it's okay. But that's different - she's young, she has time to figure things out, she has potential. I'm running out of time to become the person I was supposed to be. I've already made too many mistakes, hurt too many people. I can see the disappointment in people's eyes when they realize I'm not who they thought I was.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "They're trying to trap me into being kinder to myself but it's not the same thing"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I hear how you can extend such compassion to your daughter, but you hold yourself to a completely different standard. There's something really powerful about the love you have for her. I wonder what it means that you can see her potential and worth so clearly.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I just want better for her than what I had, you know? I don't want her to end up like me - alone, struggling, feeling like she's always letting people down. She deserves so much more than that. But I worry that I'm already damaging her just by being her mother. She has to deal with my mood swings, my distractedness, my inability to keep it together sometimes. What kind of example am I setting? She's going to grow up thinking this is normal.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "I'm probably messing her up and she'll need therapy because of me"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "You're carrying so much worry about the impact you're having on your daughter. I can hear how much you love her and want to protect her. What do you think she would say about who you are as a mother?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "She'd probably say nice things because she loves me and doesn't know any better. Kids are loyal that way, aren't they? But I can see the strain sometimes, especially when I'm having a bad day and I'm just going through the motions. She shouldn't have to manage my emotions or worry about whether I'm okay. That's not her job. I keep telling myself I need to do better for her, but then I just end up feeling more guilty when I can't.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "Even talking about her makes me feel like I'm failing her"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "Nadia, I want to reflect back what I've heard today. You're carrying enormous pain and self-criticism, yet you show up - for therapy, for your daughter, for your work. That takes courage, even when it doesn't feel like it. As we wrap up today, what feels most important for you to remember from our conversation?",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I don't know if I'd call it courage - more like stubbornness or fear of the alternative. But I guess... maybe it's worth noting that I am still trying, even when it feels pointless. I still showed up today even though part of me wanted to cancel. I suppose that counts for something, even if it doesn't fix anything. I just hope someday I can figure out how to be better, for my daughter's sake if not my own.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "Maybe they're right about the showing up part, but I still feel broken"
+    }
+  ],
+  "persona_id": "P010",
+  "severity": "mild",
+  "therapist_orientation": "person_centered",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "D043",
+  "method": "claude_generated"
+}

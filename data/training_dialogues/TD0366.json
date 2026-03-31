@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Ahmed. I notice you seem a bit withdrawn today. How are you feeling about being here?",
+      "therapist_move": "exploring current emotional state"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here. That's something, I guess.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 1
+      },
+      "internal_thought": "I don't really want to be here but I promised Sarah I'd try"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like showing up took some effort. I'm wondering what that reluctance might be about - perhaps it connects to patterns we've seen before in how you approach relationships?",
+      "therapist_move": "identifying patterns across relationships"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "I don't know. Everything feels... pointless lately.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "Why should I even bother explaining when nothing changes anyway"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sense of pointlessness - it reminds me of what you've shared about feeling this way after your father's death. I wonder if there's something about engaging with me that feels risky right now?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Maybe. People leave anyway, so what's the point of getting attached?",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Even dad left, and he didn't have a choice - everyone else will choose to leave"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You're protecting yourself from the pain of loss by keeping distance. This makes me think about your early experiences - how did you learn that people leave?",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Dad was always working. Mom... she had her own problems. I learned to take care of myself.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "I shouldn't be complaining about them, they did their best"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "So even as a child, you had to be self-sufficient when you needed care. I'm noticing how you minimize their impact - 'they did their best' - even when describing painful neglect. How does that protection show up with Sarah?",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I don't want to burden her. She deserves better than someone who's broken.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "She's going to realize what a mess I am and leave like everyone else"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "There's that same pattern - you learned to see yourself as too much, not worthy of care. And now you're doing with Sarah what you did as a child - protecting others from your needs. How does it feel to hear me say that?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I... I don't know. It feels like you're saying I'm the problem.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "Great, even the therapist thinks it's all my fault"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I can see how my words felt like blame, and that's not what I intended. Actually, I'm trying to show you how a hurt child learned to survive. The problem isn't you - it's the impossible situation you were put in. Can you feel the difference?",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Maybe... but it doesn't matter now. Dad's gone and I still can't do anything right.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Even if it wasn't my fault then, I'm still failing everyone now"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You keep returning to that - 'can't do anything right.' I wonder if part of you is stuck in that moment of loss, replaying it. What would it mean if you could do something right?",
+      "therapist_move": "exploring unconscious motivations"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I don't know. Maybe he'd still be here somehow.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I should have been there more, should have made him go to the doctor sooner"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "There's so much pain in that wish - that if you were perfect, you could have saved him. The guilt you carry is enormous. How does it feel to have that pain witnessed here with me?",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Scary. Like you'll see how worthless I really am.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "Now they'll know the truth about me"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "So even here, you're bracing for me to confirm what that wounded part of you believes - that you're worthless. That's the same fear that keeps you distant from Sarah, isn't it? We're running out of time today, but I want you to know - I don't see worthlessness when I look at you.",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "You have to say that. It's your job.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "They're just being professional, they don't actually mean it"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "Even my care gets filtered through that same lens - that it can't be real. That's how powerful this protection is. I'd like to continue exploring this next week. How do you feel about returning?",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I guess. Sarah wants me to keep coming.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "I'll go through the motions for her sake but nothing's really going to change"
+    }
+  ],
+  "persona_id": "P042",
+  "severity": "severe",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0366",
+  "method": "claude_generated"
+}

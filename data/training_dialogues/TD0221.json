@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Sofia. I'm glad you're here today. How have you been feeling since our last session?",
+      "therapist_move": "open-ended inquiry"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I've been better, I guess. Same old stuff - work, home, trying to keep it together for my daughter. Nothing really changes.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "Here we go again, another session where I'll just complain and nothing will change"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I notice you say 'trying to keep it together' - that sounds like a lot of effort. What does keeping it together look like for you right now?",
+      "therapist_move": "exploring defense mechanisms"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "It means pretending I'm fine when I'm not. Smiling at work when I feel like crying. Making dinner and helping with homework when all I want to do is hide in bed. But that's what mothers do, right? We sacrifice ourselves for everyone else.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "I'm just a failure as a mother and a person"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like you feel responsible for everyone else's wellbeing, even at the cost of your own. I wonder if this pattern feels familiar to you - perhaps from earlier in your life?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I don't see how digging into my childhood is going to help me now. My ex-boyfriend left three months ago, my daughter needs me, and I can barely function. What does any of that have to do with when I was a kid?",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "They're trying to blame my parents again, but that won't bring him back"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I hear your frustration with looking backward when you're in pain right now. Sometimes our resistance to exploring the past can tell us something important. What comes up for you when you think about your childhood role in your family?",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I was the oldest, so I took care of my younger siblings while my parents worked. I thought I was being helpful, but maybe I was just in the way. Even then, I felt like I had to earn my place by being useful to everyone.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe there is a connection, but it still doesn't change anything"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "That's a significant realization - feeling like you had to earn your place by being useful. I'm curious about what it was like when you couldn't be useful, or when you needed something for yourself?",
+      "therapist_move": "exploring unconscious motivations"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Those times didn't exist. If I was sick or upset, I still had to take care of everyone else. I learned that my needs didn't matter as much as everyone else's. And look where it got me - alone at 54, working a job I hate, and my daughter probably can't wait to leave for college and get away from me.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Even my own daughter will abandon me eventually"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I notice how quickly you moved from recognizing a painful pattern to predicting that your daughter will leave you. What would it mean to you if she stayed close even as she grows up?",
+      "therapist_move": "examining defense mechanisms"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I can't even imagine that. I mean, why would she want to stick around? I'm depressed, I cry too much, and I can barely keep our lives together since Marcus left. She deserves better than a mother who falls apart every few months.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I'm destroying her childhood just like I ruin everything else"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "Sofia, I'm struck by how harshly you judge yourself as a mother, yet you've been showing up for your daughter consistently through your own pain. What do you think she sees when she looks at you?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Maybe you're right, but it doesn't change how I feel inside. I still wake up every morning feeling empty and wondering how I'm going to make it through another day. Some days I think about what would happen if I just... disappeared. Would anyone really miss me?",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "Even when they try to be nice, the pain doesn't go away"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "Sofia, I'm concerned about what you just shared about disappearing. These thoughts of not being missed - they sound like they carry a lot of pain. Can you tell me more about what those moments feel like?",
+      "therapist_move": "exploring unconscious motivations"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "It's not that I want to hurt myself, I just... I feel so tired of pretending everything is okay. Sometimes I think everyone would be better off without having to deal with my problems. But then I remember my daughter needs me, so I just keep going.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "At least I can admit I'm not okay, but it doesn't make me feel any better"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I hear both the depth of your pain and your commitment to staying present for your daughter. That takes tremendous strength, even when you can't feel it. What would it be like to extend even a fraction of that compassion to yourself?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I don't know how to do that. Every time I try to be kind to myself, this voice in my head tells me I don't deserve it. That I'm just making excuses for being weak and needy. It's easier to just accept that this is who I am.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "They want me to change, but I don't even know where to start"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That critical voice sounds very familiar and very powerful. I wonder if we might explore where that voice came from and whether it's telling you the truth about who you are. What do you think about continuing this work together?",
+      "therapist_move": "identifying patterns across relationships"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess I can keep trying, though I'm not sure it will help. I've been this way for so long, I don't even remember what it feels like to be different. But maybe... maybe my daughter deserves a mother who at least tries to get better, even if I can't believe I'm worth it.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I'll keep coming, but I don't really believe anything will change"
+    }
+  ],
+  "persona_id": "P040",
+  "severity": "moderate",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0221",
+  "method": "claude_generated"
+}

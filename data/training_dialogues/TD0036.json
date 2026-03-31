@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Alex. I'm glad you decided to come in today. How are you feeling about being here?",
+      "therapist_move": "opening and assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Honestly? I'm not sure why I'm here. My ex-wife suggested it after I got my diagnosis, but I don't really see how talking is going to change anything. I mean, what's done is done, right? The illness isn't going away just because I sit in a chair and complain about it.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 6,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "This feels pointless already - how is talking going to fix my failing body?"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're carrying a lot of skepticism about therapy, which makes sense given what you're going through. You mentioned your ex-wife suggested this - I'm curious about what that relationship dynamic was like, especially around times when you've needed support.",
+      "therapist_move": "exploring relationship patterns"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Sarah was... she tried to be supportive, I guess. But I could see it wearing on her, you know? Every time I had a bad day or needed help with something, there was this look in her eyes. Like she was calculating how much more she could take. I don't blame her for leaving - I'm not exactly the partner anyone signs up for. Who wants to be married to someone who's falling apart at twenty-eight?",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I really was too much for her - no wonder she couldn't handle being with me"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "You're describing yourself as 'falling apart' and someone who's 'too much.' I wonder if this pattern of seeing yourself as a burden extends beyond your marriage. Can you think of other relationships where you've felt this way?",
+      "therapist_move": "identifying patterns across relationships"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "God, where do I even start? My parents always said I was 'high maintenance' as a kid. My friends from nursing school - I used to reach out when things got tough, but I noticed they stopped responding as much. Even at work now, I try to keep my head down and not ask for help because I can see how annoyed people get. It's like I have this invisible sign that says 'avoid me, I'll drag you down.'",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 6,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "Everyone can see there's something fundamentally wrong with me"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "This belief about being 'high maintenance' seems to have deep roots. When you were a child and your parents used that term, what was happening in your family that might have led them to see you that way?",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I don't know, maybe I was just a difficult kid. I remember needing things to be 'just right' all the time - my toys had to be arranged a certain way, my routine couldn't change. If something was off, I'd get really upset. My parents worked long hours and I think they just got tired of dealing with my quirks. They'd say things like 'Alex is having one of his episodes again' when I'd melt down over something seeming trivial to them.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe I really was just too much trouble - even as a little kid I was exhausting people"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "What you're describing sounds like you may have had some obsessive-compulsive tendencies even as a child. But I'm struck by how you've internalized your parents' frustration as evidence that you were fundamentally flawed, rather than a child who needed understanding and support.",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I mean, maybe, but the result is the same, isn't it? Whether I was born broken or made that way, I still end up pushing people away. And now with this chronic illness on top of everything else, it's like I'm collecting reasons for people to leave. Sarah left, my friends drift away, and honestly, even my own son seems more comfortable at his mom's house. I can see it in his eyes too - that same look Sarah used to have.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Even my own child is better off without me around too much"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I notice how you keep returning to this idea that people look at you with disappointment or calculation about how much they can tolerate. I wonder if sometimes what you're seeing in their eyes might be your own fears reflected back, rather than their actual feelings.",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "You think I'm imagining it? I wish that were true, but I'm not stupid. I can read people pretty well - it's part of being a nurse. When someone is getting overwhelmed or frustrated, there are signs. And I've gotten really good at recognizing when I'm becoming too much for someone. It's like a survival skill at this point, knowing when to back off before they decide they're done with me completely.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "Now the therapist thinks I'm just paranoid on top of everything else"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I'm not suggesting you're imagining things or that your perceptions aren't valid. What I'm wondering about is whether this hypervigilance to signs of rejection might sometimes cause you to withdraw before giving relationships a real chance to develop resilience and depth.",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "But what's the alternative? Wait around until they actually leave? At least this way I maintain some dignity. I've tried the other approach - being open, asking for help, showing up as myself completely. And it always ends the same way. Sarah couldn't handle it, my friendships fade, even my relationship with my son feels strained. Maybe withdrawing isn't ideal, but it hurts less than being abandoned.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 7
+      },
+      "internal_thought": "At least when I pull away first, I'm not completely blindsided by the rejection"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "There's something poignant about how you describe maintaining dignity through withdrawal. It sounds like a way of protecting yourself from the pain of abandonment, but I'm curious - what would it mean to you if someone could actually stay present with you through difficulty?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Honestly? It would probably terrify me. I don't think I'd know how to handle that. It's like, I've gotten so used to people having limits with me that if someone didn't... I'd probably assume they were lying or just hadn't figured out how exhausting I am yet. It would feel too good to be true, which in my experience usually means it is too good to be true. Nothing good lasts in my life - that's just reality.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Anyone who claims they can handle me long-term just hasn't seen the real me yet"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That phrase - 'nothing good lasts in my life' - sounds like it carries a lot of weight for you. I'm wondering if this belief might actually influence how you show up in relationships, perhaps in ways that inadvertently create the outcomes you most fear.",
+      "therapist_move": "exploring unconscious motivations"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "So you're saying it's a self-fulfilling prophecy? That I'm sabotaging my own relationships? I mean, maybe there's some truth to that, but it doesn't change the fundamental problem. Even if I tried to act differently, I'd still be the same person underneath - still have this illness, still have these OCD tendencies, still be someone who needs more than most people can give. You can't fake your way out of being fundamentally unlovable.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe I do push people away, but that doesn't make me any less broken underneath"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I hear how deeply you believe you're 'fundamentally unlovable.' That's an incredibly painful way to move through the world. As we wrap up today, I'm curious what it's been like to talk about these patterns and beliefs here with me.",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Honestly? Part of me keeps waiting for you to check your watch or give me that look I'm so familiar with. I know this is your job and you're paid to listen, but I can't help wondering how long before even a professional gets tired of my particular brand of dysfunction. I'm probably not the most inspiring client to work with - I don't exactly scream 'success story material.'",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Even therapists must have limits on how much negativity they can handle from one person"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're already anticipating that I'll grow tired of you, just like you believe others have. What would it mean if that didn't happen - if this became a space where those patterns could be explored rather than repeated?",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I guess it would be... different. But I've learned not to get my hopes up about things being different. Hope just makes the eventual disappointment worse. I'll keep coming for now, but I'm not going to pretend this is going to magically fix anything. My illness isn't going away, my marriage is still over, and I'm still the same person who drives people away. Talking about it doesn't change those facts.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I can't afford to believe this might actually help - the disappointment would be too much"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "I appreciate your honesty about your skepticism and your willingness to continue despite those doubts. That takes courage. Let's plan to meet again next week and continue exploring these patterns. There's no pressure to believe anything will change - just to keep showing up.",
+      "therapist_move": "summarize and plan next steps"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "Yeah, okay. Same time next week. I can't promise I'll be any more optimistic by then, but I guess showing up is something I can manage. Maybe that's the most I can commit to right now - just continuing to show up, even when it feels pointless. That's about all I've got left in me these days.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "At least showing up is something I haven't completely failed at yet"
+    }
+  ],
+  "persona_id": "P038",
+  "severity": "mild",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0036",
+  "method": "claude_generated"
+}

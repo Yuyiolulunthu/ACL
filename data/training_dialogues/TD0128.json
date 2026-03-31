@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hi Lisa, thank you for coming in today. I know it can be difficult to take that first step. How are you feeling right now, being here?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know... tired, I guess. My boyfriend made me come. He thinks talking will help but I doubt it.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "This feels like a waste of time and money we don't have"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're here more for your boyfriend than for yourself right now, and that's okay. Many people feel uncertain about therapy at first. Can you tell me what's been going on that led to this appointment?",
+      "therapist_move": "normalizing and gentle exploration"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Everything's just... falling apart. We can barely pay rent and I'm working double shifts but it's never enough. I feel like I'm drowning and everyone else just handles their problems fine.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Why am I telling her this? She probably thinks I'm just making excuses"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds incredibly overwhelming - working so hard but still struggling financially. When you say everyone else handles their problems fine, what makes you think that?",
+      "therapist_move": "empathic validation and Socratic questioning"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I see my coworkers and they seem to have it together. They don't look exhausted all the time or stressed about money. Maybe I'm just not cut out for adult life.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "She's going to tell me I'm wrong but I know what I see"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I'm hearing you compare your internal experience - the exhaustion and stress you feel - with what you observe externally in others. Do you think it's possible that your coworkers might also be struggling but not showing it openly?",
+      "therapist_move": "identifying cognitive distortion"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Maybe, but that doesn't change the fact that I can't handle my own life. I used to be good at things in high school, but now I can't even keep up with basic responsibilities. I'm probably just lazy.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "She's trying to make me feel better but the evidence is clear - I'm failing"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "Lisa, you mentioned working double shifts - that doesn't sound lazy to me. It sounds like someone who's working incredibly hard. What would you say to a friend who was in your exact situation?",
+      "therapist_move": "challenging negative self-talk"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I... I don't know. I guess I'd tell them they're doing their best. But that's different - they wouldn't have gotten themselves into this mess in the first place.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "She's trying to trick me into being nicer to myself but I know the truth"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I notice you're applying different standards to yourself than you would to a friend. Let's explore this 'mess' you mentioned - what specific decisions do you feel responsible for that led to your current financial situation?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Well, maybe I should have picked a different job, or saved more money, or... I don't know, been smarter about things. Everyone says if you work hard you'll be fine, so if I'm not fine, I must not be working hard enough.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I keep going in circles with these thoughts but I can't stop them"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You're caught in some very harsh self-criticism right now. Let's look at the evidence - you're 19, working multiple shifts, and facing economic challenges that affect many people your age. What external factors might be contributing to your financial stress?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I guess... rent is really expensive here, and restaurant work doesn't pay much. But still, other people manage. Maybe I should just accept that I'm not as capable as I thought I was.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "She has a point about external factors but I still feel like I'm failing somehow"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I want to challenge that thought about not being capable. You're managing a demanding job, maintaining a relationship, and you came here today despite feeling skeptical. Those all require capability. What would it mean to you if you could see yourself more accurately?",
+      "therapist_move": "behavioral evidence gathering"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I don't know if I can see myself differently. These thoughts feel so real and automatic. Like, what if you're wrong and I really am just not good enough? Then I'm just lying to myself.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "This is scary to even consider - what if I let my guard down and get hurt?"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That fear of being wrong about yourself makes sense - it feels safer to expect the worst than to risk disappointment. Would you be willing to try a small experiment this week to test some of these thoughts about your capabilities?",
+      "therapist_move": "behavioral experiment suggestion"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "What kind of experiment? I'm already exhausted and barely keeping up. I don't think I have energy for extra tasks, which probably just proves your point about me being incapable.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Even her suggestions feel overwhelming - I really am hopeless"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Actually, recognizing your energy limits shows good self-awareness, not incapability. Let's start smaller - maybe just noticing when you have thoughts like 'I'm not good enough' and writing them down. No need to change them yet, just observe. How does that feel?",
+      "therapist_move": "psychoeducation and homework assignment"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess I could try that. Though I'll probably forget or do it wrong. But maybe... maybe it's worth seeing what happens, even if nothing changes.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I'm still not convinced this will help, but I suppose there's nothing to lose"
+    }
+  ],
+  "persona_id": "P037",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0128",
+  "method": "claude_generated"
+}

@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Ahmed, thank you for coming in today. I can see this might feel difficult right now. How are you feeling in this moment?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I guess. Not sure what I expected. This whole thing feels pointless.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "Another person who thinks they can fix me with words"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're feeling uncertain about being here, maybe questioning whether this will be helpful. That's completely understandable - it takes courage just to show up.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Courage? I wouldn't call it that. More like desperation. When you've got nowhere else to turn, you end up in places like this.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "They're just being polite calling it courage"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "You're describing feeling desperate, like this is a last resort. That sounds like you're carrying something really heavy right now.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Everything feels heavy. The separation, work, just... everything. It's like I'm walking through mud all the time.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "At least they're not rushing to fix me yet"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "That image of walking through mud - it really captures how exhausting and difficult everything must feel. Can you tell me more about what's been happening with the separation?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "She said I was too much work. Too complicated. I keep thinking about all the ways I drove her away, all the things I did wrong.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "I'm just proving her point by obsessing over this"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "Your mind keeps returning to those painful thoughts about what went wrong. It sounds like you're carrying a lot of self-blame about the relationship ending.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Of course it's my fault. I mess everything up eventually. It's what I do. She just figured it out faster than most people.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Why am I even bothering to explain this - they'll see it too"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You're speaking about yourself with such harshness, like you're fundamentally flawed. That must be an incredibly painful way to experience yourself.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "It's not harsh if it's true. I can list all the evidence if you want. The pattern is pretty clear when you look at it.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "They think I'm being too hard on myself but they don't know the whole story"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You see a pattern in your relationships, and you've interpreted that pattern to mean something definitive about who you are. I'm wondering what it feels like to hold that belief about yourself so firmly.",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "It feels... safe, I suppose. If I expect the worst, at least I'm not surprised when it happens. Better than getting my hopes up just to watch them crash.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe they actually want to understand instead of just fix"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "So expecting the worst has become a way to protect yourself from disappointment. It sounds like you've been hurt deeply before, and this feels like armor.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Yeah, but even that doesn't work anymore. I'm still disappointed. Still hurt. The armor just makes everything feel more... empty.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I shouldn't have admitted that - now they'll think they're getting somewhere"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Even your protection isn't protecting you anymore. You're left feeling empty, still carrying the pain but now also feeling disconnected. That sounds incredibly lonely.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Lonely is putting it mildly. But that's just how it is, right? Some people are meant to be alone. Maybe I should just accept that instead of pretending otherwise.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "I'm getting too vulnerable - need to shut this down"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "You're pulling back now, moving toward acceptance of isolation as if it's inevitable. I notice you do that when we get close to the pain - like part of you wants to protect us both from going deeper.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "What's the point of going deeper? It just confirms what I already know. I'm broken, relationships don't work for me, and talking about it won't change that.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "They're trying to push me and it's not going to work"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "You're feeling pushed, and that doesn't feel safe right now. I hear you saying that you don't believe change is possible for you. That belief itself must feel heavy to carry.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Heavy, yeah. But at least it's predictable. I know what to expect from myself now. No surprises, no false hope.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "I'm tired of this whole conversation"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "Predictability feels safer than hope right now. As we wrap up today, I want you to know that whatever you're feeling about this conversation, about yourself, about coming back - all of that is welcome here.",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I don't know if I'll be back. This feels like just another thing I'll start and then abandon. But... I guess we'll see.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Already planning how I'll disappoint them too"
+    }
+  ],
+  "persona_id": "P011",
+  "severity": "moderate",
+  "therapist_orientation": "person_centered",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0013",
+  "method": "claude_generated"
+}

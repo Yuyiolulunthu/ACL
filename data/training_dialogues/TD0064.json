@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Jennifer. Thank you for coming in today. I know it can be difficult to take that first step. How are you feeling right now, in this moment?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here. That's about all I can say.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "I don't want to be here but I have to go through the motions"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I can hear that just being here took effort. That actually says something important about your strength, even if it doesn't feel that way right now. Can you tell me what brought you to therapy at this particular time?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My doctor said I had to come. Something about my... condition affecting my mental health.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 1
+      },
+      "internal_thought": "I don't want to talk about the diagnosis or how sick I am"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're dealing with a health condition alongside everything else. That must feel overwhelming. When you think about your daily life right now, what feels most challenging?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Everything's challenging. I can barely... I mess up the simplest things now.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "I really am useless now, can't even do my job properly anymore"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "When you say you 'mess up the simplest things,' can you give me a specific example? Sometimes our thoughts about our performance can be different from what's actually happening.",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Last week I made three calculation errors on a client's tax return. Three. I've been doing this for twenty years and I can't even add numbers anymore.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "See, I really am incompetent now, this proves it"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "Three errors sounds frustrating, especially when you have such high standards for yourself. In your twenty years as an accountant, have there been other times when you've made mistakes? How did you typically handle them?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "That's different. Before I wasn't... sick. Before my husband wasn't dead.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "They don't understand that everything is different now, I'm different now"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You're absolutely right that you're dealing with enormous changes - your health, losing your husband. Those are major life stressors that would affect anyone's concentration and performance. What thoughts go through your mind when you make a mistake at work now?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "That I'm falling apart. That I can't handle anything anymore. That maybe I should just... quit before they fire me.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "I keep thinking the same terrible thoughts over and over, I can't make them stop"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "Those thoughts sound exhausting to carry around. Let's examine that thought 'I can't handle anything anymore.' What evidence do you have that supports this thought, and what evidence might contradict it?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I already told you - the mistakes, the... everything. What's the point of this exercise?",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "This is just going to make me feel worse, they want me to pretend things aren't as bad as they are"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I understand this feels pointless right now. You're showing up to work each day, you caught your mistakes and corrected them, you're here in therapy - those aren't signs of someone who can't handle anything. But I hear that it doesn't feel that way to you.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Going through the motions isn't the same as handling things. I feel like I'm drowning.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "At least they're not trying to convince me I'm fine when I'm clearly not"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That drowning feeling sounds overwhelming and frightening. As we wrap up today, I'd like to suggest we start with some small steps - perhaps keeping track of your thoughts when you feel most overwhelmed. Would you be willing to try that this week?",
+      "therapist_move": "homework assignments"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I already know what my thoughts are. They're all terrible.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Another useless homework assignment that won't change anything"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I hear your skepticism, and that's okay. Sometimes just noticing patterns can be the first step, even when everything feels terrible. We'll take this one session at a time. I'd like to see you again next week - same time?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Fine. I'll be here.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "Nothing will change but I have to keep coming to these appointments"
+    }
+  ],
+  "persona_id": "P002",
+  "severity": "severe",
+  "therapist_orientation": "cbt",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0064",
+  "method": "claude_generated"
+}

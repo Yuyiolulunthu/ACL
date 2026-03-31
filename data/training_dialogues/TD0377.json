@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hi Mei, thank you for coming in today. I know it took some courage to be here. How are you feeling right now?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here. That's about it.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 9,
+        "engagement": 4
+      },
+      "internal_thought": "They probably think I'm pathetic already"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I can see this is difficult for you. Can you tell me what brought you to therapy at this time? What's been going on that made you decide to reach out?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Failed my exam. Everything's falling apart... again.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "Here we go again, I'm going to mess this up"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds really painful, Mei. Failing an important exam can feel devastating. When you say 'everything's falling apart again,' what does that mean for you?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "It's just... proof, you know? That I can't do anything right. Never could.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "I am a burden to everyone around me"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I hear you saying this exam failure feels like proof that you can't do anything right. That's a really strong conclusion. Can we explore that thought together? What evidence do you have that supports this idea that you 'never could' do anything right?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Look at my life. Divorced. Kids barely want to see me. Now this exam...",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "I will always end up alone"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "Those are some really significant challenges you've faced. I'm wondering though - you mentioned your kids. You said they 'barely want to see you.' Can you tell me more about your relationship with them? What does that actually look like day to day?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "We have... shared custody. They come every other weekend. But they'd rather be with their dad.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "If I trust someone, they will inevitably let me down"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "So they do spend regular time with you - every other weekend. That suggests they are in your life. When you say they'd rather be with their dad, what makes you think that? What specific behaviors or words make you conclude that?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "They just... they don't talk much when they're here. They're on their phones.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "They probably think I'm pathetic"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I'm curious about something, Mei. You're interpreting their phone use and quietness as evidence they don't want to be with you. Are there any other possible explanations for why teenagers might be quiet or on their phones during visits?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I guess... but it feels like they don't want to be here.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "I already know this won't help"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "Your feelings are completely valid, Mei. It does feel that way to you, and that's painful. I'm wondering if we could try a small experiment - maybe paying attention to one small positive interaction with your kids this weekend, however brief. Would you be willing to notice if there are any moments where they seem engaged or comfortable?",
+      "therapist_move": "behavioral experiment"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I suppose... but there probably won't be any.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "If something good happens, it won't last"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I hear your skepticism, and that makes complete sense given how you're feeling right now. Let's go back to the exam for a moment. This was an important certification exam for your mechanic work, right? Can you tell me about your preparation and what happened during the test?",
+      "therapist_move": "exploring specifics"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Studied for months. Thought I knew it. Got there and... my mind just went blank. ADHD kicked in.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Here we go again, I'm going to mess this up"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That sounds incredibly frustrating, especially after months of preparation. ADHD can definitely impact test performance. I'm wondering - is this the only opportunity to take this exam, or are there options to retake it?",
+      "therapist_move": "problem-solving exploration"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Can retake it in six months. But what's the point?",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "I already know this won't help"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "What's the point... that sounds like you're feeling really hopeless about your ability to succeed. Given what you've learned about how ADHD affected your performance this time, are there any accommodations or strategies that might help for the retake?",
+      "therapist_move": "psychoeducation and planning"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Maybe. But I'll probably just mess it up again.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "I am a burden to everyone around me"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "Mei, I can see how defeated you're feeling right now. We've talked about some really painful experiences today. For our next session, I'd like you to consider keeping a brief daily log of your thoughts about yourself and your capabilities. Just one sentence each day. Would you be willing to try that?",
+      "therapist_move": "homework assignment"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I guess I can try... but I already know what it'll say.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "They're just being nice, they don't actually care"
+    }
+  ],
+  "persona_id": "P049",
+  "severity": "severe",
+  "therapist_orientation": "cbt",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0377",
+  "method": "claude_generated"
+}

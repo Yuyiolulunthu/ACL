@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Jennifer, please come in and have a seat wherever you feel comfortable. I know this might feel difficult, being here today. How are you doing right now?",
+      "therapist_move": "establishing rapport"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here. That's about all I can say.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 2
+      },
+      "internal_thought": "I shouldn't have come here today"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear that just being here took effort today. That's actually quite significant. Can you tell me what's been going on for you lately, particularly since your relationship ended three months ago?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Same old story. I mess things up and people leave. What else is new?",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Here we go again, I'm going to mess this up"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "You say 'same old story' - it sounds like this pattern of relationships ending feels familiar to you. What does that pattern look like from your perspective?",
+      "therapist_move": "exploring patterns"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I get close to someone, they figure out what I'm really like, then they're gone. Been happening my whole life.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "I drive everyone away eventually"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "When you say they 'figure out what you're really like' - I'm curious about what you believe they discover about you. What is it that you think drives people away?",
+      "therapist_move": "exploring core beliefs"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "That I'm too much work. That I'm broken. That I can't handle things like a normal person.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "I am a burden to everyone around me"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "Those are very harsh words you use about yourself - 'broken,' 'too much work.' I wonder where these ideas about yourself first took root. Can you think back to earlier relationships, perhaps in your family, where you first learned these messages?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "My dad left when I was eight. Mom always said it was because of how difficult I was.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 0,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "Everyone else handles this fine, what's wrong with me"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "An eight-year-old child being told she was responsible for her father leaving - that's an enormous burden to carry. It sounds like you've been trying to prove your mother wrong ever since, but also expecting the same outcome. How does that feel, carrying that belief all these years?",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Exhausting. But it doesn't matter how I feel about it. Facts are facts.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "I already know this won't help"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You speak about these beliefs as 'facts,' but I notice how quickly you shut down when we touch on the pain of carrying this burden. It's as if exploring the emotional reality threatens something important to you. What would happen if these weren't facts, but rather wounds that could heal?",
+      "therapist_move": "working with resistance"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Then I'd just be setting myself up to get hurt again. Better to know the truth upfront.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 8,
+        "engagement": 4
+      },
+      "internal_thought": "If I trust someone, they will inevitably let me down"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "So believing you're unlovable actually protects you in some way - it keeps you from hoping and then being disappointed. But I'm wondering about the cost of that protection. What has it been like to live with this armor for so many years?",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Lonely. Really, really lonely.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I can't handle life on my own"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That loneliness sounds profound. And yet here you are, continuing to show up - to work, to your children, to this session today. There's something in you that keeps going despite the pain. What do you make of that contradiction?",
+      "therapist_move": "exploring unconscious motivations"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I don't know. Maybe I'm just stubborn. Or stupid.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "I'm too tired to even think about this"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Or maybe there's a part of you that hasn't given up hope entirely, even when your conscious mind tells you there's no point. That part that keeps showing up might be worth paying attention to. What would it mean to consider that possibility?",
+      "therapist_move": "exploring unconscious motivations"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "It would mean I'm an even bigger fool than I thought.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "I drive everyone away eventually"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I notice how quickly you return to harsh judgment of yourself whenever we approach something that might suggest you're worthy of care. That's a very familiar place for you, isn't it? As we wrap up today, I'm wondering what it's been like to talk about these things.",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Pointless, mostly. But I guess you tried.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "I already know this won't help"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "Even in saying it's pointless, you acknowledge that I tried - that's more than you usually allow yourself to see in others, isn't it? I'd like to continue exploring these patterns with you. Would you be willing to meet again next week?",
+      "therapist_move": "establishing therapeutic frame"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I suppose. Same time?",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "I'm going through the motions but nothing will change"
+    }
+  ],
+  "persona_id": "P019",
+  "severity": "severe",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0147",
+  "method": "claude_generated"
+}

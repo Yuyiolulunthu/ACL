@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Marcus. I appreciate you coming in today, especially knowing that this time of year can be particularly difficult for you. How are you feeling right now, in this moment?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, aren't I? Look, I know you mean well, but I'm not really sure what the point is anymore. Every year it's the same thing - we talk, I feel slightly better for maybe a day, then it all comes crashing back down.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Here we go again with the same routine that never actually helps"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear your frustration, and it sounds like you're feeling quite discouraged about the therapeutic process. That's actually important information. Can you tell me more about what's been going through your mind as this anniversary approaches?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "The same thoughts, over and over. It's like a broken record in my head - what if I had done something different, what if I had been stronger, what if I hadn't failed when it mattered most. I can't seem to turn it off, no matter what I try.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "These thoughts just keep cycling and there's nothing I can do to stop them"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "Those repetitive thoughts sound exhausting, Marcus. It's understandable that you'd feel worn down by them. When you say you 'failed when it mattered most,' what specifically comes to mind? What evidence do you have that supports this belief about yourself?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Evidence? The evidence is that someone got hurt on my watch. I was supposed to protect them, and I didn't. That's not a belief, that's a fact. I've spent thirty years helping other people's families, but I couldn't even help my own when it counted.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "They want evidence? The evidence is right there in what happened"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I can see how much pain you're carrying from this experience. The weight of responsibility you feel is evident. Let's examine this thought that you 'couldn't help when it counted.' Are there other ways to look at what happened? Were there factors outside of your control?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "You sound just like my wife. She keeps saying it wasn't my fault, that I did everything I could. But if that were true, why do I feel like this? Why can't I just move on like everyone expects me to?",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Everyone says the right words but they don't really understand the weight of this"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It sounds like there's a disconnect between what others are telling you and what you're feeling inside. That can be isolating. The fact that you still feel this pain doesn't necessarily mean you were at fault. Sometimes our emotions and our rational mind don't align. What would you tell a client who came to you with a similar situation?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "That's different. My clients... they're not me. I'd probably tell them that trauma affects everyone differently, that healing isn't linear. But saying it and believing it are two completely different things, especially when it's your own life falling apart.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I know what I should say professionally, but it doesn't feel true for me"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "That's a really insightful observation, Marcus. You can offer compassion and understanding to your clients, but struggle to extend that same kindness to yourself. What makes it so much harder to apply that professional wisdom to your own experience?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Because I should know better. I've been doing this work for decades - I should be able to fix myself. Instead, I'm just another broken person who can't practice what he preaches. My family probably wishes they had someone stronger, someone who wasn't such a burden.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I'm supposed to be the helper, not the one who needs help"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I'm hearing this belief that you 'should' be able to fix yourself because of your profession, and that your family sees you as a burden. Have you actually asked your wife or children how they feel about supporting you through this difficult time? What evidence do you have that they wish you were different?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I don't need to ask. I can see it in their faces when I have a bad day, the way they tiptoe around me. They're tired of dealing with my moods. Hell, I'm tired of dealing with my moods.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "I can read the signs - they're getting worn down by me"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're interpreting their concern and care as burden and fatigue. That's a common pattern in depression - seeing care as obligation. What if their 'tiptoeing' is actually them trying to be supportive because they love you? Could there be alternative explanations for their behavior?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Maybe... I mean, logically I know they love me. But it doesn't feel that way most days. It feels like they're just going through the motions because they have to. Like they're stuck with me whether they want to be or not.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "Even when I try to see it differently, the feelings don't change"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That disconnection between what you know logically and what you feel emotionally is really difficult to live with. For our remaining time today, I'd like to suggest we work on a thought record together - examining one specific situation where you felt like a burden. Would you be willing to try that?",
+      "therapist_move": "behavioral activation suggestions"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I suppose we can try, though I'm not convinced it's going to change anything. These patterns feel pretty set in stone at this point. But fine, what do you want me to do?",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Another exercise that probably won't make a difference, but I'll go along with it"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I appreciate your willingness to try, even with your doubts. Let's start with a specific moment from this past week when you felt like your family was 'tiptoeing' around you. Can you describe what happened and what went through your mind in that moment?",
+      "therapist_move": "homework assignments"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Tuesday morning, my wife brought me coffee without me asking. She had this careful look on her face, like she was afraid I might snap. I immediately thought, 'Great, now she's managing my moods like I'm some kind of invalid.' But I suppose... maybe she was just being kind.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I can see there might be other ways to interpret it, but it still feels hollow"
+    }
+  ],
+  "persona_id": "P034",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "D021",
+  "method": "claude_generated"
+}

@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Kevin. I'm glad you decided to come in today. I know it can be difficult to take that first step. How are you feeling about being here?",
+      "therapist_move": "exploratory opening"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know, honestly. I keep thinking I shouldn't have come. Like I'm just wasting your time when you could be helping someone who actually deserves it.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Why did I even bother scheduling this? I'm just going to disappoint another person."
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear you saying that you don't deserve help, and that's a painful place to be. I'm curious about where that belief comes from - have you felt this way about yourself for a long time?",
+      "therapist_move": "exploring core beliefs"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "I guess... yeah. Ever since I was a kid, really. My parents always made it clear that I was the problem child. Now with this illness, it just confirms what I already knew.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Here I go again, dumping my problems on someone else."
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like those early messages about being 'the problem' have stayed with you. When you received your diagnosis, it felt like confirmation of something you'd believed about yourself for years. Can you tell me more about how your parents communicated that you were the problem?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "They never said it directly, but... I was always the one getting in trouble, needing extra help with things. My sister was perfect - straight A's, never caused problems. I was just... difficult.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe talking about this will help, but probably not. Nothing ever really changes."
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "So you learned early on that there was something fundamentally different or wrong with you compared to your sister. I wonder how that dynamic affected your relationships as you grew older - do you find yourself expecting others to see you as 'difficult' too?",
+      "therapist_move": "identifying patterns across relationships"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Yeah, I mean... look at me now. I can't even work anymore because of this stupid illness. My wife has to carry everything. She says she doesn't mind, but how could she not resent me eventually?",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "She's probably already planning her exit strategy. I would if I were her."
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You're anticipating that your wife will come to resent you, even though she's telling you otherwise. It seems like you're unable to trust her reassurances. I'm wondering if this connects to that early experience of feeling like the 'problem' - are you protecting yourself from disappointment by expecting rejection?",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Maybe, but... it's not like I'm being paranoid. I really am a burden now. I can't contribute anything meaningful. She married someone who could take care of himself.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "They're trying to make this about psychology when it's just reality. I am a burden."
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You're holding onto this idea that your worth is tied to what you can produce or contribute practically. But I notice you're dismissing the possibility that your wife might value you for who you are, not just what you can do. What would it mean if she genuinely didn't see you as a burden?",
+      "therapist_move": "exploring unconscious motivations"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I... I don't know. I can't even imagine that. It feels impossible. Like, if she really knew how broken I am inside, she'd run. Everyone else has given up on me eventually.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "This is too scary to think about. What if I let myself believe it and then she leaves anyway?"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "Kevin, I want to explore this feeling that 'everyone else has given up on you eventually.' Can you think of specific examples? And I'm also noticing that right now, you're sharing very vulnerable feelings with me - what's that like for you?",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Scary. I keep waiting for you to look at your watch or tell me our time is up early. My parents basically checked out emotionally when I was a teenager. Had some friends who got tired of my problems.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "I shouldn't have said that. Now they know how pathetic I really am."
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "So you're waiting for me to abandon you too, just like your parents did emotionally and your friends did when things got difficult. This expectation of abandonment seems to be a protective mechanism - if you expect it, maybe it won't hurt as much when it happens?",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "That makes sense, I guess. But it's not just protection - it's realistic. I am exhausting to be around. I can't even stand myself most days, so why would anyone else want to stick around?",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Round and round we go with the same thoughts. This is exactly why people leave."
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You keep returning to this idea that you're inherently exhausting and unlovable. I'm struck by how certain you are about this, as if it's an absolute truth rather than a belief shaped by your experiences. What would it be like to consider that this might be a story you tell yourself rather than objective reality?",
+      "therapist_move": "exploring unconscious motivations"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I don't know. Terrifying, maybe? Because if it's not true, then I've been pushing people away for nothing. But if it is true, then at least I know where I stand. I'd rather be right about being worthless than wrong and get hurt again.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "This is getting too close to hope and that's dangerous territory for me."
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That's a profound insight, Kevin. You'd rather maintain the familiar pain of believing you're worthless than risk the unknown pain of potential disappointment. It's a way of maintaining control in a world that has felt very out of control for you. As we wrap up today, what's it been like to explore these patterns?",
+      "therapist_move": "summarizing insights"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Exhausting, honestly. I feel like I've just confirmed everything I already knew about myself. I'm not sure this is helping - I'm probably just as stuck as when I walked in here.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "Another failed attempt at getting help. I should have known better."
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I hear your discouragement, and I want you to know that feeling stuck after one session is very common. The patterns we've discussed today took decades to develop - they won't shift overnight. What strikes me is that despite feeling exhausted, you stayed present and shared difficult truths. That takes courage.",
+      "therapist_move": "validating and reframing"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I suppose. But courage doesn't really matter if nothing changes, does it? I'll probably just go home and fall back into the same thoughts, the same patterns. That's what always happens.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Why do I keep setting myself up for disappointment? This was a waste of time."
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "You're already anticipating falling back into old patterns, which is itself part of the pattern we've been discussing. I'd like to see you again next week to continue exploring this. Between now and then, just notice when you're having those thoughts about being worthless or burdensome - no need to change them, just observe them.",
+      "therapist_move": "planning next steps"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "Okay, I guess I can try that. Though I'm not optimistic about it making any difference. I'll schedule something with your receptionist, but I can't promise I won't cancel.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "At least I'm being honest about how unlikely this is to work. That way they can't say I misled them."
+    }
+  ],
+  "persona_id": "P029",
+  "severity": "moderate",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0141",
+  "method": "claude_generated"
+}

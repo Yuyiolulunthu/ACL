@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Nadia. I'm glad you came in today. How are you feeling right now?",
+      "therapist_move": "opening assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Fine.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 1
+      },
+      "internal_thought": "They're just asking because they have to"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I notice you seem quite tired. Can you tell me what brought you here today?",
+      "therapist_move": "empathic observation"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Someone said I should come. I don't know.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "This is pointless but I guess I'm here now"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like coming here wasn't entirely your choice. I wonder if there's something specific that's been weighing on you lately?",
+      "therapist_move": "exploring resistance"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I failed an exam. Lost my job. My husband left.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "There, I said it. Now they know how pathetic I am"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "Those are significant losses happening close together. That sounds overwhelming. Can you help me understand what this exam meant to you?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "It doesn't matter now. I'm just... I mess everything up.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "Why bother explaining? They'll see I'm a failure anyway"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I hear you saying you mess everything up. That's a very harsh way to view yourself. I'm curious about this pattern - when did you first start feeling this way about yourself?",
+      "therapist_move": "exploring patterns"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Always, I guess. My parents... they had high expectations.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "I don't want to talk about them"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "It sounds like those early experiences with your parents may have shaped how you see yourself when things don't go as planned. What was it like growing up with those high expectations?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Nothing was ever good enough. But that's just how it is.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "They're trying to make me blame my parents but it won't change anything"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I notice you say 'that's just how it is' - as if this painful experience is simply a fact of life. I wonder if part of you learned very early that love and acceptance were conditional on your performance?",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Maybe. But what's the point of talking about it?",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "This won't bring my husband back or fix my career"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I hear you questioning the point of exploring this. I wonder if that same feeling - that nothing will help or change - is something you experienced as a child too? Perhaps it felt safer to expect nothing than to hope and be disappointed?",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I'm just tired of trying. Everything falls apart anyway.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Even this therapy will fail like everything else"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That exhaustion from trying - it sounds like it goes very deep. When your husband left, what did that confirm for you about yourself?",
+      "therapist_move": "exploring unconscious motivations"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "That I'm... impossible to love. Like I always knew.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "There it is. The truth I've been hiding"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That must be incredibly painful to carry - this belief that you're impossible to love. I'm struck by how you say you 'always knew' this. It sounds like this wasn't something you learned from your marriage ending, but something much older.",
+      "therapist_move": "empathic interpretation"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I don't want to think about this anymore.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "This is too much. I need to shut down"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I can see this is very difficult. Your impulse to pull back when things get painful - I wonder if that's how you've protected yourself for a long time? We can take this slowly.",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "It doesn't matter how slow we go. I'll still be the same person.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 1
+      },
+      "internal_thought": "Nothing can fix what's broken in me"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "I hear your despair about change being possible. For now, perhaps the most important thing is that you're here, even when it feels hopeless. We'll continue exploring these patterns next week. You don't have to do this alone.",
+      "therapist_move": "containing and planning"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "Okay.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "I guess I'll come back but nothing will change"
+    }
+  ],
+  "persona_id": "P020",
+  "severity": "severe",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0243",
+  "method": "claude_generated"
+}

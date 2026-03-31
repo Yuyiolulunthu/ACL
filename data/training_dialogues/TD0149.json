@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Marcus, I'm glad you came in today. I know this time of year can be particularly difficult for you. How are you feeling right now, being here?",
+      "therapist_move": "exploring current emotional state"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here because my wife insisted. I don't really see the point anymore. We've been over this stuff before and nothing changes.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Another session where I'll just rehash the same problems with no real solution"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear some frustration in your voice about feeling stuck. It sounds like part of you questions whether this process can help, yet another part brought you here today. What do you make of that conflict?",
+      "therapist_move": "exploring ambivalence and resistance"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My wife thinks I need to 'work through' the anniversary coming up. But what's the point? It happened twenty years ago and I still can't shake it. Some things just don't get better, no matter how much you talk about them.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Twenty years and I'm still the same broken person"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "Twenty years of carrying this weight sounds exhausting. I'm curious about what it was like early on after the trauma - how did the people around you respond to your pain?",
+      "therapist_move": "exploring early relationships and support systems"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Everyone was supportive at first, you know? But after a while, people expect you to move on. My wife tries, but I can see the frustration in her eyes. She married someone else, not this broken version of me.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "She stays out of obligation, not love"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You describe yourself as a 'broken version' - that's quite harsh language. I wonder if that's how others truly see you, or if that's more about how you've come to see yourself. What was your sense of yourself before the trauma?",
+      "therapist_move": "exploring self-concept and identity changes"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I used to think I was competent, helpful. I was good at my job, good with people. But now I question everything I do. Even at work, I second-guess myself constantly.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I can't trust my own judgment anymore"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It sounds like the trauma didn't just affect that specific experience, but shattered your fundamental trust in yourself. That kind of self-doubt must feel particularly painful for someone who spent their career helping others navigate difficult situations.",
+      "therapist_move": "connecting trauma impact to professional identity"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Exactly. How can I help other people when I can't even help myself? Sometimes I wonder if I'm just going through the motions at work too. Maybe everyone can see right through me.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I'm a fraud in every area of my life"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I'm struck by this pattern - you seem to assume that people see through you, that your wife stays out of obligation, that colleagues question your competence. What do you think might be driving this assumption that others see you as inadequate?",
+      "therapist_move": "identifying defensive patterns and projections"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Maybe because that's what I see when I look in the mirror. I mean, if I can't stand myself most days, why would anyone else feel differently? At least I'm honest about it.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Self-awareness doesn't make it hurt less"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You call it honesty, but I wonder if it might also be a way of protecting yourself. If you reject yourself first, perhaps it feels safer than risking that others might reject you. Does that resonate at all?",
+      "therapist_move": "interpreting defense mechanism"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Maybe... I guess I'd rather control the disappointment than be blindsided by it. But it doesn't really matter either way - the end result is the same. People get tired of dealing with someone like me.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Even if they're right about the defense, it doesn't change the reality"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You acknowledged the defensive pattern, yet immediately returned to the belief that people will inevitably tire of you. It's as if allowing even a moment of hope feels too dangerous. What would it mean if some people genuinely cared about you, despite your struggles?",
+      "therapist_move": "exploring fear of hope and attachment"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "It would mean I might have something to lose again. And honestly, I can't go through that kind of loss anymore. It's easier to assume the worst and be right than to hope and get crushed.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Hope is just another form of self-torture"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That's a profound insight, Marcus. You've learned to equate hope with vulnerability to devastating loss. The anniversary approaching must stir up those fears even more intensely. How are you managing as we get closer to that date?",
+      "therapist_move": "validating insight while exploring current coping"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I'm not sleeping much. Keep thinking about all the ways things could have been different if I'd just... I don't know, been smarter, faster, better somehow.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "The same endless loop of what-ifs that never lead anywhere"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "The anniversary brings up that familiar torture of replaying scenarios, searching for some way you could have prevented what happened. We'll need to continue exploring how this self-blame serves as both punishment and an attempt to maintain some sense of control. Should we schedule for next week?",
+      "therapist_move": "summarizing pattern and planning continuation"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Sure, I suppose. Though I don't know what good it does to keep picking at old wounds. But my wife will ask, so I'll come back.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "Another week, another session of going nowhere"
+    }
+  ],
+  "persona_id": "P034",
+  "severity": "moderate",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0149",
+  "method": "claude_generated"
+}

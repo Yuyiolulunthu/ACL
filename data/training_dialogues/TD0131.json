@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Yuki, thank you for coming in today. I know it took courage to be here. How are you feeling right now, in this moment?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know... tired, I guess. Everything feels heavy.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "Why did I even come here? This won't help anything"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "That heaviness sounds really difficult to carry. You mentioned when we scheduled this that retirement has been challenging. Can you tell me a bit about what that's been like for you?",
+      "therapist_move": "gentle exploration"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "I worked as a janitor for thirty years. Now I just... sit around. My husband left right after I retired too, so... there's nothing left really.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "I sound so pathetic talking about this"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That's an enormous amount of loss to experience all at once - losing your work identity and your marriage. It makes complete sense that you'd feel overwhelmed. What has a typical day looked like for you lately?",
+      "therapist_move": "normalizing and assessment"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I wake up... watch TV... sometimes I don't even get dressed. What's the point?",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 2
+      },
+      "internal_thought": "They probably think I'm lazy and worthless"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "When you say 'what's the point,' I hear a lot of pain in that question. Let's explore that thought a bit more. What goes through your mind when you think about getting dressed or doing activities?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "That even if I try to do something, it won't matter. Nothing I do matters anymore. I'm just... useless now.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "This is just confirming what I already know about myself"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "That thought - 'nothing I do matters anymore' - sounds like it carries a lot of weight for you. I'm wondering, when you were working, did you feel like your work mattered?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I... well, I kept the building clean. People needed that, I suppose. But anyone could do that job. I wasn't special.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Even my work was meaningless - I was just replaceable"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I notice you said people needed clean buildings, but then you dismissed your role in providing that. What evidence do you have that anyone could have done your job as well as you did?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I don't know... I guess I was reliable. But that doesn't make me special. They replaced me easily enough when I retired.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "They're trying to make me feel better but it's not true"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You mentioned being reliable - that's actually a significant strength. Reliability takes dedication and consistency over thirty years. What would it mean to consider that your reliability had real value to the people in that building?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "But I'm not reliable anymore. I can't even get dressed most days. My husband saw that and left. I'm failing at everything now.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Everything just proves how worthless I've become"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I hear you connecting your current struggles with getting dressed to being unreliable, and then to your husband leaving. Let's slow down and examine these connections. What evidence do you have that your husband left because you weren't getting dressed?",
+      "therapist_move": "challenging cognitive distortions"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "He said I'd become... different. Withdrawn. That I wasn't the woman he married. So yes, it's my fault.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "I'm just proving their point - I am defective"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're experiencing symptoms of depression - withdrawal, low energy, difficulty with daily tasks. These are symptoms of an illness, not character flaws. What would it be like to consider that depression might be affecting your behavior, rather than this being who you truly are?",
+      "therapist_move": "psychoeducation about depression"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Maybe... but it doesn't change anything. I'm still alone and useless. Even if it's depression, I can't fix it.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "They're just giving me excuses - I'm still broken"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I hear the hopelessness in your voice when you say you can't fix it. Depression often tells us that nothing can change, but that's actually one of the symptoms talking. What would be one very small thing you might be willing to try between now and when we meet next week?",
+      "therapist_move": "behavioral activation suggestions"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I don't know... getting dressed, I guess? But I don't see how that would help anything.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Maybe I should try but it feels pointless"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "Getting dressed is actually a good place to start. It doesn't have to help everything - just notice what it's like to do that one thing. We can track how you feel before and after, just as information. No pressure for it to fix anything.",
+      "therapist_move": "behavioral experiment planning"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Okay... I can try. But I don't think it'll make a difference. Nothing really does anymore.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "I'm just going through the motions to end this session"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "Your willingness to try, even when you don't believe it will help, actually shows real courage. That's the same reliability you showed for thirty years at work. I'd like to schedule our next appointment and we can see how the week goes. How does that sound?",
+      "therapist_move": "summarizing and planning"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I suppose... if you think it's worth it. Though I still don't see the point in any of this.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "I'll come back but nothing will really change"
+    }
+  ],
+  "persona_id": "P033",
+  "severity": "severe",
+  "therapist_orientation": "cbt",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0131",
+  "method": "claude_generated"
+}

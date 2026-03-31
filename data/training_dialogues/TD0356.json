@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Kevin. Thank you for coming in today. I know it's been a couple of weeks since we last met. How have things been going for you since then?",
+      "therapist_move": "open-ended assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Things have been... well, pretty much the same really. I've been trying to keep busy with work, but it feels pointless most of the time. I keep thinking about that exam I failed and how it just proves I'm not cut out for advancing my career. I don't know why I even bother anymore.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "She's probably already tired of hearing me complain about the same things"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I can hear the disappointment in your voice about the exam. It sounds like you've been carrying this feeling that it somehow defines your worth or capabilities. When you say it 'proves' you're not cut out for career advancement, what specific thoughts go through your mind?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Well, it's not just one thought really. It's like this constant stream of 'you're not smart enough,' 'you're too old to be learning new things,' 'everyone else passed it easily.' I start thinking about how my late wife always believed in me, but maybe she was just being kind. Maybe she never really saw how inadequate I actually am at important things.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 6,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "I shouldn't be dragging my wife's memory into this, but it's hard not to wonder"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "Kevin, I notice you're connecting this exam to some very deep beliefs about yourself, and even questioning your wife's perception of you. That must feel incredibly painful. Can you tell me more about what was happening in your life around the time you took this exam?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I was working extra hours trying to prepare, but also dealing with the usual loneliness at home. Some evenings I'd sit at the kitchen table studying and just feel this overwhelming sadness wash over me. I'd think about how she used to quiz me when I was studying for things, how she'd make me coffee and encourage me. Without that support, I felt like I was just going through the motions.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 2,
+        "engagement": 8
+      },
+      "internal_thought": "It hurts to remember those moments, but at least someone is listening"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "It sounds like studying brought up a lot of grief and memories of the support you used to have. That's completely understandable. I'm wondering though - when you say you were 'just going through the motions' while studying, how well do you think you were actually able to absorb and retain the material in that emotional state?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Honestly, probably not very well at all. I'd read the same paragraph three or four times and realize I hadn't absorbed any of it. But that just reinforces what I already know - I'm not capable of handling important things on my own. Even when I had support, maybe I was just fooling myself about my abilities. This exam just revealed what was always true.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "She's trying to help me see it differently, but the facts are the facts"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I hear you saying that the exam 'revealed what was always true' about you. Let's examine that belief for a moment. Can you think of any times in your career or life when you successfully handled important things, either with support or on your own?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I mean, I guess there were some projects at work over the years that went well, and I did get promoted a few times. But those feel different somehow, like maybe I just got lucky or the standards weren't as high. This exam was supposed to be for a senior certification - real advancement. The kind of thing that separates people who are actually competent from people like me who just manage to get by.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "She's trying to make me feel better by pointing out past successes, but those don't really count"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "Kevin, I'm noticing a pattern in how you're interpreting your experiences. When something goes well, you attribute it to luck or low standards. When something doesn't go well, you see it as proof of your inadequacy. This sounds like what we call a cognitive distortion. What do you think about that observation?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I suppose that makes sense logically, but it doesn't change how it feels. Maybe I am being unfair to myself, but when you're sitting alone at night after failing something important, logic doesn't really help much. The feelings are still there - the shame, the sense that I'm disappointing everyone who ever believed in me, including my wife's memory.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "She has a point about the thinking patterns, but knowing that doesn't make the pain go away"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You're absolutely right that understanding thinking patterns doesn't immediately change how we feel. The emotions are very real and valid. I'm wondering if we could try a small experiment - what if you were to retake this exam in the future? What would need to be different in terms of your preparation or circumstances?",
+      "therapist_move": "behavioral experiment planning"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I've thought about retaking it, but honestly, what's the point? I'd probably just fail again and confirm what I already know. Even if I did pass the second time, people would know I failed the first attempt. It would always be there - proof that I'm not naturally good enough. Besides, at my age, how many more chances do I really get before people write me off completely?",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "She means well, but she doesn't understand that some things can't be fixed with positive thinking"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I can hear how hopeless this feels for you right now. The idea of trying again brings up fears of more failure and judgment. What would your wife have said to you if you had told her you were afraid to try again because you might fail?",
+      "therapist_move": "perspective taking"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "She would have... she would have told me that trying is what matters, that she was proud of me for even attempting difficult things. But that just makes me feel worse, because I'm letting her down by giving up. I can almost hear her voice encouraging me, but then I think about how I'm not the man she thought I was. She saw potential in me that isn't really there.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "Talking about what she would say just reminds me how much I've lost and how I'm failing her memory"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Kevin, it sounds like you're carrying not just your own disappointment, but also a sense of responsibility to live up to your wife's memory and beliefs about you. That's an enormous burden. As we wrap up today, I'd like you to consider keeping track of these thoughts we've discussed - when they come up and what triggers them.",
+      "therapist_move": "homework assignment"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I can try to write them down, though I'm not sure it will help much. The thoughts are pretty much constant anyway. I appreciate you listening today, even though I feel like I'm just rehashing the same problems without getting anywhere. I don't want to waste your time when there are probably people who can actually be helped.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "At least she's patient with me, even though I'm probably a hopeless case"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Kevin, your time here is not wasted, and neither are you. I can see how much pain you're carrying, and that takes courage to share. The patterns we identified today are important - they're the first step in understanding how your thoughts might be influencing your feelings. Shall we meet again next week to continue this work?",
+      "therapist_move": "validation and scheduling"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Yes, I'll come back next week. I suppose there's no harm in continuing to talk about it, even if nothing really changes. Maybe eventually I'll run out of ways to disappoint myself and everyone else. Thank you for your patience with me today, even though I know I'm not the most hopeful client you have.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "At least coming here gives me somewhere to talk about these feelings, even if I can't shake them"
+    }
+  ],
+  "persona_id": "P024",
+  "severity": "mild",
+  "therapist_orientation": "cbt",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0356",
+  "method": "claude_generated"
+}

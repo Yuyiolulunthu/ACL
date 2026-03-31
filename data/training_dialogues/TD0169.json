@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Yuki. Thank you for coming in today. I can see this might be difficult for you. How are you feeling right now, being here?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know... tired, I guess. Probably wasting your time.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "They probably already think I'm hopeless"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're carrying a lot of exhaustion with you, and there's a part of you that worries about taking up space here. Your time and your feelings matter, Yuki. What brought you to reach out for support?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Everything just... fell apart. Retired last month and my husband... he left. Said he couldn't handle me anymore.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "Even he gave up on me"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds like an enormous amount of loss all at once - your work, your marriage. It makes complete sense that you would feel overwhelmed and exhausted. Can you tell me what it's been like for you, experiencing all of these changes?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Empty. Like there's nothing left. I worked thirty years cleaning offices, and now... what's the point?",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "I never amounted to anything anyway"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "There's such profound sadness in what you're sharing - this sense of emptiness, of questioning your purpose. For thirty years, you had a role, a routine, a sense of contributing. Now that's gone, and it sounds like you're wondering who you are without it.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I keep thinking about all the things I should have done differently. Maybe if I'd been... better somehow. Less of a burden.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 3,
+        "engagement": 4
+      },
+      "internal_thought": "If only I hadn't been so defective"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You're carrying so much pain and self-blame, Yuki. It sounds like there's a voice inside telling you that you weren't enough, that somehow you caused these losses. I wonder what it would be like to sit with that pain without the judgment.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I don't know how to do that. Every day I just... I can't stop thinking about it all.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "The same thoughts just go round and round"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "That sounds exhausting - having those thoughts circling, not finding rest from them. You mentioned feeling like a burden. I'm curious about that word. What does being a burden mean to you?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Just... taking up space. Needing things. He always had to... fix things I broke or messed up.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "I really am just a problem that needs solving"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "It sounds like you learned to see yourself through the lens of what you might need or what might go wrong, rather than who you are as a person. Thirty years of showing up to work, taking care of spaces where people worked - that speaks to someone who contributes, who cares.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "But it didn't matter, did it? Anyone could do that job. And now... I can't even keep my own life together.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "Nothing I did ever really mattered"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I hear you dismissing the value of your work, and now feeling like you can't manage your life. There's such harshness toward yourself. What would it be like if a friend came to you with these same struggles - what would you say to them?",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I... I don't really have friends anymore. People don't want to be around someone like me.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "They're trying to trick me into being nicer to myself"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "It sounds like the isolation feels very real to you - this sense that people wouldn't want to be close. That must feel incredibly lonely. You're here with me right now, sharing these deep, painful parts of your experience. That takes courage.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I don't know why I came. Nothing's going to change anyway.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 1
+      },
+      "internal_thought": "This is pointless, just like everything else"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Even feeling like nothing will change, you still came. Some part of you reached out, took this step. I wonder what that part of you was hoping for, even if it feels impossible right now.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Maybe... maybe just to not feel so alone with it all. But that's probably too much to ask for.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Even this small hope feels dangerous"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "Not feeling so alone - that doesn't sound like too much to ask for at all. It sounds very human. You've shared so much pain today, and I've been here with you in it. How does it feel, having spoken these things out loud?",
+      "therapist_move": "sitting with silence"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Heavy still. But... maybe a little less heavy. I don't know if that makes sense.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "It won't last though - nothing good ever does"
+    }
+  ],
+  "persona_id": "P033",
+  "severity": "severe",
+  "therapist_orientation": "person_centered",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0169",
+  "method": "claude_generated"
+}

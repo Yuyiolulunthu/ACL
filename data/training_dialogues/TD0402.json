@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Michael. Thank you for coming in today. I know it took some effort to get here. How are you feeling right now, in this moment?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm... I don't know, tired I guess. My back's been killing me and I barely slept. I keep thinking maybe I should have just stayed home today.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 4,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "I shouldn't have come here today"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're dealing with physical pain on top of everything else, and that can make things feel even more overwhelming. You mentioned thinking about staying home - what brought you here despite feeling that way?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My wife basically made me come. She's worried, I guess, though I don't really see the point. Talking about things doesn't change the fact that I failed that exam and probably ruined my career prospects. She thinks this will help, but I'm pretty skeptical.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 8,
+        "engagement": 4
+      },
+      "internal_thought": "They're just being nice, they don't actually care"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "I can hear that you're feeling doubtful about whether therapy can help, and that's completely understandable. Many people feel that way initially. Can you tell me more about this exam - what it meant to you and what's been going through your mind since?",
+      "therapist_move": "normalizing and exploring"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "It was my certification exam for advanced practice nursing. I studied for months, sacrificed time with my kids, put my family through stress. And I failed by just a few points. The worst part is everyone else in my cohort passed - every single one of them. It just proves what I've always suspected about myself.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Everyone else handles this fine, what's wrong with me"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "That must have been incredibly disappointing, especially after all that preparation and sacrifice. When you say it 'proves what you've always suspected about yourself,' what specifically does failing this exam mean to you about who you are?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "That I'm not as smart or capable as other people. That no matter how hard I try, I'll always fall short. I mean, logically I know I can retake it, but the fact that I failed when everyone else passed... it's like confirmation that I don't really belong in healthcare. Maybe I'm just fooling myself thinking I can advance my career.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I am less than other people"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I notice you mentioned that 'logically' you know you can retake it, but emotionally it feels like proof of something deeper. That's a really important distinction. How long have you been working as a nurse, and how would you describe your performance in that role?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I've been a nurse for three years now. I mean, I do okay, I guess. My supervisors seem satisfied with my work, but that's probably just because the bar isn't set very high. They're probably just being polite when they give me decent evaluations. Anyone can do basic nursing tasks if they follow protocols.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "They probably think I'm pathetic"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "So you're telling me that your supervisors give you positive evaluations, but you're interpreting that as them just being polite or having low standards. What evidence do you have that they're not being genuine in their assessments?",
+      "therapist_move": "challenging cognitive distortions"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I... well, I don't have concrete evidence, I suppose. But you have to understand, I work with some really brilliant people. When I see how naturally things come to them, how they handle complex situations without breaking a sweat, it's obvious I'm not at their level. The exam just made it official.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "This is a waste of their time"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I'm hearing you compare yourself to others quite a bit. It's interesting that you acknowledge not having concrete evidence for your supervisors being insincere, yet the feeling persists. What do you think might happen if we looked at some specific examples of your nursing work?",
+      "therapist_move": "behavioral experiment suggestion"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I guess we could do that, though I'm not sure what it would prove. Even if I can point to some decent moments, it doesn't change the fundamental issue. I failed when it mattered most. Besides, those other nurses probably have similar examples but they also passed their exams. It's like being proud of participation trophies.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "Nothing good lasts in my life"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You keep returning to this comparison with others and the idea that one exam result defines your worth as a healthcare professional. I'm curious - have you always been this hard on yourself, or did this pattern develop over time?",
+      "therapist_move": "exploring patterns"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I've probably always been like this to some degree. Growing up, my parents had really high expectations, and making mistakes felt catastrophic. But it's gotten worse lately, especially with the back pain affecting my sleep and concentration. Sometimes I wonder if I'm just making excuses, though. Other people deal with pain and still succeed.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Everyone else handles this fine, what's wrong with me"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You mentioned chronic back pain affecting your sleep and concentration, then immediately dismissed it as potentially 'making excuses.' That's a pattern I'm noticing - you acknowledge real challenges but then minimize their impact. How do you think chronic pain might actually affect someone's cognitive performance?",
+      "therapist_move": "psychoeducation"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Well, scientifically speaking, chronic pain does affect cognitive function, memory, and concentration. Sleep deprivation compounds those effects. I know all that intellectually. But knowing it doesn't make me feel less like a failure. It feels like I'm just looking for ways to justify my inadequacy instead of accepting that maybe I'm just not cut out for this.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I am less than other people"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Michael, I want to highlight something important. You just demonstrated sophisticated clinical knowledge about pain and cognition, yet you immediately used that same intelligence to dismiss your own experience. What would you tell a patient who was struggling with chronic pain and academic performance?",
+      "therapist_move": "perspective-taking"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I'd probably tell them to be compassionate with themselves and that chronic conditions create legitimate challenges. But that's different - they'd be my patient, and I'd want to help them feel better. For myself, it just feels like I should be stronger, should be able to push through it like other people do.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "If I show weakness, people will abandon me"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "That's a powerful double standard you've just identified. You'd offer compassion to patients but demand superhuman strength from yourself. As we wrap up today, I'd like you to consider keeping track of these moments when you apply different standards to yourself versus others. How does that sound?",
+      "therapist_move": "homework assignment"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I suppose I could try that, though I'm not sure it'll change how I feel about things. It seems like an intellectual exercise more than something that would actually help. But I guess if my wife asks, I can say I'm doing the homework.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "This is a waste of their time"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "I can hear your skepticism, and that's okay. Change often feels unlikely when we're in the thick of depression. For now, just noticing these patterns is enough - even if it feels purely intellectual at first. When would you like to schedule our next session?",
+      "therapist_move": "normalizing and scheduling"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "Next week is probably fine. Same time works for me. I can't promise I'll be any more optimistic by then, but I'll try to do the tracking thing. Thanks for listening, I guess, even though I'm not sure this is really going anywhere.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Nothing good lasts in my life"
+    }
+  ],
+  "persona_id": "P039",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0402",
+  "method": "claude_generated"
+}

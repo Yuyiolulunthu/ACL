@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Jennifer. Thank you for coming in today. I know it takes courage to be here, especially when you're dealing with so much right now. How are you feeling about being here today?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here because my doctor said I had to come. I don't really see the point.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 1
+      },
+      "internal_thought": "This is just another appointment I have to get through"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I can hear that you're feeling some reluctance about being here, and that's completely understandable. Many people feel that way initially. Can you tell me a little bit about what's been going on for you lately that brought you to your doctor's attention?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Everything's falling apart. My husband died, then I got diagnosed with this... condition. I can't do anything right anymore.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Why am I even bothering to explain this to a stranger"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "I'm so sorry for your loss, Jennifer. Losing a spouse and dealing with a health diagnosis at the same time - that's an enormous amount of stress and grief to carry. When you say you can't do anything right anymore, what specifically comes to mind?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I make mistakes at work constantly now. I used to be good at my job.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "She's going to think I'm pathetic"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're noticing changes in your work performance, and you're connecting that to not being good at your job anymore. When you think about these mistakes, what thoughts go through your mind about what they mean?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "That I'm useless. That I should probably just quit before they fire me. They're probably already talking about replacing me.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "She's going to tell me I'm being dramatic, but I know what I see"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "Those are some very harsh thoughts about yourself and your situation. I'm wondering - before your husband passed away and before your diagnosis, how would you have typically handled making mistakes at work?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I don't know. That was different. I was different then.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "I don't want to think about how things used to be"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "It makes sense that you feel different now after experiencing such significant losses and changes. I'm curious though - do you think it's possible that grief and the stress of your health concerns might be affecting your concentration and performance, rather than you suddenly becoming incompetent?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Maybe, but the end result is the same. I'm failing at everything I used to be able to do.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "She's trying to make me feel better but it doesn't change reality"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I hear you saying that the outcome feels the same to you right now. Let me ask you this - when you think about your colleagues or friends, if they were going through what you're going through, would you expect them to perform at exactly the same level as before?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I guess not, but... I should be stronger than this. I should be able to handle it.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Other people manage to cope with loss, why can't I"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "That word 'should' comes up a lot when we're being hard on ourselves. What do you think would happen if you tried to be a little more compassionate with yourself during this incredibly difficult time?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I'd probably just get weaker. And then I really wouldn't be able to handle anything.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Being kind to myself is just making excuses"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "It sounds like you believe that being hard on yourself is what keeps you functioning. I'd like to suggest we explore that belief a bit more in our future sessions. For now, would you be willing to try one small thing this week - maybe just noticing when those 'should' thoughts come up?",
+      "therapist_move": "homework assignments"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I suppose I could try, but I don't think it'll make any difference.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I'll agree so she'll stop pushing, but this feels pointless"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I appreciate your willingness to try, even though you have doubts about it. That actually takes courage. We'll meet again next week and you can let me know what you noticed. There's no pressure to make big changes - we're just gathering information right now.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Okay. I'll see you next week then.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "At least this session is almost over"
+    }
+  ],
+  "persona_id": "P002",
+  "severity": "severe",
+  "therapist_orientation": "cbt",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0263",
+  "method": "claude_generated"
+}

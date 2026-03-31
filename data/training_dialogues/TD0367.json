@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good afternoon, Victor. I'm glad you could make it today. How are you feeling right now, in this moment?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Honestly? I feel like I'm wasting your time being here. I mean, I know I should probably talk to someone, but I can't shake the feeling that you've got better things to do than listen to a 45-year-old man complain about his life falling apart.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "They probably think I'm just another pathetic middle-aged guy who can't get his act together"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear you saying that you feel like you're wasting my time, and I can sense some real concern about that. What I want you to know is that this time is yours, and your experiences matter. Can you tell me more about what's making you feel like your life is falling apart?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Well, I'm approaching retirement and I just feel... empty. Like my whole identity was wrapped up in being this reliable accountant, and now that's ending. My ex-wife always said I was boring, that I never took risks. Maybe she was right. I look at my life and wonder what I actually accomplished that mattered.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Even talking about this makes me realize how little I have to show for 45 years"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like retirement is bringing up some deep questions about your identity and worth, and that your ex-wife's words still carry a lot of weight for you. That feeling of emptiness you're describing - that sounds really painful.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "It is painful, but I guess that's just reality, isn't it? Some people are meant to do great things, to be remembered, to matter. And then there are people like me who just... exist. I've been reliable, sure, but reliable isn't special. My kids see me every other weekend and I can tell they're just going through the motions.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Even my own children probably see me as this sad, boring man their mother was right to leave"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You're painting a picture of yourself as someone who just exists rather than truly lives, and I can hear how much pain that brings you. When you think about your relationship with your children, what makes you feel like they're just going through the motions?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "They're polite, you know? They answer my questions, we do activities, but there's no real connection. I see how they light up when they talk about their friends, their hobbies, even their mother's new boyfriend. But with me, it's just... dutiful. I'm the parent they have to spend time with, not the one they want to spend time with.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "I'm failing as a father just like I failed as a husband"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "That distinction you're making - between the parent they have to spend time with versus want to spend time with - that must feel incredibly isolating. It sounds like you're longing for a deeper connection with them.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I am, but I don't know how to create that. I've always been the practical one, the one who makes sure homework gets done and teeth get brushed. But I don't know how to be fun or interesting. When I try to engage with their interests, I can see them being patient with me, like they're humoring their boring old dad.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I'm just confirming what everyone already knows - I'm fundamentally uninteresting"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "It seems like you've taken on this role of being 'the practical one' for so long that it's become your whole identity, and now you're wondering if there's more to you than that. What would it be like to explore other parts of yourself?",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I don't know if there are other parts to explore. That's the scary thing. What if this is all I am? What if my ex-wife was right and I really am just this one-dimensional person who's good at spreadsheets and following rules? I used to think that was enough, that being dependable was valuable, but now I'm not so sure.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "What if I dig deeper and find out there's nothing interesting there at all?"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You're grappling with this fundamental question about who you are beyond your roles and responsibilities. I'm curious - when you were younger, before you became 'the practical one,' what brought you joy? What made you feel alive?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "That's just it - I can barely remember. I think I used to like reading, maybe writing a bit in college, but that feels like a lifetime ago. I got so focused on building a stable life, a secure career, being responsible... I guess I buried whatever else I might have been. And now I'm wondering if it's too late to dig any of that up, or if there was even anything worth digging up in the first place.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "I've spent so long being what I thought I should be that I've lost any sense of who I actually am"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "It sounds like you made choices to prioritize security and responsibility, which took real strength and commitment. And now you're mourning what might have been left behind in that process. That's a very human thing to grapple with.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Maybe, but what good does mourning do now? I can't go back and make different choices. I can't suddenly become interesting or creative at 45. I see other people my age who seem to have figured out how to reinvent themselves, but that just makes me feel more inadequate. Like I missed some crucial life skill that everyone else learned.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Other people seem to have some secret to living that I never got"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You're comparing yourself to others and finding yourself lacking, which seems to reinforce this belief that you're somehow deficient. I wonder what it would be like to approach this with curiosity rather than judgment - not about what you should be, but about what you might discover about yourself.",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I appreciate what you're trying to do, but curiosity feels like a luxury I can't afford. What if I explore and find out I'm exactly as boring as I think I am? What if I try new things and fail at them, or worse, what if I try and my kids see me failing? At least now they see me as competent, even if uninteresting. I'd rather be seen as boring than pathetic.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "This therapist doesn't understand that some risks aren't worth taking when you have so little left to lose"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I can hear how much you're trying to protect yourself from further hurt or disappointment. The fear of being seen as pathetic feels very real and very scary. It makes sense that you'd want to hold onto whatever sense of competence you have.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Exactly. I know that probably sounds cowardly, but I've already lost so much - my marriage, my sense of purpose, the easy relationship I used to have with my kids. I can't handle losing their respect too, even if that respect is just for my ability to be reliable. It's not much, but it's something.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "At least they're acknowledging my fear instead of just pushing me to be brave"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "That reliability you speak of - it's not nothing. It's been something you could count on about yourself, something solid in a world that has felt quite unstable lately. I can understand wanting to protect that.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Thank you for saying that. Most people seem to think reliability is this consolation prize, like it doesn't really count. But you're right, it has been something I could count on. The problem is, it doesn't feel like enough anymore. I'm stuck between being afraid to change and being miserable staying the same. It's exhausting.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I'm trapped and I can't see a way out that doesn't involve losing what little I have left"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "That exhaustion makes so much sense - being caught between fear of change and the pain of staying the same. That's a really difficult place to be. As we wrap up today, I'm wondering what it was like to talk about these things, to give voice to some of these feelings?",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "It was... I don't know, maybe a little relieving to say it out loud? But also kind of pointless. I mean, talking about it doesn't change the fundamental problem - I'm still the same person with the same limitations. I'll probably leave here and go back to my apartment and feel just as stuck as when I came in. But I guess at least someone heard me.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Nothing really changes, does it? I'll wake up tomorrow and still be the same boring person I was today"
+    }
+  ],
+  "persona_id": "P035",
+  "severity": "mild",
+  "therapist_orientation": "person_centered",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0367",
+  "method": "claude_generated"
+}

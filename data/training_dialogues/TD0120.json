@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Raj, please have a seat. I understand you're here because your fianc\u00e9e was concerned about you after the CPA exam results. Can you tell me what's been going on for you lately?",
+      "therapist_move": "opening assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "She made me come. I told her it's pointless.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 8,
+        "engagement": 1
+      },
+      "internal_thought": "This is a waste of time, nothing will change"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear that you feel this is pointless. That sounds like you might be feeling quite hopeless right now. What makes you feel that way about being here?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Because nothing ever works. I fail at everything I try.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "Even this therapist will see what a failure I am"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "You say you fail at everything. That sounds like an overwhelming feeling. This exam failure seems to have hit you particularly hard - I wonder if it connects to other experiences of disappointment in your life?",
+      "therapist_move": "exploring patterns"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "It's just... the same thing over and over.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "Why do I keep getting stuck in the same cycles"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "The same thing over and over - that suggests a pattern you've noticed. Can you think back to earlier times in your life when you felt this same kind of defeat? Perhaps in childhood or adolescence?",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "My father... he always said I'd never amount to anything. Guess he was right.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "Dad's voice is always there, proving he knew me better than I knew myself"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "Your father's voice still seems very present for you. When you failed this exam, did you hear his words? I'm wondering if part of you has internalized his harsh judgment and now you're continuing that criticism of yourself.",
+      "therapist_move": "interpreting internalized voices"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "What's the point of talking about it? He was just being realistic.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "They want me to blame my father but maybe he just saw the truth about me"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I notice you're protecting your father right now, even though his words seem to cause you pain. Sometimes we hold onto familiar criticism because it feels safer than hoping things could be different. What would it mean if your father was wrong about you?",
+      "therapist_move": "working with resistance"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I don't know... scary, I guess.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "If he was wrong, then I've wasted so much time believing I was worthless"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "Scary - yes, that makes sense. If you allowed yourself to believe you could succeed, you'd be vulnerable to disappointment again. But I'm curious about your fianc\u00e9e - she sees something in you worth staying with. How do you make sense of that?",
+      "therapist_move": "challenging negative self-concept"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "She'll figure it out eventually. They always do.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "Everyone leaves once they see who I really am"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "They always do - it sounds like you've experienced people leaving before. I wonder if you sometimes push people away first, before they can disappoint you. Is that something you recognize in yourself?",
+      "therapist_move": "exploring defense mechanisms"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Maybe... I don't know. It's all too much.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "This is getting too close to things I don't want to face"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I can see this is overwhelming. We've touched on some deep patterns today - the critical father, the fear of abandonment, the way you protect yourself from hope. These didn't develop overnight, and they won't change overnight either.",
+      "therapist_move": "validating and summarizing"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "So nothing changes. Like I said.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 1
+      },
+      "internal_thought": "See, even the therapist admits nothing will change"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I hear you pulling back again, going back to that familiar hopeless place. But I noticed something - when we talked about your father, you showed a flicker of something different. Change is possible, but it requires facing the very feelings you've been protecting yourself from.",
+      "therapist_move": "confronting resistance"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I'll think about it, I guess.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "I won't really think about it, but saying this gets me out of here"
+    }
+  ],
+  "persona_id": "P048",
+  "severity": "severe",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0120",
+  "method": "claude_generated"
+}

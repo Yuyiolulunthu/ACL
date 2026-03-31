@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Sofia, it's good to see you again today. How are you feeling right now as we begin our session?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm tired. Same as always, really. I don't know why I keep coming here - it's not like anything's changing.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "Here we go again with the same questions that don't lead anywhere"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear that you're feeling tired and questioning whether therapy is helping. That sense of weariness sounds really heavy for you right now.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Yeah, well, that's just me. I'm good at making everything harder than it needs to be. My ex was right about that at least.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Even the therapist is probably getting tired of my negativity"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like your ex's words are still with you, still influencing how you see yourself. That must be painful to carry those critical voices.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I guess. But maybe he wasn't wrong, you know? I mean, look at my life - single at 54, struggling to keep it together for my kid. Maybe I really am just... difficult.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "The evidence is pretty clear that I'm the problem"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I notice you're looking at your life through a lens of what's not working. I'm wondering what it's like for you to be the parent you are to your child, despite all these struggles you're facing.",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "My kid... God, I worry I'm messing them up too. They deserve so much better than watching their mom fall apart every day. Sometimes I think they'd be better off without me around.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I can't even protect my child from my own mess"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "Sofia, I can feel how much love and concern you have for your child, even in your pain. Those thoughts about them being better off without you sound incredibly frightening and overwhelming.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Love doesn't seem like enough though, does it? I keep thinking about how I used to be before all this... before I became such a burden on everyone.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I keep going back to who I used to be and it just makes everything worse"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You mention becoming a burden - that word carries so much weight. I'm curious about when you first started feeling like you were too much for the people around you.",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I don't know... maybe I always have been? Look, can we talk about something else? This just feels like picking at old wounds that won't heal anyway.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "I don't want to go down this rabbit hole again"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I sense that exploring those feelings feels overwhelming right now. That's okay - you get to choose what feels safe to discuss. What would feel more manageable for you today?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I don't know, maybe... I just feel stuck. At work, at home, everywhere. Nothing I do seems to matter or make any difference. It's like I'm just going through the motions.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "At least this feels a little safer to talk about"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "That feeling of being stuck, of going through motions without meaning - that sounds like such a lonely and exhausting place to be. You're carrying so much right now.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Yeah, well, that's what I do best, isn't it? Complain about things instead of actually changing them. My ex used to say I was like a broken record.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "There I go again, proving his point about me being negative"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I hear your ex's voice coming through again in how you're describing yourself. I wonder what it would be like to hear your own voice, your own truth about who you are, separate from his judgments.",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "My own voice? I'm not even sure I know what that sounds like anymore. And honestly, I'm not sure it would be any kinder than his was.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Maybe there's something there, but I doubt my voice would be any better"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "It makes sense that finding your own voice feels uncertain when you've been hearing critical voices for so long. Even considering that possibility takes courage, Sofia.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Courage? I don't feel very courageous. I feel like I'm barely keeping my head above water most days.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "They're trying to be nice but they don't see how weak I really am"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "Sometimes just keeping your head above water is an act of tremendous strength, especially when the current feels so strong against you. You're here, you're trying - that matters.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I suppose... but it doesn't feel like enough. Nothing ever feels like enough. I just keep thinking about how I'll probably mess up whatever comes next too.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Even when people try to help, I just drag everything down"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "As we wrap up today, I want you to know that I see someone who is struggling deeply but still showing up - for your child, for work, for yourself by being here. That presence matters, even when it doesn't feel like enough.",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I guess I'll try to remember that. Though honestly, I'll probably forget by tomorrow and be right back where I started. See you next week, I suppose.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "They mean well, but nothing really changes - I'll just be back here next week feeling the same"
+    }
+  ],
+  "persona_id": "P040",
+  "severity": "moderate",
+  "therapist_orientation": "person_centered",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0241",
+  "method": "claude_generated"
+}

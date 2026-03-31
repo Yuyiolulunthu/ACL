@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Sofia. I'm glad you're here today. How are you feeling about being here right now?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here because I have to be, I guess. My husband thinks I need help, but honestly I don't see how talking is going to fix anything. I'm just wasting your time.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Why am I even here? This therapist probably has real problems to deal with, not my pathetic issues"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're feeling uncertain about whether therapy can help, and you're concerned about being a burden. Those feelings are completely understandable. Can you tell me what's been going on that led your husband to suggest you come here?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "There was this big fight with my family a few weeks ago. My sister said some things, my mom took her side as usual. Now everyone's mad at me and I just keep thinking about it over and over. I can't sleep, can't focus at work.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Here I go again, rehashing the same stupid fight that proves how worthless I am"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds really painful, especially having your mother take your sister's side. When you say you keep thinking about it over and over, what specifically goes through your mind about that conflict?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I just keep replaying it, thinking about how I should have handled it differently. But then I realize it doesn't matter what I would have done - I always mess things up. I'm the problem in the family, always have been.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "See? Even talking about it proves how everything is always my fault"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I notice you're saying 'I always mess things up' and 'I'm the problem.' Those are pretty strong statements about yourself. Can you think of any times recently when you handled something well, or when family interactions went smoothly?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I mean, maybe there are some times, but they don't count because they're just normal things anyone would do. The bad stuff is what matters because it shows who I really am. Even if I do something right, I'm just fooling people temporarily.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "They're trying to make me feel better but they don't understand - the evidence is clear that I'm the problem"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It sounds like you have a rule that good things you do 'don't count' but bad things reveal your 'true self.' That's a pattern I see often - where we dismiss positive evidence and amplify negative evidence. What do you think about that observation?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Maybe you're right about that pattern, but in my case it's just being realistic. I've been letting people down my whole life - my parents, my husband, even my kids sometimes. I can't pretend that's not true just to feel better.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "Part of me wants to believe there's another way to see this, but the evidence of my failures is just too strong"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You mentioned your kids. As a mother of two, you must handle countless situations every day. What's a typical day like for you, from the time you wake up until you go to bed?",
+      "therapist_move": "behavioral activation exploration"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I get up, get the kids ready, go to work, come home exhausted, make dinner, help with homework, put them to bed. It's just going through the motions though. I feel like I'm failing them every day because I'm so tired and irritable.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Even describing my day shows how I'm just barely holding it together and not giving my family what they deserve"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "That sounds like an incredibly full day of responsibilities. You're working, parenting, managing a household - that's a lot for anyone. When you say you're 'just going through the motions,' I'm wondering if you're minimizing the significance of everything you're actually accomplishing each day.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "But that's just what you're supposed to do as a parent and wife. It's not accomplishing anything special. And lately I've been snapping at my kids more, feeling overwhelmed at work. I used to be better at handling everything.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "They're trying to make ordinary things sound impressive, but I know I'm declining and becoming a worse mother and wife"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're holding yourself to very high standards - expecting to handle everything perfectly without feeling overwhelmed. What would you tell a friend who was managing work, two children, and household responsibilities while dealing with family conflict and feeling exhausted?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I guess I'd probably be more understanding with a friend. I'd tell them they're doing their best in a difficult situation. But that feels different somehow - like I should know better or be stronger than other people.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I can see the logic in what they're saying, but it still feels like I'm making excuses for my failures"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That's a really important insight - that you have different standards for yourself than you would for others. As we wrap up today, I'm wondering if you'd be willing to try something small this week: just noticing when you're being self-critical and asking yourself what you'd tell a friend in the same situation.",
+      "therapist_move": "homework assignment"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I can try to notice it, but I'm not sure it will change anything. I've been thinking this way for so long, and the family situation is still a mess. Even if I'm nicer to myself, that doesn't fix the real problems.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "They mean well but this feels like putting a band-aid on something that's fundamentally broken"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "You're right that changing how we talk to ourselves doesn't immediately fix external problems. But it can affect how we feel and how much energy we have to address those problems. What matters most is that you're here and willing to try, even when you're feeling hopeless.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I want to believe that, but it's hard when everything feels so pointless. I'll try to pay attention to the self-criticism thing, but I can't promise it will make a difference. Maybe I'll see you next week, if I don't chicken out.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "I'm grateful they listened, but I still feel like I'm destined to fail at this too, just like everything else"
+    }
+  ],
+  "persona_id": "P031",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0180",
+  "method": "claude_generated"
+}

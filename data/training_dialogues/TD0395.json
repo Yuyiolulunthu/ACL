@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Victor. I'm glad you're here today. How are you feeling as we start our session?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm okay, I guess. Well, not really okay, but you know what I mean. I'm here because my wife thinks it'll help, so I'm trying to go through the motions. I don't want to disappoint her more than I already have.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 4,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I'm here but I don't really believe this will work"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're here partly for your wife, and that you care deeply about not disappointing her. I also hear some doubt about whether this will be helpful for you. Those feelings make complete sense.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Yeah, she's been really patient with me, especially since we moved here six months ago. But I can see it wearing on her. I'm not the same person I was back home, and I feel like I'm dragging her down with me. She deserves better than someone who can't even handle a simple move to a new city.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I'm such a burden on her, she'd be happier without me"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "Moving to a new city is actually a major life transition, Victor, not a simple thing at all. It sounds like you're being quite hard on yourself about how you've been coping. Can you tell me more about what this move has been like for you?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I know you're trying to make me feel better by saying it's major, but honestly, normal people handle moves all the time. I should be able to adapt. Instead, I feel lost all the time, like I don't belong anywhere. The new job at the retail store is fine, I guess, but I keep making little mistakes that prove I'm not cut out for it.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "They're just saying what therapists are supposed to say"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I hear you saying that you feel like you should be handling this better, and that the mistakes at work feel like evidence of something bigger. It sounds really painful to feel lost and like you don't belong. What does that feeling of not belonging feel like for you?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "It's like I'm watching my life from the outside, you know? Like I'm going through the motions but I'm not really connected to anything. Back home, I had my routines, my familiar places, but here everything feels foreign. Sometimes I wake up at night in a panic, not remembering where I am for a few seconds. It reminds me of... well, some difficult times from my past.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "I shouldn't be telling them about the panic attacks"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "That sounds incredibly disorienting and frightening - waking up not knowing where you are, feeling disconnected from your life. You mentioned this reminds you of difficult times from your past. I'm wondering if you feel comfortable sharing more about that connection.",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I served overseas a few years back, before I met my wife. Had some rough experiences that took me a while to work through, or at least I thought I had worked through them. But this move has brought back some of those feelings - the disorientation, the sense that nowhere is safe or familiar. I thought I was stronger than this, that I had moved past it all.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Great, now they know I'm damaged goods"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "Thank you for trusting me with that, Victor. It takes courage to share those experiences. It makes so much sense that this move would stir up those feelings from your service. Trauma doesn't follow a linear path, and it's not about strength or weakness.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I appreciate you saying that, but it still feels like failure to me. My wife doesn't know the full extent of how bad it's gotten since we moved. I put on a brave face for her, tell her I'm fine, but inside I'm falling apart. Even now, talking to you, I feel like I'm just complaining and wasting your time when there are probably people with real problems who need help.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I shouldn't be taking up space here when others need it more"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "Victor, your pain is real and valid. You're not complaining or wasting time - you're courageously facing something very difficult. I'm curious about this pattern of putting on a brave face. What do you imagine would happen if your wife knew how you're really feeling?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "She'd worry, and she's already stressed about the move and her new job. If she knew how much I'm struggling, she'd feel responsible, like she needs to fix me or take care of me. I can't do that to her. Plus, what if she realizes that I'm not the person she married? What if she sees that I'm just... broken? I couldn't handle losing her too.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "If she really knew who I am, she'd leave"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're carrying this heavy burden alone to protect her, but also to protect yourself from the fear of being seen as broken and potentially losing her love. That must feel incredibly isolating and exhausting.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "It is exhausting. Some days I feel like I'm barely keeping my head above water. I go to work, come home, pretend everything's fine, and then lie awake at night thinking about all the ways I'm failing. Even when she tries to connect with me, I find myself pulling away because I don't want her to see how much of a mess I really am.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "I'm drowning and I can't even tell the person I love most"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That image of barely keeping your head above water really captures how overwhelming this feels. You're working so hard to protect everyone, including yourself, but it's coming at such a cost to your well-being and your connection with your wife.",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I know you're right, but I don't see any other way. If I let my guard down, everything might fall apart. At least this way, she's still here, even if I feel distant from her. I keep thinking that maybe if I just try harder, if I can just get through this rough patch, things will go back to normal. But deep down, I don't really believe that's possible.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I'm stuck in this cycle and I can't see a way out"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I hear this internal struggle - part of you hoping that trying harder will fix things, and another part that doesn't believe change is possible. Both of those feelings are understandable given what you've been through. As we wrap up today, what feels most important for you to hold onto from our conversation?",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess... it was something to actually say all this out loud, even though I still feel like I'm burdening you with it. I don't feel any better, really, but maybe it's okay that I don't have all the answers right now. Though I'm still not sure how any of this talking actually helps change anything. I'll probably go home and put the mask back on like always.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Nothing's really changed but at least someone heard me"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "It sounds like speaking these truths out loud was meaningful, even if you don't feel dramatically different. That's actually quite significant, Victor. Change often happens slowly and in small steps. I'm wondering how it feels to consider returning next week to continue this conversation?",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I'll come back because I said I would, and because my wife will ask how it went. I can't say I'm optimistic about it helping, but I guess there's no harm in continuing to talk. Maybe something will eventually click, though I'm not holding my breath. It's just hard to believe that talking about problems actually makes them go away.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I'll keep coming but I don't expect miracles"
+    }
+  ],
+  "persona_id": "P044",
+  "severity": "mild",
+  "therapist_orientation": "person_centered",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0395",
+  "method": "claude_generated"
+}

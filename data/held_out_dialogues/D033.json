@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Lisa. I'm glad you could make it in today. How are you feeling as we start our session?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I guess I'm here. I don't really know what I'm supposed to say or how this is going to help anything.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "This feels pointless but everyone keeps saying I should try therapy"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "That uncertainty about how this might help - that's actually quite common and understandable. I'm curious about what brought you to decide to come in, even with those doubts?",
+      "therapist_move": "exploring ambivalence"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My boyfriend kept saying I should talk to someone. Things have been really hard lately with money and work, and I guess I've been... different. Not that talking about it will magically fix our bank account.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "He probably just wants me to get fixed so I stop being such a burden"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like the financial stress has been weighing heavily on you, and your boyfriend has noticed changes in how you've been. Can you tell me more about what 'different' has looked like for you?",
+      "therapist_move": "empathic reflection and exploration"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I don't know... I'm just tired all the time. I can barely get through my shifts at the restaurant, and when I get home I just want to disappear. Everything feels so overwhelming, like I'm drowning and everyone else is just swimming along fine.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Why can't I handle what everyone else manages just fine?"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "That image of drowning while others swim - that speaks to feeling very alone in your struggle. I wonder if this pattern of feeling overwhelmed while believing others handle things effortlessly is familiar to you from other times in your life?",
+      "therapist_move": "connecting patterns across time"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I mean... yeah, I guess. Growing up, my parents always seemed to have everything together, at least on the surface. I was the one who couldn't keep up with school or friends or anything really.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "I shouldn't be complaining about my childhood when other people had it worse"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "So there's this long-standing sense of being the one who struggles while everyone else appears to manage effortlessly. What was it like for you as a child when you felt like you couldn't keep up?",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Lonely, I guess. And like there was something fundamentally wrong with me. My parents would get frustrated when I'd cry about homework or not want to go to school events. They'd say other kids didn't have these problems, so why did I?",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "They were probably right - other kids didn't need as much help as I did"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "That sounds incredibly painful - to be struggling and then to be met with the message that your struggles themselves were the problem. How do you think that experience might be showing up in how you're handling the current financial stress?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I don't know if I see the connection. I mean, money problems are real problems, not just me being dramatic or weak like when I was a kid. Though I guess... I do keep thinking I should be handling this better than I am.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "I don't want to blame everything on my childhood like some clich\u00e9"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You're right that financial stress is very real and concrete. And yet, notice how even now you're telling yourself you 'should' be handling it better. That voice that says you should manage better than you are - does it sound familiar?",
+      "therapist_move": "identifying internalized voice"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I... yeah. It does sound like what my parents used to say. But maybe they were right? Maybe I am just not as capable as other people. I see my coworkers dealing with their own problems and they don't fall apart like I do.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "What if I really am just weaker than everyone else?"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I'm struck by how quickly you move to agreeing that you're 'not as capable' rather than questioning whether that critical voice might be wrong. What would it be like to consider that your struggles don't mean you're less capable, but perhaps that you learned early on to see yourself that way?",
+      "therapist_move": "challenging internalized criticism"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I mean, that sounds nice in theory, but look at the evidence. I'm 19 and can barely afford rent, I'm exhausted all the time, and my relationship is probably suffering because I'm such a mess. How is that not being less capable?",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "They're just trying to make me feel better but the facts speak for themselves"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You're presenting what feels like evidence, but I notice how you interpret each piece. Being 19 and struggling with rent in today's economy, feeling exhausted when you're depressed - these could be understood differently. But you seem to consistently interpret them as proof of your inadequacy. What makes that interpretation feel so certain?",
+      "therapist_move": "examining interpretation patterns"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Because it's what I've always been told, I guess. And it's what I see when I look around. Everyone else my age seems to have their lives more together. Maybe some people are just meant to struggle more.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "This is just who I am - the person who can't keep up"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterist": "Lisa, I hear how deeply you believe this about yourself - that you're meant to struggle more than others. As we start to wrap up today, I'm wondering what it's been like to talk about these patterns we've been noticing?",
+      "therapist_move": "processing session experience"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Honestly? Kind of exhausting. Like, I appreciate that you're trying to help, but talking about it doesn't change anything. I still have to go home to the same problems and the same person who can't handle them.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Nothing's actually different - I'm still the same broken person"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "That exhaustion makes sense - we've been looking at some deeply held beliefs about yourself. And you're right that the external circumstances haven't changed. But I'm curious about your comment about going home to 'the same person who can't handle them' - there seems to be such certainty in how you define yourself.",
+      "therapist_move": "exploring self-definition"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Well, what else would I call myself? Someone who's got it all figured out? I don't want to pretend to be something I'm not.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "I'm not going to lie to myself about who I am"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "I hear that you don't want to be false with yourself - that's actually quite important. Perhaps there's something between 'having it all figured out' and 'being someone who can't handle things.' But I can see this feels challenging to consider right now. How are you feeling about continuing to explore these patterns in future sessions?",
+      "therapist_move": "planning future work"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I guess I can keep coming. My boyfriend will probably ask how it went anyway. I don't know if it'll change anything, but... maybe it's worth trying a little longer. Even if I don't see the point yet.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "At least I can tell him I'm trying, even if nothing really changes"
+    }
+  ],
+  "persona_id": "P037",
+  "severity": "moderate",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "D033",
+  "method": "claude_generated"
+}

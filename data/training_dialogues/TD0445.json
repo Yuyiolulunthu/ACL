@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Nadia, thank you for coming in today. I can see this might feel difficult right now. How are you doing in this moment?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here. That's about it.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 1
+      },
+      "internal_thought": "This is already exhausting and we just started"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like just being here took effort today. I appreciate you making that choice to come. What's been weighing on you lately?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Everything's falling apart. Failed my exam, my marriage is over... What's the point of talking about it?",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "They can't fix any of this mess"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds overwhelming - having multiple significant losses happening at once. It makes sense you'd question whether talking helps when everything feels like it's crumbling.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Yeah. It is overwhelming.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "At least they're not trying to cheer me up"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "When you think about the exam and your separation, what feels most painful right now? I'm here to listen to whatever you're experiencing.",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "It's all my fault. I'm just... I ruin everything I touch. He was right to leave.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I really am worthless"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I hear you carrying a lot of blame and pain right now. It sounds like you're seeing yourself as the cause of these losses. That must feel incredibly heavy.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "It is heavy. I can barely... I can't even function anymore.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I shouldn't have said that much"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "Thank you for sharing that with me. It takes courage to put words to that kind of pain. You mentioned barely being able to function - what does that look like for you day to day?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I don't know why you care. I sleep too much, can't focus at work... Nothing matters anyway.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "They're just doing their job, they don't actually care"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I can hear the doubt in your voice about whether I care. Right now it might be hard to believe that someone could genuinely want to understand your experience. The sleep and concentration issues sound like your body and mind are trying to cope with this pain.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Maybe. I guess my body is shutting down because I can't handle anything.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I shouldn't have agreed with them"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're recognizing that your body is responding to tremendous stress and loss. That's actually your system trying to protect you, even if it doesn't feel helpful right now.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Protect me? It's not protecting anything. I'm just broken.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "They're trying to put a positive spin on everything"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I hear you rejecting that idea - it doesn't match how broken you feel inside. You know your experience better than anyone. What does 'broken' mean to you?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Like... there's no fixing this. Some people just can't be fixed.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "I'm one of those people who's too far gone"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That sounds like such a lonely and hopeless place to be - feeling like you're beyond help or healing. I can sit with you in that feeling, Nadia. You don't have to be anywhere else right now.",
+      "therapist_move": "sitting with silence"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I should probably go. This isn't helping anyway.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "I need to get out of here before I say too much"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I notice you wanting to leave when we touched on that really painful place. That makes complete sense. If you do choose to stay, we can take this at whatever pace feels manageable for you.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I don't know. Maybe I'll come back next week. Maybe not.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "I probably won't come back"
+    }
+  ],
+  "persona_id": "P020",
+  "severity": "severe",
+  "therapist_orientation": "person_centered",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0445",
+  "method": "claude_generated"
+}

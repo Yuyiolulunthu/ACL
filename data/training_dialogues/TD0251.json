@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Diana, it's good to see you today. How are you feeling as we start our session?",
+      "therapist_move": "opening assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, aren't I? Though I'm not sure why I keep coming back to these sessions. It feels like we just talk in circles and nothing ever changes. My friend Sarah left for Portland last week and I'm right back where I started - completely alone again.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 6,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "This therapy isn't helping me, I'm just wasting both our time"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I can hear the frustration in your voice about Sarah moving away. That sounds like it's been really difficult for you. You mentioned feeling like we talk in circles - can you help me understand what that experience is like for you?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "It's like we identify all these thoughts and patterns, but at the end of the day I'm still the same broken person who can't maintain relationships. Sarah was my closest friend and now she's gone, just like everyone else eventually leaves. What's the point of analyzing my thoughts when the reality is I'm fundamentally flawed?",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I'm proving my point - people always leave me because something is wrong with me"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "Diana, I'm noticing you're describing yourself as 'broken' and 'fundamentally flawed.' These sound like some pretty harsh judgments about yourself. When you think about Sarah moving to Portland, what thoughts go through your mind about what that means?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "The thoughts that go through my mind are pretty obvious, aren't they? She found something better in Portland - a new job, new opportunities, a fresh start away from all the baggage here. Including me. I know she said it was just about the job opportunity, but people don't uproot their entire lives unless they're running from something. Or someone.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "She's probably relieved to get away from my neediness and depression"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're interpreting Sarah's move as being about escaping from you specifically. Let's explore that thought a bit more. What evidence do you have that supports the idea that she was running away from you?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Well, she started talking about the move more frequently after I went through that really dark period following Tom's anniversary last month. I was calling her a lot, probably too much, crying and needing support. She got this distant look in her eyes when I'd bring up my grief. I could tell she was getting tired of being my emotional crutch.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "I was too much for her, just like I was too much for everyone else"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I can see how much pain you're in thinking about this. You mentioned she got a distant look when you brought up your grief. Are there other ways to interpret that expression besides her being tired of supporting you?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I suppose you could say she looked sad for me, or maybe uncomfortable because she didn't know how to help. But that's just another way of saying the same thing, isn't it? Either way, I was a burden she couldn't handle. People have limits, and I consistently push past them. That's why I end up alone every single time.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Even when I try to see it differently, it all leads back to the same conclusion"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "Diana, I'm hearing this pattern where you seem to interpret caring behaviors from others as evidence that you're a burden. What would it look like if someone genuinely cared about you and wanted to support you through grief?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Honestly? I don't know anymore. After Tom died, I thought I knew what support looked like, but even that wasn't enough to save our marriage from my depression. If someone genuinely cared, maybe they'd stick around when things got hard instead of finding excuses to leave. Maybe they'd check in more instead of getting that overwhelmed look when I need them.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I can't even imagine what real support would look like because I've never experienced it"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You've mentioned Tom a couple of times now. It sounds like his death had a significant impact on how you view relationships and support. Can you tell me more about that connection you're making?",
+      "therapist_move": "psychoeducation about depression"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Tom and I were supposed to grow old together, you know? But my depression after his diagnosis just consumed everything. I became this needy, clingy person who couldn't function without constant reassurance. Even in his final months, I was making it about my fear of being alone instead of being strong for him. I failed him when he needed me most, and now I'm repeating the same pattern with everyone else.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 7
+      },
+      "internal_thought": "I destroyed the most important relationship in my life and I'm doing it again"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "Diana, losing a spouse is one of the most devastating experiences a person can go through. The fact that you were struggling during that time doesn't mean you failed Tom. Let's look at some specific examples - how did you actually show up for Tom during his illness?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I was there for the medical appointments and treatments, I guess. I tried to keep up with his photography business when he couldn't work anymore. But I was also falling apart, having panic attacks, crying constantly. He should have been able to focus on fighting his cancer instead of worrying about whether I could handle losing him. I robbed him of peace in his final months.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Even my attempts to help were tainted by my own weakness"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "It sounds like you were dealing with anticipatory grief while also trying to be a caregiver. That's an incredibly difficult position. What do you think Tom would say about your efforts to support him during that time?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Tom would probably be kind about it because that's who he was. He'd say something like I did my best under impossible circumstances. But that's exactly the problem - 'doing my best' wasn't good enough when it mattered most. Now I'm alone and I can't even maintain a friendship without driving people away. What good are kind words when the outcome is always the same?",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "Even imagining his forgiveness doesn't change the fact that I'm still fundamentally broken"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I can see how much you're hurting and how convinced you are that you drive people away. As we wrap up today, I'm wondering if you'd be willing to try a small experiment this week - maybe reaching out to one person in a way that feels manageable for you?",
+      "therapist_move": "behavioral activation suggestions"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Reach out to who? Sarah's busy settling into her new life and probably relieved not to get my desperate calls anymore. My other acquaintances from the photography community were really Tom's friends, not mine. I don't want to impose on people who are just being polite. Besides, what would I even say? 'Hi, I'm still a mess, want to grab coffee and listen to me complain?'",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "This homework is just setting me up for more rejection and proof that I'm alone"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're predicting that any outreach would be unwelcome before you've even tried. What if we started smaller - maybe just sending Sarah a text asking how her move went, without any expectation of a long conversation?",
+      "therapist_move": "behavioral activation suggestions"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I suppose I could try that, though I'm not optimistic about the response I'll get. She'll probably send back something polite and brief that makes it clear she's moved on. But fine, I'll send a text and prove to myself once again that I'm right about being alone. At least then we can stop pretending that small gestures will magically fix everything.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I'll do this just to show that my fears are justified"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "I appreciate your willingness to try, even though you're feeling skeptical about it. Let's plan to discuss how that goes next week. Diana, what's one thing you want to remember from our conversation today as you leave?",
+      "therapist_move": "homework assignments"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I guess I should remember that you think there might be other ways to interpret people's behavior, even though my experience tells me otherwise. I'll try the text thing, but I'm not going to pretend I expect anything good to come from it. Same time next week?",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "At least I showed up and went through the motions, even if nothing will change"
+    }
+  ],
+  "persona_id": "P043",
+  "severity": "mild",
+  "therapist_orientation": "cbt",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0251",
+  "method": "claude_generated"
+}

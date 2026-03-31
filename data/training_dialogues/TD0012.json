@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Alex. I'm glad you decided to come in today. How are you feeling right now, in this moment?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I honestly don't know why I'm here. I keep telling myself I should be handling this better, especially with my medical background. I feel like I'm wasting your time when there are people with real problems who need help. I guess I'm just tired of pretending everything is fine when it clearly isn't.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 6,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I shouldn't be taking up space here when I can't even articulate what's wrong"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear you questioning whether you belong here, but the fact that you're struggling and reaching out shows courage, not weakness. Your medical training doesn't make you immune to emotional pain. What's been making it particularly hard to pretend lately?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Ever since I got diagnosed with this chronic condition, it's like everything I thought I knew about my future just crumbled. I see patients deal with similar conditions every day, and I know the trajectory - it's not going to get better. My ex-wife was already fed up with my anxiety and compulsions, and now this just confirms that I'm damaged goods. She's probably relieved she got out when she did.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Even the therapist will see how broken I am once they understand the full picture"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like this diagnosis has triggered some very painful thoughts about yourself and your relationships. I'm curious about this phrase 'damaged goods' - where do you think that belief comes from? Is it possible that your medical knowledge is making you catastrophize about the prognosis?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Maybe, but I can't unsee what I've seen in my patients. The slow decline, the way families gradually pull away because caregiving is exhausting. I already lost my marriage, and now my kids are going to grow up watching their dad deteriorate. I keep thinking about how I used to be reliable, competent, someone people could count on, and now I can barely manage my own basic routines without checking them obsessively.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "At least I'm being honest about how hopeless this all feels"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I can hear the deep pain in your voice when you talk about your children and your fear of burdening them. Let's explore this pattern you've noticed - you mentioned that people 'pull away' and that you 'drive everyone away eventually.' Can you help me understand what evidence you have for this belief?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Well, my marriage fell apart, didn't it? Sarah said she couldn't handle my constant need for reassurance and the way I'd check things multiple times. She said it was exhausting living with someone who was never satisfied that things were okay. And my colleagues at work, they used to invite me to things, but I always declined because I was too anxious or too tired. Eventually they stopped asking. It's like I poison everything I touch.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "The evidence is right there - everyone leaves eventually"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I'm hearing you connect your divorce and social isolation directly to your character, using words like 'poison.' But I'm wondering - could there be other factors involved? For instance, when you declined those work invitations, what was your colleagues' actual response? Did they express anger, or might they have been respecting what seemed like your preference for privacy?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I suppose they never said anything mean about it. A few of them even asked if I was okay when I kept saying no. But that just makes it worse, doesn't it? They were being kind and I still managed to mess it up by being too much of a coward to show up. And with Sarah, yes, the OCD was hard on her, but the real problem is that I'm just fundamentally unlovable. The illness was just the excuse she needed to finally admit it.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 7
+      },
+      "internal_thought": "Even when people are kind, I find a way to make it about my failures"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "Alex, I notice you're very quick to interpret neutral or even caring behaviors as evidence of your unworthiness. You mentioned your colleagues asked if you were okay - that suggests concern and care, not rejection. What would it mean if you considered that your OCD symptoms were a medical condition affecting your marriage, rather than proof of being 'fundamentally unlovable'?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I understand what you're trying to do, and intellectually I know OCD is a medical condition. I treat patients with mental health issues all the time and I never judge them the way I judge myself. But knowing something in your head and feeling it in your heart are completely different things. The fact remains that I'm 28, divorced, sick, and struggling to maintain basic relationships with my own children because I'm so consumed with my own problems.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 6
+      },
+      "internal_thought": "They're trying to logic me out of feelings that run deeper than logic"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You're absolutely right that intellectual understanding and emotional experience are different. I appreciate that distinction. Let's focus on your relationship with your children since that seems particularly painful. Can you tell me about a recent interaction with them - what actually happened versus what you told yourself it meant?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Last weekend, my daughter Emma asked why I looked so tired all the time. I told her daddy was just dealing with some health stuff but that I was fine. She seemed to accept it and went back to playing, but I spent the rest of the day convinced she was worried about me and that I was already becoming a burden to her. I kept thinking about how she's only seven and she shouldn't have to worry about her dad falling apart.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "Even my seven-year-old can see that something's wrong with me"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "So Emma asked a simple question, you gave an age-appropriate answer, and she went back to playing. But your mind immediately jumped to 'burden' and 'falling apart.' What evidence do you actually have that Emma is worried or burdened? And what might be a more balanced way to interpret her question?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I guess there's no real evidence she's worried. Kids ask questions about everything - why the sky is blue, why dogs bark, why daddy looks tired. But I can't shake the feeling that I'm setting her up for a childhood of anxiety and disappointment. My own dad was always stressed about work and money, and I remember feeling like I had to be careful not to add to his problems. I don't want Emma to feel that way, but I don't know how to be different when I feel so overwhelmed myself.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 8
+      },
+      "internal_thought": "Maybe I am reading too much into it, but I still don't know how to change how I feel"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That's a really important insight - you're recognizing the difference between Emma's natural curiosity and your fear of repeating patterns from your own childhood. It sounds like you have a clear value: wanting to be emotionally available to your daughter. What small step could you take this week to act on that value, even while managing your current struggles?",
+      "therapist_move": "behavioral activation suggestions"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I suppose I could try to be more present when I'm with her, even if I don't feel great. But that's the problem - I feel like I'm faking it, and kids can sense when adults aren't being genuine. What if she grows up remembering that daddy was always pretending to be okay? What if I mess her up the same way my parents messed me up, just in a different way? Sometimes I think she'd be better off with less contact with me until I get my life together.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Every solution just leads to another way I could fail her"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I hear you spiraling into 'what-ifs' about the future and considering withdrawing from Emma to 'protect' her. But children generally benefit from connection with their parents, even imperfect parents working through difficulties. What would Emma lose if you pulled back versus what she might gain from seeing a parent who's honest about struggles but still shows up?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Logically, I know you're right. I work with families in crisis all the time, and I always encourage parents to maintain connection even when they're struggling. But when it's my own life, everything feels different. I keep coming back to this feeling that I'm fundamentally broken and that everyone I care about would be better off without me dragging them down. It's like I can give good advice to others but I can't believe it applies to me.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "I can help other people but I can't help myself - that proves how hopeless I am"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "That double standard you've identified is really common in depression - we can have compassion for others but not ourselves. For homework this week, I'd like you to keep a thought record. When you notice thoughts like 'I'm dragging them down,' write down the situation, the thought, your emotion, and then ask yourself: 'What would I tell a patient in my situation?' Are you willing to try this?",
+      "therapist_move": "homework assignments"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I can try the thought record, though I'm skeptical it will change anything. I've been thinking this way for so long that it feels like truth rather than just thoughts. But I suppose if I'm going to keep coming here, I should at least make an effort to engage with the process. Though honestly, part of me wonders if this is just another thing I'll start and then abandon when it gets difficult.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "I'll probably fail at this homework assignment just like I fail at everything else"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "I appreciate your honesty about feeling skeptical - that's actually a normal part of the process. The fact that you're willing to try despite your doubts shows commitment to your recovery. We don't need to change everything at once; we're just gathering information about your thought patterns. How does next Tuesday at the same time work for our next session?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "Tuesday works for me. I'll do my best with the thought record, though I can't promise it will be particularly insightful. I still feel like I'm just going through the motions, hoping something will eventually click, but not really believing it will. At least I managed to get through this session without completely falling apart, which is something, I guess. Maybe that's all I can expect from myself right now.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Another week of trying to convince myself that things can get better when deep down I don't believe they will"
+    }
+  ],
+  "persona_id": "P038",
+  "severity": "mild",
+  "therapist_orientation": "cbt",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0012",
+  "method": "claude_generated"
+}

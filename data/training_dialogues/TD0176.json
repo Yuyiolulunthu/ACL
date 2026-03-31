@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Robert, thank you for coming in today. I know it takes courage to be here. How are you feeling right now, in this moment?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Honestly, I'm not sure what I'm doing here. I mean, I know why I'm here, but I don't think talking about it is going to change anything.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "This feels pointless already, but maybe I should try"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like part of you wanted to come here today, even though another part of you doubts whether it will make a difference. That's completely understandable - it takes a lot to reach out for help.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Yeah, well, my sister kept pushing me to come after the whole mess with my wife. She thinks I need help, but I've been dealing with my problems for 57 years without a therapist.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "At least someone cares enough to push me to get help"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "Your sister sounds like she cares about you. It also sounds like things have been difficult with your wife recently. Would you feel comfortable sharing what's been happening?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "We separated about three months ago. Twenty-two years of marriage and she just... gave up on me. Said I was drinking too much, that I never talked to her anymore.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "It still hurts to say it out loud"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "That must be incredibly painful - losing a 22-year relationship. It sounds like she mentioned some concerns about drinking and communication. What's that been like for you?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Look, I know I drink more than I should, but it's not like I'm some falling-down drunk. And as for not talking... what's the point of talking when everything you say gets twisted around anyway?",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "They're going to judge me just like she did"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It sounds frustrating to feel like your words get misunderstood or turned against you. That could make anyone want to withdraw. What was it like in those moments when you felt your wife wasn't hearing you?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I'd just shut down, you know? Go out to the garage, work on something, have a beer or two. Maybe three. It was easier than fighting about the same things over and over again.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "The garage was the only place I felt any peace"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "The garage sounds like it became a safe space for you - a place where you could find some peace when things felt overwhelming. It makes sense that you'd want to retreat there.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "But that's exactly what she complained about. Said I was hiding from her, avoiding our problems. Maybe she was right - maybe I am just weak, can't handle real life without running away.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I really am pathetic, just like she said"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I hear you being very hard on yourself, Robert. When you were going to the garage, it sounds like you were trying to cope with difficult emotions the best way you knew how. That doesn't make you weak.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "But look where it got me. Alone at 57, living in some crappy apartment, and my own family thinks I need a shrink. Even if you're right, what does it matter now? The damage is done.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "There's no coming back from this mess"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're feeling pretty hopeless right now, like the situation is beyond repair. That must be a heavy feeling to carry. Tell me, what does a typical day look like for you now?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Work, come home to an empty apartment, eat something from a can, watch TV, maybe have a few beers. Weekends are the worst - too much time to think about how everything fell apart.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Even thinking about the weekends makes me tired"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Those weekends sound particularly difficult - when the quiet gives space for all those painful thoughts to surface. It takes strength just to get through days like that.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I guess. Sometimes I think about calling her, but what would I say? 'Sorry I'm such a disappointment'? She's probably better off without me dragging her down anyway.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "She probably doesn't even miss me"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "You're carrying a lot of pain about this relationship ending, and it sounds like you're blaming yourself for all of it. I wonder if there's a part of you that still cares deeply about her.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Of course I still care about her. But caring doesn't fix anything, does it? I can sit here and talk about my feelings all day, but she's still gone and I'm still the same broken-down guy who can't handle life.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Talking about feelings is just another way to avoid reality"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I can hear how much you're hurting, and how difficult it is to believe that anything could change. Your pain is real, Robert, and so is your capacity to heal, even when it doesn't feel that way.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I appreciate you saying that, I really do. But you don't know me. You don't know how many times I've told myself things would get better, only to end up right back where I started.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "They mean well but they don't understand my track record"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "You're right - I don't know your whole story yet. But I can see that you've been through difficult times before and you're still here, still trying. That says something important about your resilience, even when you can't feel it.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "Maybe. I guess I'll keep coming to these sessions since my sister's paying for them. But I'm not holding my breath for any miracles.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "At least someone believes in this enough to pay for it"
+    }
+  ],
+  "persona_id": "P022",
+  "severity": "moderate",
+  "therapist_orientation": "person_centered",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0176",
+  "method": "claude_generated"
+}

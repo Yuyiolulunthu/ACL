@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Yuki. Thank you for coming in today. I can see this might feel difficult right now. How are you feeling about being here?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know... my daughter made me come. Said I needed to talk to someone.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "I shouldn't be here wasting this person's time"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like your daughter cares about you and is concerned. Sometimes it can feel overwhelming when others suggest we need help. What's that like for you, having her encourage you to be here?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "She thinks I'm falling apart since I retired. Maybe she's right... I don't do much of anything anymore.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "Even my own daughter can see how pathetic I've become"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "Retirement can be a significant life transition. It sounds like things have felt different for you since then. Can you tell me a bit about what that change has been like?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I worked as a janitor for thirty years. Same building, same routine. Now I just... sit around. What's the point of getting up?",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "Every day is the same empty nothing now"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "Thirty years is a long time to have that structure and sense of purpose. It makes complete sense that losing that routine would leave you feeling lost. The work you did mattered - you kept that building running for so many people.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Nobody notices janitors. We're invisible... now I'm just invisible at home too.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "I was never important and now I'm nothing at all"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "That feeling of being invisible, both at work and now at home... that sounds incredibly painful and lonely. You mention being invisible at home too - can you help me understand what that's like?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "My husband... we separated last month. He said I was too depressing to be around.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 3,
+        "engagement": 4
+      },
+      "internal_thought": "Even he couldn't stand me anymore"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "Oh Yuki... losing your marriage on top of retirement - that's an enormous amount of loss to carry. Of course you're struggling. Anyone would be overwhelmed by so much change at once.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I keep thinking about what I could have done differently. Maybe if I wasn't so... broken.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "I ruined everything because I'm defective"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You're carrying so much pain right now, and it sounds like you're blaming yourself for things that may be beyond your control. When you say 'broken,' what does that feel like inside?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Like there's something wrong with me that can't be fixed. I've always been this way.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "I was born defective and nothing will ever change that"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "That belief that something is fundamentally wrong with you - that must be such a heavy burden to carry every day. I hear how much pain you're in, and I want you to know that your feelings make complete sense given what you've been through.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "But what if it's true? What if I really am just... hopeless?",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "Maybe facing the truth is the only honest thing left"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I can hear how hopeless everything feels right now. When we're in this much pain, it's hard to see beyond it. But I want you to know that sitting here with me today, sharing these difficult feelings - that takes courage.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I don't feel brave. I feel like I'm bothering you with problems that can't be solved.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "I'm wasting their time just like I waste everyone's time"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Yuki, you're not bothering me at all. Your pain matters, and you matter. I know it's hard to feel that right now, but I want you to know that I see your strength in being here, even when everything feels impossible.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I want to believe that but... I just don't see how anything changes.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "They're being kind but they don't understand how stuck I am"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I understand that hope feels impossible right now. That's okay - you don't have to feel hopeful today. What matters is that you're here, and we can continue to sit with these feelings together. Would you be willing to come back next week?",
+      "therapist_move": "sitting with silence"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I... I guess. My daughter will ask anyway.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Nothing will change but I don't have the energy to argue anymore"
+    }
+  ],
+  "persona_id": "P033",
+  "severity": "severe",
+  "therapist_orientation": "person_centered",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0372",
+  "method": "claude_generated"
+}

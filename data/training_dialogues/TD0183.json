@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good afternoon, Marcus. I'm glad you made it in today. How are you feeling as we begin our session?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, aren't I? Though I'm not sure why I keep coming back. This time of year is always rough, and talking about it doesn't seem to change anything.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "They're going to ask about the anniversary again and I'll have to relive it all"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear that this time of year brings up difficult feelings for you, and it sounds like you're questioning whether our work together is helpful. That must feel frustrating.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Frustrating is one word for it. It's been three years since the accident, and I still feel like I'm stuck in the same place. My wife keeps saying I should 'move forward' but what's the point when nothing changes?",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "She doesn't understand that I can't just move on like she wants me to"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're carrying a heavy burden from that accident three years ago, and feeling pressure from your wife to be in a different place than where you are right now. What's it like to feel stuck while others expect you to move forward?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "It's exhausting. Everyone thinks they know what's best for me, but they weren't there. They didn't see what I saw or fail like I failed that day.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "If I hadn't made that mistake, that family would still be whole"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You're holding yourself responsible for what happened that day, and it sounds like you're carrying a deep sense of failure about it. That must be an incredibly heavy weight to bear.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I keep going over it in my head - what I should have done differently, what I missed. The case file said there were warning signs I didn't catch. How am I supposed to help other families when I couldn't even protect that one?",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I replay that day over and over but it never changes the outcome"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "Your mind keeps returning to that day, searching for what could have been different. I can hear how much pain you're in, questioning your ability to do the work that has been meaningful to you for so long.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Sometimes I wonder if I should just retire early. Maybe I'm too broken to be effective anymore. My colleagues try to reassure me, but I think they're just being polite.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "They probably talk about my mistakes behind my back"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You're questioning your own worth and effectiveness, and interpreting your colleagues' support as mere politeness rather than genuine care. It sounds like you're feeling very alone with this pain.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Even my own family... my kids call less now. They probably don't want to deal with their depressed father. I can't blame them - I wouldn't want to be around me either.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "I'm dragging everyone down with me"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You're seeing yourself through such a harsh lens, believing that the people who love you would be better off without you around. That sounds like such a lonely and painful place to be.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I try to put on a good face at work, but it's getting harder. Yesterday a colleague asked if I was okay, and I just said I was tired. What am I supposed to say - that I'm falling apart?",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "If they knew how broken I really am, they'd lose all respect for me"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You're working hard to keep up appearances while struggling deeply inside. It takes tremendous energy to maintain that facade when you're hurting so much.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I don't know why I'm even telling you all this. You're probably thinking I'm just another whining client who can't get over something that happened years ago.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "They're just doing their job, they don't actually care about my problems"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Marcus, I want you to know that what you're sharing with me matters. Your pain is real and valid, and you're not 'just another client' to me. I see your struggle and your courage in being here.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I appreciate you saying that, but... I don't know. Maybe I'll feel differently next week, maybe I won't. It's hard to believe anything will actually change when I've been stuck like this for so long.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "They seem sincere but I've heard promises before"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I hear both your appreciation and your doubt. It makes sense that after carrying this pain for so long, it's difficult to believe that change is possible. Your caution feels protective.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Yeah, well, I'll keep coming I guess. Not sure what else to do. The anniversary is next week, so that'll probably make everything worse again.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 4
+      },
+      "internal_thought": "Another year of remembering my failure is coming up"
+    }
+  ],
+  "persona_id": "P034",
+  "severity": "moderate",
+  "therapist_orientation": "person_centered",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0183",
+  "method": "claude_generated"
+}

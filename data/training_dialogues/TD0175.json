@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Yuki. I'm glad you decided to come in today. I understand you've been going through some difficult times at work. Can you tell me what brought you here?",
+      "therapist_move": "opening exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't really know where to start. I got passed over for a promotion a few months ago and I just... I can't seem to get over it. I know it sounds pathetic, making such a big deal out of it.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "They're going to think I'm overreacting to something so trivial"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It doesn't sound pathetic at all. Being passed over for something you wanted can be deeply disappointing. I'm curious about what this experience has meant to you - perhaps it connects to other times in your life when you felt overlooked or undervalued?",
+      "therapist_move": "exploring patterns across relationships"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "I suppose... I mean, this kind of thing always happens to me. I work hard but somehow I'm never quite good enough. They gave it to someone younger, with less experience. What's the point of even trying anymore?",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Here I am complaining again, proving I'm just a bitter old woman"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "You mentioned this 'always happens' to you. That suggests a pattern you've experienced before. Can you think back to earlier times in your life when you felt that familiar sense of not being quite good enough, perhaps starting from childhood?",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I... well, my parents were always focused on my younger brother. He was the smart one, the achiever. I was just... there. I tried so hard to get their attention but nothing I did seemed to matter.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Why am I telling them this? It's ancient history and probably not even relevant"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "So there's a familiar feeling here - working hard, trying to prove yourself worthy of recognition, but feeling invisible despite your efforts. I wonder if the promotion disappointment awakened those old feelings of being overlooked by the people whose approval mattered most.",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Maybe, but talking about my childhood isn't going to change anything at work. I'm 66 years old - I should be over this stuff by now. I'm probably just making excuses for being a failure.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "This therapy thing is just navel-gazing. I need practical solutions, not ancient history"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I notice you're quick to dismiss your own pain and call yourself a failure. That harsh inner voice sounds very familiar - perhaps similar to voices from your past? Sometimes our resistance to exploring these connections is actually a way of protecting ourselves from old hurts.",
+      "therapist_move": "identifying defense mechanisms"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I don't know about protection. I just think dwelling on the past is pointless. What's done is done. And honestly, I'm not sure this is helping me figure out how to deal with work.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "I'm deflecting again but this feels too raw to keep digging into"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "Your reluctance to stay with these feelings is understandable - they're painful. But I'm wondering if this pattern of pushing away difficult emotions might be part of what keeps you stuck. When you felt invisible as a child, how did you cope with that pain?",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I just... kept my head down and worked harder. Figured if I was perfect enough, maybe they'd notice. But it never worked. I keep doing the same thing at work and getting the same results. Maybe I'm just not meant for success.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I keep coming back to the same hopeless thoughts - nothing ever changes"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "So you learned early that love and recognition had to be earned through perfection, and that strategy has followed you into your work life. The promotion disappointment seems to have confirmed your deepest fear - that even perfect isn't good enough. That must feel devastating.",
+      "therapist_move": "interpreting unconscious patterns"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "It is devastating. But what am I supposed to do with that information? I can't change who I am at this stage of life. I'm stuck being the person who gets overlooked, who isn't quite good enough. That's just my lot in life.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Even understanding why doesn't make me feel any less worthless"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I hear how hopeless you feel right now, and how convinced you are that change isn't possible. That hopelessness itself might be part of the old pattern - a way of protecting yourself from the risk of trying and being disappointed again. What would it mean to consider that you're not actually stuck?",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I suppose it would mean I'd have to risk hoping again, and I don't think I can handle another disappointment. It's safer to just accept that this is who I am. At least then I won't be surprised when things don't work out.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "I can see their point but hoping feels too dangerous right now"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That makes so much sense - hope feels dangerous when you've been disappointed so many times. The part of you that keeps your expectations low is trying to protect you. But I wonder if that protection has also kept you from seeing your own worth, separate from others' recognition.",
+      "therapist_move": "exploring defense mechanisms"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Worth? I honestly don't know what that would look like. I've measured myself by achievements and other people's approval for so long. Without that external validation, I feel like I'm nothing. How do you even begin to change something so fundamental?",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "This feels too big and overwhelming to even contemplate changing"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That's such an important question, and it speaks to how deeply these patterns run. The fact that you can even ask it suggests something in you is curious about a different way of being. These patterns took decades to form - they won't change overnight. But awareness is often the first step.",
+      "therapist_move": "validating insight while managing expectations"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess awareness is something. But honestly, I still feel just as stuck and worthless as when I walked in here. Maybe with more understanding of why, but that doesn't make it hurt any less. I'm not sure anything really can.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Even with all this talking, nothing fundamental has changed about how empty I feel inside"
+    }
+  ],
+  "persona_id": "P025",
+  "severity": "moderate",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0175",
+  "method": "claude_generated"
+}

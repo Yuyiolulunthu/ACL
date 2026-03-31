@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Ian. I'm glad you decided to come in today. How are you feeling about being here, and what's been on your mind lately?",
+      "therapist_move": "opening assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I guess. My daughter thought it would be a good idea after the move. I don't really know what I'm supposed to say - everything just feels harder since we relocated.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 4,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "This feels like a waste of time, but I promised my daughter I'd try"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like this move has been really challenging for you. Can you tell me more about what specifically has felt harder? Sometimes major life changes can bring up a lot of different feelings.",
+      "therapist_move": "empathic reflection with exploration"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Well, I keep thinking about how I uprooted my daughter's life for this job opportunity, and now I'm struggling to adjust myself. It's like I can't do anything right - I thought this would be better for us, but maybe I just made everything worse.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I'm such a failure as a father, I can't even handle a simple move"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "I can hear how much you care about your daughter and how this decision is weighing on you. When you say you 'can't do anything right,' what evidence are you using to support that thought?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I don't know, it just feels true. I mean, here I am in therapy because I can't handle a normal life change that millions of people manage just fine. Most fathers don't fall apart when they move cities.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Everyone else manages life better than me, what's wrong with me"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're comparing yourself to what you imagine other people experience. But I'm wondering - how do you actually know that most fathers handle major moves without any difficulty? What information is that belief based on?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I suppose I don't really know that for certain. But it feels like everyone else has it figured out, you know? I keep going over and over how I should be handling this better, how I should be stronger for my daughter.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I keep thinking the same thoughts over and over but can't stop"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I notice you keep using the word 'should' - you should be handling this better, you should be stronger. Where do you think those expectations come from? And what happens when you don't meet them?",
+      "therapist_move": "identifying cognitive distortions"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "When I don't meet them, I just feel like a complete failure. I guess the expectations come from... I don't know, being a single dad, feeling like I have to be everything for her. But talking about it doesn't really change anything, does it?",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "This is pointless, talking won't fix my problems"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I understand your skepticism about talking helping. Let's try something different - instead of focusing on changing how you feel right now, what if we looked at some specific situations where you felt like you failed? Can you think of a recent example?",
+      "therapist_move": "behavioral activation with concrete example"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Last week my daughter asked me about finding new friends at her school, and I just... I didn't know what to say. I felt completely useless. I should have had better advice, should have been more encouraging, but I just felt lost myself.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "I failed her when she needed me most"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "That sounds like a really difficult moment for you. When you were feeling lost yourself, what did you actually do or say to your daughter in that conversation?",
+      "therapist_move": "gathering behavioral evidence"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I told her it was hard making new friends but that she was likeable and would find her people eventually. Then I just sat with her for a while. But the whole time I was thinking about how I couldn't even give her real practical advice because I'm struggling with the same thing.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Even when I try to help, I'm just showing her how inadequate I am"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "So you told her she was likeable, that she'd find her people, and you sat with her during a difficult time. How do you think your daughter experienced that interaction? What do you imagine she took away from it?",
+      "therapist_move": "cognitive restructuring through perspective-taking"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I... I suppose she might have felt heard. Maybe supported. But that doesn't change the fact that I didn't have real answers. I keep thinking about all the ways I could have done better, all the things a better father would have said.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "Maybe I did something right, but I still feel like I'm failing her"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I hear you acknowledging that she might have felt supported, and at the same time you're still focused on what you didn't do perfectly. What would it look like to give yourself credit for what you did do well in that moment?",
+      "therapist_move": "challenging all-or-nothing thinking"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I don't know how to do that. It feels wrong somehow, like I'm making excuses or lowering standards. If I start thinking I did okay, what if I stop trying to improve? What if I become complacent and let her down even more?",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "If I let myself off the hook, I'll just become an even worse father"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That's an interesting fear - that acknowledging what you did well might make you complacent. As we wrap up today, I'm wondering if you'd be willing to just notice when those 'should' thoughts come up this week, without trying to change them yet. Just observe them.",
+      "therapist_move": "homework assignment with mindfulness"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I can try to notice them, I guess. Though I'm not sure what good it'll do - they're pretty constant. I keep thinking the same thoughts over and over anyway, so at least I'll be aware I'm doing it.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "This is probably pointless but I said I'd try for my daughter"
+    }
+  ],
+  "persona_id": "P004",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0073",
+  "method": "claude_generated"
+}

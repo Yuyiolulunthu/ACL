@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Yuki. Thank you for coming in today. How are you feeling right now, in this moment?",
+      "therapist_move": "opening assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here. That's about all I can say.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "This is pointless but I promised my fianc\u00e9 I'd try"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I appreciate that you made the effort to be here today. That takes courage when things feel difficult. Can you tell me what's been going on for you lately that brought you to therapy?",
+      "therapist_move": "empathic reflection and open-ended questioning"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My kids left for college and now I'm just... useless. I used to manage an office, manage a household, manage everything. Now I sit around all day doing nothing because there's nothing left to do.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "They'll just tell me to find hobbies like everyone else does"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're experiencing a major life transition, and that your sense of purpose was very tied to your role as a mother and your work. When you say you're 'useless' now, what does that mean to you?",
+      "therapist_move": "clarification and exploring automatic thoughts"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "It means exactly what it sounds like. I have no purpose anymore.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "Why are they making me explain the obvious"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I hear how painful this feels for you. When you think about having 'no purpose,' what thoughts go through your mind about yourself as a person? Are there other ways you might define your worth beyond those specific roles?",
+      "therapist_move": "Socratic questioning and cognitive exploration"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I keep thinking about all the things I should have done differently. Maybe if I'd been a better mother, they wouldn't have been so eager to leave. Maybe if I'd been better at my job, I wouldn't have lost it when the company downsized.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Everything I touch falls apart eventually"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I notice you're focusing on what you might have done wrong. Let's examine that thought - 'if I'd been a better mother, they wouldn't have been so eager to leave.' What evidence do you have that supports this belief? What evidence might contradict it?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "They call maybe once a week if I'm lucky. They're too busy with their new lives to think about me. That's evidence enough.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "She's going to try to convince me this is normal but it's not"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're interpreting their busy college lives as evidence that you failed as a mother. What might be some other explanations for why college students don't call home frequently? What was normal for you when you were their age?",
+      "therapist_move": "cognitive restructuring and alternative explanations"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I suppose other kids don't call much either. But that doesn't change the fact that I'm sitting here empty-handed.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 4
+      },
+      "internal_thought": "Even if that's true, I still have nothing left"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You mentioned feeling 'empty-handed.' Before your children left and before you lost your job, what activities or interests brought you satisfaction? What did you enjoy doing just for yourself?",
+      "therapist_move": "behavioral activation exploration"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I don't remember anymore. Everything I did was for them or for work.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "I don't want to think about this because there's nothing there"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "That's actually quite common - many parents, especially mothers, can lose touch with their individual interests. What if we started very small? Is there anything, even tiny, that you've noticed yourself curious about or drawn to recently?",
+      "therapist_move": "behavioral activation and gentle encouragement"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Even if there was something, what's the point? I'd probably just mess it up like everything else.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "Why try when I know how it will end"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I hear that thought - 'I'd probably just mess it up like everything else.' That sounds like a prediction about the future based on how you're feeling right now. What would it look like to test that prediction with something very low-stakes?",
+      "therapist_move": "identifying automatic thoughts and behavioral experiment suggestion"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I don't know... maybe. But honestly, I don't have the energy for experiments.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "She means well but doesn't understand how hard everything feels"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I understand that energy feels very limited right now. That's actually a common symptom of depression. For our next session, would you be willing to just notice - not act on, just notice - any moments when something catches your interest, even briefly?",
+      "therapist_move": "homework assignment and psychoeducation"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I can try to notice, I guess. But don't expect much.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "This feels like setting myself up for another failure"
+    }
+  ],
+  "persona_id": "P003",
+  "severity": "severe",
+  "therapist_orientation": "cbt",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0002",
+  "method": "claude_generated"
+}

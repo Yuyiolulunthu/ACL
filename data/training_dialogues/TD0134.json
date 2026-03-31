@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Carmen. How are you feeling today, and what's been on your mind since our last session?",
+      "therapist_move": "open-ended assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm doing okay, I guess. Same old stuff really. The kids called last night from college and it was nice to hear from them, but then after we hung up I just felt this emptiness again. Like, they're moving on with their lives and I'm just stuck here in the same place I've always been.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 6,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "Even good things like talking to my kids just remind me of what I'm missing"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like hearing from your children brought up some mixed feelings for you. On one hand, it was nice to connect with them, but it also triggered some difficult emotions about feeling stuck. Can you tell me more about what 'stuck in the same place' means to you?",
+      "therapist_move": "empathic reflection with Socratic questioning"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Well, they're out there experiencing new things, meeting new people, starting their adult lives. And here I am, same job, same routine, same empty house every night. I mean, I should be proud of them, and I am, but it just highlights how my own life hasn't really gone anywhere. I'm 28 and I feel like I peaked in high school or something.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I'm just a failure compared to where they are in life"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "I hear you comparing your life path to your children's, and it sounds like that comparison is causing you pain. You mentioned feeling like you 'peaked in high school' - that's a pretty harsh judgment about yourself. What would you say to a friend who told you they felt this way about their life at 28?",
+      "therapist_move": "cognitive restructuring through perspective-taking"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I'd probably tell them they're being too hard on themselves, that 28 is still young and there's plenty of time to figure things out. But it's different when it's me, you know? I can see all the ways I've messed up, all the opportunities I've wasted. My marriage fell apart, I'm working a job that barely pays the bills, and I can't even keep my kids interested enough to visit more than holidays.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 7
+      },
+      "internal_thought": "I know what I should think, but the reality is I really have failed"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I notice you can offer compassion to a hypothetical friend but struggle to extend that same kindness to yourself. You've mentioned several areas where you feel you've failed - your marriage, your job, your relationship with your kids. Let's examine one of these. When you say you 'can't keep your kids interested enough to visit,' what evidence do you have for that belief?",
+      "therapist_move": "examining evidence for negative beliefs"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Well, they only come home for holidays and maybe one weekend a semester. When they call, it's usually pretty brief - just checking in, telling me about their classes or whatever. They never ask about my life or seem interested in what I'm doing. I get it though, they're busy with college stuff and their new friends. Why would they want to spend time talking to their boring mom who just works construction and watches Netflix?",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "They probably just call out of obligation, not because they actually want to talk to me"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "Let me ask you this - is it possible that their calling pattern and conversation style might be typical for college students adjusting to independence, rather than a reflection of their interest in you? And when you describe yourself as 'boring,' are you considering that you might be filtering out positive aspects of who you are?",
+      "therapist_move": "Socratic questioning to challenge cognitive distortions"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I suppose that could be normal for college kids. I remember when I was that age, I wasn't exactly calling my parents every day either. But still, I feel like if I was a more interesting person, they'd want to share more with me. Maybe I'm just not the kind of mom they feel comfortable opening up to. I've never been great at the emotional stuff - probably why my marriage didn't work out either.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "Even if it's normal, it still proves I'm not someone people want to be close to"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "Carmen, I'm hearing a pattern where you're taking responsibility for other people's behavior and attributing it to personal defects. You've connected your children's normal college behavior to being 'uninteresting' and your divorce to not being good with emotions. What if we looked at some specific evidence - can you think of a time recently when someone showed they valued you or your presence?",
+      "therapist_move": "identifying cognitive patterns and seeking disconfirming evidence"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Well, my coworker Jake asked me to help him with a project last week because he said I'm good with the technical stuff. And my neighbor Mrs. Rodriguez always stops to chat when she sees me and seems to genuinely enjoy our conversations. But those are just small things, you know? It's not like anyone's choosing to spend their free time with me or anything significant like that.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 4,
+        "defensiveness": 5,
+        "engagement": 7
+      },
+      "internal_thought": "These are just polite interactions, not real connections"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I'm curious about how you're categorizing these interactions as 'just small things.' Jake specifically sought you out for your expertise, and Mrs. Rodriguez consistently chooses to engage with you in conversation. What makes you dismiss these as less meaningful? What would these interactions need to look like for you to consider them evidence that people value you?",
+      "therapist_move": "challenging all-or-nothing thinking"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I guess I think of real relationships as people who want to hang out outside of work or circumstance, you know? Like, Jake only talks to me because we work together, and Mrs. Rodriguez is just being neighborly. If I really mattered to people, they'd invite me places or want to spend time with me by choice. But nobody ever does that. Even when I was married, my ex-husband would rather spend time with his friends than with me.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "If people really liked me, they'd choose to be around me more"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "It sounds like you have a very specific definition of what counts as being valued - essentially, people need to actively pursue your company in their free time. But I wonder, have you ever extended invitations to others? Sometimes relationships require someone to take the first step. What has your experience been with reaching out to people?",
+      "therapist_move": "exploring behavioral patterns and assumptions"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Honestly, I don't really invite people to do things. I guess I assume they wouldn't want to, so why put myself through the rejection? Plus, what would I even invite them to do? I'm not really the fun, social type. I'd probably just bore them or make things awkward. It's easier to just not put myself out there and avoid the disappointment.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "Why risk the humiliation of being turned down when I already know they don't really want to spend time with me?"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "So you're protecting yourself from potential rejection by not reaching out, but this also means you're not giving relationships a chance to develop. This creates a cycle where your belief that people don't want to spend time with you never gets tested. What do you think might happen if you tried a small experiment - maybe inviting Mrs. Rodriguez for coffee or asking Jake if he'd like to grab lunch?",
+      "therapist_move": "behavioral experiment suggestion"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I can see the logic in what you're saying, but the thought of actually doing it makes me feel anxious. What if they say yes just to be polite and then regret it? What if we run out of things to talk about? I feel like I'd just be setting myself up for an uncomfortable situation that would confirm what I already suspect - that I'm not really someone people enjoy being around.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 4
+      },
+      "internal_thought": "This is just another way for me to prove to myself how unlikeable I am"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I can hear how scary that feels for you, Carmen. Your mind is already anticipating all the ways it could go wrong. For now, let's just sit with the idea rather than committing to action. Between now and next week, I'd like you to simply notice these thoughts when they come up - the predictions about rejection and awkwardness. Just observe them without judgment. We'll continue exploring this pattern next session.",
+      "therapist_move": "mindfulness homework assignment"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Okay, I can try to notice the thoughts, I guess. Though I have a feeling they're just going to confirm what I already know about myself. But I'll pay attention to them. Maybe there's something there, even though I doubt it'll change anything. Same time next week?",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "I'll go through the motions, but this isn't going to change the fundamental truth about who I am"
+    }
+  ],
+  "persona_id": "P026",
+  "severity": "mild",
+  "therapist_orientation": "cbt",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0134",
+  "method": "claude_generated"
+}

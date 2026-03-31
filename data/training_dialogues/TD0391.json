@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Diana. Thank you for coming in today. How are you feeling right now, and what's been on your mind since our last session?",
+      "therapist_move": "check-in and assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know why I keep coming here. It feels pointless, honestly. Sarah moved to Portland last month and I just feel like I'm falling apart without her. I can't seem to function properly anymore and I'm probably just wasting your time talking about it.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "This therapist probably thinks I'm pathetic for being so dependent on one friend"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I can hear how much pain you're in right now, and losing such an important friendship connection feels overwhelming. You mentioned feeling like you're 'falling apart' - can you help me understand what that looks like in your day-to-day life?",
+      "therapist_move": "empathic reflection and exploration"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Everything just feels harder now. I used to call Sarah when I had a bad shoot or when clients were difficult, and now I just sit with all these feelings alone. I've been avoiding my camera completely because what's the point of taking photos if I have no one to share them with? I know that sounds dramatic, but it's just how I feel.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 6,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "At least I'm being honest, but they probably think I'm being ridiculous"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It doesn't sound dramatic at all - losing someone who was your main emotional support would naturally affect many areas of your life, including your passion for photography. When you say you have 'no one to share them with,' are there other people in your life, or does it feel like Sarah was your only real connection?",
+      "therapist_move": "validation and Socratic questioning"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I mean, there are other people, but they're not really close friends. They're more like acquaintances from work or photography groups. Sarah was different - she actually understood me and didn't judge me for being anxious or weird. Now I'm back to being that person who sits alone at events, and I remember why I hate that feeling so much.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Those other people probably never really liked me anyway - Sarah was just being nice"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You described Sarah as someone who 'didn't judge you for being anxious or weird.' I'm curious about that thought - what makes you believe other people do judge you for those qualities? Can you think of specific examples?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Well, it's obvious, isn't it? When I'm at photography meetups and I get quiet or awkward, people just stop trying to talk to me. They probably think I'm boring or antisocial. My husband used to tell me I was too sensitive when I'd get upset about these things, and he was probably right. I just read too much into everything.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "Even my dead husband thought I was too much - why would strangers think differently?"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I notice you mentioned your husband's perspective about being 'too sensitive.' That must have been painful to hear from someone so close to you. I'm wondering though - when people stop talking to you at events, what evidence do you have that it's because they think you're boring, versus other possible explanations?",
+      "therapist_move": "examining evidence for beliefs"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I guess I don't have concrete evidence, but you can just tell, you know? The way conversations die out when I don't know what to say, or how people's eyes kind of glaze over. Maybe they're not actively thinking I'm boring, but the result is the same - they move on to someone more interesting. And honestly, I don't blame them.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "I'm trying to be fair here, but the truth is still that I'm not worth their time"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You're showing a lot of self-awareness by recognizing you don't have concrete evidence, and that's actually a strength. Let's explore this pattern a bit more - when you notice a conversation dying out, what thoughts go through your mind in that moment, and how do those thoughts affect how you behave next?",
+      "therapist_move": "cognitive restructuring and behavioral analysis"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Usually I think something like 'here we go again' or 'they're already done with me.' Then I just kind of shut down and stop trying to contribute anything meaningful. I probably make it worse by withdrawing, but it feels safer than saying something stupid and confirming what they already think about me. It's like a self-fulfilling prophecy, I guess.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Even when I understand what I'm doing wrong, I can't seem to stop myself from doing it"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "That's a really insightful observation about the self-fulfilling prophecy. You're recognizing the cycle between your thoughts, feelings, and behaviors. If we could interrupt that cycle at the thought level - what if instead of 'they're already done with me,' you tried a different interpretation of that pause in conversation?",
+      "therapist_move": "cognitive restructuring suggestion"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I mean, I could try to think something else, but it wouldn't be genuine. Those alternative thoughts feel fake when I'm in the moment because my gut reaction is usually right about these things. Plus, even if I forced myself to think more positively, I'd still feel anxious and probably come across as awkward anyway. It's not like changing my thoughts is going to magically make me more interesting.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "These therapy techniques might work for other people, but my problems are more fundamental"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I hear your skepticism, and you're right that it wouldn't feel genuine initially - that's completely normal. I'm not suggesting you force positive thoughts, but rather consider neutral alternatives. For instance, instead of 'they're done with me,' what about 'this is a natural pause' or 'they might be thinking about what to say next'?",
+      "therapist_move": "addressing resistance and offering alternatives"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Those sound reasonable when you say them, but I honestly don't think I'd believe them in the moment. I've been interpreting social situations this way for so long, especially since my husband died. It just feels like I'm kidding myself if I try to pretend people aren't losing interest. Maybe some people can retrain their brains, but I think I'm just too set in my ways at this point.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "I'm probably too damaged from losing everyone important to me to change now"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Diana, I want to acknowledge how deeply these losses have affected you - both your husband and now Sarah moving away. It makes sense that you'd feel like change is impossible. But I'm curious - in your photography, do you ever take multiple shots of the same subject to get different perspectives?",
+      "therapist_move": "metaphor and behavioral activation"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Yes, of course, but that's different. With photography, there's actually something worth capturing from different angles. With social situations, I feel like I'm just the same boring, anxious person no matter how I try to frame it. And honestly, I haven't been doing much photography lately anyway because what's the point when there's no one who cares about what I create?",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "They're trying to be encouraging but they don't understand that I'm fundamentally different from my art"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I notice photography keeps coming up as something that's lost meaning for you since Sarah left. That tells me it was important to have someone witness and appreciate your work. What would it be like to consider that creating art has value even without an immediate audience to share it with?",
+      "therapist_move": "exploring meaning and values"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I've tried to tell myself that, but it feels empty. Art is supposed to connect people, right? When I take a photo and there's no one to show it to, it just sits on my camera and eventually gets deleted. I used to get excited about capturing a perfect moment, but now it feels pointless because the joy was in sharing it with someone who understood why it mattered. Without that connection, it's just... nothing.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "Maybe I only thought I loved photography because I loved having Sarah's validation"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "That sense of emptiness without connection is really painful, and it sounds like Sarah's friendship gave your photography - and maybe other parts of your life - a deeper sense of purpose. As we wrap up today, I'm wondering what small step might feel manageable this week, even if it doesn't feel meaningful yet?",
+      "therapist_move": "summarizing and homework assignment"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I don't know. Maybe I could pick up my camera once, but I'm not promising anything will come of it. It'll probably just remind me of how much I've lost and how alone I am now. But I guess I could try, even though I doubt it will make me feel any better. Everything still feels pretty hopeless, to be honest.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I'm saying I'll try but I already know it won't help - nothing really does anymore"
+    }
+  ],
+  "persona_id": "P043",
+  "severity": "mild",
+  "therapist_orientation": "cbt",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0391",
+  "method": "claude_generated"
+}

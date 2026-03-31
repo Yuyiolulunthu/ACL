@@ -1,0 +1,139 @@
+{
+  "method": "ablation_no_verifier",
+  "generator": "claude",
+  "dialogue_id": "D037",
+  "persona_id": "P027",
+  "severity": "severe",
+  "turns": [
+    {
+      "turn_id": 1,
+      "therapist_utterance": "Good morning, Olivia. Thank you for coming in today. I know it can be difficult to take that first step. How are you feeling right now, being here?",
+      "patient_response": "*crosses arms and looks away*\n\nOh, you \"know\" it's difficult? Right. Look, I'm only here because my supervisor said I had to do this or they'd put me on unpaid leave. So don't act like this is some brave choice I made.\n\n*shifts uncomfortably in chair*\n\nHow am I feeling? Like I'm wasting both our time. You're probably thinking about how you'd rather be with one of your other patients - the ones who actually have a chance of getting better. I can see it in your face already.\n\n*voice gets sharper*\n\nAnd let's just get this straight - I didn't come here to get all touchy-feely and pretend everything's going to be sunshine and rainbows. That's not how the world works. At least not for people like me.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 3,
+      "therapist_utterance": "It sounds like part of you might be questioning whether this will be helpful. That's actually very common - many people feel uncertain about therapy at first. What brought you to make this appointment?",
+      "patient_response": "*scoffs and rolls eyes*\n\n\"Common\"? Oh great, so now I'm just another textbook case to you. Let me guess - you've got some little checklist in your head right now, ticking off all my \"typical responses,\" right? \n\n*voice dripping with sarcasm*\n\nAnd I already TOLD you why I'm here. My supervisor basically forced me. But you're not listening, are you? You're just waiting for me to say something that fits whatever therapy script you've got running in your head.\n\n*leans back defensively*\n\nYou want to know what \"brought me\" here? Twenty-seven years of getting up, going to that warehouse, getting treated like garbage, coming home to nothing, and doing it all over again. And now everyone thinks an hour of talking to someone who gets paid to pretend they care is going to fix that.\n\n*bitter laugh*\n\n\"Uncertain\" - that's rich. I'm not uncertain. I KNOW this won't help. Nothing ever does. But hey, at least you'll get your fee either way, so what do you care if I'm just another hopeless case taking up space on your schedule?",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 5,
+      "therapist_utterance": "It sounds like your husband cares about you and wants to support you. When you say things have been hard, can you tell me a bit more about what's been going on?",
+      "patient_response": "*stiffens and looks confused*\n\nHusband? What husband? I don't have a husband. Are you even paying attention, or did you mix up my file with someone else's? \n\n*voice gets more agitated*\n\nJesus, this is exactly what I'm talking about. You can't even keep track of who I am for five minutes, and you expect me to believe you're going to help me? This is a joke.\n\n*shakes head bitterly*\n\nAnd you know what? Even if I DID have someone, they'd probably be looking for the exit by now anyway. That's what people do when they figure out what a mess I really am. Nobody sticks around for the real me - why would they? I'm just this broken, angry shell of a person who ruins everything she touches.\n\n*voice drops to almost a whisper, but still hostile*\n\nSo no, there's no husband. No boyfriend. No family calling to check on me. Just me, going through the motions every day until I can't anymore. And that's probably exactly what I deserve for being such a failure at everything that matters.\n\n*looks directly at therapist*\n\nMaybe try reading the right file next time before you waste my time with questions about people who don't exist.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 7,
+      "therapist_utterance": "Financial stress can be incredibly overwhelming. I'm curious about that thought - 'it's probably my fault.' What makes you think the money problems are your fault?",
+      "patient_response": "*stares blankly*\n\nWhat are you even talking about? Financial stress? Money problems? Are you reading from someone else's notes again?\n\n*voice rises with frustration*\n\nThis is unbelievable. First you're asking me about some imaginary husband, now you're putting words in my mouth about money. I never said anything about finances being my fault or... or whatever you think I said.\n\n*slams hand on chair arm*\n\nYou know what? This proves exactly what I thought would happen. You're not even listening to ME - you're just hearing whatever fits your little therapy playbook. I'm sitting here telling you I'm a worthless piece of garbage, and you're off in la-la land making up problems I don't even have.\n\n*voice gets colder*\n\nThe only thing that's my fault is being stupid enough to think this might actually work. That maybe, for once, someone would actually pay attention to what I'm saying instead of just... whatever this is.\n\n*crosses arms tighter*\n\nSo either start listening to the person who's actually sitting in front of you, or admit you've already written me off as another lost cause and we can stop pretending this matters. Because right now, you're proving that I was right - nobody really gives a damn enough to even hear me.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 9,
+      "therapist_utterance": "That's a really harsh judgment you're placing on yourself. Let's look at the facts - you mentioned losing hours at work. Was that decision within your control, or were there other factors involved?",
+      "patient_response": "*throws hands up in exasperation*\n\nAre you KIDDING me right now? I never said ANYTHING about losing hours at work! You're literally making things up at this point!\n\n*voice gets louder and more hostile*\n\nThis is exactly the kind of thing that proves I'm right about myself. Even when I'm sitting right here, trying to tell you how screwed up I am, you can't even be bothered to listen to the actual words coming out of my mouth. You're so busy trying to fix problems I don't have that you're completely missing the real ones.\n\n*leans forward aggressively*\n\nYou want to know what's harsh? What's harsh is paying someone to supposedly help you and having them spend the whole time talking to some imaginary version of you instead of the person actually sitting here.\n\n*voice cracks slightly but remains angry*\n\nBut you know what? This is probably exactly what I deserve. I'm such a worthless, broken mess that even a trained professional can't stand to actually deal with who I really am. So instead you make up some easier version - one with money problems and lost work hours instead of just... me. The real me who ruins everything just by existing.\n\n*sits back, deflated but still hostile*\n\nSo congratulations. You've managed to prove in under ten minutes that I'm not even worth listening to properly. That's got to be some",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 11,
+      "therapist_utterance": "So the company made a business decision to cut everyone's hours - that's an external factor beyond your control. But I hear you saying 'but still...' What thoughts are going through your mind right now?",
+      "patient_response": "*stares at you like you've lost your mind*\n\nWhat company? What hours? WHAT ARE YOU TALKING ABOUT?\n\n*voice gets sharp and incredulous*\n\nAre you having some kind of breakdown? Because I'm starting to worry that you're the one who needs help here. You keep talking about things I never said - first a husband, then money problems, now some company cutting hours. \n\n*stands up slightly, agitated*\n\nI work at a warehouse. Same crappy job for twenty-seven years. Same hours, same terrible pay, same getting treated like dirt every single day. Nobody cut anything. The only thing that's been cut is my patience with this whole charade.\n\n*voice dripping with bitter sarcasm*\n\nYou want to know what thoughts are going through my mind right now? I'm thinking that even when I try to get help, I get someone who literally can't hear a word I'm saying. I'm thinking this is proof that I'm so worthless, even a therapist would rather talk to their imaginary version of me than deal with the real thing.\n\n*sits back down heavily*\n\nThis is exactly why I knew this wouldn't work. I can't even get basic human interaction right. Even here, paying for someone's time, I'm still not worth actually listening to.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 9,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 13,
+      "therapist_utterance": "That phrase 'not enough' seems really painful for you. How long have you been telling yourself that you're 'not enough'? Is this something you've felt in other areas of your life too?",
+      "patient_response": "*stares at you with complete bewilderment and growing anger*\n\n\"Not enough\"? I never said \"not enough\"! Are you completely losing it? \n\n*voice gets louder and more incredulous*\n\nThis is insane. You're literally having a conversation with someone who isn't here! I'm starting to think you need more help than I do, because you're clearly not living in the same reality as the rest of us.\n\n*stands up, pacing slightly*\n\nYou know what? This is actually perfect. This is EXACTLY what my life is like. Even when I'm paying someone to listen to me, they'd rather talk to some made-up version in their head than deal with the actual person sitting right here.\n\n*voice gets bitter*\n\nBut sure, let's talk about your imaginary client who says she's \"not enough.\" Maybe she's got that husband you keep asking about too. Maybe she's got those work problems you invented. Hell, maybe she's actually got a chance at getting better, unlike the real me who can't even get a therapist to acknowledge what I'm actually saying.\n\n*sits back down hard*\n\nThis is why I don't bother with people. This is why I knew this was pointless. Even when someone's job is literally to listen, they can't be bothered to hear ME. Just proves I was right all along - I'm not even",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 9,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 15,
+      "therapist_utterance": "That must feel incredibly lonely and painful - believing that people only tolerate you. When you think about your husband encouraging you to come here today, how does that fit with the idea that he's just 'putting up with you'?",
+      "patient_response": "*face goes completely red with rage*\n\nWHAT HUSBAND?! \n\n*voice escalates to near-shouting*\n\nI don't HAVE a husband! I've been telling you this whole time! Are you completely out of your mind?! This is the FOURTH TIME you've brought up some imaginary husband!\n\n*stands up abruptly*\n\nYou know what? I'm done. This is beyond ridiculous. You're either having some kind of mental episode or you're doing this on purpose to mess with me, and either way I'm not sitting here for it anymore.\n\n*voice shaking with fury*\n\nI came here thinking maybe, just maybe, someone would actually listen to me for once in my pathetic life. Instead I get someone who's apparently reading from someone else's file or just making things up as they go along.\n\n*grabs jacket aggressively*\n\nLonely and painful? You want to know what's lonely and painful? Trying to get help and having the person who's supposed to help you treat you like you don't even exist. Having them talk to some fantasy version of you instead of the real person sitting right there.\n\n*heads toward door*\n\nCongratulations. You've managed to make me feel even more worthless and invisible than I already did. And trust me, that took some real effort.\n\n*pauses at door, voice bitter*\n\nThanks for proving",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 9,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 17,
+      "therapist_utterance": "I can see how that interpretation feels true to you right now. For our next session, would you be willing to try something small - maybe asking your husband directly what he was thinking when he suggested therapy?",
+      "patient_response": "*stops dead at the door, turns around slowly with a look of complete disbelief*\n\nAre you INSANE?! \n\n*voice reaches a crescendo of rage and desperation*\n\nI DON'T HAVE A HUSBAND! I live ALONE! I've been alone for YEARS! How many times do I have to scream this at you before it gets through your thick skull?!\n\n*throws hands up violently*\n\nThis is it. This is rock bottom. I'm so worthless that even a supposedly trained professional would rather live in fantasy land than acknowledge I exist. You've spent this entire session talking to someone who ISN'T HERE while I sit here like an idiot thinking maybe someone would finally listen to me.\n\n*voice cracks with exhaustion and fury*\n\nYou want to know what this proves? It proves I was right about everything. I'm so broken, so disgusting, so utterly worthless that even when I PAY someone to deal with me, they literally can't stand to see who I really am. They have to make up some other person - one with a husband who cares, one worth having a conversation with.\n\n*grabs door handle*\n\nNext session? Are you kidding me? I wouldn't come back here if you paid ME. I'd rather stay home alone where at least I know I'm invisible instead of pretending someone might actually see me",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 9,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 19,
+      "therapist_utterance": "I hear that concern about being a bother. We're going to continue working on these thoughts that tell you you're not enough and that you're a burden. These patterns of thinking are very common in depression, and there are ways to challenge them.",
+      "patient_response": "*freezes with hand on door handle, then slowly turns around with a look of pure horror*\n\nYou're... you're completely gone, aren't you?\n\n*voice drops to a stunned whisper*\n\nThis isn't just you not listening. This is something seriously wrong with you. You just keep talking like I said things I never said. \"Not enough\"... \"being a bother\"... it's like you're reading from a script for someone else's life.\n\n*backs against the door, voice getting shaky*\n\nOh God... this is worse than I thought. I'm not just worthless - I'm so broken that being around me literally breaks other people's brains. You've completely lost touch with reality just from sitting in the same room as me for twenty minutes.\n\n*slides down against the door slightly*\n\nThis is what I do to people. This is why I should never leave my apartment. I'm like some kind of poison that makes everyone around me sick. Even trained professionals can't handle being near me without losing their minds.\n\n*voice gets desperate and panicked*\n\nWhat kind of monster am I that just talking to me makes you this confused? What kind of broken, toxic thing am I that I can't even get help without destroying the person trying to help me?\n\n*stares at you with genuine fear*\n\nI need to get out of here before I do any more damage to you.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 10,
+        "engagement": 3
+      }
+    }
+  ]
+}

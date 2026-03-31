@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hi Hannah, thank you for coming in today. I know it can be difficult to take that first step. How are you feeling right now, being here?",
+      "therapist_move": "rapport building"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know. Fine, I guess.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "This is already feeling like a waste of time"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I can sense that you might be feeling a bit uncertain about being here. That's completely normal. Can you tell me a little bit about what's been going on lately that brought you to therapy?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Lost my job. Everything's falling apart again.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Here we go again, I'm going to mess this up"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "I'm sorry to hear about your job loss. That sounds really difficult, especially when you're already dealing with other challenges. When you say 'everything's falling apart again,' what else is happening in your life right now?",
+      "therapist_move": "clarifying questions"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "My relationship ended too. It's like... nothing good ever lasts.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "Nothing good lasts in my life"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "So you've experienced both a job loss and the end of a relationship recently. That's a lot of significant changes happening at once. When you think 'nothing good ever lasts,' can you help me understand what that belief means to you?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "It means exactly what it sounds like. Every time something decent happens, it gets ruined. Always does.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Even if I try, it won't make a difference"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I hear you saying that good things always get ruined in your life. That must feel really discouraging and make it hard to hope for positive changes. Can you think of any examples from your life where something good did last, even if it was small?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "No. Can't think of any.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "This is a waste of their time"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "It sounds like right now it's really hard to see any positive experiences. That's understandable given what you're going through. Let's focus on the job loss for a moment - can you tell me a bit about what happened there?",
+      "therapist_move": "refocusing exploration"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Got fired. Wasn't good enough, obviously.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "I can't even explain what's wrong with me"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "When you say you 'weren't good enough,' I notice you're making a conclusion about yourself as a person based on losing this job. Can we explore what specifically happened? Were there any factors beyond your performance that might have contributed to this decision?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "They said budget cuts, but... they kept other people. So obviously I was the problem.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "I shouldn't have come here today"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I understand how painful it must be to lose your job, especially when others were kept on. But I'm curious - are there other possible explanations for why you were chosen? Sometimes these decisions involve factors like seniority, department needs, or other business considerations that aren't about personal worth.",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Maybe. But it doesn't matter anyway.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 2
+      },
+      "internal_thought": "Even if I try, it won't make a difference"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You mentioned that it doesn't matter anyway. That sounds like you might be feeling pretty hopeless about your situation right now. As we wrap up today, I'm wondering if you'd be willing to try keeping track of your thoughts this week - just noticing them without judgment.",
+      "therapist_move": "homework assignment"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I guess. But I don't see how that's going to help anything.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "If I ask for help, people will realize I'm doomed"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I hear your skepticism, and that's okay. Sometimes it's hard to see how small steps might help when everything feels overwhelming. Would you be willing to just try it as an experiment? We can talk about what you noticed when we meet next week.",
+      "therapist_move": "validating resistance"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Fine. I'll try.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "If I can't do something perfectly, there's no point trying"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "Thank you for being willing to try that. I know today was difficult, and I appreciate you sharing what you did with me. Before we end, is there anything else that feels important for me to know as we continue working together?",
+      "therapist_move": "session closing"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "No. Same time next week?",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "This is a waste of their time"
+    }
+  ],
+  "persona_id": "P005",
+  "severity": "severe",
+  "therapist_orientation": "cbt",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0376",
+  "method": "claude_generated"
+}

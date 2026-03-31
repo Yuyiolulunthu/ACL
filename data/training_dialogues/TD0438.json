@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Sarah. How are you feeling today as we start our session?",
+      "therapist_move": "opening check-in"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Honestly, I'm feeling pretty overwhelmed. The financial stress just keeps piling up, and I can't shake this feeling that I'm drowning. I've been in construction for decades, and now with everything falling apart, I just feel like I'm failing at everything. My partner tries to be supportive, but I can see the worry in their eyes too.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 6,
+        "hopefulness": 4,
+        "defensiveness": 3,
+        "engagement": 4
+      },
+      "internal_thought": "I need to tell them how bad things are, but they probably won't really understand"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "That sounds incredibly difficult, Sarah. Financial stress can feel overwhelming, especially when it impacts multiple areas of your life. You mentioned feeling like you're failing at everything - can you tell me more about what's going through your mind when you have that thought?",
+      "therapist_move": "empathic reflection and identifying automatic thoughts"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Well, it's like no matter what I do, nothing works out. I look around at other people my age and they seem to have their finances figured out, but here I am at 66 still struggling. I think about how I should have made better choices earlier in life, saved more money, been smarter about things. When I see my partner worrying about our future, I just think they'd be better off without me dragging them down.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I'm just confirming what everyone already knows - I'm a failure"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "I hear you comparing yourself to others and concluding that you've somehow failed where they've succeeded. That's a really painful place to be. When you think about your partner being 'better off without you,' how does that thought make you feel?",
+      "therapist_move": "exploring emotional impact of thoughts"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "It makes me feel empty, like there's this hollow pit in my chest. Sometimes I wonder if I'm just too broken to be in a relationship with anyone. I mean, we've been together for years, but lately I feel like I'm just this burden they have to carry. The thought of them being happier without me... it's terrifying but also makes sense, you know?",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "Even saying this out loud confirms how messed up I am"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "Sarah, you're describing some very painful thoughts about being 'broken' and being a burden. These sound like thoughts that have been with you for a while. Can we explore where these beliefs about yourself might have come from?",
+      "therapist_move": "exploring core beliefs and their origins"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I guess I've always felt like I had to prove myself worthy of love somehow. Growing up, it felt like affection was conditional - you had to earn it by being good enough, successful enough. And now with these money problems, it's like all my worst fears are coming true. I'm not providing, I'm not succeeding, so why would anyone want to stick around? It's the same pattern over and over - when things get tough, people leave.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I'm opening up but this just proves how damaged I really am"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "That connection you're making between your childhood experiences and current fears makes a lot of sense. It sounds like you learned early that love was something you had to earn through achievement. But I'm curious - has your partner actually given you any indication they want to leave because of the financial difficulties?",
+      "therapist_move": "examining evidence for beliefs"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Well, no, not directly. They keep saying we'll figure it out together and that they love me no matter what. But I can see the stress in their face, the way they look at the bills. They're trying to be strong for both of us, but I know deep down they must resent having to carry this load. Even if they haven't said it, I can feel it. And honestly, even when they say loving things, part of me thinks they're just being kind because they feel sorry for me.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "They're just trying to make me feel better, but I know the truth"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "So even when your partner expresses love and support, you find yourself interpreting those actions as pity rather than genuine care. That must be exhausting - to constantly question the sincerity of positive interactions. What would it mean for you if their support actually was genuine?",
+      "therapist_move": "cognitive restructuring through Socratic questioning"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I... that's hard to even imagine, honestly. If their support was really genuine, then maybe I wouldn't be as unlovable as I think I am. But that feels almost impossible to believe. I mean, I've spent so many years convinced that people only stick around when things are easy. The idea that someone could actually love me through the hard times, not just despite them but including them... it's terrifying because what if I let myself believe that and then I'm wrong?",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 7,
+        "engagement": 6
+      },
+      "internal_thought": "This is dangerous thinking - if I hope and I'm wrong, it'll destroy me"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "That fear of being wrong about being loved makes complete sense given your past experiences. What if we tried a small experiment this week? Instead of trying to believe your partner loves you unconditionally, what if you just paid attention to their specific actions and words without immediately interpreting them?",
+      "therapist_move": "behavioral experiment suggestion"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I suppose I could try that, but I already know what I'll see. I'll notice them getting frustrated when bills come in, or see them looking tired after dealing with my moods all day. Even if I try to just observe, I'm pretty sure the evidence will just confirm what I already suspect. But I guess... maybe there's a tiny chance I might notice something different? Though I doubt it will change anything fundamental about who I am.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "This exercise will just prove I'm right about being unlovable"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I appreciate your willingness to try, even with those doubts. What you're describing - expecting to see evidence that confirms your fears - is something called confirmation bias. Our minds naturally look for information that supports what we already believe. What might it be like to approach this as a scientist would, trying to gather all the data rather than just the data that fits one conclusion?",
+      "therapist_move": "psychoeducation about cognitive biases"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I understand what you're saying about being a scientist, and it makes logical sense. But emotionally, it feels almost impossible. When you've believed something about yourself for so long, it becomes like breathing - automatic. I look for signs that people will leave because that's what I expect, and honestly, it feels safer than being blindsided. If I start looking for positive evidence and it's not really there, or if it disappears later, I think that would break me completely.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Hope is too dangerous - it hurts more when it's taken away"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That fear of hope being dangerous really stands out to me, Sarah. It sounds like hoping and then being disappointed has been so painful in the past that it feels safer to assume the worst. But living in that space of constant expectation of loss - how is that working for you and your relationship right now?",
+      "therapist_move": "exploring consequences of current coping strategies"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "It's not working, obviously. I can see that I'm pushing my partner away with my constant negativity and self-doubt. They try to reassure me and I just deflect or find reasons why they're wrong. I'm probably creating the exact situation I'm afraid of - making them want to leave because I'm so exhausting to be around. But knowing that doesn't make it easier to stop. It's like I'm stuck in this cycle where my fear of abandonment makes me act in ways that could actually cause abandonment.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "I'm sabotaging the one good thing in my life and I can't stop myself"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "You've just made a really important observation about this cycle you're caught in. That awareness is actually the first step toward being able to interrupt it. For now, let's focus on that small experiment we discussed - just observing without interpreting. Can we also think about one small way you might respond differently when you catch yourself in that cycle?",
+      "therapist_move": "reinforcing insight and planning behavioral change"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Maybe I could try to pause when I feel myself getting defensive or starting to push them away. Just... take a breath or something before I respond. Though honestly, I'm not sure I'll remember to do it in the moment. When those feelings hit, it's like tunnel vision - I can only see the threat, not the bigger picture. And even if I do remember to pause, I'm not confident it will actually change anything meaningful.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Even trying to change feels pointless, but maybe I should go through the motions"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "That pause you're describing could be really powerful, even if it doesn't feel meaningful right now. Change often happens in very small increments that we don't notice at first. What would be a realistic goal for you this week - maybe trying to pause just once when you notice that defensive feeling starting?",
+      "therapist_move": "setting realistic behavioral goals"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I guess trying to pause once is something I could attempt. It feels almost too small to matter, but maybe that's the point. I'm so used to thinking I need to completely transform overnight or nothing counts. One pause... I suppose that's doable, even if I don't believe it will lead to anything significant. At least if I fail at such a small goal, it won't feel as devastating as failing at something bigger.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Even this tiny goal feels like setting myself up for disappointment"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "I hear you setting the expectation that this might not work, which makes sense given your past experiences. But you're willing to try, and that matters. Let's also continue with the observation exercise - noticing your partner's actions and words without immediately interpreting them. How does it feel to leave today with these two small steps?",
+      "therapist_move": "summarizing and checking in on session impact"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "Honestly, it feels like I'm carrying the same heavy weight I came in with, just maybe with slightly different instructions on how to hold it. I appreciate that you're trying to help, and I'll do my best with these exercises, but I can't say I feel hopeful about anything changing. The financial stress is still there, I still feel like a burden, and I still expect my partner to eventually get tired of dealing with me. But maybe... maybe going through the motions is better than doing nothing at all.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "Nothing really changes, but at least I showed up and tried"
+    }
+  ],
+  "persona_id": "P001",
+  "severity": "mild",
+  "therapist_orientation": "cbt",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0438",
+  "method": "claude_generated"
+}

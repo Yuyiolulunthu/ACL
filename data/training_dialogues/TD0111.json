@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Robert. I appreciate you coming in today. I understand this hasn't been an easy time for you. How are you feeling right now, being here?",
+      "therapist_move": "establishing rapport"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here because my wife made me come. Don't really see the point.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 1
+      },
+      "internal_thought": "This is just going to be another person trying to fix me who doesn't understand"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like part of you feels skeptical about being here, which makes sense. Many people feel that way initially. I'm curious about what it's like for you to do something primarily because your wife asked you to.",
+      "therapist_move": "exploring resistance dynamics"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "She thinks talking will magically fix everything. It won't.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "Nothing can fix what's wrong with me"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "There's something powerful in your certainty that talking won't help. I wonder if this belief protects you from disappointment in some way. Can you tell me more about what you think is unfixable?",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Everything. I'm 61 and my whole life has been... empty. Now the kids are gone and there's nothing left.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Even admitting this feels pathetic"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You describe your life as empty, and there's such pain in that word. The children leaving seems to have exposed something that was perhaps already there. Tell me about what your life felt like before they left for college.",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I thought I was a good father. But they barely call now. They're probably relieved to be away from me.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "They've finally figured out what everyone else knows - I'm not worth staying around for"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You interpret their natural process of becoming independent as evidence that they're relieved to be away from you. This sounds like a pattern - perhaps you've felt this way about other important relationships? What was it like with your own parents when you were growing up?",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "My father left when I was twelve. Said he couldn't handle the responsibility anymore.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "Here we go, digging up ancient history that won't change anything"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "Your father left when you were twelve, saying he couldn't handle responsibility. I imagine that created some very deep wounds about what happens when people get close to you. How do you think that experience might be connected to your fear that your own children are relieved to be away?",
+      "therapist_move": "identifying patterns across relationships"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I don't know. Maybe I'm just like him. Maybe I drive people away without even knowing it.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 0,
+        "defensiveness": 3,
+        "engagement": 4
+      },
+      "internal_thought": "I probably inherited his inability to be worth staying for"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "There's something almost comforting in that explanation, isn't there? If you're just 'like him,' then there's nothing you can do about it. But I wonder if this belief keeps you from seeing other possibilities - like maybe your children are simply doing what healthy young adults do, which is building their own lives.",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "You don't know them. You don't know me. This is exactly why I didn't want to come here.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "Another person trying to convince me I'm wrong about my own life"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You're absolutely right - I don't know them or you yet. And there's something important happening right now. You're pushing me away, just like you might worry about pushing others away. I'm wondering if this is how it felt with your father - like no one could really know or understand you.",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I can't sleep. Haven't slept properly in months. I just lie there thinking about everything I've screwed up.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "Every mistake, every failure, just loops in my head endlessly"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "The sleeplessness traps you with your thoughts, doesn't it? All those perceived failures cycling through your mind. It sounds like you're both the prosecutor and the defendant in a trial that never ends. What do you think would happen if you stopped putting yourself on trial every night?",
+      "therapist_move": "exploring unconscious motivations"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I'd probably just find new ways to mess things up. At least this way I know what to expect.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Better to stick with the familiar pain than risk new disappointments"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "So the self-punishment serves as a kind of insurance policy against future hurt. If you hurt yourself first, maybe others can't hurt you as deeply. This makes sense given what happened with your father - it was safer to expect abandonment than to hope someone might stay.",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Maybe. I don't know what any of this changes though.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 2
+      },
+      "internal_thought": "Understanding doesn't make the pain go away"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "Understanding alone doesn't immediately change the pain, you're right about that. But what we've talked about today - this pattern of expecting abandonment, the way you protect yourself by pushing others away first - these are things we can continue exploring together. Would you be willing to come back next week?",
+      "therapist_move": "establishing ongoing therapeutic relationship"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I suppose. My wife will probably make me anyway.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "Another week, another hour of talking about things that can't be fixed"
+    }
+  ],
+  "persona_id": "P032",
+  "severity": "severe",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0111",
+  "method": "claude_generated"
+}

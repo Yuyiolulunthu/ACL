@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Hiroshi, I'm glad you're here today. I know it takes courage to walk through that door. How are you feeling right now, being here?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know... tired, I guess. My wife said I should come here, but I'm not really sure what I'm supposed to say. This feels weird.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "I'm only here because she made me come. This isn't going to fix anything."
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It does feel weird - that makes complete sense. You're in an unfamiliar place, talking to someone you don't know yet. The tiredness you mention... that sounds like it's been weighing on you.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Yeah, I've been tired for months now. Ever since my best friend Dave moved across the country for his job. I know it sounds stupid - grown men shouldn't fall apart because their friend moves away, right?",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "I sound pathetic talking about this. A real man would just deal with it."
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That doesn't sound stupid at all, Hiroshi. Losing someone important to us - even when they're not gone forever - that's a real loss. It sounds like Dave meant a lot to you.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "He was... he was my only real friend, you know? We worked on cars together, went fishing. Now I come home from work and there's just... nothing. My wife tries to talk to me but I don't know what to say anymore.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I miss him so much it hurts. But admitting that makes me feel weak."
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "It sounds like Dave filled a really important space in your life - someone who shared your interests, who you could just be yourself with. And now there's this emptiness where that connection used to be.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Exactly, but see, this is what I mean - I should be able to handle this. Other people lose friends and they don't fall apart. My wife keeps asking what's wrong and I just... I can't even explain it to her.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "I keep going over and over this same thing. Why can't I just be normal?"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You're being really hard on yourself, Hiroshi. You keep saying you 'should' be handling this differently. But grief - and this is a kind of grief - doesn't follow rules about how we think we should feel.",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Grief? I mean, he's not dead, he just moved. But maybe... I don't know. I keep thinking about all the things we used to do and now I don't want to do any of them. What's the point?",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Maybe she has a point about grief, but it still feels like I'm overreacting."
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You're starting to make that connection - that losing someone important, even when they're still alive, can feel like grief. Those activities you shared, they were meaningful because you shared them with Dave.",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "But talking about it isn't going to bring him back, is it? I mean, what's the point of sitting here talking when nothing's actually going to change? This is just how my life is now.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "This is pointless. Nothing anyone says is going to fix this emptiness."
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You're right that talking won't bring Dave back. And I hear how hopeless this feels right now - like nothing will ever change. That hopelessness... it sounds exhausting to carry around.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "It is exhausting. I wake up tired, I go to work tired, I come home tired. My wife asked if I want to see a doctor about depression medication, but I don't think pills are going to fix this either.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Nothing's going to help. I'm just broken and this is how it's going to be."
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're feeling pretty skeptical about anything helping right now - therapy, medication, anything. When we're in that much pain, sometimes it's hard to imagine that relief is possible.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I just... I keep thinking about how Dave was the only person who really got me, you know? And now he's gone and I'm stuck here pretending everything's fine when it's not. I can't even talk to my own wife about this.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "I keep coming back to this same painful loop. Dave understood me and now I'm alone."
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Dave was someone who really saw and understood you. And losing that kind of connection... it leaves you feeling not just lonely, but like maybe no one else ever could understand you that way.",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Yeah, exactly. And the thing is, I don't even blame my wife. She tries, but she doesn't understand why I can't just... bounce back, I guess. Sometimes I think maybe she'd be better off without me dragging her down.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "I'm just a burden on everyone now. She deserves better than this version of me."
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Hiroshi, I hear how much pain you're in, and how isolated you feel right now. You've shared something really important today about what Dave meant to you and how lost you feel without that connection. That took courage.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess... I mean, I don't feel any different talking about it. But maybe my wife was right that I needed to try something. I just don't know if I have the energy to keep doing this.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "I don't want to get my hopes up about this helping, but at least I showed up today."
+    }
+  ],
+  "persona_id": "P015",
+  "severity": "moderate",
+  "therapist_orientation": "person_centered",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0316",
+  "method": "claude_generated"
+}

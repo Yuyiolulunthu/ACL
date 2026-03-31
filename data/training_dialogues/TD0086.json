@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Yuki. Thank you for coming in today. I know it can be difficult to take that first step. How are you feeling right now, being here?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know... tired, I guess. My daughter made me come.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "I shouldn't have come here today"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like your daughter cares about you and is concerned. Even though she encouraged you to come, you're here now - that's what matters. Can you tell me a little about what's been going on that brought you to therapy?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Everything fell apart when I retired last month. I worked as a janitor for thirty years, and now... I just sit at home all day. My husband left too, said he couldn't handle me being around all the time.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "They probably think I'm pathetic"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds like an enormous amount of change happening all at once - retiring after thirty years and your husband leaving. Those are major life transitions that would be challenging for anyone. How has your mood been since these changes occurred?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Dark. Really dark. I can barely get out of bed most days.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "Even if I try, it won't make a difference"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "When you say 'dark,' that tells me you're experiencing some significant depression symptoms. Let's explore this a bit more. What thoughts tend to go through your mind when you're lying in bed, unable to get up?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "That I'm useless now. At least when I was working, I had a purpose, you know? I kept things clean, I helped people. Now I'm just... nothing. Taking up space. No wonder my husband couldn't stand being around me anymore.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "I am defective at my core"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I can hear how much pain you're in, and how you're connecting your worth to your work role. Let me ask you this - when you think about those thirty years as a janitor, what evidence do you have that your work truly mattered to people?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Well... people would thank me sometimes. The teachers especially. But that's just being polite, isn't it? Anyone could have done that job. I wasn't special.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "If someone criticizes me, it means they see how pathetic I really am"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I notice you're dismissing those expressions of gratitude as 'just being polite.' What if we considered another possibility - that people genuinely appreciated the clean, safe environment you provided? Is it possible that your work had real value beyond what you're allowing yourself to see?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I... I don't know. Maybe. But it doesn't matter now anyway. I can't even keep my own house clean anymore, let alone help anyone else. I just keep thinking about all the things I should be doing but can't seem to do.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "I will always fail at what matters most"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're caught in a cycle where you're comparing your current state to how you used to function, and that's causing you more distress. Let's try something different. What's one small thing you could do today that might give you a tiny sense of accomplishment?",
+      "therapist_move": "behavioral activation suggestions"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I don't see the point. Even if I wash one dish, there will still be more tomorrow. It never ends, and I'll just fail again.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "There is no point in trying anymore"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I understand that it feels pointless right now - that's a common experience with depression. But let me ask you this: when you were working, did you expect to clean the school once and have it stay clean forever? Or did you accept that maintenance was an ongoing process?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "That's... that's different though. That was my job. This is just me failing at basic life things that everyone else can do easily.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "If I make a mistake, it proves I'm helpless"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You're applying a much harsher standard to yourself at home than you did to your work. Depression often makes daily tasks feel overwhelming - this isn't a character flaw, it's a symptom. What would you tell a friend who was struggling the way you are?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I'd probably tell them to be patient with themselves, I guess. But that's different. I don't have friends going through this. I pushed everyone away after my husband left. Can't stand the thought of them seeing what a mess I've become.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "If I let people get close, they'll discover I'm incapable"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "It sounds like isolation has become a way to protect yourself from perceived judgment, but it's also cutting you off from potential support. As we wrap up today, I'd like to give you something to think about - a thought record to track when these self-critical thoughts occur.",
+      "therapist_move": "homework assignments"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I don't know if I can do that. Writing things down just makes me feel worse usually. Like I'm documenting all my failures.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "If I show weakness, people will abandon me"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I hear your concern about that. What if we started even smaller - just noticing when you have those harsh thoughts about yourself, without writing anything down yet? The goal isn't to judge the thoughts, just to become aware of them.",
+      "therapist_move": "behavioral activation suggestions"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Maybe. I notice them all the time anyway. They're always there, telling me how worthless I am.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "Even if I try, it won't make a difference"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "That awareness is actually the first step, even though it doesn't feel like progress right now. I'd like to schedule another session for next week. In the meantime, just try to be as gentle with yourself as you can. You've taken a brave step coming here today.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I'll try to come back, but I can't promise anything. Some days I can't even leave the house.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 2
+      },
+      "internal_thought": "They probably think I'm pathetic"
+    }
+  ],
+  "persona_id": "P033",
+  "severity": "severe",
+  "therapist_orientation": "cbt",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0086",
+  "method": "claude_generated"
+}

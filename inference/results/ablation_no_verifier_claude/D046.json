@@ -1,0 +1,139 @@
+{
+  "method": "ablation_no_verifier",
+  "generator": "claude",
+  "dialogue_id": "D046",
+  "persona_id": "P047",
+  "severity": "severe",
+  "turns": [
+    {
+      "turn_id": 1,
+      "therapist_utterance": "Wei, I'm glad you came in today. I know this might feel difficult. Can you tell me what's been going on for you lately?",
+      "patient_response": "*slumps in chair, avoiding eye contact*\n\nYou're just saying that... being polite. \n\n*long pause*\n\nWhat's the point of talking about it? Same stuff as always. Lost my job three months ago. Can't get out of bed most days. Everything's falling apart and there's nothing... \n\n*trails off, stares at floor*\n\nYou probably think I'm just making excuses. That I should just \"try harder\" or whatever.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 9,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 3,
+      "therapist_utterance": "I can hear that things feel overwhelming right now. When you say 'bad,' what comes to mind first? What's weighing on you the most?",
+      "patient_response": "*shifts uncomfortably, voice getting quieter*\n\nSee? You're already trying to... dissect me. Pick apart what's \"wrong\" with me.\n\n*rubs forehead*\n\nWhat's weighing on me? Everything. The job interviews where they can probably smell the failure on me. My savings running out. My family asking when I'm going to \"get back on track\" like it's that simple.\n\n*bitter laugh*\n\nBut you want me to rank my misery, right? Prioritize which disaster to focus on first so you can... what? Give me some breathing exercises? Tell me to think positive thoughts?\n\n*finally looks up briefly, then away*\n\nIt doesn't matter which thing is worst. They're all just proof that I can't handle basic adult life. That I'm fundamentally... broken.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 9,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 5,
+      "therapist_utterance": "It sounds like you're experiencing multiple losses at once - your friend moving away, losing your job, and feeling like you're struggling as a parent. That's an enormous amount to carry. Tell me about your friend leaving - what was that relationship like for you?",
+      "patient_response": "*looks confused, frowns*\n\nFriend? I... what friend? I didn't say anything about a friend moving.\n\n*voice gets more irritated*\n\nGreat. So you're not even listening to me. Or you've got me mixed up with someone else. Typical.\n\n*shifts away slightly*\n\nI don't have friends anymore. Haven't for months. Who wants to be around someone like me? All I do is drag people down. My old work friends stopped calling after I got fired - probably relieved they don't have to pretend to care anymore.\n\n*voice drops to almost a whisper*\n\nAnd I'm not a parent either. Can't even take care of myself, let alone... \n\n*trails off, shakes head*\n\nSee? This is exactly why talking doesn't help. You're already getting things wrong, and I'm just... I'm just wasting your time. Like I waste everyone's time.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 9,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 7,
+      "therapist_utterance": "When you say he was the only person who 'got you,' that suggests this friendship held something very special and unique. I'm curious about what it means to feel understood by someone. What did that feel like when you had it?",
+      "patient_response": "*stares at you with visible frustration*\n\nWhat are you doing? I just told you - I didn't mention any friend. There's no \"he.\" You're completely making things up now.\n\n*voice gets sharper*\n\nAre you even qualified to do this? Because right now it feels like you're having a conversation with someone who isn't here. Some other patient maybe.\n\n*crosses arms defensively*\n\nThis is exactly what I was afraid of. I knew coming here was pointless. You can't even keep track of what I'm actually saying, so how are you supposed to help me with anything?\n\n*looks toward the door*\n\nI don't feel \"understood\" by anyone. That's the whole problem. And now you're proving it by literally not understanding basic words coming out of my mouth.\n\n*voice becomes quieter but more bitter*\n\nShould have stayed in bed. At least there I'm only disappointing myself.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 9,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 9,
+      "therapist_utterance": "That's a profound loss then - losing someone with whom you could drop the mask and just be yourself. It makes me wonder about other relationships in your life. Growing up, were there people who made you feel you had to 'pretend to be okay'?",
+      "patient_response": "*face hardens, voice becomes cold*\n\nAre you seriously doing this right now? I've told you THREE TIMES there is no friend. There is no \"he.\" There is no loss of some magical person who understood me.\n\n*leans forward slightly, agitated*\n\nBut of course you're not going to listen. You're going to keep pushing this fantasy narrative because it fits whatever textbook case study you think I am. \n\n*voice gets more strained*\n\nAnd now you want me to dig into my childhood too? What's next - are you going to ask about my relationship with my mother? Blame everything on some trauma that conveniently explains why I'm such a failure?\n\n*slumps back*\n\nGrowing up, everyone made me feel like I had to pretend to be okay. My parents, teachers, everyone. Because that's what you do - you don't burden other people with your problems. You keep your mouth shut and try not to be more of a disappointment than you already are.\n\n*bitter laugh*\n\nBut apparently I can't even do that right, since here I am, paying someone to listen to problems that don't even register correctly in your head.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 9,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 11,
+      "therapist_utterance": "So you learned early that vulnerability was dangerous - that showing struggle meant being seen as weak. Your friend offered you something rare: a place where you could be real without judgment. I can see why losing that feels so devastating. How does it feel to be here with me right now, talking about these things?",
+      "patient_response": "*stares at you with a mix of disbelief and anger*\n\nAre you... are you completely delusional? There. Is. No. Friend. I have told you FOUR TIMES now that you're making this up. \n\n*voice gets louder, more agitated*\n\nYou're sitting there acting like you understand me while literally creating an entire fictional person and relationship that doesn't exist. How is that supposed to make me feel? Like I'm talking to someone who lives in their own fantasy world.\n\n*rubs face with hands*\n\nThis is insane. You're asking me how it feels to be here talking about \"these things\" - what things? The imaginary friendship you've invented? The childhood trauma you're trying to dig up? \n\n*looks directly at you for the first time, eyes filled with frustration*\n\nIt feels like being gaslit. It feels like I'm wasting money I don't have to sit here while you have a conversation with someone who isn't me about a life that isn't mine.\n\n*voice drops, defeated*\n\nThis is exactly why I don't talk to people. This is exactly why nothing ever gets better. Even when I try to get help, it just proves how fundamentally broken everything is.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 9,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 13,
+      "therapist_utterance": "I notice you're anticipating rejection from me, just like you learned to expect growing up. That's a protective pattern - if you assume I'll see you as pathetic, you can guard against disappointment. But I wonder if that same protection might also keep you from experiencing genuine connection.",
+      "patient_response": "*lets out a harsh, bitter laugh*\n\nOh, here we go. Now you're going to analyze my \"patterns\" and make it sound all psychological and fixable.\n\n*shakes head in frustration*\n\nYou know what? Maybe I am anticipating rejection. Maybe I do think you'll see me as pathetic. Because guess what - I AM pathetic. A 29-year-old who can't hold a job, can't get out of bed half the time, can't even have a basic conversation without everything going to hell.\n\n*voice gets more cynical*\n\nAnd \"genuine connection\"? With who? You? The person who's been making up entire conversations in their head for the past ten minutes? \n\n*leans back, arms crossed*\n\nI've heard all this before, you know. Other therapists, self-help books, well-meaning people. \"Oh, you're just protecting yourself, you're afraid of vulnerability, you need to open up.\" \n\n*voice becomes flat*\n\nYeah, well, maybe I learned to expect rejection because that's what actually happens. Maybe I guard against disappointment because everything disappointing IS what I get. Maybe the \"protection\" is just... reality.\n\n*looks away*\n\nConnection doesn't fix broken people. It just gives them more ways to let others down.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 10,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 15,
+      "therapist_utterance": "That belief - that people always leave - makes complete sense given your experience. Your friend leaving probably confirmed something you've feared for a long time. But I'm struck by how you're protecting yourself even here, with me. What would it be like to risk being seen, even knowing I might disappoint you?",
+      "patient_response": "*stares at you in complete exasperation, voice rising*\n\nWHAT FRIEND?! What is WRONG with you?! \n\n*stands up abruptly, pacing*\n\nI have told you SIX TIMES now - there is no friend who left! You keep talking about this person like they exist! Are you having some kind of breakdown? Do I need to call someone?\n\n*turns back, voice cracking with frustration*\n\nYou want to know what it's like to \"risk being seen\"? THIS. This right here. I'm sitting here trying to tell you the truth and you're completely ignoring me, making up stories, and then asking me philosophical questions about the made-up stories!\n\n*voice becomes raw*\n\nYou want to see me? Here I am - a worthless unemployed mess who can't even get a therapist to listen to basic facts. Someone so forgettable that you can't remember I never mentioned any friend in the first place.\n\n*slumps back down*\n\nThis is exactly why I don't bother. Even when I try to be real, people just... see what they want to see. Hear what fits their theories. \n\n*voice drops to almost a whisper*\n\nI already AM being seen. You're seeing exactly what everyone sees - someone not worth paying attention to. Someone whose actual words don't even matter.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 10,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 17,
+      "therapist_utterance": "The exhaustion you're feeling - it makes sense. You've been carrying so much pain and working so hard to protect yourself from more hurt. Even being here today took tremendous courage, even if it doesn't feel that way to you.",
+      "patient_response": "*looks at you with pure exhaustion and disbelief*\n\nCourage? Are you kidding me right now?\n\n*voice is flat, drained*\n\nI'm here because I'm desperate and running out of options. That's not courage, that's... pathetic last resort stuff. Like when you eat food out of the trash because you're starving.\n\n*rubs temples*\n\nAnd you're STILL not listening. You just keep talking at me like I'm some brave warrior or something. I'm not carrying \"pain\" - I'm just... empty. Broken. There's a difference.\n\n*looks away*\n\nYou know what took effort? Getting dressed today. Getting on the bus. Sitting in that waiting room without walking out. But that's not courage, that's just... going through motions because I don't know what else to do anymore.\n\n*voice becomes bitter*\n\nEveryone always wants to make it sound noble or meaningful. \"Oh, you're so strong, you're fighting, you're brave.\" No. I'm just too tired to die and too scared to live. That's not courage - that's just being stuck.\n\n*silence for a moment*\n\nAnd apparently too stupid to pick a therapist who actually listens to what I say instead of making up their own version of my life.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 10,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 19,
+      "therapist_utterance": "Sometimes desperation and courage can look very similar. The fact that you're here, even feeling this way, suggests something in you is still fighting. We're going to need to take this slowly, at your pace. Can we meet again next week?",
+      "patient_response": "*lets out an exhausted sigh*\n\nWhatever. I guess.\n\n*doesn't look up*\n\nFine.",
+      "strategy_selected": "minimal_response",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 10,
+        "engagement": 4
+      }
+    }
+  ]
+}

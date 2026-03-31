@@ -1,0 +1,165 @@
+{
+  "method": "strategy_rl",
+  "generator": "claude",
+  "dialogue_id": "D033",
+  "persona_id": "P037",
+  "severity": "moderate",
+  "turns": [
+    {
+      "turn_id": 1,
+      "therapist_utterance": "Good morning, Lisa. I'm glad you could make it in today. How are you feeling as we start our session?",
+      "patient_response": "*glances up briefly then looks down at hands*\n\nI'm... here, I guess. \n\n*fidgets with sleeve*\n\nI mean, I said I'd try coming to these things, so... \n\n*shrugs slightly*\n\nI don't really know what I'm supposed to say. I feel the same as always - tired, empty. But you probably want me to talk about it or whatever, right? \n\n*looks up hesitantly for a moment*\n\nI just... I don't see how talking is going to change anything, but... maybe I could try? I don't know.",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 3,
+      "therapist_utterance": "That uncertainty about how this might help - that's actually quite common and understandable. I'm curious about what brought you to decide to come in, even with those doubts?",
+      "patient_response": "*shifts in chair, looks away*\n\nMy manager at the restaurant... she noticed I've been calling out more. And when I am there, I guess I'm not exactly... great with customers lately.\n\n*voice gets quieter*\n\nShe said I seemed \"really down\" and maybe I should talk to someone. Gave me this number.\n\n*picks at fingernails*\n\nI almost didn't call. Sat with the paper for like two weeks. But I... I can't afford to lose this job. It's the only thing I have.\n\n*glances up briefly with a hint of vulnerability, then looks back down*\n\nI guess part of me wonders if maybe... if there's even a tiny chance this could help... but I don't know. Nothing's ever really helped before. I just feel like I'm going through the motions of being alive, you know?\n\n*shrugs*\n\nBut I'm here. So... that's something, I guess. Even if I don't think it'll work.",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 5,
+      "therapist_utterance": "It sounds like the financial stress has been weighing heavily on you, and your boyfriend has noticed changes in how you've been. Can you tell me more about what 'different' has looked like for you?",
+      "patient_response": "*tenses up visibly, crosses arms*\n\nWait, what? I didn't say anything about a boyfriend.\n\n*looks confused and slightly defensive*\n\nI said my manager noticed. At work. I don't... I mean, I'm not really... \n\n*trails off, shakes head*\n\nLook, can we not talk about my personal life right now? I barely know you. I'm already having a hard enough time just being here without getting into... other stuff.\n\n*fidgets with phone*\n\nMaybe we could just focus on the work thing? That's why I came, right? Because I can't lose my job. Everything else is just... it's complicated and I don't really want to go there today.\n\n*glances toward the door briefly*\n\nIs that okay? Can we just keep it simple for now?",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 7,
+      "therapist_utterance": "That image of drowning while others swim - that speaks to feeling very alone in your struggle. I wonder if this pattern of feeling overwhelmed while believing others handle things effortlessly is familiar to you from other times in your life?",
+      "patient_response": "*looks up with confusion and slight irritation*\n\nWhat? I never said anything about drowning or swimming or... what are you talking about?\n\n*shifts uncomfortably in chair*\n\nI don't know where you got that from, but I didn't say that. We were just talking about work and... \n\n*voice gets a bit defensive*\n\nLook, I'm already feeling weird being here. Can you not put words in my mouth or whatever? I'm trying to be honest about the job situation, but now I'm confused about what you think I said.\n\n*looks down, picks at sleeve again*\n\nMaybe I should just... this is already too much. I knew this wouldn't work.\n\n*starts to gather herself like she might leave*\n\nI can't even have a simple conversation without everything getting twisted around.",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 9,
+      "therapist_utterance": "So there's this long-standing sense of being the one who struggles while everyone else appears to manage effortlessly. What was it like for you as a child when you felt like you couldn't keep up?",
+      "patient_response": "*freezes, then looks up sharply*\n\nI... what? No. I'm not doing this.\n\n*stands up abruptly, then sits back down, clearly agitated*\n\nYou keep trying to... I don't want to talk about being a kid, okay? That's not why I'm here. I told you - it's about my job. That's it.\n\n*voice gets smaller but firm*\n\nI don't see how digging into... whatever... is going to help me not mess up at work. Can we please just stick to the present? Like, right now stuff?\n\n*crosses arms tightly*\n\nI barely made it through the door today and you want to go back to... no. Just no. \n\n*looks toward the exit again*\n\nMaybe this was a mistake. I thought we'd just talk about coping with work stress or something simple. Not... not childhood stuff. That's not... I can't do that.\n\n*voice wavers slightly*\n\nCan we please talk about literally anything else?",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 11,
+      "therapist_utterance": "That sounds incredibly painful - to be struggling and then to be met with the message that your struggles themselves were the problem. How do you think that experience might be showing up in how you're handling the current financial stress?",
+      "patient_response": "*stares at you with a mix of confusion and frustration*\n\nWhat experience? I didn't tell you about any experience. You keep acting like I said things I never said.\n\n*voice gets sharper*\n\nAre you even listening to me? I keep telling you I don't want to talk about that stuff, and you keep pushing. I'm sitting here trying to figure out how to not get fired, and you're making up stories about my childhood or whatever.\n\n*stands up again, more decisively this time*\n\nThis is exactly why I don't talk to people. This is exactly why I knew this wouldn't work. You're not hearing anything I'm actually saying.\n\n*voice cracks slightly*\n\nI can't even... I knew I shouldn't have come. I knew it was stupid to think anyone would actually help with what I need help with instead of just... whatever this is.\n\n*grabs phone from table*\n\nI think I should go. This isn't... this isn't what I thought it would be, and I can't handle having words put in my mouth right now.\n\n*heads toward the door*\n\nI'm sorry I wasted your time.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 13,
+      "therapist_utterance": "You're right that financial stress is very real and concrete. And yet, notice how even now you're telling yourself you 'should' be handling it better. That voice that says you should manage better than you are - does it sound familiar?",
+      "patient_response": "*stops at the door, hand on handle, shoulders slumped*\n\n*quietly, without turning around*\n\nOf course I should be handling it better. Everyone else my age has their shit together. Everyone else can work a simple job without... without falling apart.\n\n*turns around slowly, looking defeated*\n\nYou want to know what's familiar? The fact that I can't do anything right. I can't keep up with my shifts, I can't pay my bills, I can't even have a conversation without wanting to run away.\n\n*voice gets quieter, more bitter*\n\nThat voice doesn't just sound familiar - it's the only voice that makes sense. Because look at me. I'm 19 and I can barely function. Other people work two jobs and go to school and have relationships and I can't even... \n\n*slumps back into chair*\n\nI can't even handle one stupid restaurant job without my manager having to check on me. So yeah, I should be handling it better. Because this is pathetic.\n\n*looks down at hands*\n\nThis is all my fault. The money problems, the work problems, being here wasting both our time... it's all because I'm just... broken or something.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 15,
+      "therapist_utterance": "I'm struck by how quickly you move to agreeing that you're 'not as capable' rather than questioning whether that critical voice might be wrong. What would it be like to consider that your struggles don't mean you're less capable, but perhaps that you learned early on to see yourself that way?",
+      "patient_response": "*looks up with a flash of irritation*\n\nBecause it's not wrong. Look around - do you see anyone else my age who can't handle basic life stuff? \n\n*voice gets flatter, more matter-of-fact*\n\nI'm not \"learning to see myself\" any way. I'm just seeing what's actually there. I mess up orders, I'm always tired, I can barely drag myself to work most days. That's not a \"voice\" - that's just reality.\n\n*picks at sleeve aggressively*\n\nYou keep trying to make this about some... psychological thing, but it's not. It's just me being unable to do what everyone else does easily. My coworkers don't struggle like this. My manager doesn't have to worry about them the way she worries about me.\n\n*looks directly at you, voice bitter*\n\nWhat would be the point of \"questioning\" it? So I can pretend I'm actually fine and everyone else is wrong? That's not going to pay my rent or make me stop screwing up at work.\n\n*shakes head*\n\nThe truth is just the truth. Some people can handle life and some people can't. I'm in the second group. Pretending otherwise isn't going to change anything.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 17,
+      "therapist_utterance": "You're presenting what feels like evidence, but I notice how you interpret each piece. Being 19 and struggling with rent in today's economy, feeling exhausted when you're depressed - these could be understood differently. But you seem to consistently interpret them as proof of your inadequacy. What makes that interpretation feel so certain?",
+      "patient_response": "*shifts uncomfortably, avoiding eye contact*\n\nBecause... because that's what makes sense. That's what fits.\n\n*voice gets quieter, more uncertain for a moment before hardening again*\n\nLook, I've heard this before, okay? From other people. \"Oh, maybe you're being too hard on yourself\" or \"maybe it's not your fault\" or whatever. And then what? Nothing changes. I still can't function, I still mess everything up.\n\n*looks up briefly, then back down*\n\nEven if... even if what you're saying was true, which it's not... what's the point? I still have to go to work tomorrow and probably screw something up. I still have bills I can't pay. I still feel like garbage most of the time.\n\n*voice gets more defensive*\n\nAt least when I know it's because I'm just... not good enough... then it makes sense. Then I'm not sitting around wondering why everything is so hard when it shouldn't be.\n\n*picks at her sleeve more aggressively*\n\nYou can't just tell someone to think differently and have it work. I've tried that. It doesn't change anything real.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 10,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 19,
+      "therapist_utterance": "",
+      "patient_response": "[API ERROR]",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 10,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 21,
+      "therapist_utterance": "That exhaustion makes sense - we've been looking at some deeply held beliefs about yourself. And you're right that the external circumstances haven't changed. But I'm curious about your comment about going home to 'the same person who can't handle them' - there seems to be such certainty in how you define yourself.",
+      "patient_response": "[API ERROR]",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 10,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 23,
+      "therapist_utterance": "I hear that you don't want to be false with yourself - that's actually quite important. Perhaps there's something between 'having it all figured out' and 'being someone who can't handle things.' But I can see this feels challenging to consider right now. How are you feeling about continuing to explore these patterns in future sessions?",
+      "patient_response": "[API ERROR]",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 10,
+        "engagement": 4
+      }
+    }
+  ]
+}

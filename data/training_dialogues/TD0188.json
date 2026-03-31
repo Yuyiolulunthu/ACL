@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Grace, it's good to see you today. How have you been feeling since our last session?",
+      "therapist_move": "opening assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I've been okay, I guess. Same as usual really. I keep telling myself I should feel better by now, but I don't know... it's like I'm stuck in this pattern where nothing really changes. I came today because I said I would, but honestly I'm not sure what good it's doing.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 6,
+        "hopefulness": 4,
+        "defensiveness": 3,
+        "engagement": 4
+      },
+      "internal_thought": "I want to try but I don't think this will actually help"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear that you're feeling stuck and questioning whether therapy is helping. That's actually quite common and understandable. Can you tell me more about what 'same as usual' looks like for you this week?",
+      "therapist_move": "empathic reflection and exploration"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Well, I go to work, I go through the motions with the kids when they're with me, but it all feels so mechanical. Like I'm just checking boxes off a list. Even when something nice happens, like my daughter showed me this drawing she made, I found myself thinking 'this won't last, she'll grow up and won't want to share things with me anymore.' It's like I can't just enjoy the moment.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "See, even good moments get ruined by my thinking"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're noticing a pattern where your mind jumps to predicting negative outcomes, even during positive moments with your daughter. In CBT, we call these 'automatic thoughts' - they pop up so quickly we barely notice them. What do you think might be driving that prediction that good moments won't last?",
+      "therapist_move": "psychoeducation and Socratic questioning"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I don't know, maybe because good things in my life really don't seem to last? I mean, look at my marriage - that fell apart. The pregnancy... that didn't last either. I guess I've learned not to get my hopes up because when things go wrong, it hurts so much more. But then I feel guilty because I'm not being present with my kids when I think like that.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 6,
+        "hopefulness": 2,
+        "defensiveness": 2,
+        "engagement": 6
+      },
+      "internal_thought": "It hurts to talk about this but maybe she needs to understand why I think this way"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "Thank you for sharing that with me, Grace. I can hear the pain in your voice when you talk about those losses. It makes complete sense that your mind would try to protect you from future hurt by expecting the worst. Let's explore this pattern a bit more - when you have the thought 'this won't last,' how does that affect how you feel in that moment with your daughter?",
+      "therapist_move": "empathic validation and exploration"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "It makes me feel sad, like there's this wall between us even when she's right there showing me something she's excited about. And then I get frustrated with myself because I know I should be happy, but instead I'm already mourning something that hasn't even happened yet. It's exhausting, really. Sometimes I wonder if she'd be better off spending more time with her dad because at least he doesn't have this cloud hanging over him.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "I'm failing her too, just like I failed at everything else"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I notice you're being quite hard on yourself, suggesting your daughter might be better off without you. Let's examine that thought for a moment. What evidence do you have that supports the idea that you're not good for your daughter? And what evidence might contradict that belief?",
+      "therapist_move": "examining evidence technique"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Well, she does still want to share things with me, and she gets excited when it's my weekend. But that could just be because kids adapt, you know? They make the best of whatever situation they're in. I worry that I'm not giving her the happy, carefree childhood she deserves. When I was her age, my mom was always worried about something too, and I remember feeling like I had to take care of her emotions.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Even the good things about our relationship might not be real"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You mentioned that your daughter gets excited for your weekends together, and that she still wants to share things with you. Those sound like pretty strong indicators that you matter to her and that she values your relationship. I'm also hearing you make a connection to your own childhood experience with your mother. How much do you think your current situation actually mirrors what you experienced as a child?",
+      "therapist_move": "highlighting positive evidence and exploration"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I suppose there are some differences. I mean, I'm not asking her to comfort me or anything like that. But I still worry that she can sense my sadness, you know? Kids are perceptive. Maybe I'm not as bad as my mom was, but that doesn't mean I'm good either. It's like I'm just... adequate at best. And adequate doesn't feel like enough when you're supposed to be someone's safe place.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I can see some differences but I still don't think I'm doing well enough"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I hear you saying 'adequate doesn't feel like enough.' That sounds like you have very high standards for yourself as a mother. Let me ask you this - if a friend came to you and described herself as a mother the way you just described yourself, what would you tell her? Would you agree that she's just 'adequate'?",
+      "therapist_move": "perspective-taking technique"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I'd probably tell her she's being too hard on herself. I'd say that showing up and caring about your kids' wellbeing is more than a lot of parents do. But it's different when it's me, you know? I have these expectations that I should be this happy, energetic mom who makes everything fun and magical. Instead, I'm just trying to get through each day without falling apart completely.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Logic doesn't apply to my situation the same way"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "That's a really insightful observation - you can extend compassion to others but struggle to give yourself that same kindness. This double standard is very common in depression. What do you think makes it 'different' when it's you? What makes you less deserving of that compassion you'd readily give a friend?",
+      "therapist_move": "challenging double standards"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I guess... maybe because I feel like I should know better? Like, I'm an adult, I should be able to handle things better than this. Other people go through hard times and they bounce back, but I just seem to get stuck. Maybe that's just who I am - someone who can't handle life's challenges very well. My ex-husband used to say I was too sensitive, that I made everything harder than it needed to be.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe he was right about me being too sensitive and dramatic"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I'm hearing your ex-husband's voice in some of what you're telling yourself about being 'too sensitive.' Let's think about this critically - is sensitivity necessarily a weakness? And more importantly, do you think someone going through a miscarriage and divorce should just 'bounce back' quickly? What would be a reasonable timeline for processing such significant losses?",
+      "therapist_move": "challenging internalized criticism"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "When you put it like that... I mean, I wouldn't expect someone else to just get over those things quickly. But I keep feeling like it's been long enough, like I should be moving on by now. Maybe sensitivity isn't always bad, but it feels like a liability when you can't seem to function normally. I go through my days at work helping customers with their banking, and I wonder if they can tell that I'm barely holding it together.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe she has a point but I still feel broken compared to everyone else"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're doing a remarkable job of functioning despite your pain - going to work, caring for your children, showing up here today. That takes tremendous strength. As we wrap up today, I'd like to suggest a small experiment. This week, when you notice yourself having that automatic thought 'this won't last' during a positive moment, could you try just acknowledging the thought without fighting it, but then gently redirecting your attention back to the present moment?",
+      "therapist_move": "behavioral experiment suggestion"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I can try that, I suppose. Though I'm not sure how successful I'll be - those thoughts feel so automatic, so true. But I guess there's no harm in trying. It might be nice to actually enjoy a moment with my kids without my brain immediately going to worst case scenarios. I just don't want to get my hopes up that this will actually change anything significant.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I'll try but I doubt it will make a real difference"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I appreciate your willingness to try, even while feeling uncertain about it. That skepticism is completely understandable given what you've been through. Let's set a realistic expectation - this isn't about dramatic change, just about noticing these patterns and perhaps creating small moments of presence. How does that feel as a starting point?",
+      "therapist_move": "setting realistic expectations"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "That feels more manageable, I guess. Small moments of presence... that doesn't sound as overwhelming as trying to completely change my thinking patterns. I suppose even if it only works once or twice this week, that would be something. Though part of me still thinks I'm just going through the motions and nothing will really be different.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "Even this small goal feels like it might not work for me"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "Even that doubt you're expressing shows you're engaging with the process, Grace. The fact that you're here, that you're willing to try something new despite your skepticism - that says something important about your commitment to your children and to yourself. Let's plan to check in about this experiment next week. Is there anything else that feels important to discuss before we end today?",
+      "therapist_move": "validation and session closure"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "No, I think that's enough for today. I'm feeling a bit drained, to be honest. Talking about all this stuff is harder than I thought it would be. But I'll try that thing you suggested about noticing the thoughts. I just hope I don't forget or give up on it by tomorrow. Sometimes I start things with good intentions but then life gets in the way.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 2,
+        "engagement": 5
+      },
+      "internal_thought": "This was exhausting and I'm not confident I can follow through"
+    }
+  ],
+  "persona_id": "P006",
+  "severity": "mild",
+  "therapist_orientation": "cbt",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0188",
+  "method": "claude_generated"
+}

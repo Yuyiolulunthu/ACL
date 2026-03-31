@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Nadia, thank you for coming in today. I know it's not always easy to take that first step. How are you feeling right now, in this moment?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here. Don't really know why though.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 1
+      },
+      "internal_thought": "This feels pointless already"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like there's some uncertainty about being here, and that's completely understandable. Sometimes we find ourselves in places without fully knowing why. What's been going on for you lately?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Everything's falling apart. Failed my certification exam, my husband left. Same old story.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "Why am I even bothering to explain this"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds like an enormous amount of loss and disappointment happening all at once. When you say 'same old story,' it feels like you might be experiencing this as part of a pattern?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I mess everything up. Always have.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 2
+      },
+      "internal_thought": "They're going to realize I'm hopeless"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I'm hearing such deep pain in what you're sharing, Nadia. It sounds like you're carrying a heavy burden of self-blame. Can you tell me more about what happened with the exam?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Studied for months. Wasn't good enough. Never is.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "What's the point in explaining more"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "Months of studying shows such dedication and effort on your part. It must have been devastating when the results didn't reflect all that work you put in. How did you feel when you found out?",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Like I should have expected it. I don't know why I even tried.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "They're just being nice because they have to be"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "There's something so painful in what you just said - this sense that disappointment is what you should expect, that trying itself feels futile. That must be an incredibly lonely place to be.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Everyone leaves eventually anyway.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 1
+      },
+      "internal_thought": "Just like they will too"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "That sounds like such a deep fear - that people will leave, that you'll be abandoned. With your separation happening around the same time as the exam, that must feel like confirmation of something you've been afraid of.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "He said I was too negative. Too much work.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Maybe he was right about me"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "Those words must have cut so deeply, especially coming from someone whose love and acceptance mattered so much to you. It sounds like they confirmed your worst fears about yourself.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Maybe he was right. Maybe I am too much work.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 2
+      },
+      "internal_thought": "I probably am impossible to love"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Nadia, I want you to know that sitting here with you, sharing your pain - you're not too much work. You're a person in tremendous pain, and that pain makes complete sense given what you've been through.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "You have to say that. It's your job.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 1
+      },
+      "internal_thought": "They don't really mean it"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I can understand why it might be hard to trust that what I'm saying is genuine. It sounds like you've learned to protect yourself by expecting the worst, by not believing in care or support.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Safer that way.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 1
+      },
+      "internal_thought": "At least I won't be disappointed again"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "That makes so much sense - if you don't hope, if you don't trust, then you can't be hurt again. It's a way of trying to protect yourself from more pain. I wonder if we might explore this more in our next session?",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I guess.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "I probably won't come back anyway"
+    }
+  ],
+  "persona_id": "P020",
+  "severity": "severe",
+  "therapist_orientation": "person_centered",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "D004",
+  "method": "claude_generated"
+}

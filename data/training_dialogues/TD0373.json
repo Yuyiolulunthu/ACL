@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hi Mei, thank you for coming in today. I know it takes courage to be here. How are you feeling right now, in this moment?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Fine, I guess.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 9,
+        "engagement": 3
+      },
+      "internal_thought": "They're just asking to be polite, they don't really want to know"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I can sense there might be more under that 'fine.' Sometimes when we say we're fine, there's a lot going on beneath the surface. What brought you here today?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "I failed the certification exam. Again. So my ex thinks I should talk to someone.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 4
+      },
+      "internal_thought": "Here I am talking about my failures to a stranger"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds really disappointing and frustrating. Failing an exam you've prepared for can be devastating. Can you tell me more about what this certification meant to you?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "It was supposed to help with work. But I screwed it up, like I always do.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "I'm just proving what everyone already knows about me"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I notice you said 'like I always do' - that sounds like a pattern you see in yourself. When you think about this exam failure, what specific thoughts go through your mind?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "That I'm stupid. That I wasted everyone's time. My kids... they probably think their mom's a loser too.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Now I'm just dumping all my problems on this person"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "Those are very harsh thoughts about yourself. When you think 'I'm stupid' and worry about what your children think, how does that make you feel physically and emotionally?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Heavy. Like I can't breathe right. Everything feels pointless.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Why am I even telling them this, it won't change anything"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "That sounds incredibly overwhelming. Let's look at the thought 'I'm stupid' - can you think of any evidence that might contradict that? What about your work as a mechanic, or other things you've accomplished?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I know this won't work. You're going to try to convince me I'm not worthless, but I already know how this ends.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "They probably think I'm being difficult now"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "It sounds like you've been hurt before, maybe by people who tried to help but it didn't feel genuine. I'm not here to convince you of anything - I'm curious about your own experiences. You've been working as a mechanic - that requires real skill and knowledge.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I guess I can fix cars okay. But that's different.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "Even when I admit something good, it doesn't feel real"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "How is fixing cars different from studying for an exam? Both require learning, problem-solving, applying knowledge under pressure. What makes one feel different from the other to you?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Cars don't judge you when you mess up. People do. The exam... it was people deciding I wasn't good enough.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "See, it all comes back to me not being good enough"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That's a really insightful distinction. It sounds like the exam felt personal - like it was about your worth as a person rather than just one test on one day. As we wrap up today, what feels most important for you to remember from our conversation?",
+      "therapist_move": "psychoeducation about depression"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I don't know. That I came, I guess. Even though I don't think it'll help.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "I'm just going through the motions here"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Coming here today, especially feeling the way you do, shows strength. I'd like to meet again next week. Between now and then, would you be willing to just notice when those 'I'm stupid' thoughts come up? No need to change them, just notice.",
+      "therapist_move": "homework assignments"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Sure. I mean, they're there all the time anyway.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Another week of feeling like this, another appointment to dread"
+    }
+  ],
+  "persona_id": "P049",
+  "severity": "severe",
+  "therapist_orientation": "cbt",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0373",
+  "method": "claude_generated"
+}

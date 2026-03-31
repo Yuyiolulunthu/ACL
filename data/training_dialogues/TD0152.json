@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Keiko. Thank you for coming in today. I know it can be difficult to take that first step. How are you feeling right now, being here?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Honestly? I feel like I'm wasting your time and mine. My mom practically forced me to come here, and I don't really see how talking is going to fix anything. I'm just... tired of everything, you know? My back hurts, I can't work, and I'm living with my parents like some kind of failure.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "Here I go again, complaining to another person who's going to judge me"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're carrying a heavy burden right now - dealing with chronic pain, unemployment, and feeling like you're not where you want to be in life. Those are real challenges. What's been the most difficult part of this situation for you?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "The worst part is feeling so useless. I used to manage an entire office, had my own apartment, felt like I was actually contributing something. Now I spend most days in bed because my back is killing me, and when I do try to do anything, I mess it up. Like last week I tried to help my mom with grocery shopping and I dropped a whole bag of eggs. I can't even do simple things anymore.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I'm already oversharing and she's going to think I'm pathetic"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "I can hear how painful this transition has been for you. From what you're describing, it sounds like you're measuring your worth by what you can accomplish physically. When you think about dropping those eggs, what thoughts went through your mind in that moment?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I immediately thought 'There you go again, Keiko, you can't even carry groceries without screwing up.' And then I felt this wave of shame because my mom had to clean it up, and she's already doing so much for me. It just confirmed what I already know - that I'm a burden on everyone around me.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "She's probably thinking the same thing - that I'm just making excuses"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "That's a very harsh interpretation of what happened. When you say 'there you go again,' it sounds like you see this as part of a pattern. Let's examine that thought - 'I can't even carry groceries without screwing up.' Is that thought completely true, or might there be other ways to look at what happened?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I mean, I guess accidents happen to everyone, but it feels different when you're already feeling like you're failing at everything else. It's not just the eggs - it's the job I lost because I couldn't sit at a desk for eight hours, it's the relationships that fell apart because I became too much work to deal with. The eggs were just another reminder that I'm not the person I used to be.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe she has a point, but she doesn't understand the bigger picture"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You mentioned that relationships fell apart because you became 'too much work.' Can you tell me more about that? What specifically happened in those relationships, and what evidence do you have that it was because you were 'too much work'?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Well, my boyfriend of three years broke up with me about six months after my diagnosis. He said he 'needed space' but I know it was because I wasn't fun anymore. I couldn't go hiking or dancing like we used to, and I was always complaining about pain or being too tired. My friends stopped inviting me places too. They probably got tired of me canceling plans or being a downer when I did show up.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "She's going to try to convince me they left for other reasons, but I know the truth"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "That sounds incredibly painful to lose those important relationships during such a difficult time. I'm wondering though - when your boyfriend said he needed space, did he specifically say it was because of your pain or because you weren't fun? And with your friends, have any of them actually told you they were tired of you?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "No, he didn't say that exactly, but what else could it be? Things were fine between us until I got sick. And my friends... they don't need to say it directly. Actions speak louder than words, right? The invitations just stopped coming. I can read between the lines. People don't want to be around someone who's constantly struggling.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "She's trying to make me doubt what I know is true, but I'm not stupid"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I understand that the timing of these changes feels very connected to your diagnosis, and that's a natural conclusion to draw. But let's consider some alternative explanations. Could there be other reasons relationships might change during major life transitions? And what might happen if we tested some of these beliefs by reaching out to a friend?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I suppose there could be other reasons, but reaching out feels terrifying. What if they confirm what I already suspect - that they're relieved I've been keeping my distance? I'd rather not know for sure than have it confirmed that I'm as toxic as I think I am. Besides, even if they were polite about it, I'd probably just end up disappointing them again anyway.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "The idea of reaching out makes me feel sick with anxiety"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "That fear of confirmation is understandable, and it's keeping you safe from potential hurt. But it's also keeping you isolated. What if we started smaller? Instead of a big revelation conversation, what about just sending a simple text to one person - maybe just asking how they're doing?",
+      "therapist_move": "behavioral activation suggestions"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I guess I could try that, but I'm already imagining how it'll go. Either they won't respond, which will hurt, or they'll give me some polite but distant reply that makes it clear they've moved on without me. I know I sound negative, but that's just been my experience lately. Everything I touch seems to fall apart.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I'm willing to consider it but I already know how this story ends"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I notice you're already predicting negative outcomes before even trying. This pattern of anticipating the worst - what we call catastrophic thinking - seems to be quite strong for you. What would it be like to approach that text with curiosity instead of certainty about the outcome?",
+      "therapist_move": "psychoeducation about depression"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Curiosity sounds nice in theory, but it's hard to be curious when you've been disappointed so many times. Maybe I am catastrophizing, but at least when I expect the worst, I'm prepared for it. Hope just sets you up for a harder fall. I've learned that the hard way over the past year.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "She's asking me to set myself up for more pain and calling it growth"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I can hear how much pain you've experienced, and how hope has felt dangerous. That's a very human response to repeated disappointments. For our next session, I'd like to propose we work on just noticing these prediction patterns - not changing them yet, just observing when they happen. Would you be willing to try that?",
+      "therapist_move": "homework assignments"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I suppose I could try to notice the patterns, though I'm not sure what good it'll do. It feels like I'm just observing myself drowning instead of actually swimming. But I guess it's something to focus on besides my back pain and how useless I feel. Maybe noticing won't make things worse, even if it doesn't make them better.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "I'll try this homework but I doubt it will change anything fundamental about my situation"
+    }
+  ],
+  "persona_id": "P013",
+  "severity": "mild",
+  "therapist_orientation": "cbt",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0152",
+  "method": "claude_generated"
+}

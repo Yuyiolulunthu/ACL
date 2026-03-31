@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Victor. Thank you for coming in today. I know we've talked before about how you've been feeling since your retirement. How are things going for you this week?",
+      "therapist_move": "opening check-in"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Well, same as always really. I'm just going through the motions. I keep thinking about how I used to have a purpose, you know? Now I just feel like I'm taking up space. My ex-wife even mentioned how I seem 'lost' when I picked up the kids last weekend. I guess everyone can see how pathetic I've become.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Here I go again, complaining about the same things. They probably think I'm just wallowing."
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear you saying that you feel like you're taking up space and that others see you as lost. That sounds really painful. When you think about having 'purpose' before, what specifically gave you that sense of meaning in your work?",
+      "therapist_move": "empathic reflection and exploration"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "I suppose it was the structure, the deadlines, knowing that people depended on me to get their finances sorted. But let's be honest, anyone could have done that job. I wasn't special or particularly good at it. Now that I'm retired, it's just obvious that I was replaceable all along. The company is probably running better without me.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Why am I even talking about this? It just confirms how unremarkable I am."
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "I notice you're interpreting your retirement as evidence that you were replaceable and not particularly good at your job. Let's examine that thought. What evidence do you have that supports the idea that anyone could have done your job?",
+      "therapist_move": "identifying automatic thoughts and Socratic questioning"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Well, they replaced me, didn't they? And I'm sure whoever took over is doing fine. Look, I appreciate what you're trying to do here, but this is just how retirement works. People move on, companies continue, and you realize you weren't as important as you thought. It's not a distortion, it's just reality.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "They're trying to make me feel better with logic, but they don't understand that some things are just true."
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I understand you see this as just reality, and I respect that perspective. At the same time, I'm curious - when you were working, did you ever receive positive feedback from clients or colleagues? Any recognition for your work?",
+      "therapist_move": "examining evidence and gentle challenging"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Sure, I got the occasional thank you, maybe a good performance review here and there. But that's just politeness, isn't it? People say nice things because they have to. I mean, what were they going to say - 'Victor, you're mediocre and we can't wait to get rid of you'? The real test is what happens when you're gone, and clearly I haven't been missed.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Even when there was positive feedback, I knew it wasn't genuine. People are just being polite."
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "So you're interpreting positive feedback as mere politeness, and the fact that life continues after retirement as proof you weren't valued. Victor, how do you think this way of interpreting events affects how you feel about yourself?",
+      "therapist_move": "cognitive restructuring and connecting thoughts to feelings"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "It makes me feel like garbage, obviously. But I'd rather see things clearly than delude myself. I spent years thinking I mattered, and look where that got me - sitting here feeling sorry for myself because reality finally caught up. Maybe if I'd been more realistic from the beginning, this wouldn't hurt so much now.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "At least I'm being honest about how worthless I feel. That has to count for something."
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I hear the pain in what you're saying, Victor. You mention wanting to see things 'clearly' versus 'deluding yourself.' Is it possible there might be a middle ground between thinking you're irreplaceable and thinking you're worthless?",
+      "therapist_move": "empathic validation and exploring alternative perspectives"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I suppose in theory, sure. But when I try to think of examples of this 'middle ground,' I come up empty. I look at my life now - no job, my kids visiting every other weekend, my ex-wife moving on with her life - and I just see someone who's become irrelevant. Maybe some people can find that middle ground, but it doesn't seem to apply to me.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I'm trying to be open to what they're saying, but when I look at my actual situation, it's hard to see anything positive."
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "Let's try a different approach. Instead of focusing on whether you matter to others, what activities or moments in your current life, however small, give you any sense of satisfaction or meaning? Even if it's temporary.",
+      "therapist_move": "behavioral activation and value exploration"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Honestly? There aren't many. Sometimes when I'm helping my kids with homework, there's a brief moment where I feel useful, but then I remember their mom probably explained it better later anyway. I used to enjoy reading, but now I just sit there thinking about how I'm wasting time when I should be doing something productive. Everything feels hollow.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "Even the few things that used to bring me joy feel meaningless now. I can't escape this feeling that I'm just going through the motions."
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You mentioned that moment helping your kids with homework where you felt useful, even briefly. What if we focused on that? Could we explore ways to build on those moments rather than dismissing them?",
+      "therapist_move": "behavioral activation and building on strengths"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I mean, I guess we could try, but what's the point? Those moments are so fleeting, and then reality sets in. Plus, I only see them every other weekend. It's not like I can build a whole sense of purpose around homework help twice a month. And honestly, they're getting older - soon they won't need me for that either.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "They're trying to help, but they don't understand that even the small good things in my life are temporary and limited."
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I notice you're already anticipating that your children won't need you in the future. That's a prediction about something that hasn't happened yet. What would it be like to focus on the present moment when you are helping them?",
+      "therapist_move": "challenging future-focused negative predictions"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I try to stay present, I really do. But it's hard when you know how these things go. Kids grow up, they become independent, they don't need their divorced dad hanging around. I've seen it happen to other guys. I'm not being negative, I'm being realistic about what happens when you're not the primary parent anymore.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I want to believe things could be different, but I've seen too many fathers become irrelevant to their children's lives."
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Victor, I want to acknowledge how difficult this transition has been for you. As we wrap up today, I'm wondering if you'd be willing to try a small experiment this week - just noticing those brief moments of connection with your kids without immediately dismissing them.",
+      "therapist_move": "validation and behavioral experiment assignment"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I suppose I could try that. Though I'm not sure what good it will do. I mean, noticing those moments doesn't change the fact that they're rare and getting rarer. But if you think it might help somehow, I'll give it a shot. I just don't want to get my hopes up for nothing.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "I'll try what they're suggesting, but I don't expect it to change anything fundamental about my situation."
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I appreciate your willingness to try, even with your reservations. That takes courage. Let's plan to discuss what you notice next week. Is there anything else on your mind before we finish today?",
+      "therapist_move": "reinforcement and session wrap-up"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Not really. I mean, we covered the usual territory - my retirement, feeling useless, the kids. Same old story, different week. I know you're trying to help, and I do appreciate that, but sometimes I wonder if I'm just one of those people who's destined to feel this way. Some people bounce back from setbacks, others don't.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "Another session where we talked in circles. Maybe I'm just not fixable."
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "I hear you feeling like you might be different from people who 'bounce back,' and I understand that discouragement. Change often happens slowly and in small steps. I'll see you next week, Victor.",
+      "therapist_move": "normalization and appointment confirmation"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "Yeah, I'll be here. Same time, same place, probably same problems. But I'll try that thing with noticing the moments with my kids, even though I doubt it'll make much difference. Thanks for listening, I guess. At least someone gets paid to care about my problems.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "Another week, another appointment where I dump my problems on someone who's professionally obligated to listen."
+    }
+  ],
+  "persona_id": "P035",
+  "severity": "mild",
+  "therapist_orientation": "cbt",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0403",
+  "method": "claude_generated"
+}

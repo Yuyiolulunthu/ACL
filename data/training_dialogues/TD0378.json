@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Thomas. Thank you for coming in today. I know it's been a few weeks since our last session. How have you been adjusting to the move to the new city?",
+      "therapist_move": "open-ended assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "It's been rough. I thought maybe a fresh start would help, but honestly, it just feels like the same problems in a different place. Maybe worse actually, because now I don't know anyone.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "Another therapist asking the same questions, expecting me to have some breakthrough"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you had hopes that the move might bring some positive changes, but instead you're feeling isolated and like the difficulties have followed you. Can you tell me more about what's been the hardest part of this transition?",
+      "therapist_move": "empathic reflection and exploration"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Everything, really. Work is the same stress but now I have no support system. The kids are struggling with the move too, and I feel like I'm failing them again.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 4
+      },
+      "internal_thought": "I'm just proving what a terrible father I am"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "I hear you saying that you feel like you're failing your children. That sounds like a really painful thought. What makes you feel that way specifically?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I don't know, just... they're having a hard time making friends, my daughter cried last week about missing her old school. I uprooted their whole lives for what? My own selfish reasons.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "I keep going over this same guilt, but I can't stop"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're carrying a lot of guilt about the impact of the move on your children. Let's explore this thought that you moved for 'selfish reasons.' What were the actual reasons you decided to relocate?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "The job opportunity was better, and honestly I needed to get away from all the reminders of the divorce. But that's exactly what I mean - I was thinking about myself, not them.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "See? Even when I try to explain, it just proves how selfish I am"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "So you moved for a better job opportunity and to create some distance from painful reminders. These sound like reasonable considerations for a parent to make. How do you think providing better financial stability for your children fits with being selfish?",
+      "therapist_move": "examining evidence against belief"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I guess... maybe the money part makes sense. But they didn't ask for this. They were settled and happy, and I disrupted all of that because I couldn't handle my own life falling apart.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe she has a point about the financial thing, but it still doesn't feel right"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I notice you acknowledged the financial benefits, but then quickly returned to the idea that you 'couldn't handle' things. What would it look like if we considered that you were actually handling a very difficult situation by making a practical decision for your family's future?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I don't know. That feels like making excuses. If I was really handling things, wouldn't my kids be adjusting better? Wouldn't I feel less anxious all the time?",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "She's trying to make me feel better, but that's not how reality works"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're using your current anxiety levels and your children's adjustment period as evidence that you made the wrong choice. But major life transitions typically involve several months of adjustment for everyone involved. What would be realistic expectations for this timeline?",
+      "therapist_move": "psychoeducation and challenging unrealistic expectations"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Maybe a few months, I guess. But it's been two months already and I still feel like I'm drowning. I wake up every morning with this panic about whether I've ruined everything.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I'm being vulnerable but it feels scary to admit how bad it really is"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "That morning panic sounds incredibly overwhelming. When you wake up with those thoughts about ruining everything, what specific scenarios are you imagining? What does 'ruining everything' look like in your mind?",
+      "therapist_move": "exploring catastrophic thinking"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "That my kids will resent me forever. That they'll choose to live with their mom full-time and I'll lose them completely. That this whole thing will just prove that I can't make good decisions for anyone.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "These fears feel so real, like they're already happening"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "These are some very painful and scary thoughts, Thomas. Let's examine this prediction that your children will resent you forever. What evidence do you have that supports this fear, and what evidence might contradict it?",
+      "therapist_move": "examining evidence for and against catastrophic predictions"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Well, they're not happy right now, that's for sure. But I guess... they still want to spend time with me when they're here. My son even asked if we could explore the new neighborhood together last weekend.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I can see some good things, but they feel so fragile compared to the fear"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That's a significant observation - your son wanting to explore with you suggests he's looking to connect and maybe even see some positives in the move. For our remaining time today, I'd like to suggest we work on monitoring these catastrophic morning thoughts. Would you be willing to try keeping track of them this week?",
+      "therapist_move": "behavioral activation suggestion"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I suppose I could try that. Though honestly, I'm not sure writing them down will make them any less true. Sometimes I think I'm just seeing things clearly for once.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Another homework assignment that probably won't change anything"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I understand your skepticism about whether tracking will help. The goal isn't necessarily to make the thoughts less true, but to begin noticing patterns in when they occur and how intense they are. Sometimes that awareness alone can give us more information to work with. What feels most manageable for you this week?",
+      "therapist_move": "addressing resistance and collaborative planning"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I guess I could just jot down when the panic hits in the morning. Keep it simple. Though I have a feeling it's going to be every single day.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "At least she's not pushing me to be more optimistic about this"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "That sounds like a very reasonable start - just noting when the morning panic occurs. Even if it is every day, that information will be valuable. We're coming to the end of our time today. How are you feeling about what we've discussed?",
+      "therapist_move": "session summary and check-in"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I don't know, the same I guess. It helps to talk about it, but I still feel like I'm stuck in the same cycle. Maybe that's just how it's going to be for a while.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "Nothing really changes, but at least someone listened"
+    }
+  ],
+  "persona_id": "P009",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0378",
+  "method": "claude_generated"
+}

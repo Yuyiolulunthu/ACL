@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hi Erik, it's good to see you today. How have you been feeling since our last session?",
+      "therapist_move": "open-ended assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Not great, honestly. The bullying at work is still happening and I just feel like I'm falling apart. I don't know why I even bother trying anymore.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Here I am complaining again, they probably think I'm pathetic"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I can hear how much pain you're in right now. It sounds like the situation at work is really taking a toll on you. Can you tell me what specifically happened this week?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My supervisor made another comment about my research being 'amateur hour' in front of the whole lab. Everyone just stared at me like I was some kind of failure.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "I can still feel their eyes on me, judging me"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That must have been incredibly humiliating and hurtful. When your supervisor said that, what thoughts were going through your mind in that moment?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I immediately thought 'here we go again, I'm going to mess this up.' Then I started thinking that everyone else in the lab handles criticism fine, so what's wrong with me?",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Even talking about it makes me feel like a loser"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "Those are some really harsh thoughts you're having about yourself. Let's examine that thought 'what's wrong with me?' - what evidence do you have that supports this belief?",
+      "therapist_move": "examining evidence for beliefs"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Well, I mean, look at the evidence. I'm constantly getting criticized, my fianc\u00e9e has to deal with my constant negativity, and I can't even handle basic graduate school stress without falling apart.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "The evidence is pretty clear - I'm just not cut out for this"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I notice you're collecting all the negative evidence about yourself. What about evidence that might contradict this view? For instance, you mentioned you're engaged - what does your fianc\u00e9e see in you?",
+      "therapist_move": "examining evidence against beliefs"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I don't know, maybe she just feels sorry for me. Or maybe she hasn't figured out yet that she could do so much better than me.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 4
+      },
+      "internal_thought": "She'll leave eventually when she realizes what I really am"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "That's quite an assumption about her motivations. Have you asked her directly what she values about you, or are you mind-reading what she might be thinking?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I guess I haven't asked her directly. But why would I want to put her in that awkward position? She'd probably just lie to make me feel better anyway.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "I can't risk hearing the truth from her"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "So you're protecting yourself from potential disappointment by not asking, but you're also assuming the worst outcome. What if we designed a small experiment where you could test this belief in a safe way?",
+      "therapist_move": "behavioral experiment suggestion"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I don't know... these experiments never really work for me. I already know what's going to happen - I'll just get more proof that I'm not good enough.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "Why do they always want me to set myself up for more disappointment?"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I understand you're feeling skeptical about trying something new. That's actually a pretty normal response when we're feeling depressed. What would need to be different for you to feel like it might be worth trying?",
+      "therapist_move": "addressing resistance"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I guess... maybe if there was a way to do it that didn't feel like such a big risk. But honestly, I'm just so tired of getting my hopes up only to be let down again.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Maybe they're trying to help, but I've been hurt too many times"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That makes complete sense - you've been hurt before and you're protecting yourself. What if we started really small, maybe just noticing when your fianc\u00e9e says something positive about you, without having to ask her anything directly?",
+      "therapist_move": "behavioral activation suggestion"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I suppose I could try that. But she probably doesn't say positive things very often anyway. I'm usually just bringing her down with all my problems.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "Even when I try to be open to help, I just spiral back to the same thoughts"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "There's that harsh self-criticism again. Let's keep track of these patterns we're noticing - the way you automatically assume negative outcomes. Would you be willing to write down these thoughts when they happen this week?",
+      "therapist_move": "homework assignment"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Yeah, I can try to write them down. Though I'll probably forget or do it wrong somehow.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "I can't even commit to simple homework without expecting to fail"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "Even noticing that thought pattern - 'I'll probably do it wrong' - is actually progress in itself. Let's plan to check in next week about what you observed, and remember, there's no wrong way to do this exercise.",
+      "therapist_move": "normalizing and planning"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Okay, I'll try. I just hope something changes eventually because I'm getting pretty tired of feeling like this all the time.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 4
+      },
+      "internal_thought": "Another week, another homework assignment that probably won't make any difference"
+    }
+  ],
+  "persona_id": "P028",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0304",
+  "method": "claude_generated"
+}

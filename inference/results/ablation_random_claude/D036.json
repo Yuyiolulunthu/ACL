@@ -1,0 +1,139 @@
+{
+  "method": "ablation_random",
+  "generator": "claude",
+  "dialogue_id": "D036",
+  "persona_id": "P042",
+  "severity": "severe",
+  "turns": [
+    {
+      "turn_id": 1,
+      "therapist_utterance": "Good morning, Ahmed. I'm glad you made it in today. How are you feeling as we begin our session?",
+      "patient_response": "I'm here. That's about it.",
+      "strategy_selected": "minimal_response",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 3,
+      "therapist_utterance": "I notice you sound quite low today. Can you tell me what's been going on for you since our last session?",
+      "patient_response": "*shrugs slightly* Same as always, really. Work, home, sleep... repeat. Had a couple people at the library try to make small talk this week, but I just... I don't know. I can't do the whole pretending to be interested thing anymore. \n\n*pauses, looking down*\n\nMy sister texted asking if I wanted to come to dinner this weekend. I'll probably make some excuse. It's easier for everyone that way.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 5,
+      "therapist_utterance": "That sounds exhausting - feeling stuck in that cycle. I'm wondering about your relationship with Sarah. How have things been between you two lately?",
+      "patient_response": "*shifts uncomfortably in chair*\n\nSarah's... she's been patient, I guess. Too patient. She keeps trying to get me to do things - go for walks, watch movies together, whatever. But I can see it in her eyes now, you know? That look of... frustration. Or maybe pity. I'm not sure which is worse.\n\n*rubs forehead*\n\nShe said something the other day about how I \"used to be different.\" I mean, she's right. I used to actually contribute something to the relationship. Now I'm just... this weight she's carrying around. She deserves better than having to tiptoe around my moods all the time.\n\n*looks up briefly, then back down*\n\nI keep waiting for her to finally realize it's not worth it anymore.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 7,
+      "therapist_utterance": "You say she deserves better - that suggests you see yourself as somehow inadequate or harmful to her. I'm curious about where this belief about yourself comes from.",
+      "patient_response": "*stares at hands for a long moment*\n\nWhere does it come from? I mean... look at the evidence. Three years ago when we started dating, I was actually... I had energy, I made her laugh. We'd stay up talking for hours about books, about traveling, stupid things that felt important.\n\n*voice gets quieter*\n\nBut then my dad got sick, and I just... I should have handled it better. I should have been stronger for her, for my family. Instead I fell apart. And even after he passed, I couldn't... I couldn't get back to who I was.\n\n*long pause, then continues with slight agitation*\n\nShe used to light up when I'd walk in the room. Now she just looks worried. Always asking if I'm okay, if I need anything. That's not a girlfriend, that's a caretaker. I turned her into my caretaker.\n\n*shakes head*\n\nI keep thinking about this one night last month when she suggested we go out for dinner, somewhere nice. And I just... I couldn't even pretend to be enthusiastic. The look on her face when I said I was too tired... I should have just said yes. I should have tried harder.",
+      "strategy_selected": "rumination",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 9,
+      "therapist_utterance": "Your father's death was a profound loss, Ahmed. I wonder if there's something about how you experienced that loss that connects to these feelings about not being good enough for Sarah.",
+      "patient_response": "*looks away, jaw tightening slightly*\n\nI don't know. Maybe.\n\n*long silence, then quietly*\n\nHe always said I was too sensitive. Said I needed to toughen up if I was going to make it in the world. Guess he was right about that.",
+      "strategy_selected": "minimal_response",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 11,
+      "therapist_utterance": "It sounds like you carry a lot of guilt about your father's illness. Tell me more about what you mean by not being able to help him.",
+      "patient_response": "*takes a shaky breath, voice becoming more strained*\n\nI was supposed to be there for him. He... he didn't ask for much, you know? Never did. But when he got diagnosed, I could see he was scared. Really scared, even though he tried to hide it.\n\n*fidgets with sleeve*\n\nI visited every week at first, but watching him get smaller, weaker... I started making excuses. Work was busy, or I wasn't feeling well. The truth is I couldn't handle seeing him like that. I was a coward.\n\n*voice drops to almost a whisper*\n\nThe last month, Sarah had to practically drag me to visit. She'd sit there and talk to him about books, about the library, things I should have been talking to him about. She was better at being his son than I was.\n\n*long pause, then with bitter self-recrimination*\n\nWhen he died, I wasn't even there. I was at home having some kind of... breakdown, I guess. Sarah was the one who got the call from my mom. She had to drive over and tell me my own father was gone.\n\n*shakes head slowly*\n\nWhat kind of son does that? He needed me to be strong, and I completely failed him. Just like I'm failing everyone else now.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 13,
+      "therapist_utterance": "That word 'useless' - it's quite harsh. I'm wondering if this is how you've felt about yourself for a long time, perhaps even before your father became ill.",
+      "patient_response": "*shifts uncomfortably, barely looking up*\n\nI don't know.\n\n*pause*\n\nMaybe.",
+      "strategy_selected": "minimal_response",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 15,
+      "therapist_utterance": "I notice when we get close to examining these feelings, you pull back. It's like there's a part of you that protects against looking too closely at the pain.",
+      "patient_response": "*face tightens, looks down at floor*\n\nOf course I pull back. What's the point of \"examining\" it? You think talking about how broken I am is going to magically fix something?\n\n*voice gets quieter but more bitter*\n\nI know what this is. This is where you try to convince me that my feelings aren't real, that it's all just \"distorted thinking\" or whatever. That if I just challenge my thoughts enough, I'll suddenly realize I'm actually a good person who deserves love.\n\n*shakes head slowly*\n\nBut some things are just true. I *did* abandon my father when he needed me most. I *am* dragging Sarah down. These aren't \"cognitive distortions\" - they're facts.\n\n*long pause, then barely audible*\n\nYou want me to look closely at the pain? Fine. The pain is knowing that everyone who gets close to me ends up worse off. The pain is knowing that no matter how hard I try to be better, I'll just disappoint them again. \n\n*finally looks up briefly, then away*\n\nSo yeah, I pull back. Because the closer you look, the clearer it becomes that some people just... aren't meant to be happy. And maybe it's better if I just accept that instead of pretending therapy is going to change anything.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 17,
+      "therapist_utterance": "You're right - talking won't bring him back. But perhaps it might help you understand why you're so convinced you're destined to disappoint everyone you care about, including Sarah.",
+      "patient_response": "*lets out a hollow laugh, shaking head*\n\nUnderstand it? I already understand it perfectly. I disappoint people because that's what I do. It's not some mystery that needs solving.\n\n*voice becomes more agitated*\n\nAnd bringing up Sarah... of course you'd go there. You want me to \"examine\" why I think I'm hurting her? Look around - she's engaged to someone who can barely get out of bed most days. Someone who she has to take care of like a child.\n\n*grips hands together tightly*\n\nShe should be planning her wedding, being excited about her future. Instead she's... she's managing my medication schedule and checking on me every few hours like I'm some kind of suicide risk.\n\n*voice cracks slightly*\n\nYou think understanding why I feel this way is going to change the fact that she'd be better off without me? That maybe she stays out of some misplaced sense of duty or pity?\n\n*looks directly at therapist for a brief moment, eyes filled with pain*\n\nThe worst part is, she probably doesn't even realize it yet. But she will. They always do, eventually. And when she finally leaves - and she will - at least I'll know I saw it coming.\n\n*voice drops to a whisper*\n\nSo no, understanding won't help. It'll just give me more reasons to see how right I've been",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 19,
+      "therapist_utterance": "We're going to need to stop for today, but I want you to know that this belief you have - that you inevitably disappoint people - this is something we can continue to explore. There's more to understand here.",
+      "patient_response": "*stares at the floor for a long moment, then lets out a quiet, bitter sigh*\n\nRight. \"Explore.\" \n\n*stands up slowly, movements heavy*\n\nYou know what's going to happen, don't you? We'll keep having these sessions, you'll keep asking me to \"examine\" things, and I'll keep talking in circles about the same problems. Meanwhile, Sarah will keep pretending everything's fine until she can't anymore.\n\n*pauses at the door, not turning around*\n\nAnd in a few months, when she's finally had enough and leaves, you'll probably tell me it's because I \"pushed her away with my negative thinking\" or something. Like it's still somehow my fault for seeing it coming instead of just... being blindly optimistic.\n\n*finally turns back briefly, voice flat*\n\nBut sure. We can \"continue to explore\" how I disappoint people. Maybe by the time we're done exploring, there won't be anyone left to disappoint.\n\n*reaches for door handle*\n\nSame time next week, I guess. Sarah will make sure I'm here.\n\n*mutters under breath as opening door*\n\nThere's always more to understand. Never anything that actually changes, just... more to understand.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 9,
+        "engagement": 1
+      }
+    }
+  ]
+}

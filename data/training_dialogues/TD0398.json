@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Rachel. Thank you for coming in today. I'm wondering how you're feeling right now, being here in this space with me.",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I guess I'm here, which is something. Though I'm not really sure what the point is. I mean, I've tried talking to people before and it never really changes anything. I just end up feeling worse about myself afterward.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Here we go again, another person who thinks they can fix me"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you've had some difficult experiences with reaching out to others before, and there's a part of you that's questioning whether this will be different. That makes complete sense given what you've been through.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Yeah, well, it's not just that. Moving to this new city has been... I don't know, harder than I thought it would be. I'm a teacher, so I should be good with people, right? But I just feel so isolated here. Like I'm watching everyone else live their lives while I'm stuck behind glass.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Why am I even telling them this? They probably think I'm pathetic"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That image of being stuck behind glass while watching others live their lives - that sounds incredibly lonely and painful. The move was supposed to be a fresh start, perhaps, but it's brought up feelings of isolation instead.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Exactly. And the thing is, I know I should be putting myself out there more, joining clubs or whatever, but every time I think about it, I just... I can't. What if they don't like me? What if I say something stupid? I'd rather just stay home where I can't mess anything up.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "They're probably judging me for being such a coward"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "There's this really strong fear that comes up when you think about connecting with new people - a fear of being rejected or not being good enough. And staying home feels safer, even though it keeps you in that isolation you were describing.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "It's not just fear, though. It's like... I know how this story ends. I'll try to make friends, maybe it'll work for a little while, but eventually they'll see who I really am and they'll pull away. It happened with my ex-boyfriend, it happened with friends back home. There's something fundamentally wrong with me that drives people away.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "I'm just confirming what everyone already knows about me"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You're carrying this deep belief that there's something fundamentally flawed about you, and that belief is so powerful it feels like a certainty - like you already know the ending before the story even begins. That must be exhausting to carry.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "It is exhausting. And the worst part is that I can see other people - my students, colleagues, people at the grocery store - and they all seem to navigate relationships so easily. They laugh, they connect, they belong somewhere. Meanwhile, I'm analyzing every interaction, wondering what I did wrong, why I'm not enough.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Even talking about this makes me feel more pathetic"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You're watching others and it seems effortless for them, while for you every interaction feels like it's under a microscope. There's this constant self-monitoring, this voice asking 'what did I do wrong?' That sounds incredibly draining.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "That voice never stops. Even now, sitting here, part of me is thinking about how I'm probably boring you, or taking up time you could be spending with someone who actually has a chance of getting better. I don't even know why I made this appointment.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I should probably just leave and stop wasting their time"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "Even here, in this moment, that critical voice is active - questioning your worth, questioning whether you deserve this time and attention. I'm struck by how present you are despite that voice, how you're still here sharing these painful experiences with me.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I guess I'm here because some tiny part of me still hopes things could be different, even though I know better. But hope feels dangerous, you know? Every time I've allowed myself to hope - about relationships, about fitting in somewhere, about being happy - it just leads to more disappointment.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I shouldn't have admitted that I still hope sometimes"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "There's this part of you that still holds hope, despite all the disappointments you've experienced. And yet hope feels risky because it's been followed by pain before. It makes sense that you'd be cautious with something so precious.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Precious... I never thought of it that way. But maybe that's the problem - I'm too careful with everything. I'm so afraid of being hurt that I don't really try anymore. And then I get angry at myself for not trying, which just makes everything worse.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "This is just another cycle I'm stuck in"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You're caught in this painful cycle - protecting yourself from hurt by not trying, then criticizing yourself for that protection. It's like you're trapped between two forms of pain, and neither feels safe.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Exactly. And I know talking about it here isn't going to magically fix that cycle. I'll probably leave here today and go home to my empty apartment and feel just as stuck as I did when I walked in. That's just how it is for people like me.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "I knew this wouldn't help - nothing ever does"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "You're preparing yourself for disappointment, for this conversation to not make a difference. There's wisdom in that protection, even if it also keeps you feeling stuck. I wonder what it's like to sit with both - the protection and the stuckness.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "It's exhausting, honestly. Sometimes I think it would be easier if I could just accept that this is who I am - someone who doesn't get to have the things other people have. But then I get mad at myself for giving up, and the whole thing starts over again.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I'm just going in circles like always"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "As we're coming to the end of our time today, I'm aware of how much you've shared - the loneliness, the fear, the exhausting cycles you find yourself in. You've been incredibly brave in expressing all of this, even while that critical voice was active.",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I don't feel brave. I feel like I just spent an hour complaining about my life without anything changing. I'll probably go back to avoiding people and feeling sorry for myself. But I guess... maybe I'll think about coming back next week. Though I can't promise I won't cancel.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "At least they listened, even if nothing will change"
+    }
+  ],
+  "persona_id": "P016",
+  "severity": "mild",
+  "therapist_orientation": "person_centered",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0398",
+  "method": "claude_generated"
+}

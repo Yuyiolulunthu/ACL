@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hi Michael, thank you for coming in today. I can see this might not be easy for you. How are you feeling right now, being here?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm not really sure why I'm here, to be honest. My wife insisted I come after... after what happened with the exam. I guess I'm fine, just tired from work.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 4,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "I shouldn't burden them with my problems, they probably have real patients to deal with"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like your wife cares about you and was concerned enough to encourage you to come. You mentioned an exam - that seems to have been significant for you. What was that experience like?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "It was just a nursing certification exam. I failed it, which I guess proves what everyone probably already knew - that I'm not cut out for this. My back was killing me that day, but that's just an excuse, isn't it?",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "They're going to see right through me and realize I'm just making excuses for being incompetent"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like failing that exam has been really hard on you, and you're being quite harsh with yourself about it. Chronic pain can absolutely affect concentration and performance - that's not just an excuse, it's a real challenge you're dealing with.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Maybe, but other people manage just fine with their problems. I see patients every day who are dealing with way worse than a sore back, and they don't fall apart. It just shows I'm weak.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "They're just being polite - anyone can see I'm pathetic compared to my patients"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You work as a nurse, caring for others every day, even while dealing with your own pain. That actually sounds like incredible strength to me. What do you think it means to be weak?",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Being weak means... I don't know, not being able to handle what life throws at you. Not being the provider and protector my family needs. My kids deserve a father who has his act together, not someone who can't even pass a basic exam.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I'm failing them every day and they deserve so much better"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I can hear how much you love your children and how important it is to you to be there for them. It sounds like this exam failure has connected to some deeper fears about not being good enough for the people you care about.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Well, yeah, I suppose that's one way to analyze it. But analyzing doesn't change the facts - I failed, my wife had to comfort me like I'm some kind of child, and I'm probably going to fail again when I retake it.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "This therapy talk doesn't change reality - I'm still the same failure I was when I walked in"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You're right that we can't change what happened with the exam. But I'm curious about this expectation that you'll fail again. What makes you so certain of that outcome?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Because that's what happens to me. I get my hopes up, I try something important, and then it falls apart. It's like there's this pattern - nothing good lasts in my life. Even when things seem okay for a while, something always goes wrong.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Why am I even bothering to explain this? They'll see the pattern too and realize I'm right"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "That sounds like such a heavy burden to carry - this belief that good things won't last for you. When you look at your life, are there times when you felt capable or successful, even if they didn't last as long as you wanted?",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I guess... when I first became a nurse, I felt proud for maybe a month. But then I started noticing how much better everyone else was, how they seemed to know things I didn't. Even my marriage - we were happy at first, but now she has to deal with this mess that I am.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe there were good moments, but they just prove how far I've fallen since then"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You did experience pride and happiness - those feelings were real, even if they changed over time. It sounds like you're viewing your wife's support as her 'dealing with a mess' rather than her choosing to love and support you through difficult times.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Maybe she loves me, but love doesn't mean she's not disappointed. I can see it in her eyes when I come home defeated again, when my back hurts so much I can barely help with the kids. She married someone she thought had potential.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "She's too kind to say it, but I know I'm not the man she thought she was marrying"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're interpreting what you see in her eyes through the lens of your own disappointment in yourself. Have you ever asked her directly how she feels, rather than assuming you know?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "No, because what if I'm right? What if she confirms what I already suspect? At least now there's some uncertainty. Besides, she'd probably just lie to protect my feelings anyway.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "I can't handle hearing the truth from her - it would destroy what little I have left"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That fear of confirmation is so understandable - it feels safer to live with uncertainty than risk hearing something painful. At the same time, you're already living with the pain of assuming the worst. Our time is nearly up for today - what has this conversation brought up for you?",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I don't know... it's exhausting talking about all this. I guess I see why my wife wanted me to come, but I'm not sure anything has really changed. I still failed that exam, my back still hurts, and I still feel like I'm disappointing everyone.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "This was probably a waste of time - I'm the same broken person I was an hour ago"
+    }
+  ],
+  "persona_id": "P039",
+  "severity": "moderate",
+  "therapist_orientation": "person_centered",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0297",
+  "method": "claude_generated"
+}

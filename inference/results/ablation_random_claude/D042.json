@@ -1,0 +1,152 @@
+{
+  "method": "ablation_random",
+  "generator": "claude",
+  "dialogue_id": "D042",
+  "persona_id": "P014",
+  "severity": "moderate",
+  "turns": [
+    {
+      "turn_id": 1,
+      "therapist_utterance": "Good morning, James. I appreciate you coming in today. How are you feeling right now, and what's been on your mind since we last spoke?",
+      "patient_response": "*sits hunched forward slightly, looking down at my hands*\n\nMorning... I guess. \n\n*pauses, then looks up briefly before looking away again*\n\nI don't know... it's been hard. Really hard. I keep thinking about what we talked about last time, about trying to... I don't know, feel better or whatever. But it's like...\n\n*voice gets quieter*\n\nIt's like there's this constant weight in my chest, you know? Like someone's sitting on it and I can't breathe right. And it never goes away. I wake up with it, I go to work with it, I come home with it. \n\n*rubs face with both hands*\n\nI was at the job site yesterday and the guys were all joking around, having a good time, and I just... I couldn't. I tried to laugh along but it felt so fake. Like I was watching them through glass or something. They get to be happy and I'm just... empty.\n\n*voice breaks slightly*\n\nSometimes I wonder if this is just how I am. If other people got something I didn't get. Because I can't remember the last time I felt... I don't know... light? Like, actually okay inside instead of just pretending to be okay.\n\n*looks up with tired, sad eyes*\n\nDoes that make sense? This feeling like I'm drowning but everyone else is",
+      "strategy_selected": "emotional_expression",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 7,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 3,
+      "therapist_utterance": "It sounds like work has been weighing heavily on your mind. You mentioned feeling stuck in a loop - can you tell me more about what that looks like for you day to day?",
+      "patient_response": "*shifts uncomfortably in the chair, picking at a callus on my hand*\n\nYeah... it's like... every morning my alarm goes off at 5:30 and for just a split second, before I'm fully awake, I forget. I forget how heavy everything feels. But then it all comes crashing back and I just... \n\n*voice gets flat and monotone*\n\nI drag myself out of bed, same routine. Coffee that tastes like nothing. Drive to the site listening to the radio but not really hearing it. Clock in, put on my hard hat, and just... go through the motions.\n\n*looks down*\n\nThe other guys, they talk about their weekend plans, their girlfriends, their kids. And I just nod along like I have anything to contribute. But inside I'm thinking... what's the point? They're building something, creating something. I'm just... there. Moving concrete blocks around.\n\n*voice gets quieter*\n\nAnd then I come home to my empty apartment and sit on the couch and think about how I did it again - another day of pretending to be a functioning person. And tomorrow I'll do it all over again because... what else am I gonna do?\n\n*pause, then looks up briefly with a hint of uncertainty*\n\nI mean... maybe there's something I could try different, but... I don't know. It feels like I",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 7,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 5,
+      "therapist_utterance": "I hear you calling yourself worthless, James. That's a very harsh judgment to place on yourself. What evidence do you have that supports this belief about yourself?",
+      "patient_response": "*shifts back in chair, expression becoming more guarded*\n\nEvidence? \n\n*lets out a bitter, quiet laugh*\n\nI mean... look around. I'm 26 and I've got nothing to show for it. Still renting the same crappy studio apartment I moved into after high school. My dad always said I'd never amount to anything and... here we are.\n\n*voice becomes more defensive, but still quiet*\n\nAnd it's not like I haven't tried things before. I tried going to community college - dropped out after a semester. Tried dating - that was a disaster. Sarah lasted three months before she figured out what everyone else knows.\n\n*looks away*\n\nLook, I know what you're doing. You're trying to get me to see the \"positive evidence\" or whatever. But I've heard this before from other people. \"Oh James, you're being too hard on yourself. You're a good person.\" But if that were true, wouldn't my life look different by now?\n\n*shakes head slightly*\n\nI get up, I go to work, I come home. That's not evidence of worth, that's just... existing. And barely at that. The guys at work don't invite me out anymore because they know I'll just bring the mood down.\n\n*voice gets quieter, more resigned*\n\nSometimes the truth is just the truth, you know?",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 3,
+        "defensiveness": 7,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 7,
+      "therapist_utterance": "I can see how those circumstances would be really difficult. Let's look at this differently - are there any aspects of your life or qualities about yourself that might contradict the idea that you're worthless?",
+      "patient_response": "*looks uncomfortable, fidgets with my hands*\n\nI... I don't really want to get into all that right now.\n\n*glances at the clock on the wall*\n\nActually, can we talk about something else? This whole thing is just... it's making me feel worse, not better. Like when you poke at a bruise, you know?\n\n*shifts in chair, voice becoming more distant*\n\nI've been having trouble sleeping again. That's probably more important to figure out than... whatever this is. I was up until like 3 AM last night just staring at the ceiling. And then I had to get up for work and I could barely function.\n\n*rubs temples*\n\nMaybe we could talk about that instead? The sleep thing is actually affecting my job performance and I can't afford to mess that up. My supervisor already thinks I'm unreliable.\n\n*looks toward the window*\n\nOr we could talk about... I don't know, something practical. Like how to get through the day without feeling like I'm drowning. This other stuff, it just... it hurts too much to dig into right now.\n\n*voice gets quieter*\n\nCan we just... not go there today?",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 3,
+        "defensiveness": 7,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 9,
+      "therapist_utterance": "It's significant that you mention being a good dad - that takes effort and care. What does 'going through the motions' look like when you're with your children?",
+      "patient_response": "*looks confused, frowning slightly*\n\nWhat? I... I don't have kids. \n\n*pauses, looking at you with a mixture of confusion and hurt*\n\nI think you're mixing me up with someone else. I've never been a dad. Hell, I can barely take care of myself, let alone...\n\n*voice gets quieter, more bitter*\n\nThat's just another thing I've screwed up, actually. Most guys my age, they've got families, kids calling them daddy. Me? I can't even keep a girlfriend for more than a few months.\n\n*looks down at hands*\n\nSarah used to talk about wanting kids someday, but then she figured out what kind of person I really am and... yeah. That ended real quick.\n\n*glances back up briefly*\n\nSo no, no kids. Just me and my empty apartment and my TV dinners. \n\n*voice becomes flat again*\n\nIs that... were you thinking of someone else? Because that just makes this whole thing feel even more pointless if you can't even keep track of who I am.",
+      "strategy_selected": "minimal_response",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 3,
+        "defensiveness": 7,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 11,
+      "therapist_utterance": "That feeling of pretending can be exhausting. But let me ask you this - when you take them to the park and help with homework, do you think your children experience you as broken, or do they experience a father who cares about them?",
+      "patient_response": "*stares at you with growing confusion and frustration*\n\nI... what are you talking about? I just told you I don't have kids. There's no park, there's no homework, there's no... \n\n*voice gets more agitated*\n\nAre you even listening to me? I said I don't have children. I've never been a father. I can't even... I mean, who would want to have kids with someone like me anyway?\n\n*runs hands through hair, looking genuinely distressed*\n\nThis is exactly what I'm talking about. Even here, even when I'm trying to... I can't even get heard properly. You're asking me about some fantasy life where I'm taking kids to parks when I just told you I come home to an empty apartment every night.\n\n*voice cracks slightly*\n\nDo you see how this just proves everything? Even when I try to reach out, even when I come here and try to talk, I'm just... invisible. You're having a conversation with someone who doesn't exist.\n\n*looks away, voice becoming resigned and flat*\n\nMaybe we should just... maybe this was a mistake. If you can't even remember who I am from one minute to the next, what's the point?\n\n*slumps back in chair*\n\nThis is just like everything else in my life.",
+      "strategy_selected": "rumination",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 3,
+        "defensiveness": 9,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 13,
+      "therapist_utterance": "You're right that changing how we think doesn't immediately change how we feel. But I'm curious about this thought 'everything's pointless' - when you're helping your child with homework, does that specific moment feel pointless to you?",
+      "patient_response": "*sits up straighter, voice becoming sharp with frustration*\n\nWhat is wrong with you? I DON'T HAVE A CHILD! \n\n*voice cracks with emotion*\n\nI've told you three times now - I don't have kids! There is no homework, there is no child, there's nothing!\n\n*starts to tear up, voice breaking*\n\nThis is... this is exactly why I shouldn't have come here. Even when I try to get help, even when I force myself to show up and try to talk about how empty everything feels, you can't even... you're not even here with me.\n\n*wipes at eyes roughly*\n\nDo you have any idea how that feels? To be sitting here, trying to explain how alone I am, how worthless I feel, and you keep asking me about some imaginary family? \n\n*voice becomes raw and vulnerable*\n\nI wake up every morning in a bed by myself. I eat dinner alone watching reruns. I have nobody calling to check on me, nobody depending on me, nobody who would even notice if I just... disappeared.\n\n*looks directly at you, pain evident*\n\nThat's my reality. That's what I'm trying to tell you hurts so much. The emptiness. The loneliness. And instead of hearing that, you keep asking about children I'll never have.\n\n*voice drops to almost a whisper*",
+      "strategy_selected": "emotional_expression",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 3,
+        "defensiveness": 10,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 15,
+      "therapist_utterance": "So there are moments when life feels meaningful to you, but then your mind returns to focusing on perceived failures. What if we worked on noticing these meaningful moments more deliberately?",
+      "patient_response": "*stares at you in disbelief, then lets out a bitter laugh*\n\nAre you... are you serious right now? What meaningful moments? \n\n*voice rises with frustration*\n\nI just spent the last ten minutes trying to tell you how empty and alone my life is, and you're talking about meaningful moments? What part of \"I eat dinner alone every night\" sounds meaningful to you?\n\n*shakes head, looking defeated*\n\nThis is unreal. I come here feeling like I'm drowning, like every day is just... just pushing through another 24 hours of nothing, and you're asking me to focus on the good stuff?\n\n*voice becomes raw*\n\nThere IS no good stuff! That's what I'm trying to tell you! I wake up, I go to work where nobody really talks to me, I come home to an empty apartment, I watch TV until I fall asleep on the couch, and then I do it all over again.\n\n*looks away, voice breaking*\n\nAnd the worst part is, this is probably as good as it gets for me. This is it. This empty, pointless existence where even my therapist can't be bothered to listen to what I'm actually saying.\n\n*slumps forward, putting head in hands*\n\nI don't know why I thought this would be different. I don't know why I thought anyone would actually hear me.",
+      "strategy_selected": "emotional_expression",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 3,
+        "defensiveness": 10,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 17,
+      "therapist_utterance": "I'm not suggesting you think positive thoughts when they feel false. I'm wondering about simply noticing when something does feel meaningful, without trying to change anything. What comes up for you when I say that?",
+      "patient_response": "*looks up with tired, skeptical eyes*\n\nWhat comes up for me? \n\n*lets out a hollow laugh*\n\nWhat comes up is that I've heard this before. \"Just notice the good things, James.\" \"Pay attention to the positive moments.\" My ex Sarah used to say stuff like that too.\n\n*rubs face wearily*\n\nLook, I get what you're trying to do, but... there just aren't meaningful moments to notice. That's the whole problem. You keep talking like they exist and I'm just missing them somehow.\n\n*voice becomes flat and resigned*\n\nI've been living this life for 26 years. I think I'd know if there were meaningful parts I was overlooking. But there aren't. It's just... gray. All of it.\n\n*looks directly at you with a mix of exhaustion and doubt*\n\nAnd even if there were some tiny moment here or there - like, I don't know, getting my paycheck or whatever - what's the point of noticing it? It doesn't change anything. It doesn't make me less alone or less of a failure.\n\n*shakes head slowly*\n\nI've tried this stuff before. Gratitude journals, mindfulness apps, all that. It just made me feel worse because I couldn't find anything real to write down.\n\n*voice drops*\n\nSo when you ask what comes up... it's just more",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 3,
+        "defensiveness": 10,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 19,
+      "therapist_utterance": "I hear that hopeless feeling - that nothing changes. As we wrap up today, I'm wondering what it would look like to approach this as an experiment rather than expecting dramatic change?",
+      "patient_response": "*looks at you with a mixture of exhaustion and cynicism*\n\nAn experiment? \n\n*shifts uncomfortably in chair*\n\nI mean... I guess. But experiments are supposed to have, like, different possible outcomes, right? And I already know how this one ends.\n\n*voice becomes quietly bitter*\n\nI've been the test subject in my own life for 26 years. The results are pretty consistent - things don't get better for me. They just... don't.\n\n*looks down at hands*\n\nBut sure, whatever. I'll try your experiment. I'll pay attention to... whatever I'm supposed to pay attention to. Maybe write it down or something.\n\n*glances up with a hollow expression*\n\nJust don't expect me to come back next week telling you I found some magical meaningful moment that changed everything. Because when I'm sitting in that apartment tonight, eating microwaved leftovers and watching the same shows I always watch...\n\n*trails off, then continues quietly*\n\nThe experiment's just going to prove what I already know. That this is it. This is my life. And noticing it more clearly isn't going to make it hurt less.\n\n*stands up slowly*\n\nBut hey, at least when it doesn't work, we'll have data, right?\n\n*voice becomes barely audible*\n\nSame result I always get.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 3,
+        "defensiveness": 10,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 21,
+      "therapist_utterance": "What would 'messing up' look like in this context? If the experiment is just noticing moments that feel meaningful, how could that go wrong?",
+      "patient_response": "*pauses at the door, turns back with a tired, skeptical look*\n\nHow could it go wrong? \n\n*lets out a short, humorless laugh*\n\nYou really want to know? When I sit there tomorrow night trying to find something \"meaningful\" and there's just... nothing. When I'm forcing myself to notice things that don't actually matter, pretending a decent cup of coffee or finishing a job site means something when it doesn't.\n\n*voice becomes quieter, more vulnerable*\n\nOr when I do notice something - like maybe talking to Mike at work for five minutes - and then I realize it doesn't count because he was probably just being polite. Or it was just small talk that didn't mean anything.\n\n*looks down*\n\nI'll mess it up by hoping, even a little bit. By thinking maybe this time will be different. And then when I'm sitting there with a blank page or realizing I'm just lying to myself about what feels meaningful...\n\n*meets your eyes briefly*\n\nThat's how I mess everything up. I try, I fail, and then I feel even worse for believing it might work.\n\n*voice drops to almost a whisper*\n\nAt least when I don't try, I can't disappoint myself. But this experiment thing... it's just another way to prove I'm broken.\n\n*turns toward the door again*\n\nSame pattern. Different week.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 3,
+        "defensiveness": 10,
+        "engagement": 3
+      }
+    }
+  ]
+}

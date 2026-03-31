@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Nadia. I'm glad you made it in today. How are you feeling right now?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 1
+      },
+      "internal_thought": "What's the point of even answering that question"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear that you're here, and I appreciate that you came in. Sometimes just showing up can feel like a lot. What's it like for you to be sitting here right now?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Like I'm wasting your time.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "They probably have better things to do than listen to my problems"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "You're not wasting my time, Nadia. I chose this work because I genuinely want to be here with people like you. It sounds like you're carrying some heavy feelings about your worth right now.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "You say that now.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "They'll change their mind once they really see how broken I am"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "It sounds like you might be expecting me to give up on you or change my mind about you. That must feel really lonely, carrying that worry.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Everyone else has.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "Why would they be any different"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "That sounds incredibly painful, Nadia. To feel like everyone has given up on you. Can you tell me a little about what that's been like?",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "My husband left. Failed the certification exam. I'm just... tired.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "Even talking about it is exhausting"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "So much has happened. Your separation, failing an exam that was important to you. And underneath all of that, you're feeling exhausted. That makes complete sense.",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I used to be good at things. Now I can't even pass a stupid test.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "I'm losing everything that made me who I am"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You're grieving who you used to be, and that takes enormous strength to face. Right now it feels like failing that exam means you're not good at anything anymore.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Doesn't it though? I mean, what's the point of trying anymore.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "Every time I try, I just fail harder"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You're in so much pain right now that it's hard to see any point in continuing to try. That hopelessness feels very real and very heavy.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Yeah. It is.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 2
+      },
+      "internal_thought": "At least they're not trying to tell me it'll get better"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I want you to know that I see how much you're struggling, and I'm going to stay here with you in this. You don't have to carry this alone.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "We'll see.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "They say that now but they don't know how broken I really am"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I hear your doubt about whether I'll really stay. That's okay. You don't have to trust that right now. We can take this one session at a time.",
+      "therapist_move": "sitting with silence"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 1
+      },
+      "internal_thought": "One more session of disappointment coming up"
+    }
+  ],
+  "persona_id": "P020",
+  "severity": "severe",
+  "therapist_orientation": "person_centered",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0235",
+  "method": "claude_generated"
+}

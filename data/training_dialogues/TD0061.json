@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hi Michael, thank you for coming in today. I know it can be difficult to take that first step. How are you feeling right now, being here?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm... I don't know. Part of me thinks this is just another thing I'll mess up. My wife insisted I come, but honestly, I'm not sure what good it'll do.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 4,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "She's probably already judging me for being here"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like there's a part of you that has some doubts about therapy, and that's completely understandable. Can you tell me a bit about what's been going on that led your wife to suggest you come in?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "I failed my nursing certification exam last month. It's been... rough. I've been working as a nurse for two years, thought I had it figured out, but apparently not. Now I feel like everyone at work sees me as incompetent.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "She probably thinks I'm pathetic for failing something so basic"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds really disappointing and frustrating. Failing an important exam can certainly impact how we see ourselves. When you say everyone at work sees you as incompetent, what evidence do you have for that?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Well, they haven't said anything directly, but I can tell. They give me these looks, you know? And my supervisor has been checking my work more closely. It's obvious they don't trust me anymore.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "I'm reading into things again, but I can't help it"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I notice you're interpreting these behaviors as signs that your colleagues see you as incompetent. Are there any other possible explanations for why your supervisor might be checking your work more closely?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I mean, maybe it's standard procedure or something, but come on. The timing is pretty obvious. Right after I fail the exam, suddenly I need more supervision? It doesn't take a genius to connect the dots.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 9,
+        "engagement": 4
+      },
+      "internal_thought": "She's trying to make me feel better but she doesn't understand the reality"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It makes sense that you'd connect those events. Let's explore this a bit more - you mentioned you've been working as a nurse for two years. What has your performance been like during that time?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I thought it was decent, but clearly I was wrong. I mean, if I was actually good at my job, I wouldn't have failed the exam, right? Maybe I've just been fooling myself this whole time.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I've been living in denial about how bad I really am"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I can hear how much pain you're in about this exam. But I'm curious - are you saying that one exam result completely invalidates two years of work experience? Does that seem like a balanced way to evaluate your abilities?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "When you put it like that, it sounds unreasonable, but that's how it feels. Everything just seems pointless now. My back pain has gotten worse since the exam too, so even physical work is harder.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "At least she's trying to understand, but I still feel hopeless"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I can see how the combination of failing the exam and increased back pain would feel overwhelming. Sometimes when we're dealing with one stressor, it can make everything else feel harder. How has this been affecting your home life?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "My wife tries to be supportive, but I can see the worry in her eyes. We have two kids to think about, and here I am, potentially losing my career. She probably regrets marrying someone who can't even pass a basic exam.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "I'm dragging everyone down with me"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "That sounds like a heavy burden to carry - feeling responsible not just for your own disappointment, but worried about how it affects your family. Have you actually talked to your wife about these concerns?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Not really. I don't want to burden her more than I already have. She has enough to worry about with the kids and everything. Besides, what would I even say? That I'm a failure?",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "Talking about it would just make it more real"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I notice you're trying to protect your wife from your struggles, which shows you care deeply about her. But I wonder if avoiding these conversations might actually be creating more distance between you. What do you think?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Maybe, but every time I think about opening up, I just remember how I failed. It keeps coming back to that. I can't stop thinking about how I studied for months and still couldn't pass.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I keep replaying that moment I saw my score"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "It sounds like your mind keeps returning to that exam result. When you find yourself thinking about it repeatedly, how does that affect your mood and energy throughout the day?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "It's exhausting. I'll be fine for a few minutes, then something reminds me of it and I just feel this weight again. I guess I should try to think about something else, but it feels fake, like I'm just pretending the problem doesn't exist.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe she has a point, but it's not that simple"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "You're recognizing an important pattern - how these thoughts cycle and drain your energy. That's actually a significant first step. For our next session, would you be willing to try keeping track of when these thoughts occur and what triggers them?",
+      "therapist_move": "homework assignments"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I suppose I could try that. Though honestly, I'm not sure it'll change anything. But I guess it can't make things worse than they already are.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "This is probably just another thing I'll fail at"
+    }
+  ],
+  "persona_id": "P039",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0061",
+  "method": "claude_generated"
+}

@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Sofia. Thank you for coming in today. I know it took courage to reach out and schedule this appointment. How are you feeling right now, being here?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know why I'm here, honestly. My husband made me come, said I needed to talk to someone. I guess I'm just wasting your time like I waste everyone else's.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "I shouldn't be here taking up space when someone else could actually benefit"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're feeling pretty worthless right now, and that your husband's concern led you here rather than your own motivation. That's actually very common - many people start therapy because someone they care about encouraged them. Can you tell me what's been going on that made your husband worry?",
+      "therapist_move": "normalizing and exploring"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Everything's falling apart and it's all my fault. My family won't even talk to me anymore after what happened at my sister's wedding. I ruined everything, just like I always do.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "See, I'm already dumping my problems on her just like I do to everyone"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds really painful, Sofia. Family conflicts can be especially difficult to cope with. When you say you 'ruined everything' and 'always do' - those are pretty strong statements. Can you help me understand what specifically happened at the wedding?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I had a panic attack during the ceremony and had to leave. Everyone was staring at me, and I made it all about me instead of my sister. Now nobody calls, nobody visits. They probably wish I wasn't part of the family.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "They definitely think I'm just attention-seeking and dramatic"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "Having a panic attack sounds frightening and overwhelming, especially in such a public setting. I'm curious about your conclusion that everyone wishes you weren't part of the family. What evidence do you have that supports this belief?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Well, they haven't called me since then. My mom used to text me every day, now nothing. My sister probably hates me for ruining her special day. I keep thinking about how I could have just stayed home, but no, I had to go and mess everything up.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I keep playing it over and over in my head, what I should have done differently"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're stuck in a cycle of replaying that day and all the 'what ifs.' That must be exhausting. Let's look at this differently - is it possible there could be other reasons why your family hasn't reached out? Sometimes people don't know what to say or how to help.",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Maybe, but I doubt it. They probably just realized what I've always known - that I'm too much trouble. I can't even handle being at a wedding without falling apart. What kind of person does that?",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "She's trying to make me feel better but she doesn't understand how broken I really am"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "Sofia, you mentioned having a panic attack - that suggests you were experiencing significant anxiety symptoms. Can you tell me more about what anxiety feels like for you on a day-to-day basis? How long have you been struggling with these feelings?",
+      "therapist_move": "psychoeducation and assessment"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "It's been getting worse over the past few months. I worry about everything - work, the kids, money. I can barely sleep, and when I do, I have these terrible dreams. But that's just who I am now, I guess. This is just my life.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "At least she's asking about real things, but talking about it makes it feel even more hopeless"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "Thank you for sharing that with me. It takes strength to be so honest about your pain. I hear you saying 'this is just my life' - but anxiety and depression are treatable conditions. What you're experiencing isn't a character flaw or something you're destined to live with forever. Have you considered that your panic attack might have been your body's way of telling you it's overwhelmed?",
+      "therapist_move": "psychoeducation and reframing"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I appreciate you saying that, but I've tried to get better before and nothing changes. I went to counseling in college and it didn't help. I'm just not one of those people who gets better, you know?",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "She's being nice but I'm probably just going to disappoint her too when this doesn't work"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I understand you've had a disappointing experience with therapy before. That can make it hard to feel hopeful about trying again. Can you tell me what that previous experience was like? Sometimes different approaches work better for different people at different times in their lives.",
+      "therapist_move": "exploring treatment history"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "The counselor was nice enough, but we just talked about my feelings every week and nothing really changed. I still felt awful, still couldn't handle stress. Maybe I'm just not fixable.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Here I am again, expecting someone to fix me when I'm probably beyond help"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Sofia, I want to challenge that thought - 'maybe I'm not fixable.' That's a pretty harsh conclusion about yourself. In CBT, we focus on identifying these kinds of negative thought patterns and examining whether they're helpful or accurate. What if instead of 'not fixable,' we considered that you haven't found the right tools or approach yet?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I want to believe that, I really do. But it's hard when everything I touch seems to fall apart. Even talking to you right now, I feel like I'm just complaining and not actually doing anything productive.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Part of me wants to trust her, but I'm scared of getting my hopes up again"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Actually, what you're doing right now - being here, talking openly about your struggles, examining your thoughts - this IS productive work. Recovery isn't just about feeling better immediately; it's about building awareness and developing new skills. Would you be willing to try some specific techniques we could work on between now and next week?",
+      "therapist_move": "behavioral activation suggestions"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess I could try, but what if I fail at that too? I have such a hard time following through with things lately. I start with good intentions but then I just... give up.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I'll probably start whatever she suggests and then quit after a few days like always"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "That pattern of starting and stopping is actually very common with depression and anxiety. Let's start very small - maybe keeping track of one automatic thought per day, just noticing it without trying to change it yet. Small steps can build momentum. What matters is showing up for yourself, even imperfectly.",
+      "therapist_move": "homework assignment"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Okay, I can probably do that. Writing down one thought doesn't sound too overwhelming. Though knowing me, I'll probably forget or write down the wrong things.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe this is something I can actually manage, but I don't want to get too optimistic"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "There's no 'wrong' way to do this exercise, Sofia. The goal is just building awareness of your thought patterns. I'd like to see you again next week to check in on how this goes and continue our work together. How does that sound?",
+      "therapist_move": "summarizing and planning"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "Yeah, I'll come back. I mean, I should probably try to stick with something for once, even if I'm not sure it'll help. At least my husband will be happy that I'm trying.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "I'm doing this more for him than me, but maybe that's enough for now"
+    }
+  ],
+  "persona_id": "P031",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0273",
+  "method": "claude_generated"
+}

@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Yuki. Thank you for coming in today. I know it can be difficult to take that first step. How are you feeling right now, being here?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm not sure this is going to help. I feel like I'm just wasting your time and mine. I don't even know why I'm here really.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "They probably think I'm just another complaining old woman"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're having some doubts about whether therapy can be helpful for you. That's actually quite common - many people feel uncertain when they first start. What brought you to make the appointment in the first place?",
+      "therapist_move": "normalizing and exploring motivation"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My partner kept saying I should talk to someone. I've been... different lately. More irritable, I guess. But honestly, I think the problem is just that I'm not good enough at my job anymore.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "At least they're listening, but they'll figure out soon enough that I'm the problem"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "You mentioned feeling like you're not good enough at your job anymore. Can you tell me a bit more about what's been happening at work? Sometimes our feelings about ourselves can be influenced by specific events.",
+      "therapist_move": "exploring precipitating events"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I was passed over for a promotion a few months ago. They gave it to someone younger, with less experience. I should have seen it coming - who wants an old accountant when you can get fresh blood?",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Now they know what a failure I am professionally too"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "That must have been very disappointing and hurtful. Being passed over for a promotion you felt you deserved would be difficult for anyone. I'm curious - when you say 'who wants an old accountant,' what evidence do you have that your age was the deciding factor?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Well, they didn't say that directly, but it's obvious isn't it? The person they chose is 15 years younger than me. I've been making more mistakes lately too, so maybe they're right to choose someone else.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I'm just confirming what they already suspected - I really am inadequate"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You mentioned making more mistakes lately. I wonder if there might be a connection between feeling disappointed about the promotion and how you're performing now. When we're feeling down, it can actually affect our concentration and attention to detail.",
+      "therapist_move": "psychoeducation about depression"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Maybe, but I think I was already slipping before that happened. That's probably why they didn't promote me in the first place. I just can't keep up anymore.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "I keep going in circles about this, but the conclusion is always the same - I'm not good enough"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I notice you keep coming back to the idea that you're not good enough or can't keep up. These thoughts seem to be causing you a lot of pain. Let's examine this belief more closely - can you think of any recent examples where you did perform well at work?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I suppose I handled the quarterly reports okay last month. But that's just basic stuff - anyone could do that. It's not like I'm bringing anything special to the table anymore.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "Even when I try to think of positives, I end up minimizing them - this proves I really am worthless"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I noticed something interesting there - you acknowledged that you handled the quarterly reports well, but then immediately dismissed it as 'basic stuff.' What do you think it would be like if a colleague or friend talked about their accomplishments that way?",
+      "therapist_move": "highlighting cognitive distortions"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I'd probably tell them they were being too hard on themselves. But that's different - they actually have value. I'm just... I don't know, going through the motions at this point.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "They're trying to make me feel better but they don't understand - I really am different, worse than others"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You're applying a very different standard to yourself than you would to others. That's something we call a double standard. If handling quarterly reports well isn't valuable when you do it, why would it be valuable when someone else does it?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I... I don't know. I guess I never thought about it that way. But it still feels like everyone else has something I don't have. Some spark or talent that makes them worth promoting.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe they have a point, but I still feel like there's something fundamentally wrong with me"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That's an important observation you just made - recognizing that you apply different standards to yourself. For this week, I'd like to suggest keeping track of these thoughts when they come up. Notice when you're being self-critical and ask yourself: 'Would I say this to a friend?'",
+      "therapist_move": "homework assignment"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I can try, I suppose. Though I'm not sure it'll make much difference. These thoughts feel pretty automatic - like they're just facts about who I am.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "They're giving me homework but I doubt I'll be able to change anything fundamental about myself"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Those thoughts do feel very real and automatic - that's exactly why it's helpful to start noticing them. We're not trying to change everything at once, just beginning to observe these patterns. How are you feeling about what we've discussed today?",
+      "therapist_move": "session summary and check-in"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Tired, mostly. It's exhausting thinking about all this. Part of me wonders if I'm just making excuses for being mediocre. But I guess... maybe there's something to what you're saying about being hard on myself.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "This is draining and I still feel like I'm fundamentally flawed, but maybe they don't think I'm completely hopeless"
+    }
+  ],
+  "persona_id": "P025",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0359",
+  "method": "claude_generated"
+}

@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Amara. I'm glad you decided to come in today. How are you feeling right now, in this moment?",
+      "therapist_move": "opening assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I guess that's something. Though I'm not really sure why I bothered. I keep telling myself I want help, but then I sit here and wonder if there's actually any point. Like, what if I'm just one of those people who's meant to be miserable?",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "I want this to work but I'm probably just wasting both our time"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like part of you brought you here because you're seeking something, yet another part questions whether change is even possible for you. That conflict between wanting help and doubting it will work - that seems significant. What do you make of that internal struggle?",
+      "therapist_move": "exploring internal conflict"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "I don't know, maybe I'm just scared of getting my hopes up again? Every time I think things might get better, they don't. It's like I'm setting myself up for disappointment. I've been living with my parents since I couldn't make it on my own, and even they seem tired of having me around.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "See, I'm already oversharing and they probably think I'm pathetic"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "You mention this pattern of hoping for better and then experiencing disappointment. And now you're living with your parents, which brings up feelings about not being able to make it on your own. Tell me more about what 'making it on your own' means to you.",
+      "therapist_move": "exploring meaning and patterns"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Making it on my own... I guess it means being a real adult, you know? Having my own place, stable income, maybe a relationship that actually works. Instead I'm 28, sleeping in my childhood bedroom, doing freelance work that barely pays anything. My parents don't say it, but I can see the disappointment in their eyes.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "They can probably see right through me to how much of a failure I am"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "There's so much pain in what you're describing - this sense of falling short of where you think you should be, and imagining disappointment in your parents' eyes. I'm curious about your history with disappointment. When you think back to earlier times in your life, what comes up about disappointing important people?",
+      "therapist_move": "connecting to childhood experiences"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "God, where do I even start? I was always the kid who tried so hard but never quite got there. Good grades but not great, decent at art but not amazing. My parents would praise me, but I could tell they were just being nice. And then when I went to college, I thought I'd finally find my thing, but even there I was just... average.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "I'm just proving their point about how mediocre I am"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It sounds like you developed this internal measuring stick very early on - this sense that your efforts weren't quite enough, that praise felt hollow because it didn't match some standard you held yourself to. What was happening in your family when you were developing these ideas about yourself?",
+      "therapist_move": "exploring family dynamics"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "My parents were always supportive, I guess. Maybe too supportive? Like they'd cheer for everything I did, even when it was clearly not that good. I think I learned not to trust positive feedback because it felt fake. And my dad worked so much, trying to provide for us, I always felt like I should be making him proud but I was just... ordinary.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I shouldn't be complaining about parents who tried their best"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "So you learned early that praise might not be trustworthy, and you carried this burden of wanting to make your hardworking father proud while feeling ordinary. It's interesting that you mention your siblings leaving for college as a trigger. What was that experience like for you?",
+      "therapist_move": "connecting past to present trigger"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Wait, I think there's been a misunderstanding. I don't have siblings - I meant other kids leaving for college, like watching everyone else move on with their lives while I stayed stuck. But that's typical of me, isn't it? I can't even explain my own problems clearly. When I see other people succeeding, it just reinforces how behind I am.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Great, now I look even more confused and pathetic"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "Actually, that clarification helps me understand better - and notice how quickly you turned that into evidence of your inadequacy. You're watching peers move forward in life while feeling stuck yourself. That's a very painful position to be in. What defenses do you think you've developed to cope with these feelings of being left behind?",
+      "therapist_move": "identifying defense mechanisms"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I guess I just... give up before I even try sometimes. Like, why apply for that better job when I probably won't get it anyway? Why put myself out there romantically when I'll just get rejected? It's easier to stay small and not risk the disappointment. At least this way I know what to expect.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "They're probably thinking I'm making excuses for being a coward"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You've developed a way of protecting yourself from disappointment by not trying - staying small, as you put it. It's a understandable defense, but I wonder if you can see how it also keeps you trapped in the very situation that causes you pain. What do you notice about how this pattern serves you and how it limits you?",
+      "therapist_move": "interpreting defensive patterns"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I mean, I can see that logically. But knowing something and feeling it are different things, aren't they? Even sitting here talking about it, I can feel myself thinking that you're going to realize I'm not worth the effort. That maybe I should just accept that this is who I am and stop pretending I can change.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "They're going to give up on me just like I give up on myself"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Right now, in this moment, you're anticipating that I'll give up on you - just like you've learned to give up on yourself. That's a very real fear, and I imagine it's been confirmed many times in your life. What would it be like to consider that this expectation might be a way of staying in control of inevitable disappointment?",
+      "therapist_move": "exploring transference dynamics"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I... that's hard to think about. Maybe if I expect the worst, then at least I'm prepared for it? But that sounds so exhausting when you say it out loud. I'm tired of always bracing for impact, but I don't know how to stop. What if I let my guard down and things actually do go badly? Then I'm just naive on top of everything else.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "I want to trust this process but I'm terrified of being disappointed again"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "You're touching on something profound - this exhaustion from constantly bracing for disappointment, yet the terror of being vulnerable. It seems like you've been carrying this burden for a very long time. As we wrap up today, what feels most important for you to hold onto from our conversation?",
+      "therapist_move": "consolidating insights"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess... maybe that I'm not completely crazy for feeling this way? That there are reasons I developed these patterns, even if they're not helping me now. But I'm still scared that nothing will really change. Part of me wants to keep coming back, but another part thinks I'm just going to waste your time and mine.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I felt something shift today but I don't trust it to last"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "Those competing voices - one that wants to continue this work and another that's convinced it's futile - they're both part of you, and both deserve acknowledgment. Your fear about wasting time is itself meaningful material for us to explore. How does it feel to consider coming back next week?",
+      "therapist_move": "planning next steps while acknowledging ambivalence"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Scary but... maybe necessary? I keep thinking I should be able to figure this out on my own, but clearly I can't. I'll probably spend the whole week convincing myself not to come back, but I think I need to try. Even if I don't really believe it will help, I guess I have to find out.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I want to hope but I'm so afraid of being let down again"
+    }
+  ],
+  "persona_id": "P050",
+  "severity": "mild",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0054",
+  "method": "claude_generated"
+}

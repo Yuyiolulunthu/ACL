@@ -1,0 +1,165 @@
+{
+  "method": "ablation_random",
+  "generator": "claude",
+  "dialogue_id": "D024",
+  "persona_id": "P047",
+  "severity": "severe",
+  "turns": [
+    {
+      "turn_id": 1,
+      "therapist_utterance": "Good morning, Wei. I'm glad you're here today. How are you feeling right now, in this moment?",
+      "patient_response": "*stares at the floor, shoulders hunched*\n\nSame as always... \n\n*long pause*\n\nI keep thinking about that meeting. The one where they... where I got fired. Three months ago now. I just keep going over it, you know? What I should have said. How I should have defended myself better.\n\n*rubs temples*\n\nI was supposed to be good at that job. Managing people, organizing things. But I just... I froze when they started listing all the ways I'd failed. Just sat there like an idiot.\n\n*shakes head slightly*\n\nShould have seen it coming. Should have spoken up sooner about the workload. Should have... \n\n*trails off, then after a moment*\n\nI keep playing it over and over. Same conversation. Same mistakes. Can't seem to think about anything else.",
+      "strategy_selected": "rumination",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 9,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 3,
+      "therapist_utterance": "Just being here takes effort, and I can hear how difficult it feels for you right now. What brought you in today?",
+      "patient_response": "*barely looks up*\n\nDon't know. \n\n*shrugs slightly*\n\nSister made the appointment.",
+      "strategy_selected": "minimal_response",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 9,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 5,
+      "therapist_utterance": "So your sister is concerned about you. It sounds like you might have some mixed feelings about being here - that this wasn't entirely your choice.",
+      "patient_response": "*shifts uncomfortably in chair*\n\nShe keeps... she won't stop calling. Texting. Says I need to \"get help\" or whatever.\n\n*fidgets with sleeves*\n\nIt's fine, I guess. Better than listening to another lecture about how I need to \"put myself out there\" and start job hunting again.\n\n*glances toward the window*\n\nWeather's getting colder. Did you see if it's supposed to rain today? I forgot to check before I left.\n\n*pause*\n\nHard to keep track of things like that anymore.",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 9,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 7,
+      "therapist_utterance": "I hear a lot of exhaustion in your voice, Wei. Can you tell me what's been going on that has your sister worried?",
+      "patient_response": "*slumps deeper into chair, voice getting quieter*\n\nI don't... I don't really leave the apartment much anymore. Just to get groceries sometimes. Maybe once a week.\n\n*long pause, staring at hands*\n\nShe came by last weekend and... I guess the place was pretty messy. Dishes piled up. Haven't been sleeping much so I just... sit there. Watch TV. Or just stare at the wall.\n\n*voice cracks slightly*\n\nShe found me crying over this stupid commercial. Some insurance ad with a family having dinner together. I couldn't even explain why. Just... everything feels so heavy. Like there's this weight pressing down on my chest all the time.\n\n*wipes eyes quickly*\n\nI used to be able to handle things. Used to have a routine, plans for the weekend. Now I can barely... I can't even remember the last time I felt like myself. It's like that person just... disappeared. And what's left is just... empty.\n\n*shakes head*\n\nShe says I'm scaring her. I don't mean to.",
+      "strategy_selected": "emotional_expression",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 9,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 9,
+      "therapist_utterance": "That sounds like so much loss all at once - your job, your closest friend. Those are really significant changes. How long has it been since your friend moved?",
+      "patient_response": "*looks confused for a moment*\n\nMy friend? I... I didn't mention a friend.\n\n*rubs forehead*\n\nSorry, I'm not... my head's been foggy lately. Hard to keep track of conversations.\n\n*pause*\n\nAre you thinking of someone else? I mean... most of my friends were from work anyway. When you get fired, people kind of... they stop calling. Makes sense, I guess. Why would they want to be around a failure?\n\n*voice gets smaller*\n\nThere was Sarah from accounting. We used to get lunch sometimes. But after... well. She hasn't texted back in weeks. Probably thinks I'm toxic or something. Bad luck.\n\n*shrugs*\n\nDon't really blame her.",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 9,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 11,
+      "therapist_utterance": "Three months can feel like an eternity when you're dealing with that kind of emptiness. It sounds like your friend meant a lot to you.",
+      "patient_response": "*looks up with a frown, seems irritated*\n\nI... what? I'm confused. You keep talking about some friend but I never said anything about that.\n\n*shifts uncomfortably*\n\nLook, I'm already having trouble keeping my thoughts straight without... are you mixing me up with someone else? Or is this some kind of therapy technique or something?\n\n*voice gets more withdrawn*\n\nI told you about losing my job. About my sister. About sitting around my apartment. I don't know what friend you're talking about.\n\n*crosses arms defensively*\n\nMaybe we should just... I don't know. Talk about something else? The weather's supposed to get worse this week. More rain coming.\n\n*looks toward the door*\n\nHow long are these sessions supposed to last anyway?",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 9,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 13,
+      "therapist_utterance": "That connection sounds incredibly precious - having someone who truly understood you. Losing that must feel devastating, especially when you're already dealing with unemployment.",
+      "patient_response": "*stares blankly for a moment, then shakes head*\n\nI... I don't know what you're talking about. You keep saying things that don't... I'm not following.\n\n*voice gets tighter*\n\nAre you even listening to me? Or are you reading from some script about someone else?\n\n*looks down at hands*\n\nI'm already confused enough without... I can't keep up with whatever this is supposed to be about.\n\n*long pause*\n\nMaybe I should just go home. I don't think this is... I don't think I'm ready for this. Whatever this is.\n\n*starts to gather things as if preparing to leave*\n\nMy sister made me come here but I don't... I'm tired. I just want to go back to my apartment.",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 9,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 15,
+      "therapist_utterance": "You're right that talking can't bring your friend back or undo what happened with your job. And yet here you are, sharing something deeply painful with me. That takes courage.",
+      "patient_response": "*stops gathering things, looks up with genuine confusion and growing frustration*\n\nWhat friend? Why do you keep... I'm not talking about any friend! \n\n*voice raises slightly, then drops back down*\n\nI came here because my sister is worried about me after I lost my job three months ago. That's it. There's no friend, there's nothing to bring back.\n\n*rubs temples*\n\nAre you... are you okay? Because I'm sitting here feeling like garbage, trying to explain how empty everything is, and you keep responding to things I never said.\n\n*looks toward the door again*\n\nThis is exactly why I didn't want to come here in the first place. I can't even have a normal conversation anymore. Even therapists can't follow what I'm saying.\n\n*voice gets smaller*\n\nMaybe I really am just... broken. If I can't even communicate properly anymore.\n\n*slumps further*\n\nI should probably just leave. This isn't helping anything.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 9,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 17,
+      "therapist_utterance": "I hear you saying you feel weak, but I'm sitting here with someone who's raising a child, dealing with unemployment, grieving a friendship - and still showing up. That doesn't sound weak to me.",
+      "patient_response": "*stares blankly, then shakes head slowly*\n\nWhat... what child? I don't have a child. I live alone in a one-bedroom apartment.\n\n*voice becomes flat and tired*\n\nI don't know what's happening here but you're talking about someone else's life. I'm unemployed. I'm alone. No kids, no friend to grieve.\n\n*stands up abruptly*\n\nI'm done. This is... I can't do this.\n\n*heads toward the door*\n\nI told my sister therapy was pointless.",
+      "strategy_selected": "minimal_response",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 10,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 19,
+      "therapist_utterance": "Your love for your child comes through so clearly, Wei. Even in your pain, you're thinking about what they need. That caring is part of who you are.",
+      "patient_response": "*stops at the door, turns around with a mix of confusion and anger*\n\nWHAT CHILD?! I don't have any kids! I keep telling you - I live alone! \n\n*voice cracks slightly*\n\nAre you... is this some kind of test? Or are you seriously confusing me with someone else? Because I can't... I can't handle this right now.\n\n*leans against the doorframe, looking exhausted*\n\nI came here because I lost my job three months ago and I can barely get out of bed. My sister thinks talking will help. But you keep talking about people and things that don't exist in my life.\n\n*voice gets quieter*\n\nI already feel like I'm losing my mind half the time. I don't need someone making it worse by... by talking about imaginary children and friends.\n\n*looks directly at therapist*\n\nDo you even know who I am? Because I'm starting to think you have me mixed up with someone else entirely.\n\n*slumps against the wall*\n\nThis is exactly why I knew this wouldn't work.",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 10,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 21,
+      "therapist_utterance": "The practical challenges are real - unemployment is incredibly stressful. And I wonder if sometimes we can lose sight of our worth when we're struggling with circumstances beyond our control.",
+      "patient_response": "*pauses at the door, still looking confused but less agitated*\n\nYeah... the unemployment is... it's bad.\n\n*turns around slowly, not sitting back down but not leaving either*\n\nThree months of rejection letters. Or just... nothing. Most places don't even bother responding.\n\n*voice becomes quieter, more bitter*\n\nBut it's not just circumstances beyond my control. I got fired because I couldn't handle the pressure anymore. Started making mistakes, missing deadlines. My manager basically told me I was dead weight.\n\n*leans against the wall*\n\nSo no, it's not about losing sight of my worth. I'm seeing it clearly for the first time. I'm 29 and I can't even hold down a basic office job.\n\n*looks down*\n\nMy worth is... what exactly? I can't work, can't pay rent without my sister's help, can't even get through a simple therapy session without getting confused.\n\n*voice gets smaller*\n\nThere's nothing valuable left. The circumstances just made it obvious.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 10,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 23,
+      "therapist_utterance": "That exhaustion makes so much sense given everything you're carrying. As we wrap up today, I want you to know that what you've shared matters, and so do you.",
+      "patient_response": "*looks up briefly, then back down*\n\nFine.\n\n*pushes off from the wall and heads toward the door without looking back*",
+      "strategy_selected": "minimal_response",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 10,
+        "engagement": 4
+      }
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Victor. I'm glad you could make it today. How are you feeling as we begin our session?",
+      "therapist_move": "opening check-in"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I suppose that's something. Though honestly, I'm not sure this is going to help much. I feel like I'm just going through the motions at this point. My wife keeps insisting I come, so here I am.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 4,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I should try to be cooperative since she's making the effort to get me help"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear that you're here partly because your wife wants you to be, and I'm wondering about your own feelings about that. What's it like for you to feel that others are pushing you toward something you're not entirely sure about?",
+      "therapist_move": "exploring ambivalence"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "It's complicated, I guess. Part of me appreciates that she cares enough to push me, but another part feels like I'm just another burden she has to manage. Like she's stuck dealing with my problems because I can't handle them myself. Moving to this new city has been harder than I expected, and I feel like I'm failing at adapting.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "Maybe I can be honest about how overwhelming this has been"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "The move seems to have stirred up some difficult feelings about being a burden and not being able to cope. I'm curious about what this pattern of feeling like you're failing others might connect to from earlier in your life.",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I don't know, maybe it goes back to childhood. My parents always seemed disappointed in me, like nothing I did was ever good enough. Even when I tried my best at school or sports, there was always something wrong with how I did it. I learned pretty early that it was better to just not try too hard so the disappointment wouldn't hurt as much.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "This feels familiar and painful to talk about"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "So you developed a way of protecting yourself from that disappointment by not investing fully. I wonder if that same protective mechanism might be operating now - both in how you approach the move and even how you're approaching therapy.",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Maybe, but I think it's more realistic than protective. If I don't expect much, I won't be as devastated when things inevitably go wrong. Look at this move - I tried to be optimistic about it, and now I'm struggling to make friends, I feel isolated at work, and I can see my wife getting frustrated with my mood. It would have been better if I'd just accepted from the start that it wasn't going to work out.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "They're trying to make this about defense mechanisms but it's just being realistic about how things go for me"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're saying that expecting disappointment feels safer than risking hope. I'm struck by how you describe your wife's frustration - I wonder what it's like for you to imagine that you might be affecting her in ways that mirror how you felt affected by your parents' disappointment.",
+      "therapist_move": "exploring transference dynamics"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "That's exactly what scares me the most. I can see her starting to look at me the way my parents did - like I'm this disappointing person who can't get it together. And the worst part is, she has every right to feel that way. I promised her this move would be a fresh start for us, and instead I've become even more withdrawn and pessimistic. I'm proving once again that I can't deliver on what people need from me.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "I'm doing exactly what I always do - letting people down"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "Victor, I notice how quickly you move to taking complete responsibility and seeing yourself as the problem. What would it be like to consider that your wife might have her own complex feelings about the move that aren't entirely about your response to it?",
+      "therapist_move": "challenging self-blame"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I suppose she might have her own struggles, but that doesn't change the fact that I'm making things harder for her. Even if she has her own issues with the move, she shouldn't have to deal with mine on top of it. A good husband would be supportive and help her through it, not add to her stress. But that's just not who I am - I'm the person who makes things more difficult.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "They're trying to make me feel better but that's not going to change the reality of the situation"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I'm hearing this very harsh internal critic that seems to have a clear definition of what a 'good husband' should be. This voice sounds quite familiar - almost like it might echo some of those early messages about not being good enough. What comes up for you when you consider that this critical voice might not be entirely accurate?",
+      "therapist_move": "examining internal critic"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I want to believe that, I really do. But when I look at the evidence, it's pretty clear. I've been in this marriage for eight years, and I can see the pattern - whenever there's stress or challenge, I become the weak link. My PTSD symptoms get worse, I withdraw, and she has to pick up the slack. It's not just an internal critic, it's just what happens. Maybe some people can overcome their patterns, but I don't seem to be one of them.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I appreciate what they're trying to do but the facts speak for themselves"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You mention your PTSD symptoms getting worse during stressful times. I'm wondering if there's something important about understanding how trauma responses can look like personal failings when they're actually the mind and body's attempt to protect you from perceived threats.",
+      "therapist_move": "reframing trauma responses"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "That makes sense intellectually, and I've read about trauma responses. But knowing that doesn't make it easier on my wife when I'm having nightmares or when I can't handle social situations with new people. Understanding why I react the way I do doesn't change the impact it has on our relationship. She still ends up dealing with the consequences of my issues, regardless of the underlying cause.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I can see the logic but it doesn't solve the practical problems"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're caught between understanding your responses and feeling responsible for their impact on others. As we near the end of our time today, I'm wondering what it would be like to approach your relationship with your wife as two people both navigating a difficult transition, rather than one person failing the other.",
+      "therapist_move": "reframing relationship dynamic"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I can try to think about it that way, but it's hard to shake the feeling that I'm the one who needs fixing. Maybe we're both struggling, but she's handling it better than I am. She's making an effort to meet new people, she's staying positive about the opportunities here. Meanwhile, I'm the one sitting in therapy talking about how everything feels impossible. The imbalance is pretty obvious.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "Even when I try to see it differently, the comparison is clear"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Victor, I want to acknowledge how difficult this transition has been for you and how much courage it takes to sit here and examine these painful patterns. For our next session, I'm wondering if you might pay attention to moments when that harsh internal critic shows up, without trying to change it, just noticing it.",
+      "therapist_move": "giving homework assignment"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I can try to do that, though I suspect I'll notice it's there pretty much all the time. I appreciate you listening today, even though I don't feel like we've solved anything. I know my wife will ask how it went, and I'm not sure what to tell her. But I guess I'll keep coming back and see if something eventually clicks, even though I'm not holding my breath.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "At least I showed up and tried to participate, maybe that counts for something"
+    }
+  ],
+  "persona_id": "P044",
+  "severity": "mild",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0272",
+  "method": "claude_generated"
+}

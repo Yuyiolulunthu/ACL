@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Erik. I'm glad you could make it in today. How are you feeling right now, in this moment?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I guess I'm here. I don't really know why I bothered coming though. My parents made the appointment and I just... went along with it.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "This is pointless, just like everything else I do"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like being here feels somewhat obligatory for you, and perhaps you're questioning whether it's worth your time. That's completely understandable - sometimes we find ourselves in places we didn't necessarily choose to be.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Yeah, exactly. I mean, what's the point? Nothing changes anyway, no matter what I try.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "See? Even the therapist gets it - this is all just going through the motions"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That feeling of 'what's the point' sounds really heavy. Like you've tried things before and haven't found the change you were hoping for. Can you tell me a bit about what's been weighing on you lately?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I don't know, everything I guess. I'm 22 and still living with my parents, I can barely keep up with grad school. I feel like such a failure compared to everyone else my age.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Now they'll see what a mess I really am"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're carrying a lot of harsh judgment toward yourself, comparing where you are to where you think you should be. That must feel really painful, especially when you're already struggling with grad school pressures.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I keep thinking about how I used to have direction, you know? Before I started questioning everything. Now I just wake up and wonder what the point of any of it is. Even if I finish my degree, then what?",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I'm stuck in the same thoughts over and over again"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "There's something profound in what you're saying - this sense of having lost direction, of questioning the meaning behind your efforts. It sounds like you're in a place where even future accomplishments feel empty or meaningless right now.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Sometimes I just sit in my room and think about all the ways I've disappointed people. My parents probably regret having me live here, taking up space, being a burden.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "They must be so tired of dealing with me"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "Erik, I can hear how much pain you're in when you think about yourself as a burden. That voice that tells you your parents regret having you there - that sounds incredibly isolating and hurtful.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I mean, wouldn't you feel that way if your 22-year-old was still mooching off you? I can't even take care of myself properly. I'm supposed to be an adult but I feel like I'm failing at everything.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I really am just a disappointment to everyone"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I notice how quickly you move to seeing yourself through what you imagine others think of you. What would it be like to just sit with your own experience for a moment, without that critical voice telling you how others must see you?",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I don't know... I guess when I try to do that, it just feels empty. Like there's nothing there worth looking at. Maybe the critical voice is just being honest about who I really am.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "What if all those negative thoughts are actually just the truth?"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "That emptiness you describe when you turn inward - that sounds so difficult to sit with. And yet you're here, you're still showing up to grad school, still engaging with life even when it feels meaningless. That takes something, even if you can't see it right now.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I guess... but it doesn't feel like showing up. It feels like just going through the motions because I don't know what else to do. Like I'm on autopilot or something.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe they have a point, but it still doesn't change how empty everything feels"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Autopilot - that's such a vivid way to describe it. Going through the motions when everything feels empty inside. Even that autopilot mode you're describing... sometimes that's how we survive difficult periods. Sometimes just continuing is enough for now.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "But for how long? I can't keep living like this forever. What if this is just who I am now? What if I never feel normal again?",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "What if I'm broken permanently and this is all there is?"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Those 'what if' questions sound frightening - the fear that this emptiness might be permanent, that this is just who you are now. That uncertainty about the future, especially when you're already struggling, must feel overwhelming.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Yeah, it is. And talking about it doesn't really make it better. I know you're trying to help, but I just feel like I'm wasting your time too.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Even in therapy I'm just taking up space and not getting anywhere"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "Erik, you're not wasting my time. Your pain and struggle are real and valid, and you deserve this space to express them. Even if talking doesn't immediately fix things, sometimes being truly heard can matter in ways we don't immediately recognize.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I appreciate that, I guess. I just don't know if I believe it yet. Maybe we can try again next week.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "They seem genuine, but I still doubt anything will really change"
+    }
+  ],
+  "persona_id": "P018",
+  "severity": "moderate",
+  "therapist_orientation": "person_centered",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0370",
+  "method": "claude_generated"
+}

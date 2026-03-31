@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Yuki. I appreciate you coming in today. How are you feeling right now, being here in this moment?",
+      "therapist_move": "establishing rapport"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here. That's about all I can say.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "Another person wanting me to pretend I'm getting better"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear that just being here took effort. Can you tell me what it's been like for you since our last session? What's been occupying your thoughts?",
+      "therapist_move": "empathic validation"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Same as always. Empty house, empty days. My fianc\u00e9 tries but... what's the point of talking about it again?",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "We just go in circles, nothing changes"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "The empty house seems to carry particular weight for you. I'm curious about what that emptiness represents - beyond just the physical absence of your children.",
+      "therapist_move": "exploring symbolic meaning"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "It means I'm useless now. My whole purpose is gone.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "At least I can be honest about that"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "The word 'useless' - that's a harsh judgment you're making about yourself. I wonder if this connects to earlier experiences in your life where your worth felt tied to what you could provide for others.",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Maybe. I don't know... my mother was always busy, always needed something done. I guess I learned to be useful.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Why am I even talking about this? It doesn't matter now"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "So being useful became your way of ensuring connection, of feeling valued. What happened when you couldn't meet those needs, or when there was nothing to be done?",
+      "therapist_move": "exploring childhood patterns"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I felt invisible. Like I didn't matter.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Just like now"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "That invisible feeling - it sounds like it's visiting you again now that your children have moved on with their lives. The pattern of equating your worth with your usefulness seems to be repeating itself.",
+      "therapist_move": "identifying patterns"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "So what if it is? Knowing that doesn't change anything. I'm still sitting in an empty house every day.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "These insights are pointless if they don't fix anything"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I notice you're pushing back against the idea that understanding these patterns might matter. There's something protective about dismissing this insight - perhaps it feels safer than hoping it could lead somewhere different.",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Hope is dangerous. It just sets you up for more disappointment.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "I've learned this lesson too many times"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "Hope as dangerous - that tells me you've been hurt deeply when you've allowed yourself to believe things could be different. What comes up for you when you think about those times hope let you down?",
+      "therapist_move": "exploring unconscious motivations"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I thought my marriage would be different. Thought being a mother would be enough. Everything I believed in just... crumbled.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "And now I'm supposed to hope again? For what?"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "So the disappointments accumulated - the marriage, the expectations of motherhood fulfilling you completely. It sounds like you're protecting yourself now by not investing in any possibility of things being different.",
+      "therapist_move": "working with resistance"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "What's the alternative? Keep setting myself up to fail?",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "At least this way I know what to expect"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I hear how exhausted you are by the cycle of hoping and being disappointed. As we start to wrap up today, I'm wondering what it's been like to sit with these feelings here, with me.",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Like talking into a void. You listen, but nothing really changes when I walk out that door.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Another person who will eventually get tired of my problems"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "So even here, you're anticipating that I too will eventually give up on you, just like others have. That expectation of abandonment seems to be protecting you from the risk of trusting this process.",
+      "therapist_move": "interpreting transference"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Wouldn't you? If someone just sat there week after week, not getting better?",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I'm proving my own point right now"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "What strikes me is how you're working so hard to convince me that you're not worth the effort - almost like you're trying to control the inevitable by making it happen faster. We'll continue exploring this next week.",
+      "therapist_move": "summarizing patterns"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "If you say so.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "Same time next week for more of the same"
+    }
+  ],
+  "persona_id": "P003",
+  "severity": "severe",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0441",
+  "method": "claude_generated"
+}

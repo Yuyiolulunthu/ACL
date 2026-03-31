@@ -1,0 +1,139 @@
+{
+  "method": "ablation_random",
+  "generator": "claude",
+  "dialogue_id": "D026",
+  "persona_id": "P048",
+  "severity": "severe",
+  "turns": [
+    {
+      "turn_id": 1,
+      "therapist_utterance": "Good morning, Raj. I appreciate you coming in today. I know this can feel difficult. How are you feeling right now, being here?",
+      "patient_response": "*shifts uncomfortably in chair, avoiding direct eye contact*\n\nWell, I'm here, aren't I? Though I'm not really sure why I keep doing this... coming to these sessions, I mean. You ask how I'm feeling - tired, mostly. It's the same thing every week, Dr... we talk, you give me things to think about, maybe some exercises or whatever, and then I leave and nothing's really different.\n\n*sighs heavily*\n\nI mean, I appreciate that you're trying to help, don't get me wrong. It's just... I've been down this road before with other therapists. The whole \"how are you feeling\" routine. I know you probably have to ask, but honestly? I feel like we're going through the motions. I'm here because my daughter thinks it'll help, but... \n\n*trails off, looking at hands*\n\nI don't know. Maybe I'm just wasting your time and mine.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 3,
+      "therapist_utterance": "It sounds like this wasn't your choice to be here today. That can feel really uncomfortable, having someone else decide what's best for you. What's that like for you?",
+      "patient_response": "*looks up briefly then back down*\n\nI don't know. Fine.\n\n*long pause, slumps further into chair*\n\nWhatever.",
+      "strategy_selected": "minimal_response",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 5,
+      "therapist_utterance": "You're feeling skeptical that talking could help with whatever you're going through. It sounds like something significant happened that feels unchangeable to you.",
+      "patient_response": "*waves hand dismissively*\n\nLook, it's not... I mean, yes, things have happened, obviously. Life happens to everyone, right? People lose jobs, relationships end, parents die... it's all just part of the grand human experience or whatever. I'm not special in that regard.\n\n*fidgets with sleeve*\n\nBut you know what? I'd rather not get into all that today. It's such a beautiful morning outside - did you see how clear the sky was when I walked in? Though I suppose the weather report said it might rain later. Always does, doesn't it? Just when you think you might have a decent day.\n\n*shifts topic abruptly*\n\nActually, I've been meaning to ask - do you think these sessions are tax deductible? I mean, as a business expense for mental health maintenance? I've been going through my receipts for this year and there's so much paperwork... the IRS requirements just keep getting more complicated. Sometimes I think they design the tax code to drive people crazy on purpose.\n\n*nervous laugh*\n\nSorry, occupational hazard. Numbers and rules - that's what I deal with all day.",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 7,
+      "therapist_utterance": "That sounds really painful, Raj. Three attempts at something so important to you, and it hasn't gone the way you hoped. I can imagine how discouraging that must feel.",
+      "patient_response": "*stiffens visibly, looks confused and slightly defensive*\n\nWait, what? Three attempts at what? I... I didn't mention anything about three attempts at anything. I was talking about tax receipts and the weather...\n\n*shifts uncomfortably, voice becoming more guarded*\n\nI'm not sure what you think you heard, but I think you might be mixing me up with another patient or something. Which, honestly, doesn't exactly inspire confidence in this whole process, does it? \n\n*lets out a bitter laugh*\n\nThis is exactly what I mean - we can't even have a basic conversation without wires getting crossed. How is this supposed to help if you're not even listening to what I'm actually saying? I was literally just talking about paperwork and you're responding like I told you some deep dark secret.\n\n*crosses arms*\n\nLook, maybe we should just... I don't know. Maybe this isn't working. If you're already assuming things about me that I haven't even said, then what's the point? You probably have notes from someone else's file or something. These things happen, I get it, but...\n\n*trails off, looking more deflated*\n\nSee? This is exactly why nothing ever works out.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 9,
+      "therapist_utterance": "You're being really hard on yourself. Thirty years of experience shows real competence, yet this exam is making you question everything. What does failing this exam mean to you?",
+      "patient_response": "*looks completely bewildered, voice flat with exhaustion*\n\nI have no idea what you're talking about.\n\n*stares blankly*\n\nWhat exam?",
+      "strategy_selected": "minimal_response",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 11,
+      "therapist_utterance": "That's such a heavy conclusion to carry - that one exam result defines your entire worth. I'm wondering what it's like to live with that belief about yourself.",
+      "patient_response": "*stares at you for a long moment, expression shifting from confusion to frustration*\n\nAre you... are you even in the room right now? I keep telling you I don't know what exam you're talking about and you just keep going like I said something I didn't say. This is...\n\n*rubs temples*\n\nYou know what? This is exactly how it always goes. Always. I try to do something, anything, and it just... it falls apart. Every single time. I should have known better than to even bother coming here.\n\n*voice gets quieter, more defeated*\n\nI should have just stayed home today. I should have cancelled. I knew this would be a waste of time, but did I listen to myself? No. I got up, I got dressed, I drove all the way over here thinking maybe, just maybe, something might be different this time.\n\n*bitter laugh*\n\nBut it's the same thing. Always the same thing. I try to talk, you don't hear me. I try to explain, it gets twisted around. I should have known. I should have just stayed in bed like I wanted to. Why did I even bother getting up?\n\n*shakes head repeatedly*\n\nI should have known better. I always know better, but I keep doing it anyway. Stupid. So stupid of me to think...\n\n*trails off, staring at the floor*",
+      "strategy_selected": "rumination",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 13,
+      "therapist_utterance": "You sound so certain about that - that good things don't last for you. That must feel incredibly isolating and exhausting to carry around.",
+      "patient_response": "*looks up sharply, then away again*\n\nWell, I mean... it's just... it's not really about feelings, is it? It's just facts. Observable patterns. I'm an accountant - I deal with data, with trends over time. And the data is pretty clear.\n\n*fidgets with hands*\n\nBut look, I don't really want to get into all that philosophical stuff right now. It's just... it is what it is, you know? Some people have good luck, some don't. Some people things work out for, some they don't. That's just how it goes.\n\n*suddenly perks up slightly, changing direction*\n\nActually, speaking of data - did I mention I've been reorganizing my filing system at home? It's fascinating how much old paperwork you accumulate over the years. I found receipts from 1995 yesterday. Can you believe that? Twenty-eight years of keeping track of every little expense and deduction...\n\n*voice trails off, then comes back quieter*\n\nThough I suppose none of it really matters in the end anyway. All those careful records, all that organization... what's the point really? The IRS doesn't care how neat your files are when they audit you.\n\n*shakes head*\n\nSorry, I'm rambling. I do that when I'm tired. Which is most of the time these days.",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 15,
+      "therapist_utterance": "Hope feels dangerous to you right now. Like it would just set you up for more pain. You're protecting yourself from that disappointment.",
+      "patient_response": "*goes very still, then lets out a long, shaky breath*\n\nI... you're not wrong about that. You're really not wrong.\n\n*stares at hands*\n\nIt's just... God, I keep thinking about when I was younger. I used to... I used to actually believe things could get better. I'd make these plans, you know? I'd think, okay, if I just work harder at this job, if I just save up enough money, if I just... if I just do everything right...\n\n*voice gets quieter*\n\nBut then something would always go wrong. Always. The promotion would go to someone else, or the relationship would fall apart, or... I don't know, something. There was always something.\n\n*rubs face*\n\nI keep thinking about this one time - God, this was probably fifteen years ago now - I actually thought I was going to get this big promotion. Senior partner track. I worked so many late nights, missed so many dinners, weekends... I really thought I had it. I could see my whole future mapped out.\n\n*bitter laugh*\n\nAnd then they gave it to Johnson. Johnson, who'd been there half as long as me. Half as long. They said I was \"too focused on details\" and \"lacked leadership vision.\" \n\n*shakes head repeatedly*\n\nI should have seen it coming. I should have known they'd",
+      "strategy_selected": "rumination",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 17,
+      "therapist_utterance": "We're coming to the end of our time today. I want you to know that I heard how much pain you're in, and I can understand why hope feels risky right now. How was it to share some of this today?",
+      "patient_response": "*shifts uncomfortably in chair, looks toward the door*\n\nOh, is it... is it time already? I guess I did ramble quite a bit, didn't I? I always do that. I come in here thinking I'll just sit quietly for fifty minutes and then somehow I end up... well, talking your ear off about filing systems and old disappointments.\n\n*awkward laugh*\n\nI don't really know what to say about... about sharing or whatever. I mean, it's not like anything's changed, you know? I'll walk out of here and drive home and tomorrow will be exactly the same as yesterday. Same job, same empty apartment, same...\n\n*trails off, then shrugs*\n\nBut I suppose it's what you do, right? Ask people how they feel about things. Part of the process and all that.\n\n*stands up slowly, gathering jacket*\n\nI should probably get going anyway. Traffic gets bad if you hit it at the wrong time, and I've got some... well, I've got some things I need to take care of at home. Bills to organize, mostly. Always bills to organize.\n\n*pauses at the door, not quite looking back*\n\nSame time next week, I guess? If... if that still works for your schedule. I know you're probably pretty busy with, you know, people who actually... people who might actually get somewhere.\n\n*voice gets",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 19,
+      "therapist_utterance": "I hear you saying nothing feels different. That makes sense given how stuck and hopeless things feel right now. Would you be willing to come back next week? No pressure, just an invitation.",
+      "patient_response": "*stops with hand on doorknob, doesn't turn around*\n\nI... yeah, I suppose I'll be back. It's not like I have anything better to do with my Tuesday afternoons anyway.\n\n*finally turns slightly, but still not making full eye contact*\n\nI mean, let's be realistic here. I've been doing this for... what, three months now? Four? And I'm still the same miserable person who walked in here that first day. Still wake up every morning wishing I hadn't. Still go to bed every night knowing tomorrow will be exactly the same.\n\n*shrugs heavily*\n\nBut I already paid for the month, so... might as well show up, I guess. My insurance covers it and all that. Would be wasteful not to use it, right? That's what my mother always said - waste not, want not.\n\n*bitter laugh*\n\nBesides, it's not like you're going to give up on me, are you? Therapists never do. You'll keep asking me to come back week after week, thinking something's going to magically click. That's your job, isn't it? To keep hoping even when the patient can't.\n\n*pause*\n\nSo yeah. Same time next Tuesday. I'll be here. Probably complaining about the same things all over again.\n\n*opens door*\n\nHave a good week, I guess.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      }
+    }
+  ]
+}

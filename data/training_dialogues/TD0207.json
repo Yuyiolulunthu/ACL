@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Jerome, thank you for coming in today. I know it can be difficult to take that first step. How are you feeling about being here right now?",
+      "therapist_move": "opening inquiry"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Honestly? I'm not sure this is going to help. I mean, I'm here because my ex-wife thinks I need to 'get my act together' for our daughter's sake, but talking about feelings has never really been my strong suit. I keep thinking I should just be able to handle this on my own.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "This feels like admitting defeat, like I'm broken and can't fix myself"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like coming here feels like it might confirm something difficult about yourself - perhaps that you're not as strong or capable as you believe you should be. Can you tell me more about what 'handling it on your own' has looked like for you?",
+      "therapist_move": "exploring defense mechanisms"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Well, I've always been the quiet one, you know? Even as a kid, I learned that if you don't make waves, people leave you alone. But since the diagnosis, everything feels different. I can't concentrate at work like I used to, I'm exhausted all the time, and when I have my daughter on weekends, I feel like I'm just going through the motions.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Maybe if I explain it logically, they'll understand this isn't just me being weak"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "You mentioned learning early on that not making waves kept you safe from others. That sounds like an important survival strategy from childhood. What was it like in your family when someone did express needs or show vulnerability?",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "My dad had a temper, and my mom was always walking on eggshells around him. If any of us kids complained about anything or seemed needy, it just made things worse. So I learned to be the good kid, the one who didn't cause problems. But now I wonder if that just taught me to stuff everything down until it explodes later.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "Great, so I've been screwing up my coping mechanisms since childhood - no wonder I'm such a mess"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "It sounds like you developed a very adaptive way of protecting yourself in a volatile environment. But now you're wondering if that same protection might be working against you. How do you think this pattern shows up in your adult relationships?",
+      "therapist_move": "identifying patterns across relationships"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "God, everywhere I guess. My marriage fell apart because I never told Sarah what I really needed or how I was feeling. I just kept trying to be the perfect husband while slowly resenting her for not magically knowing what was wrong. And now with this illness, I can't even tell my own daughter that Daddy is scared and tired because what kind of father dumps that on a ten-year-old?",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I keep making the same mistakes over and over - I'm trapped in this pattern and I don't know how to break it"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "There's so much pain in what you're describing - the fear of burdening others with your authentic self, the loneliness of carrying everything alone. I'm curious about what you imagine would happen if someone - Sarah, your daughter, even me - truly saw your vulnerability and fear?",
+      "therapist_move": "exploring unconscious motivations"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "They'd see that I'm not who they thought I was. That I'm weak and needy and... broken. Sarah already left once when things got hard, and my daughter looks at me like I'm some kind of hero. If they knew how scared I am about this illness, how some days I can barely get out of bed, they'd realize I'm just a fraud.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "I'm finally saying it out loud - I'm terrified they'll see the real me and run"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "The word 'fraud' is so harsh, Jerome. It suggests you believe there's a 'real' you that's fundamentally unacceptable. What if your fear, your exhaustion, your struggle with this illness - what if these aren't signs of being broken, but simply human responses to an overwhelming situation?",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I mean, intellectually I can see that, but it doesn't feel that way. Other people get diagnosed with chronic illnesses and they become warriors, they fight back. Me? I just want to hide under a blanket and pretend it's not happening. That doesn't feel very human, it feels pathetic.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Even when they try to normalize it, I can't shake the feeling that I'm handling this all wrong"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I notice how quickly you dismiss the possibility that your response might be understandable, even appropriate. There's something very familiar about this - the way you learned as a child that your natural reactions weren't acceptable. What does it feel like to consider that maybe wanting to hide isn't pathetic, but protective?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "It's... scary to think about it that way. Because if hiding is just protective, then maybe I've been protecting myself from people who actually care about me. Maybe Sarah didn't leave because I was weak, maybe she left because I never let her in at all. But what if I try to let people in and they still leave?",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "This is dangerous territory - if I start believing I deserve connection, the disappointment will be even worse"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "That's the fundamental risk, isn't it? The possibility of rejection feels unbearable, so isolation becomes the safer choice. But I'm wondering if there's something about our relationship here that might feel familiar - me asking you to be vulnerable while you wonder if I'll ultimately judge or abandon you too.",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "You're probably just doing your job, being professional. I keep waiting for you to get frustrated with me for not getting better fast enough, or for you to suggest I just need to think more positively. That's what everyone else eventually does - they get tired of the negativity.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Here it comes - the inevitable moment when they realize I'm too much work and give up on me"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "So even here, you're preparing for me to eventually give up on you. That tells me how deeply you've learned to expect abandonment. What would it mean if I stayed present with your struggle without trying to fix you or make you more positive?",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I don't know. I literally don't know because I don't think anyone ever has. Even my parents love was conditional on me being the easy kid. Sometimes I think about what it would be like to just... be sad without someone trying to cheer me up, or be scared without someone telling me to be brave.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "God, I actually want that so badly - to just be accepted as I am right now, mess and all"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That sounds like such a basic human need - to be accepted in your authentic emotional state. As we're coming toward the end of our time today, I'm curious what it's been like to share these thoughts and feelings with me. Has anything surprised you about this conversation?",
+      "therapist_move": "exploring immediate experience"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess I expected to feel more judged, but I also don't want to get my hopes up. I've had good first sessions before and then things just... fizzle out. I'm trying not to read too much into one conversation. Plus, I still have to go home and face all the same problems I came in with.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Don't get attached, don't expect this to actually help - protect yourself from disappointment"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "You're right to be cautious - that protection has served you for a long time. The problems you mentioned will still be there, and this work takes time. But perhaps we can continue exploring these patterns and what it might look like to slowly, carefully, let someone witness your experience without trying to change it.",
+      "therapist_move": "validating resistance and planning next steps"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Yeah, maybe. I mean, I'll probably come back next week since I already scheduled it, but I'm not making any promises about breakthroughs or anything. I still think this might be a waste of time, but I guess I'm curious enough to see what happens. That's something, I suppose.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "At least I showed up today - maybe that counts for something, even if I don't believe this will actually help"
+    }
+  ],
+  "persona_id": "P030",
+  "severity": "moderate",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0207",
+  "method": "claude_generated"
+}

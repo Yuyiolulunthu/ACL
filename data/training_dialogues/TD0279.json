@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Marcus. Thank you for coming in today. I know this time of year can be particularly difficult for you. How are you feeling right now?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, aren't I? That's about all I can manage right now. I don't really know why I bothered coming.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "They're going to ask me to do work I don't have energy for"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like it took a lot of effort just to be here today, and I want you to know that's meaningful. When you say you don't know why you bothered coming, what thoughts are going through your mind?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "The same thoughts that always go through my mind. That nothing I do matters, that this is just another waste of time. You're going to ask me questions and I'm going to give you answers and nothing will change.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Here we go again with the same cycle"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "I hear you expressing a belief that nothing will change. That must feel really heavy to carry. Can you tell me what's been particularly difficult this week as we approach the anniversary?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "It's like every year, the same thing. I start feeling it weeks before, this dread building up. My wife tries to be supportive but I can see the strain in her eyes. She's tired of this too.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "She probably wishes she never married me"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You mentioned seeing strain in your wife's eyes and concluded she's tired of this. What evidence do you have that supports this interpretation? And is there any evidence that might contradict it?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Well, she still asks how I'm doing, I suppose. But that's just what people do, isn't it? They ask because they have to, not because they actually want to know. She's stuck with me after all these years.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "She's obligated to care, not choosing to"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I notice you're interpreting her care as obligation rather than choice. In your work as a social worker, when you check in with clients, is it because you have to or because you genuinely care about their wellbeing?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "That's different. I'm paid to care about my clients. And honestly, I'm not even sure I'm good at that anymore. I feel like I'm just going through the motions at work too.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I'm failing at everything, even my job"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You're being quite hard on yourself about your work performance. Have you received any feedback from supervisors or colleagues recently that would support the idea that you're not doing well?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "No, I haven't gotten any complaints. But that doesn't mean anything. People are probably just being polite. I can feel myself checking out during sessions with clients. They deserve better than what I'm giving them.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "I'm letting everyone down"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're experiencing what we call 'mind reading' - assuming you know what others are thinking without direct evidence. Let's explore this pattern. What would it look like if someone genuinely cared about you versus just being polite?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I don't know. I guess someone who really cared would... but see, this is exactly what I mean. You're trying to get me to think differently but my brain just doesn't work that way anymore. I always end up back in the same dark place.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "This cognitive stuff never works for me"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I understand this feels frustrating and like you keep ending up in the same place. That's actually a common experience in depression. What if we tried something smaller - just noticing when these 'mind reading' thoughts happen, without trying to change them yet?",
+      "therapist_move": "behavioral activation suggestions"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I suppose I could try to notice them. Though I'm not sure what good it will do. It's like watching myself drown and just observing it happening. But fine, I'll pay attention to when I assume things about what people are thinking.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe I should at least try something"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That's a meaningful step, even if it doesn't feel significant right now. The anniversary is coming up soon. How do you typically handle that day, and what's your plan this year?",
+      "therapist_move": "psychoeducation about depression"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I usually just try to get through it. Hide away, maybe call in sick to work. My wife wants to do something together this year, but I just want to be left alone. I don't want to drag her down with me on that day.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I need to protect her from my darkness"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I hear that you want to protect your wife, which shows how much you care about her. At the same time, isolating might reinforce some of those thoughts about being a burden. What do you think she would say if you asked her directly what she needs on that day?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "She'd probably say she wants to be there for me. But that's just because she's a good person, not because I deserve it. I keep thinking about all the anniversaries we've been through and how I've never gotten any better at handling them.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Year after year of the same struggle"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "You're caught in that cycle of reviewing past anniversaries and concluding you haven't improved. For homework this week, would you be willing to keep a simple log of when you notice yourself mind-reading or reviewing past failures?",
+      "therapist_move": "homework assignments"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I can try, though I'm not optimistic about it. Seems like just another thing to fail at. But I'll write things down if that's what you think might help.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I'll go through the motions but it won't change anything"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "I appreciate your willingness to try, even when you're feeling doubtful. Before we end today, is there anything else weighing on your mind that you'd like to talk about? And how are you feeling about making it through until our next session?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I'll make it through. I always do, even when I don't want to. I just feel tired, like I'm carrying this weight that never gets lighter. I guess I'll see you next week and we can talk about whatever I write down in that log.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "Another week of the same struggles ahead"
+    }
+  ],
+  "persona_id": "P034",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0279",
+  "method": "claude_generated"
+}

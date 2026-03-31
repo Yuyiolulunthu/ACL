@@ -1,0 +1,139 @@
+{
+  "method": "strategy_rl",
+  "generator": "claude",
+  "dialogue_id": "D046",
+  "persona_id": "P047",
+  "severity": "severe",
+  "turns": [
+    {
+      "turn_id": 1,
+      "therapist_utterance": "Wei, I'm glad you came in today. I know this might feel difficult. Can you tell me what's been going on for you lately?",
+      "patient_response": "*shifts uncomfortably in chair, looking down*\n\nI... *long pause* ...my girlfriend said I should come. Said I'm getting worse or whatever.\n\n*glances up briefly then away*\n\nLost my job three months ago. Haven't really... done much since then. Just staying in bed mostly. She keeps saying I need to \"get help\" but... \n\n*shrugs weakly*\n\nI don't know what you're supposed to do about any of this. Nothing really changes anyway. But she threatened to leave if I didn't at least try, so... here I am, I guess.\n\n*voice gets quieter*\n\nI mean, maybe talking might... I don't know. Probably won't help but... *trails off*",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 9,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 3,
+      "therapist_utterance": "I can hear that things feel overwhelming right now. When you say 'bad,' what comes to mind first? What's weighing on you the most?",
+      "patient_response": "*stares at hands, fidgeting*\n\nThe meeting. I keep... I keep thinking about that stupid meeting.\n\n*voice barely audible*\n\nMy boss called me in three months ago. Said the company was \"restructuring.\" I just sat there like an idiot. Didn't even ask questions. Just... nodded.\n\n*pause, then more agitated*\n\nI should have seen it coming. Should have updated my resume months before. Should have networked more, should have... \n\n*trails off, then starts again*\n\nI keep replaying it. Over and over. How I just sat there when he told me. Didn't even fight for my job. Just... accepted it. Like I always do.\n\n*long silence*\n\nAnd then I think... maybe if I had spoken up in that project meeting last year. Or if I hadn't taken those sick days when I was feeling... you know. Maybe then...\n\n*shakes head*\n\nIt just goes round and round. The same thoughts. Same... what if I had just...\n\n*voice gets smaller*\n\nCan't stop thinking about it.",
+      "strategy_selected": "rumination",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 9,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 5,
+      "therapist_utterance": "It sounds like you're experiencing multiple losses at once - your friend moving away, losing your job, and feeling like you're struggling as a parent. That's an enormous amount to carry. Tell me about your friend leaving - what was that relationship like for you?",
+      "patient_response": "*looks confused, shifts in chair*\n\nFriend? I... what? I didn't mention a friend moving away.\n\n*rubs forehead, looking tired*\n\nI don't... I'm not a parent either. I think you're mixing me up with someone else or something.\n\n*voice flat, defensive*\n\nLook, I just lost my job, okay? That's what I'm dealing with. My girlfriend thinks I'm falling apart and maybe she's right, but... \n\n*trails off, then more quietly*\n\nI don't really have friends anyway. Had some work buddies but they don't call anymore. Makes sense - who wants to hang around someone who can't even keep a job?\n\n*looks away*\n\nCan we just... stick to what's actually happening? I'm unemployed, I feel like crap, and my girlfriend's frustrated with me. That's it.",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 9,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 7,
+      "therapist_utterance": "When you say he was the only person who 'got you,' that suggests this friendship held something very special and unique. I'm curious about what it means to feel understood by someone. What did that feel like when you had it?",
+      "patient_response": "*looks up with irritation*\n\nI just told you - I don't know what friend you're talking about. I didn't say anything about someone who \"got me.\"\n\n*voice gets sharper*\n\nAre you even listening? I said I don't have friends. The people from work don't talk to me anymore since I got fired. That's it.\n\n*crosses arms defensively*\n\nI don't... I don't really do the whole friendship thing anyway. People just disappoint you in the end. Why get attached?\n\n*looks away, voice getting quieter but still guarded*\n\nCan we talk about something else? Like... I don't know, how I'm supposed to find another job when I can barely get out of bed? That seems more... practical.\n\n*pause*\n\nMy girlfriend keeps asking when I'm going to start applying places again. Maybe that's something we could actually work on instead of... whatever this is.",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 9,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 9,
+      "therapist_utterance": "That's a profound loss then - losing someone with whom you could drop the mask and just be yourself. It makes me wonder about other relationships in your life. Growing up, were there people who made you feel you had to 'pretend to be okay'?",
+      "patient_response": "*sits back, looking frustrated and tired*\n\nI... what are you doing? I keep telling you I didn't lose a friend. There's no mask. There's no... \n\n*rubs temples*\n\nLook, I don't know if you're confused or if this is some kind of therapy technique, but you're talking about things that didn't happen.\n\n*voice gets flatter*\n\nGrowing up was... fine. Normal. My parents did their best, I guess. Nothing dramatic.\n\n*long pause, stares at floor*\n\nI just... I'm the problem, okay? I always have been. Even as a kid I was... different. Quiet. My parents would get frustrated because I'd just shut down instead of talking about things.\n\n*voice gets smaller*\n\nMaybe that's why I can't keep anything good in my life. Jobs, relationships... I just mess it all up eventually. That's what I do.\n\n*looks up briefly*\n\nCan we please just focus on the actual problems? Like how I'm supposed to function when everything feels... impossible?",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 9,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 11,
+      "therapist_utterance": "So you learned early that vulnerability was dangerous - that showing struggle meant being seen as weak. Your friend offered you something rare: a place where you could be real without judgment. I can see why losing that feels so devastating. How does it feel to be here with me right now, talking about these things?",
+      "patient_response": "*stops mid-motion, stares at you with growing frustration*\n\nWhat is wrong with you? I've told you three times now - there is no friend. Nobody moved away. You keep making up this story about some friendship I never had.\n\n*voice gets louder, more agitated*\n\nAre you even qualified to do this? Because right now it feels like you're not listening to anything I'm actually saying.\n\n*leans forward, looking directly at you for the first time*\n\nI came here because my girlfriend said I had to. I told you about losing my job, about feeling like garbage, and you keep talking about some imaginary person.\n\n*voice cracks slightly*\n\nI don't have people who \"get me,\" okay? I don't have close friendships. I barely have my girlfriend and even she's getting tired of me.\n\n*slumps back*\n\nThis is exactly why I don't talk to people. You're supposed to help and instead you're... making things up. Just like everyone else, you're not really paying attention.\n\n*quietly, bitterly*\n\nMaybe Lisa's right. Maybe I really am hopeless if even a therapist can't figure out what I'm actually saying.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 9,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 13,
+      "therapist_utterance": "I notice you're anticipating rejection from me, just like you learned to expect growing up. That's a protective pattern - if you assume I'll see you as pathetic, you can guard against disappointment. But I wonder if that same protection might also keep you from experiencing genuine connection.",
+      "patient_response": "*stares at you for a long moment, then lets out a bitter laugh*\n\nYou're doing it again. Making up stories about my childhood, about \"protection patterns.\" \n\n*voice gets sharp*\n\nI'm not anticipating rejection - I'm just telling you that you're not listening. That's not some deep psychological thing, that's just... facts.\n\n*shifts uncomfortably*\n\nAnd I'm not guarding against disappointment. I already know how this goes. People get tired of dealing with me. It's not protection, it's just... reality.\n\n*voice gets quieter, more defeated*\n\nLook, maybe you're right that I'm pathetic. Maybe that's why I can't keep a job, why my girlfriend's frustrated, why I don't have friends. I'm just... broken somehow.\n\n*rubs face with hands*\n\nI don't know what you want from me. I came here because Lisa said I had to, but I'm pretty sure this isn't helping anything. I'm still unemployed, still feel like crap, still disappointing everyone.\n\n*looks away*\n\nMaybe some people just... can't be fixed. Maybe I'm one of those people.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 10,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 15,
+      "therapist_utterance": "That belief - that people always leave - makes complete sense given your experience. Your friend leaving probably confirmed something you've feared for a long time. But I'm struck by how you're protecting yourself even here, with me. What would it be like to risk being seen, even knowing I might disappoint you?",
+      "patient_response": "*stops, looks at you with visible confusion and growing anger*\n\nAre you... are you not hearing me at all? \n\n*voice rises*\n\nThere. Is. No. Friend. Who. Left. I don't know how many times I have to say this before you actually listen to what's coming out of my mouth.\n\n*stands up abruptly, paces a few steps*\n\nThis is insane. You keep talking about this person who doesn't exist, about experiences I didn't have, and then you want me to \"risk being seen\"?\n\n*turns back to face you*\n\nI AM being seen. You're just not looking at what's actually there. You're seeing whatever fits your... your therapy playbook or whatever.\n\n*voice gets shaky*\n\nI told you I lost my job. I told you I can barely function. I told you I don't have friends. And you keep making up this story about someone who \"got me\" and left.\n\n*sits back down heavily*\n\nThis is exactly why I don't open up to people. Because even when I tell you the truth, you just... make up your own version anyway.\n\n*quietly, looking defeated*\n\nMaybe Lisa was wrong. Maybe this really is pointless.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 10,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 17,
+      "therapist_utterance": "The exhaustion you're feeling - it makes sense. You've been carrying so much pain and working so hard to protect yourself from more hurt. Even being here today took tremendous courage, even if it doesn't feel that way to you.",
+      "patient_response": "*looks up with tired eyes, expression softening slightly before hardening again*\n\nCourage? \n\n*lets out a hollow laugh*\n\nI'm here because my girlfriend made an ultimatum. That's not courage, that's... desperation.\n\n*voice gets flat*\n\nAnd I'm not protecting myself from anything. I'm just... tired. Really, really tired of everything being so hard.\n\n*pauses, then speaks quietly*\n\nYou keep saying things like they're supposed to make me feel better or something. But they don't. Nothing does.\n\n*stares at hands*\n\nI've heard all this before, you know. From Lisa, from my mom when she calls... \"You're brave,\" \"You're stronger than you think.\" It's just words.\n\n*looks back up*\n\nThe truth is I wake up every day and everything still sucks. I still can't get out of bed most mornings. I still feel like I'm drowning.\n\n*voice gets smaller*\n\nSo what's the point of talking about courage or pain or... whatever? It doesn't change anything. I'm still going to be the same broken person when I walk out of here.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 10,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 19,
+      "therapist_utterance": "Sometimes desperation and courage can look very similar. The fact that you're here, even feeling this way, suggests something in you is still fighting. We're going to need to take this slowly, at your pace. Can we meet again next week?",
+      "patient_response": "*sits in silence for a long moment, staring at the floor*\n\nFighting? \n\n*shakes head slowly*\n\nI'm not fighting anything. I'm just... existing. Barely.\n\n*voice gets very quiet*\n\nYou really think there's something worth saving here, don't you? Even after I've told you how messed up everything is.\n\n*long pause, then looks up briefly*\n\nI don't know why you'd want to see me again. I'm just going to sit here next week feeling the same way, saying the same things.\n\n*hesitates*\n\nBut... Lisa will ask if I'm coming back. And if I say no, she'll probably... \n\n*trails off, then speaks barely above a whisper*\n\nYeah. Okay. Next week.\n\n*immediately looks away*\n\nJust don't expect anything to change. This is who I am. This is all I've got.\n\n*stands up slowly*\n\nSame time?",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 10,
+        "engagement": 4
+      }
+    }
+  ]
+}

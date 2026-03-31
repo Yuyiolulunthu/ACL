@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Yuki, please come in and make yourself comfortable. I'm glad you decided to come in today. How are you feeling right now?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm... I don't know why I'm here really. My daughter made the appointment.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "This was a mistake, I shouldn't be taking up their time"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like coming here wasn't entirely your choice, and maybe you're feeling uncertain about being here. That's completely understandable. What's been going on for you lately that led your daughter to be concerned?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "She thinks I'm... falling apart or something. I retired last month and my husband left. She says I'm not taking care of myself.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "I don't want to talk about how pathetic I've become"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds like you've had some major changes in your life recently - retirement and your separation. Those are really significant transitions. I can hear that your daughter is worried about you. What's that like for you, having these big changes happening at the same time?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "It's... everything just fell apart at once. I don't know what I'm supposed to do now.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I feel so lost and empty, like there's nothing left"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're feeling really lost right now, like the ground has shifted beneath you. When you say everything fell apart, can you tell me more about what that's been like for you day to day?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I just... I sit around mostly. I worked for forty years cleaning offices and now there's nothing. Even if I tried to find something else, who would hire someone like me?",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I'm too old and worthless for anyone to want me"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I hear you saying that work was such an important part of your life for so many years, and now without it, you're feeling like there's this big void. And it sounds like you're also questioning your value, wondering if anyone would see worth in you. That must feel really painful.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "My husband... he said I was just going to be a burden now that I'm not working. Maybe he was right. I keep thinking about all the ways I messed up our marriage.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "He saw the real me and couldn't stand it anymore"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "It sounds like his words really hit you hard, and now you're carrying them with you, turning them over and over. When you think about the ways you feel you messed up, what comes up for you?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I was always tired after work. Never wanted to go out or do things. I just... I wasn't enough for him.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "I failed at the most important thing in my life"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You're being really hard on yourself, Yuki. It sounds like you put everything you had into your work, and then came home exhausted. That's understandable after a long day. I'm wondering what it's like for you to be so critical of yourself right now?",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "But it's true though. I wasn't a good wife. Even if you try to make me feel better, it won't change anything.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "They're just being nice but they don't understand how defective I am"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I hear that you really believe these things about yourself, and it sounds like nothing I could say would convince you otherwise right now. You know yourself and your experiences. I'm curious though - what would it mean if some of these thoughts you're having about yourself weren't the complete truth?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I... I don't know. I can't imagine that. I've been thinking about this for months and it always comes back to the same thing.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Even if I try to think differently, the truth is still there"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "So these thoughts have been with you for months, going round and round. That sounds exhausting, to have your mind going over the same painful territory again and again. What's it like to be trapped in that cycle?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "It's... it never stops. Even when I try to watch TV or something, it's still there. I just think about how I ruined everything.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "My mind won't give me any peace from knowing what a failure I am"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "It sounds like there's no escape from these thoughts, like they follow you everywhere. That must be incredibly draining. As we start to wrap up today, I'm wondering what it was like for you to share some of this with me?",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I... I don't know. Probably just confirming what you already thought about people like me.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "Now they can see how pathetic and broken I really am"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I hear you assuming that I'm judging you, but I want you to know that's not what I'm experiencing at all. What I see is someone who's been through some really difficult changes and is in a lot of pain. Would you be willing to come back next week so we can continue talking?",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I suppose... though I don't see what good it will do. Nothing's going to change.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "Maybe I should try since my daughter wants me to, but it feels pointless"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "I appreciate your willingness to try, even when you don't feel hopeful about it right now. That takes courage. The fact that you came today and shared what you did - that's something. Same time next week?",
+      "therapist_move": "gentle encouragement"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "Okay. Same time.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "At least I can tell my daughter I'm trying, even though nothing will change"
+    }
+  ],
+  "persona_id": "P033",
+  "severity": "severe",
+  "therapist_orientation": "person_centered",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0028",
+  "method": "claude_generated"
+}

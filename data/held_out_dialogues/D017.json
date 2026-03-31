@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hi Carmen, thank you for coming in today. I know it took some courage to reach out and schedule this appointment. How are you feeling right now, being here?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I guess I'm okay. I mean, I'm here, right? Though honestly, I'm not really sure this is going to help anything. I've tried talking to people before and it never really changes how things are. But my sister kept pushing me to come, so here I am.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "I'm just going through the motions to keep everyone happy"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear that you're feeling uncertain about whether therapy will be helpful, and that's completely understandable. Many people feel that way initially. Can you tell me what's been going on in your life that led your sister to encourage you to come here?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Well, my kids just left for college last month. Both of them. And I know that's supposed to be a good thing, you know, that they're growing up and succeeding. But now the house is just so empty and quiet. I come home from work and there's nobody there, nothing to do. I guess I've been pretty down about it, crying more than usual. My sister says I seem different, more withdrawn.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Even talking about it makes me feel that emptiness again"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds like a really significant transition, Carmen. Having your children leave for college can bring up a lot of different emotions. You mentioned feeling down and crying more - can you help me understand what thoughts tend to go through your mind during those quiet moments at home?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I keep thinking that this is it, you know? This is my life now. Just me, alone, going to work and coming home to an empty house. And I think about how I'm probably not even that good of a mom anyway - maybe they're actually relieved to be away from me. I mean, what do I really have to offer them or anyone else? I work construction, I'm divorced, I can barely keep my own life together.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I'm just being honest about who I really am"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I'm noticing several thoughts there that seem quite harsh toward yourself. When you think 'I can barely keep my own life together,' what evidence comes to mind that supports that belief? And what evidence might contradict it?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Evidence that supports it? Well, my marriage fell apart three years ago. I'm 28 and already divorced. I work a job that most people look down on. I live in a rental house, not even my own place. And now my kids are gone and I don't know what to do with myself. As for evidence against it... I mean, I guess I've kept my job and paid the bills. But that's just basic survival stuff. Anyone can do that.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "See, even when I try to think of positives, they're not really that impressive"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I want to pause on something you just said - that keeping your job and paying bills is 'just basic survival stuff that anyone can do.' Is that really true? And you mentioned your kids are in college - can you tell me more about their path there?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Well, they both got partial scholarships actually. They're both really smart kids, much smarter than me. But I don't think that has anything to do with me - they just got lucky with good genes from their dad's side probably. And sure, I helped them with college applications and drove them to visits, but any parent would do that. It's not like I did anything special.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I can't take credit for their success when I'm such a mess myself"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "Carmen, I'm curious about this pattern I'm noticing. When we talk about positive things - your kids' scholarships, maintaining your job, paying bills - you seem to minimize your role or dismiss these as unimportant. What would happen if you allowed yourself to acknowledge your contributions to these successes?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I don't know... I guess I'm afraid that if I start thinking I'm better than I am, I'll just end up disappointed when reality hits. Like, if I tell myself I'm a good mom, then what happens when they don't call or visit? Or if I think I'm doing well at work and then I mess something up? It feels safer to just accept that I'm not that great at things. At least then I won't be surprised when things go wrong.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 7
+      },
+      "internal_thought": "Maybe they have a point, but it's too risky to hope for better"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "That makes a lot of sense - you're trying to protect yourself from disappointment by keeping your expectations low. Let's explore this a bit more. Can you think of a time recently when you did expect something good to happen? What was that experience like?",
+      "therapist_move": "behavioral activation suggestions"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Hmm, well, when my daughter was applying to her top choice school, I guess for a minute I let myself think she might actually get in. And she did, which was amazing. But then almost immediately I started worrying about how we'd afford it, whether she'd struggle with the coursework, whether she'd be homesick. Even when something good happens, I can't just enjoy it. My brain immediately goes to all the ways it could go wrong or why it won't last.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "See, even my moments of hope get ruined by reality"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "It sounds like your mind has developed a very efficient system for scanning for potential problems and threats. While this might feel protective, I wonder how it affects your ability to experience joy or satisfaction. What do you think would happen if we practiced noticing positive moments without immediately jumping to the potential negatives?",
+      "therapist_move": "psychoeducation about depression"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I mean, I suppose it's worth trying, but I don't know if I can just turn off how my brain works. It feels like trying to ignore a fire alarm, you know? Like, what if I miss something important and then everything falls apart? Plus, I've been thinking this way for so long, I'm not even sure I'd know how to think differently. Maybe this is just who I am.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "They're asking me to change something fundamental about how I see the world"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I understand that this feels like a core part of who you are, and changing thought patterns that have been with you for a long time can feel daunting. What I'd like to suggest is starting small - perhaps keeping track of one positive moment each day this week, without trying to change how you think about it yet. Just noticing. Would you be willing to try that?",
+      "therapist_move": "homework assignments"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I guess I could try that. Though honestly, I'm not sure I'll remember to do it, or if I'll even notice anything positive. My days are pretty routine - work, home, maybe watch TV, go to bed. It's not like there's a lot of excitement happening. But I suppose I could make an effort, even though I doubt it'll make much difference in how I feel overall.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I'll try because they expect it, but I don't see how this changes anything"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I appreciate your willingness to try, even with your doubts. That takes courage. Let's plan to meet again next week and you can share what you noticed, if anything. There's no pressure to find anything earth-shattering - sometimes the smallest observations can be meaningful. How does next Wednesday at the same time work for you?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Yeah, Wednesday works. I mean, my schedule is pretty open these days anyway. I'll try to remember about the positive things, though I'm still skeptical. But I guess if I'm going to do this therapy thing, I should at least make some effort. Even if it probably won't change how empty everything feels right now.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "At least I showed up and agreed to something, even if it feels pointless"
+    }
+  ],
+  "persona_id": "P026",
+  "severity": "mild",
+  "therapist_orientation": "cbt",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "D017",
+  "method": "claude_generated"
+}

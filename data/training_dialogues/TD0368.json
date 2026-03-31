@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Keiko. Thank you for coming in today. I know it can be difficult to make it to these appointments, especially when you're dealing with both depression and chronic pain. How are you feeling right now, in this moment?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I guess that's something. Though honestly, I don't know why I keep doing this to myself. My back is killing me today, and I barely slept last night because of it. I feel like I'm just going through the motions, you know? Like I'm supposed to be here so I dragged myself out of bed, but I don't really see the point anymore.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I'm wasting everyone's time being here, including my own"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear that you're in physical pain today, and that's affecting your sleep and overall energy. It sounds like you're questioning the value of being here, which is understandable when you're struggling. Can you tell me what thoughts are going through your mind about therapy right now?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Well, here's the thing - I've been coming here for months now, and what has really changed? I'm still unemployed, still living with my parents like some kind of failure, still in pain every single day. If anything, I feel worse because now I'm hyper-aware of how messed up my thinking is, but I can't seem to fix it. It's like being told you have a broken leg but not being given crutches.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "Therapy is just making me more aware of how hopeless everything is"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That's a really important observation, Keiko. You're noticing that awareness alone doesn't automatically create change, and that can feel frustrating. I'm curious about this metaphor you used - feeling like you know your leg is broken but don't have crutches. What would those 'crutches' look like to you?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I don't know, that's the problem. Everyone keeps asking me what I want or what would help, and I honestly have no idea anymore. I used to think I wanted my old job back, or to not be in pain, or to have my own place again. But now I'm starting to think maybe I'm just not cut out for any of that. Maybe this is just who I am now - broken and dependent.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "I'm so tired of pretending I know what I want when everything feels impossible"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I can hear the pain in what you're sharing - both the physical pain and the emotional exhaustion of feeling stuck. When you say 'maybe this is just who I am now,' that sounds like a conclusion you've reached about yourself. Can we examine that thought together? What evidence do you have that this is permanent?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Evidence? Well, let's see. I've been dealing with this back condition for over a year now, and it's not getting better despite all the treatments. I lost my job because I couldn't perform like I used to. I had to move back in with my parents because I couldn't afford rent. And every relationship I've tried to maintain has fallen apart because who wants to be around someone who's always complaining about pain or too tired to do anything fun?",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "The evidence is pretty clear - everything in my life has gone downhill"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "Those are certainly real challenges you're facing, and I don't want to minimize how difficult this period has been. I'm noticing that you've listed several areas where things have been difficult. Are there any areas where things have stayed the same or perhaps improved, even in small ways?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I mean, I guess my parents haven't kicked me out yet, so that's something. And I did manage to get through that physical therapy program, even though it didn't really help much. But see, this is what I mean - even when I try to think of positives, they're either pathetic or they don't really matter in the long run. My parents are probably just putting up with me out of obligation, and the physical therapy was a waste of everyone's time.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Even my 'positives' prove how much of a burden I am"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I notice something happening here - when you identified some areas where you've shown resilience or received support, you immediately followed up with reasons why those don't count or aren't meaningful. This sounds like what we call 'discounting the positive.' Can you see how this pattern might be affecting how you view your situation?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Yeah, I can see it, but that doesn't make it wrong. Maybe I discount the positive because there isn't much positive to begin with. Like, completing physical therapy when it didn't help isn't really an achievement - it's just going through the motions. And my parents letting me stay here isn't love or support, it's just them being decent human beings who don't want their daughter homeless.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 6
+      },
+      "internal_thought": "They're trying to make me see things that aren't really there"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I understand your skepticism, and you're right that we shouldn't just put a positive spin on difficult situations. Let me ask this differently - when you completed that physical therapy program despite not seeing the results you wanted, what did that require of you? What did you have to do to get through it?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I had to drag myself there three times a week even when I was in pain, do exercises that hurt, and keep going even when I wanted to quit. I had to push through appointments when I was exhausted and pretend to be motivated when I felt hopeless about it helping. But that's not strength - that's just stubbornness or maybe stupidity. Anyone would have done the same thing if they were desperate enough.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I can see what they're getting at, but it still doesn't change the fact that I failed"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "So you pushed through pain, exhaustion, and hopelessness for months to complete something that might help you, even when you weren't seeing results. I'm wondering if we called that same behavior something different - like persistence, or commitment to your health - would that change how it feels to think about it?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I guess it sounds better when you put it that way, but it still feels fake to me. Like I'm trying to convince myself that failure is success. The bottom line is that I went through all that pain and effort and I'm still in the same place I started - maybe worse. At least before physical therapy I had hope that something might work. Now I know that even the treatments don't help me.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "They're trying to help but it just reminds me how hopeless everything really is"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That loss of hope you're describing sounds really painful, Keiko. It makes sense that when something you invested in didn't give you the relief you needed, it would feel devastating. As we wrap up today, I'm wondering what would make our next session feel worthwhile to you?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Honestly, I don't know what would make it worthwhile. Maybe if you could wave a magic wand and fix my back, or give me my old life back, or help me figure out why I'm so fundamentally broken that everything I touch turns to crap. But since none of that is possible, I'll probably just keep showing up because the alternative is sitting at home feeling even more pathetic.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 4
+      },
+      "internal_thought": "I keep coming here out of habit, not because I believe anything will change"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I hear that you're feeling stuck and that the changes you want feel impossible right now. For next week, would you be willing to try a small experiment? Just noticing when you have the thought 'everything I touch turns to crap' and writing down what actually happened, versus what that thought tells you happened?",
+      "therapist_move": "homework assignments"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I can try, I suppose. Though I have a feeling it's going to be a pretty long list of actual failures versus a very short list of times when that thought was wrong. But sure, I'll keep track. Maybe it'll at least give us something concrete to talk about next week instead of me just complaining about the same things over and over again.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "This exercise will probably just confirm what I already know about myself"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "Thank you for being willing to try that. I know it's not easy to examine these thoughts when you're already in pain. Before we finish, is there anything else on your mind that feels important to mention, or anything you need from me between now and next week?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "No, I think we've covered enough damage for one day. I'll do the homework thing and see you next week. Maybe by then I'll have figured out something more constructive to say than just listing all the ways my life sucks. Though honestly, don't hold your breath - that seems to be my specialty these days.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 4
+      },
+      "internal_thought": "Another session where I just proved how hopeless I am"
+    }
+  ],
+  "persona_id": "P013",
+  "severity": "mild",
+  "therapist_orientation": "cbt",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0368",
+  "method": "claude_generated"
+}

@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good afternoon, Sarah. I'm glad you're here today. How are you feeling right now, in this moment?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Well, I'm here, I guess that's something. Though honestly, I'm not sure why I keep coming back when nothing seems to change. I feel like I'm just going through the motions, you know? Like I'm supposed to be here talking about my problems, but deep down I know it's not going to make any real difference.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 6,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I want to believe this helps, but I've been disappointed so many times before"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're feeling discouraged about the process, yet you still chose to come today. There's something meaningful in that choice, even when you're feeling doubtful about whether things can change.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "I suppose I keep coming because I don't know what else to do. The financial stress at home is just overwhelming, and my partner tries to be supportive, but I can see the strain in their eyes. Sometimes I think they'd be better off without me dragging them down. I feel like I'm failing at everything - work, relationships, even this therapy thing.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe if I share how bad it really is, they'll understand why nothing works"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "You're carrying so much right now - the financial pressures, worrying about your partner, questioning your worth in the relationship. It sounds exhausting to feel like you're failing when you're actually working so hard to manage all of this.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "That's just it though - everyone else seems to handle financial problems without falling apart like I do. My coworkers deal with the same construction industry ups and downs, but they don't end up in therapy feeling like their world is crumbling. There must be something fundamentally wrong with me that I can't cope with normal life stress. I keep thinking maybe I'm just not built for this.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I'm proving to them that I'm defective compared to everyone else"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "When you compare yourself to your coworkers, you seem to conclude that your struggle means something is wrong with you. I wonder what it would be like to consider that people experience and express stress differently, and that seeking help might actually be a sign of strength rather than deficiency.",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I want to believe that, I really do, but when I look at my life objectively, the evidence just doesn't support it. I'm 66 years old and still struggling financially, still questioning whether my partner really loves me or just feels obligated to stay. If I was strong, wouldn't I have figured this out by now? Wouldn't I be more stable, more secure in myself and my relationships?",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 6,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "They're trying to reframe it, but the facts speak for themselves"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You're looking at your life and seeing evidence of struggle, and from that concluding that you should have 'figured it out' by now. There's a lot of pain in that - this sense that at 66, you should be beyond these challenges. What would it mean if life isn't actually something we completely figure out?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I guess... I guess it would mean I've been setting impossible standards for myself. But even knowing that intellectually doesn't change how I feel. When I see other couples who seem secure and happy, or when I watch my partner worry about money, I still feel like I'm the problem. Like if they were with someone else, someone more stable and loveable, they wouldn't have to deal with all this stress.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "Maybe they have a point, but it doesn't change the reality of how broken I feel"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "So even when your mind can recognize that you might be setting impossible standards, your heart still carries this deep belief that you're the source of problems in your relationship. That sounds like such a lonely and heavy burden to carry.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "It is lonely. Sometimes I lie awake at night just replaying all the ways I've disappointed people over the years. My partner says they love me, but how can they really love someone who brings so much chaos and worry into their life? I keep waiting for the day they realize they'd be happier without me. Maybe that's why I push them away sometimes - to protect myself from the inevitable.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I'm just confirming what I already know - that I'm unloveable"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You're describing this painful cycle - believing you're not truly loveable, then pushing away the very person whose love you're questioning, which probably reinforces that belief. It sounds like you're trying to protect yourself from what feels like an inevitable hurt.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Exactly. And the worst part is, I know I'm doing it but I can't seem to stop. When my partner tries to comfort me or tell me they love me, I immediately think about all the reasons why that can't be true. I analyze their tone, their body language, looking for signs that they're just being polite or obligated. It's like I'm determined to prove myself right about being unloveable.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "At least they understand how trapped I feel in this pattern"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "That awareness you have - recognizing the pattern even while feeling trapped in it - that takes courage to see and to share. You're describing something so human, this struggle between wanting love and fearing it won't be real or lasting.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "But awareness doesn't seem to help, does it? I can see what I'm doing wrong, but I still keep doing it. It's like watching myself sabotage the one good thing in my life and being powerless to stop it. Sometimes I think my partner would be better off if I just... if I wasn't such a burden anymore. Then they could find someone who doesn't come with all this emotional baggage.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "Even therapy can't fix what's fundamentally broken about me"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Sarah, I hear how much pain you're in, and how hopeless this feels right now. When you say your partner would be better off without you, that sounds like such a dark and scary place to be. You matter, and your presence in this world matters.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I appreciate you saying that, I really do. But it's hard to believe when every day feels like evidence to the contrary. The bills keep piling up, I keep disappointing people, and I keep coming to these sessions without feeling any different. I know you're supposed to tell me I matter, but what if I'm just someone who takes up space without contributing anything meaningful?",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "They have to say positive things - that's their job, not necessarily the truth"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I can hear your skepticism about what I'm saying, and that makes sense given how you've been feeling about yourself. You don't have to believe me right now. What I hope is that you'll keep coming back, keep sharing these thoughts and feelings, because they're important and so are you.",
+      "therapist_move": "sitting with silence"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I suppose I'll keep coming back, if only because I don't know what else to do. Maybe someday it will make a difference, though honestly, I'm not holding my breath. For now, I guess I'll just try to get through each day without making things worse for the people around me. That feels like the most I can manage right now.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "At least I can keep going through the motions, even if nothing really changes"
+    }
+  ],
+  "persona_id": "P001",
+  "severity": "mild",
+  "therapist_orientation": "person_centered",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0224",
+  "method": "claude_generated"
+}

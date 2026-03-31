@@ -1,0 +1,152 @@
+{
+  "method": "strategy_rl",
+  "generator": "claude",
+  "dialogue_id": "D020",
+  "persona_id": "P007",
+  "severity": "severe",
+  "turns": [
+    {
+      "turn_id": 1,
+      "therapist_utterance": "Hi Nadia, thank you for coming in today. I know it can be difficult to take that first step. How are you feeling right now, in this moment?",
+      "patient_response": "*shifts uncomfortably in the chair, avoiding direct eye contact*\n\nI... *sighs heavily* I don't know. Tired, I guess. Always tired these days. \n\n*glances up briefly, then back down at hands*\n\nLook, I'm here because... because I know I probably should be. Everyone keeps saying I need to \"get help\" or whatever. My sister practically forced me to make this appointment. \n\n*voice wavers slightly*\n\nBut honestly? I don't see how talking is going to fix anything. I mean, you seem nice enough, but... *shakes head* I've tried things before. Nothing really changes. I just... I keep messing everything up anyway.\n\n*pauses, fidgeting with sleeve*\n\nI guess... maybe there's some tiny part of me that wonders if... but no, that's probably just wishful thinking. I don't want to waste your time if this isn't going to work.\n\n*looks up with tired, skeptical eyes*\n\nSo I don't really know what I'm supposed to say right now.",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 3,
+      "therapist_utterance": "That tiredness sounds really heavy. Can you tell me a little bit about what brought you here today? What's been going on that made you decide to reach out?",
+      "patient_response": "*lets out a bitter laugh*\n\nDecide? I'm not sure I decided anything. More like... everything just fell apart and I ran out of options.\n\n*rubs temples, looking exhausted*\n\nI've been teaching for eight years, and this year... God, this year I can barely get through a single class without feeling like I'm drowning. The kids can tell something's wrong. I see it in their faces - they look at me like I'm this pathetic mess who can't even teach basic algebra anymore.\n\n*voice cracks slightly*\n\nThree weeks ago I had a complete breakdown in front of my third period class. Just... started crying and couldn't stop. Had to call in a substitute and leave. The principal called it a \"wellness day\" but we all know what it really was.\n\n*stares at the floor*\n\nMy sister found me last weekend just... sitting in my car in the school parking lot at midnight. I don't even remember driving there. She got scared and said if I didn't call someone, she would.\n\n*looks up with hollow eyes*\n\nSo here I am. Though honestly? Part of me thinks this is just another thing I'm going to fail at. I can't even be a decent teacher anymore - why would I be any good at... at getting better?\n\n*voice barely above a whisper*\n\nMaybe there's something wrong with me that just can't be",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 5,
+      "therapist_utterance": "It sounds like your husband is concerned about you, and maybe you're not entirely convinced that therapy will help. That's actually pretty common - many people feel uncertain when they first start. What would need to happen for you to feel like this time was worthwhile?",
+      "patient_response": "*looks up sharply, confusion flickering across face*\n\nHusband? I... no, I said my sister. I don't have a husband. \n\n*voice becomes flat and distant*\n\nHad a boyfriend for three years - Marcus. He left six months ago. Said he \"couldn't handle watching me disappear\" anymore. Guess I was too much work.\n\n*shifts uncomfortably, clearly wanting to move away from this topic*\n\nLook, can we... I don't really want to get into all that relationship stuff right now. It's too... \n\n*waves hand dismissively*\n\nYou asked what would make this worthwhile? Honestly, I have no idea. I mean, what's the point of setting expectations when I'll probably just... you know, mess it up anyway? \n\n*fidgets with hands, voice becoming more guarded*\n\nMaybe we could just... talk about something easier? Like, I don't know, how long you've been doing this job or something? I'm not really ready to dive into the deep end here. This is already overwhelming enough.\n\n*glances toward the door briefly*\n\nI just... I came here because my sister was worried. But all this heavy stuff... can we just take it slower?",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 7,
+      "therapist_utterance": "That feeling of hopelessness sounds overwhelming. When you say nothing helps anymore, I'm wondering - has there been a particular change or event recently that's made things feel more difficult?",
+      "patient_response": "*tenses up visibly, jaw clenching*\n\nI... *shakes head quickly* \n\nLook, can we not? I already told you about the classroom thing and Marcus leaving. Isn't that enough for one session?\n\n*crosses arms defensively*\n\nYou keep pushing for more details and I just... I can't do this right now. Every time someone asks me to dig deeper, it just makes everything worse.\n\n*voice becoming strained*\n\nMaybe this was a mistake. My sister keeps saying I need to \"open up\" and \"process things\" but what if I don't want to? What if some things are better left alone?\n\n*stands up abruptly, then sits back down, agitated*\n\nGod, I can't even decide if I want to stay or go. See? This is exactly what I mean - I can't handle simple decisions anymore, let alone... whatever this is supposed to be.\n\n*voice gets quieter but more guarded*\n\nCan we maybe just... I don't know, talk about coping strategies or something? Like practical stuff? Not all this... emotional archaeology. I'm barely keeping my head above water as it is.\n\n*looks away*\n\nI'm sorry. I know you're trying to help. I just... I'm not ready for the heavy stuff today.",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 9,
+      "therapist_utterance": "Losing someone important to us isn't stupid at all - it's actually one of life's most difficult experiences. It sounds like this friend meant a lot to you. Can you tell me about what that relationship was like?",
+      "patient_response": "*looks confused and slightly irritated*\n\nFriend? I... what are you talking about? I didn't mention losing a friend.\n\n*shifts uncomfortably in chair*\n\nAre you... are you thinking of someone else? Because I was talking about my ex-boyfriend Marcus, and that's not... that's different. He didn't die or anything, he just left because I was too much to deal with.\n\n*voice becomes more guarded*\n\nLook, I really don't want to get into all the relationship stuff right now. It's just... it's too messy and I'm already feeling pretty raw just being here.\n\n*fidgets with sleeve, avoiding eye contact*\n\nCan we maybe talk about something else? Like... I don't know, maybe you could tell me what these sessions are supposed to look like? Or what kind of homework or whatever you usually give people? \n\n*glances toward the window*\n\nI just... every time we start going down these paths about people leaving or what happened, I feel like I'm going to fall apart. And I can't afford to fall apart right now. I still have to show up to work tomorrow and pretend I'm functional.\n\n*voice gets smaller*\n\nI'm sorry if I'm being difficult. I just need to keep things... surface level today, okay?",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 11,
+      "therapist_utterance": "That sounds incredibly painful - to lose someone who truly understood you. When you say you have nobody now, I notice you mentioned your husband earlier. I'm wondering what thoughts go through your mind about the relationships you do have?",
+      "patient_response": "*looks increasingly frustrated and confused*\n\nWhat... what are you doing? I keep telling you - I don't have a husband. I never mentioned a husband. Are you even listening to me?\n\n*voice rises slightly, becoming more agitated*\n\nAnd I didn't say anything about losing someone who understood me. You keep putting words in my mouth and it's... it's really freaking me out.\n\n*stands up, pacing slightly*\n\nThis is exactly why I didn't want to come here. Everyone just hears what they want to hear anyway. My sister, my principal, and now you - nobody actually listens.\n\n*stops pacing, voice becoming hollow*\n\nYou want to know what thoughts go through my mind about relationships? Fine. I think I'm poison. I think I destroy everything I touch. Marcus left because I was too broken to love. My students look at me like I'm pathetic. Even my sister only checks on me because she feels obligated.\n\n*sits back down heavily*\n\nSo no, I don't have anybody who truly understands me, because there's nothing to understand. I'm just... empty. Worthless. And eventually everyone figures that out and leaves.\n\n*voice cracks*\n\nIs that what you wanted to hear? Because that's all I've got.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 13,
+      "therapist_utterance": "That belief that nobody really knows you - that sounds really isolating. I'm curious about the thought 'he doesn't really know me.' What evidence supports that idea, and what evidence might challenge it?",
+      "patient_response": "*stares blankly for a moment, then shakes head*\n\nWhat are you... who are you talking about? \"He doesn't really know me\"? I never said that about anyone.\n\n*voice becomes sharp with frustration*\n\nAre you reading from someone else's notes or something? Because you keep asking me about things I haven't said. First a husband, then a dead friend, now some mysterious \"he\" who doesn't know me.\n\n*slumps back in chair, looking exhausted*\n\nLook, I told you Marcus LEFT because he knew me too well. He saw exactly who I am - broken, depressing, impossible to be around. That's why he couldn't handle it anymore.\n\n*voice becomes bitter*\n\nThere's no mystery here. No hidden depths for people to discover. What you see is what you get - a 33-year-old teacher who can't even get through a day without wanting to disappear. Marcus figured that out after three years. My students see it every day. My sister pretends she doesn't, but she knows too.\n\n*rubs temples*\n\nI don't understand why you keep trying to make this more complicated than it is. Sometimes people are just... broken. Sometimes there's no deeper meaning or evidence to analyze. Sometimes you're just not worth knowing.\n\n*looks directly at therapist*\n\nCan you please just listen to what I'm actually saying",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 15,
+      "therapist_utterance": "I can see this is bringing up some difficult feelings. That's understandable. Sometimes when we're in a lot of pain, it's hard to see things clearly. Would it be okay if we took a step back and looked at some of the thoughts that seem to be causing you the most distress?",
+      "patient_response": "*lets out a shaky breath, shoulders sagging*\n\nI... yeah, okay. Maybe you're right. I just feel so scattered and I can't tell if I'm making any sense anymore.\n\n*wipes at eyes with back of hand*\n\nIt's just... everything feels so heavy all the time. Like I'm walking around with this weight pressing down on me and I can't shake it off.\n\n*voice becomes quieter, more vulnerable*\n\nThe thoughts that hurt the most? It's this constant voice telling me I'm worthless. That everything that goes wrong is my fault somehow. When Marcus left, when my students don't engage, when my lesson plans fall flat... it's all because I'm not good enough.\n\n*looks down at hands*\n\nAnd the worst part is, I can't argue with it anymore. The evidence just keeps piling up. I mess up my classes, I couldn't keep my relationship together, I can barely take care of myself... \n\n*voice breaks slightly*\n\nHow am I supposed to see things clearly when everything I touch turns to disaster? Maybe that voice is right. Maybe I really am just fundamentally broken and there's no fixing it.\n\n*looks up with tired eyes*\n\nIs that... is that what you wanted to look at? Because honestly, those thoughts are with me every single day.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 17,
+      "therapist_utterance": "I'm not here to tell you your thoughts are wrong. What I'd like to explore with you is whether some of these thoughts might be adding to your pain unnecessarily. You mentioned earlier that even trying won't make a difference. That's a thought that would make anyone feel hopeless. How do you think holding onto that belief affects your daily life?",
+      "patient_response": "*shifts uncomfortably, expression becoming guarded again*\n\nLook, I appreciate what you're trying to do, but... I've heard this before. My sister says the same thing - \"maybe you're being too hard on yourself,\" \"maybe it's not as bad as you think.\" \n\n*voice becomes flat and tired*\n\nBut here's the thing - that belief that trying won't make a difference? It's not some random negative thought I picked up somewhere. It's based on actual experience. I've tried. I've tried so many times to fix things, to be better, to not be such a disaster.\n\n*looks directly at therapist*\n\nI tried with Marcus. I went to couples counseling, I worked on my \"communication issues,\" I tried to be less... me. And he still left. I try every day at work to connect with my students, to make my lessons engaging, and I still see them checking out or rolling their eyes.\n\n*voice becomes slightly defensive*\n\nSo yeah, believing that trying won't help affects my daily life - it stops me from wasting energy on things that are just going to end in disappointment anyway. Maybe that makes me hopeless, but at least it's realistic.\n\n*crosses arms*\n\nHow is pretending things might magically get better supposed to help when I have years of evidence showing they won't?",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 19,
+      "therapist_utterance": "That's exactly what depression does - it convinces us that nothing will work, so we stop trying, which then reinforces the feeling that nothing works. It's like a cycle. For our next session, would you be willing to try a small experiment - maybe just notice when that thought 'it won't work anyway' comes up?",
+      "patient_response": "*lets out a long, weary sigh*\n\nYou're doing it again. Making it sound so simple, like depression is just this... thing that tricks me, and if I just notice my thoughts differently, everything will change.\n\n*shakes head slowly*\n\nI've tried \"experiments\" before. I've done the thought journals, the mindfulness exercises, the whole \"challenge your negative thinking\" routine. You know what happened? I wrote down all my \"distorted thoughts,\" tried to find the \"evidence against them,\" and guess what? The evidence was pretty thin.\n\n*voice becomes more resigned*\n\nLook, I get that you have to suggest these things. It's your job. But I've been down this road with other therapists, with self-help books, with my sister's well-meaning advice. \n\n*looks away*\n\nMaybe I'll notice when that thought comes up, fine. But what then? When I notice it fifty times a day and realize it's still true - that I really am failing at work, that I really can't handle basic adult responsibilities, that I really do make everything worse...\n\n*meets therapist's eyes briefly*\n\nWhat's the experiment going to prove except what I already know? That some thoughts hurt because they're accurate?\n\n*voice drops to almost a whisper*\n\nI just... I don't want to get my hopes up again just to watch them crash down. I",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 21,
+      "therapist_utterance": "I appreciate your willingness to try, even while feeling doubtful. That actually takes courage. We'll start there - just noticing, no pressure to change anything yet. How are you feeling as we wrap up today?",
+      "patient_response": "*looks at therapist with a mixture of exhaustion and mild irritation*\n\nCourage? I just... *trails off, shaking head* I don't know why you keep trying to reframe everything I say into something positive. I agreed to notice some thoughts. That's not courage, that's just... compliance.\n\n*rubs face with both hands*\n\nHow am I feeling? Tired. Really, really tired. Like I always do after these sessions. It's exhausting talking about all this stuff and then having to go back out there and pretend I'm a functioning adult.\n\n*gathers belongings slowly*\n\nI have to go teach a classroom full of teenagers in an hour, and I can barely keep my own thoughts straight. They're going to see right through me - they always do.\n\n*pauses at the door, voice becoming quieter*\n\nAnd honestly? I feel frustrated. Not at you, just... at this whole process. At having to keep showing up and talking about the same things week after week when nothing really changes. \n\n*looks back briefly*\n\nI'll see you next week, I guess. And yeah, I'll try to notice those thoughts. But don't expect some breakthrough revelation, okay? Sometimes noticing just confirms what you already suspected was true.\n\n*voice becomes barely audible*\n\nSometimes the problem isn't distorted thinking. Sometimes it's just... reality.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 1
+      }
+    }
+  ]
+}

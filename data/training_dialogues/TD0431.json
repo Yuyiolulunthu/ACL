@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Alex. I'm glad you decided to come in today. How are you feeling right now, being here?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Honestly, I'm questioning why I'm here. I keep telling myself this is just another thing I'll mess up somehow. I mean, I can barely keep my own life together, so what's the point of talking about it? I probably should have just stayed home and not wasted your time.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 6,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I shouldn't have come here today"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're being really hard on yourself right now, and there's a part of you that feels like you don't deserve this time or space. Yet you're here, which tells me there's also a part of you that recognizes you might need this.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Maybe, but I don't know what good it'll do. Everything in my life just falls apart eventually anyway. My marriage crumbled, my health is shot, and now I can barely function at work without having these intrusive thoughts about contamination. It's like I'm cursed or something, you know? Like I'm just destined to ruin everything I touch.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Nothing good lasts in my life"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds incredibly overwhelming and painful - feeling like you're carrying this weight of everything falling apart. You mentioned your marriage, your health, and work challenges. It makes sense that you'd feel exhausted by all of this.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Exhausted is putting it mildly. The worst part is, I know I drove my ex-wife away with all my checking behaviors and constant need for reassurance. She used to tell me I was suffocating her, and she was right. Now I only see my kids every other weekend, and I can already see them getting frustrated with me too. It's like I'm poison to everyone I care about.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 7
+      },
+      "internal_thought": "I drive everyone away eventually"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "Hearing you describe yourself as 'poison' to the people you love... that must be such a heavy and isolating feeling to carry. It sounds like you're really hurting about your relationship with your children and feeling scared about losing them too.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I am terrified. They're the only good thing left in my life, and I can feel them slipping away just like everything else. Last weekend, my daughter asked why I keep asking her if she washed her hands, and I could see this look in her eyes - like she was annoyed with me. That's how it started with my ex-wife too. First the annoyance, then the distance, then nothing.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 8
+      },
+      "internal_thought": "I will always fail at what matters most"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "That fear of losing your children feels so raw and real for you. You're noticing these small moments and they're triggering this deep worry that history will repeat itself. Your love for them is so clear, even in your fear.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Love doesn't seem to be enough though, does it? I loved my ex-wife too, and look how that ended. And now with this autoimmune thing, I'm even more of a mess. I spend half my time at work washing my hands until they're raw, convinced I'm going to contaminate someone's IV line or medication. My colleagues probably think I'm losing it, and honestly, maybe I am.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 7
+      },
+      "internal_thought": "Nothing ever changes no matter what I do"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You're dealing with so much - the diagnosis, the OCD symptoms affecting your work, the divorce, worries about your kids. It's understandable that you'd feel like you're losing your grip. What's it like for you, carrying all of this while still showing up to take care of patients every day?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "It's ironic, isn't it? I can take care of everyone else's medical needs, but I can't even take care of my own mental health. Sometimes I wonder if I chose nursing because it's the only time I feel useful, but even that's getting harder. Every day feels like I'm pretending to be competent while falling apart inside. And the patients trust me, which makes me feel even worse because I don't trust myself at all.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "I can't even explain what's wrong with me"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "There's such a painful contradiction there - being able to care for others while struggling to care for yourself, feeling trusted by patients while not trusting yourself. That internal battle must be exhausting. What does it mean to you, to feel useful in your work?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I guess it's the only time I don't feel completely worthless. When I'm helping someone through pain or fear, I feel like maybe I have some value. But then I go home to my empty apartment and remember that my own family couldn't stand being around me. It's like I can fix everyone else's problems but I'm fundamentally broken myself. And now with this illness, even my body is betraying me.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 7
+      },
+      "internal_thought": "I shouldn't have come here today"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "That sense of being 'fundamentally broken' sounds so painful, Alex. You're describing yourself with such harsh words, yet I'm hearing someone who cares deeply - about your patients, your children, your ex-wife. Even in your pain, your capacity for caring comes through.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "But caring hasn't been enough, has it? I cared about my marriage and it still fell apart. I care about my kids and I'm still driving them away. Caring just makes it hurt more when everything inevitably goes wrong. Sometimes I think it would be easier if I just stopped caring altogether, but I can't seem to turn it off. It's like being stuck in this cycle where caring leads to disappointment leads to more pain.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 6
+      },
+      "internal_thought": "Nothing good lasts in my life"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You're caught in such a difficult place - wanting to protect yourself from more hurt, but not being able to stop caring. That conflict between your heart and your fear of more pain... it makes so much sense given everything you've been through.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Yeah, well, understanding it doesn't make it any easier to live with. I keep thinking therapy might help, but then I remember all the other things I've tried that haven't worked. Medication, meditation, self-help books - nothing sticks. I'll probably mess this up too somehow. It's just who I am, I guess. The guy who ruins good things.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 5
+      },
+      "internal_thought": "I will always fail at what matters most"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I can hear how much you've tried, and how discouraging it must feel when things haven't brought the relief you were hoping for. That fear of messing this up too - it sounds like it comes from a place of having been hurt before when your hopes were raised.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Exactly. Hope just sets me up for bigger disappointments. When I got the diagnosis, I actually felt relieved at first because I thought finally having an answer would help. But it just gave me more things to worry about, more ways my body might fail me. And the OCD symptoms got worse because now I have 'legitimate' reasons to be afraid of contamination. It's like my brain found new ammunition against me.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "Nothing ever changes no matter what I do"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "So the diagnosis, which you hoped might bring clarity, instead became another source of fear and self-attack. Your mind is working so hard to protect you, but in ways that end up causing more suffering. As we wrap up today, what feels most important for you to hold onto from our conversation?",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I don't know if anything feels important, honestly. I mean, it was good to say some of this stuff out loud, I guess, but I still feel just as stuck as when I walked in. Maybe that's just how it's going to be. I'll probably come back next week, but I'm not expecting any miracles. I've learned not to expect much of anything anymore.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I shouldn't have come here today"
+    }
+  ],
+  "persona_id": "P038",
+  "severity": "mild",
+  "therapist_orientation": "person_centered",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0431",
+  "method": "claude_generated"
+}

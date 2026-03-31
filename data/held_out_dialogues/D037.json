@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Olivia. Thank you for coming in today. I know it can be difficult to take that first step. How are you feeling right now, being here?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here. Don't really know why.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "This is pointless, nothing's going to change"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like part of you might be questioning whether this will be helpful. That's actually very common - many people feel uncertain about therapy at first. What brought you to make this appointment?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My husband said I should come. Things have been... hard.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "He probably just wants me to get fixed so I stop being such a burden"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like your husband cares about you and wants to support you. When you say things have been hard, can you tell me a bit more about what's been going on?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Money problems. Lost hours at work. Everything's falling apart and it's probably my fault.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I should have seen this coming, should have done something different"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "Financial stress can be incredibly overwhelming. I'm curious about that thought - 'it's probably my fault.' What makes you think the money problems are your fault?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Because I should've worked harder, been better. Everyone else manages fine.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Other people don't mess up like I do"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "That's a really harsh judgment you're placing on yourself. Let's look at the facts - you mentioned losing hours at work. Was that decision within your control, or were there other factors involved?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Company cut everyone's hours. But still...",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "They're trying to make me feel better but they don't understand"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "So the company made a business decision to cut everyone's hours - that's an external factor beyond your control. But I hear you saying 'but still...' What thoughts are going through your mind right now?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "That I should've been the kind of worker they'd want to keep full-time. I'm just... not enough.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I'm not worth keeping around"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "That phrase 'not enough' seems really painful for you. How long have you been telling yourself that you're 'not enough'? Is this something you've felt in other areas of your life too?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Always. Everything I do... it's never right. People just put up with me.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "Even my husband probably wishes he married someone else"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "That must feel incredibly lonely and painful - believing that people only tolerate you. When you think about your husband encouraging you to come here today, how does that fit with the idea that he's just 'putting up with you'?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "He probably just wants me fixed so I'm less of a problem.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "That's what anyone would want - for me to stop being such a burden"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I can see how that interpretation feels true to you right now. For our next session, would you be willing to try something small - maybe asking your husband directly what he was thinking when he suggested therapy?",
+      "therapist_move": "behavioral experiment suggestion"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I don't want to bother him with more of my problems.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "He's already dealing with enough because of me"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I hear that concern about being a bother. We're going to continue working on these thoughts that tell you you're not enough and that you're a burden. These patterns of thinking are very common in depression, and there are ways to challenge them.",
+      "therapist_move": "psychoeducation about depression"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "If you say so. Nothing ever really changes though.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "This is just like everything else - it won't work"
+    }
+  ],
+  "persona_id": "P027",
+  "severity": "severe",
+  "therapist_orientation": "cbt",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "D037",
+  "method": "claude_generated"
+}

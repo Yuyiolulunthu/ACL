@@ -1,0 +1,139 @@
+{
+  "method": "strategy_rl",
+  "generator": "claude",
+  "dialogue_id": "D009",
+  "persona_id": "P029",
+  "severity": "moderate",
+  "turns": [
+    {
+      "turn_id": 1,
+      "therapist_utterance": "Good morning, Kevin. I'm glad you could make it in today. How are you feeling right now, in this moment?",
+      "patient_response": "*shifts in chair, glances up briefly then looks down*\n\nI'm... here, I guess. \n\n*pause*\n\nTired. Always tired. But I made it, so... \n\n*shrugs slightly*\n\nMaybe that's something. Though I don't know why I keep coming to these things. Not like talking changes anything real.\n\n*fidgets with hands*\n\nBut my wife keeps saying I should try, so... here I am. Trying. Whatever that means.",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 5
+      }
+    },
+    {
+      "turn_id": 3,
+      "therapist_utterance": "It sounds like there's a part of you that questions whether you deserve this time and support. That took courage to come here despite those doubts. Can you tell me what's been happening since we last spoke?",
+      "patient_response": "*looks up briefly, then back down*\n\nCourage... I don't know about that. More like... I don't have much choice left.\n\n*long pause*\n\nSince last time... same stuff, really. Kids need things, house is falling apart, bills keep coming. Sarah's been working extra shifts to cover for... well, for me not being able to work.\n\n*voice gets quieter*\n\nHad a few days where I thought maybe... maybe I could try looking for part-time work again. But then I'd sit at the computer and just... freeze up. Like, who's gonna hire someone like me anyway?\n\n*shifts uncomfortably*\n\nI mean, maybe you're right about the... deserving thing. I keep thinking other people need this help more than me. People with real problems.\n\n*glances up slightly*\n\nBut I'm here. That has to count for something, right? Even if I don't really believe it'll work.",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 5
+      }
+    },
+    {
+      "turn_id": 5,
+      "therapist_utterance": "Receiving a chronic illness diagnosis can be overwhelming and life-changing. It makes sense that you're struggling to process this. When you say you feel like you're 'falling apart,' what specific thoughts go through your mind?",
+      "patient_response": "*stiffens slightly, looks away*\n\nI... what? I didn't say anything about... \n\n*shifts uncomfortably in chair*\n\nLook, I don't really want to get into all that heavy stuff today. I'm just tired, you know? Some days are harder than others.\n\n*changes position, avoiding eye contact*\n\nActually, I was wondering... do you think these sessions are even helping? I mean, I keep coming but I don't feel any different. Maybe I'm just wasting your time. And Sarah's money.\n\n*fidgets with sleeve*\n\nShe's been asking me to help plan our son's birthday party next week. Simple stuff, but I keep putting it off. Can't even handle ordering a cake without screwing something up.\n\n*glances toward the window*\n\nIs it always this cold in here? I should have brought a jacket.",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 5
+      }
+    },
+    {
+      "turn_id": 7,
+      "therapist_utterance": "I hear you saying that not being able to work means you're useless and a burden. Let's examine this thought - what evidence do you have that your worth as a person depends solely on your ability to work?",
+      "patient_response": "*tenses up, jaw tightens*\n\nI... that's not what I... \n\n*shakes head, looks down*\n\nLook, can we not do this today? The whole... picking apart my thoughts thing. I'm just having an off week.\n\n*shifts away slightly*\n\nMaybe we could talk about something else? Like... I don't know, practical stuff. Sarah keeps saying I should try to get out of the house more. Maybe that's easier than... whatever this is.\n\n*voice gets quieter, more defensive*\n\nBesides, it's not like I said I was useless. I just said other people need help more. That's different.\n\n*glances at clock on wall*\n\nHow much time do we have left anyway? I should probably get home soon. Need to... um... pick up groceries or something.\n\n*fidgets with hands*\n\nThese deep conversations just make me feel worse, you know? Like I'm broken in ways I can't even see.",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 5
+      }
+    },
+    {
+      "turn_id": 9,
+      "therapist_utterance": "It sounds like you're comparing your internal experience to what you perceive others are doing externally. But is it possible that others facing similar challenges also struggle, even if you can't see it?",
+      "patient_response": "*looks down, voice becomes flat*\n\nI guess... maybe. But that doesn't really change anything, does it?\n\n*long pause, fidgets with hands*\n\nI mean, even if other people struggle too, they still manage to... function. Hold jobs, take care of their families properly. I can't even handle basic stuff without Sarah having to step in.\n\n*shifts uncomfortably*\n\nLike yesterday, I was supposed to help my daughter with her science project. Sat there for twenty minutes just staring at the instructions. She ended up doing it herself while I... I don't even know what I was doing. Just sitting there.\n\n*voice gets quieter, more withdrawn*\n\nIt's not about comparing really. It's just... I mess things up. That's what I do. Even when people try to help me, I find ways to make it worse.\n\n*glances up briefly, then away*\n\nMaybe some people are just... broken in ways that can't be fixed. And maybe that's okay, you know? Maybe I should just accept that instead of pretending things could be different.\n\n*shrugs slightly*\n\nI don't know why I keep coming here expecting something to change.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 7,
+        "engagement": 5
+      }
+    },
+    {
+      "turn_id": 11,
+      "therapist_utterance": "I notice you keep returning to this idea that you 'can't handle this' and that you're not contributing. What would your wife say if she heard you describe yourself this way?",
+      "patient_response": "*face tightens, looks away sharply*\n\nDon't... don't bring Sarah into this.\n\n*long pause, voice becomes more strained*\n\nShe'd probably say nice things because that's what she does. She's... she's good like that. Too good for someone like me.\n\n*shifts uncomfortably, defensive*\n\nBut that doesn't make it less true. She works double shifts, comes home exhausted, and still has to deal with me being... this. She deserves better.\n\n*voice gets quieter, more bitter*\n\nYou want to know what she really thinks? Sometimes I catch her looking at me like... like she's wondering what happened to the person she married. And she's right to wonder that.\n\n*clenches hands*\n\nI used to be able to handle things. Take care of my family. Now she has to carry everything while I sit around feeling sorry for myself.\n\n*looks down*\n\nShe'd tell you I'm being too hard on myself, but that's just because she's stuck with me. What else is she gonna say? That I'm right? That I really am a failure?\n\n*voice barely audible*\n\nI don't deserve her. I don't deserve any of this. And deep down, she probably knows it too.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 3,
+        "defensiveness": 9,
+        "engagement": 5
+      }
+    },
+    {
+      "turn_id": 13,
+      "therapist_utterance": "So you're interpreting her support as dishonesty rather than genuine care. Is it possible there might be other ways to understand her responses to you?",
+      "patient_response": "*stares at hands, voice becomes flat and tired*\n\nYou're doing it again. The... the thing where you try to make me see it differently.\n\n*shakes head slowly*\n\nLook, I know what pity looks like. I know what obligation looks like. Sarah's a good person - she's not gonna abandon her family just because her husband turned into... this.\n\n*long pause, voice gets smaller*\n\nBut care? Real care? That's for people who deserve it. People who can give something back.\n\n*shifts uncomfortably*\n\nI've been thinking... maybe I should just tell her to find someone else. Someone who can actually be a partner instead of another burden she has to manage.\n\n*looks toward the window*\n\nShe married someone who could take care of things. Now she's stuck with someone who can't even order a birthday cake without having a breakdown about it.\n\n*voice barely audible*\n\nI don't know why you keep trying to convince me I'm worth something. Some people just... aren't. And maybe accepting that would be easier for everyone.\n\n*fidgets with sleeve*\n\nCan we talk about something else now? This is just making me feel worse about wasting her time. And yours.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 3,
+        "defensiveness": 8,
+        "engagement": 5
+      }
+    },
+    {
+      "turn_id": 15,
+      "therapist_utterance": "It sounds like you're grieving the person you used to be before this diagnosis. That's a very normal response. But I'm curious - are there aspects of who you are that remain unchanged despite this illness?",
+      "patient_response": "*stiffens, jaw clenches*\n\nThere you go again with the... the therapy speak. \"Grieving.\" \"Normal response.\" \n\n*voice becomes more bitter*\n\nYou want to know what remains unchanged? I still disappoint people. I still can't follow through on things. Maybe the depression just made it more obvious, but... \n\n*trails off, stares at floor*\n\nI don't know. Maybe there wasn't much there to begin with and I was just fooling myself.\n\n*shifts away slightly*\n\nLook, I know you're trying to help, but this whole \"find the good parts of yourself\" thing... I've tried that. Sarah's tried that. My mom keeps sending me those stupid inspirational articles about \"finding your purpose.\"\n\n*voice gets quieter, more defeated*\n\nNothing's unchanged. Everything's broken now. The person I used to be... he's gone. And honestly? Maybe he wasn't that great to begin with if this is what was underneath.\n\n*glances at clock again*\n\nHow many more weeks are we gonna do this dance where you ask me to see myself differently and I tell you I can't? Because I'm getting pretty tired of disappointing you too.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 3,
+        "defensiveness": 10,
+        "engagement": 5
+      }
+    },
+    {
+      "turn_id": 17,
+      "therapist_utterance": "Kevin, you're here today, working through these incredibly difficult feelings and thoughts. That takes tremendous strength. For next week, would you be willing to notice small moments when you do handle something, even if it feels insignificant?",
+      "patient_response": "*lets out a short, humorless laugh*\n\nStrength? This isn't strength. This is just... showing up because I'm supposed to.\n\n*looks down, voice becomes more withdrawn*\n\nAnd the homework thing... I've tried that before. Writing down \"good\" things or whatever. Just made me feel like I was lying to myself.\n\n*fidgets with hands*\n\nLike, okay, maybe I'll manage to make coffee without burning it or remember to pick up milk. But so what? That's not... that's basic human functioning. That's what everyone else does without even thinking about it.\n\n*voice gets quieter*\n\nBesides, for every tiny thing I might do right, there's gonna be five things I mess up. So what's the point of keeping score?\n\n*glances toward the door*\n\nI mean... I'll try, I guess. But don't expect some big breakthrough or anything. This is just how things are now.\n\n*shrugs slightly*\n\nSarah keeps saying the same thing - notice the small stuff. But small stuff doesn't pay bills or help with homework or make me into someone worth being around.\n\n*voice barely audible*\n\nI don't think noticing is gonna change anything.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 3,
+        "defensiveness": 10,
+        "engagement": 5
+      }
+    },
+    {
+      "turn_id": 19,
+      "therapist_utterance": "Even going through the motions can be an act of coping when you're dealing with something this challenging. We'll explore what you notice, even if it feels small. How are you feeling about ending today's session?",
+      "patient_response": "*shifts in chair, looks toward the door*\n\nFine. Ready to be done.\n\n*pause, voice flat*\n\nGoing through the motions... yeah, that's about all I'm good for these days.\n\n*stands up slowly, avoiding eye contact*\n\nI'll... I'll try that thing you said. But don't get your hopes up. \n\n*picks up jacket, hesitates at the door*\n\nSarah's probably been sitting in the car this whole time, wondering if this is actually helping or if we're just wasting money we don't have.\n\n*voice gets quieter*\n\nThanks, I guess. For... trying.\n\n*hand on doorknob, doesn't turn around*\n\nSee you next week.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 3,
+        "defensiveness": 10,
+        "engagement": 5
+      }
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, James. I appreciate you coming in today. How are you feeling right now, and what's been on your mind since we last spoke?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know, same as always I guess. Been thinking about work a lot, or lack of it really. Just feels like I'm stuck in the same loop.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "Here I go again, talking about the same problems with no solutions"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like work has been weighing heavily on your mind. You mentioned feeling stuck in a loop - can you tell me more about what that looks like for you day to day?",
+      "therapist_move": "clarifying exploration"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Well, I wake up, think about how I should be looking for work, then just... don't. I tell myself tomorrow I'll get my act together, but tomorrow comes and it's the same thing. I'm just worthless.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "They're going to see right through me and realize I'm a failure"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "I hear you calling yourself worthless, James. That's a very harsh judgment to place on yourself. What evidence do you have that supports this belief about yourself?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Evidence? Look around - I'm 26, divorced, can't even hold down a steady job anymore. My ex-wife is doing fine without me, probably better actually.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 4
+      },
+      "internal_thought": "They want evidence? I've got plenty of proof that I'm a mess"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I can see how those circumstances would be really difficult. Let's look at this differently - are there any aspects of your life or qualities about yourself that might contradict the idea that you're worthless?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I mean... I guess I'm trying to be a good dad when I have my kids. But even that feels like I'm just going through the motions sometimes. They probably see right through it.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Maybe there's something there, but I'm probably fooling myself"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It's significant that you mention being a good dad - that takes effort and care. What does 'going through the motions' look like when you're with your children?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I take them to the park, help with homework, make them dinner. But I feel like I'm just pretending to be okay, you know? Like I'm this broken person trying to act normal.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I hate feeling like a fraud around my own kids"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "That feeling of pretending can be exhausting. But let me ask you this - when you take them to the park and help with homework, do you think your children experience you as broken, or do they experience a father who cares about them?",
+      "therapist_move": "perspective shifting"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I... I don't know. Maybe they just see dad. But that doesn't change how I feel inside, does it? I still wake up every day feeling like everything's pointless.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "They're trying to make me feel better but it doesn't fix the real problem"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You're right that changing how we think doesn't immediately change how we feel. But I'm curious about this thought 'everything's pointless' - when you're helping your child with homework, does that specific moment feel pointless to you?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "No, not really. In that moment it feels... important, I guess. But then later I'm back to thinking about how I'm failing at everything else and it all just feels meaningless again.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Even the good moments get swallowed up by all the bad thoughts"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "So there are moments when life feels meaningful to you, but then your mind returns to focusing on perceived failures. What if we worked on noticing these meaningful moments more deliberately?",
+      "therapist_move": "behavioral activation suggestion"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I don't know if that would help. I've tried thinking positive before and it just feels fake. Like I'm lying to myself when everything's clearly falling apart.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "They don't get it - positive thinking is just denial when your life is genuinely messed up"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I'm not suggesting you think positive thoughts when they feel false. I'm wondering about simply noticing when something does feel meaningful, without trying to change anything. What comes up for you when I say that?",
+      "therapist_move": "clarifying intervention"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I guess... maybe I could try that. But honestly, I don't think it'll make much difference. Nothing ever really changes no matter what I do.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I'll say yes but I know it won't work, nothing does"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I hear that hopeless feeling - that nothing changes. As we wrap up today, I'm wondering what it would look like to approach this as an experiment rather than expecting dramatic change?",
+      "therapist_move": "reframing expectation"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "An experiment... I guess that takes some pressure off. But what if I mess it up like everything else? What if I can't even do something that simple right?",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Here we go again, I'm going to mess this up too"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "What would 'messing up' look like in this context? If the experiment is just noticing moments that feel meaningful, how could that go wrong?",
+      "therapist_move": "examining catastrophic thinking"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I... I don't know, maybe it couldn't. I guess I could try paying attention, but I'm still not convinced it'll help anything. Same time next week?",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "I should end this before I say something that makes me look even more pathetic"
+    }
+  ],
+  "persona_id": "P014",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0442",
+  "method": "claude_generated"
+}

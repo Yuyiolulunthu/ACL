@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Wei. I'm glad you could make it in today. How are you feeling right now, in this moment?",
+      "therapist_move": "open-ended assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here. That's about it.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 9,
+        "engagement": 3
+      },
+      "internal_thought": "Why do they always ask how I'm feeling? It's obvious I'm not okay"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I can hear that just being here took effort. Can you tell me what's been going on since our last session? What's your day-to-day been like?",
+      "therapist_move": "empathic validation and assessment"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Same as always. Nothing changes.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "They keep asking but what's the point of explaining"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "When you say nothing changes, that sounds really frustrating and discouraging. What does a typical day look like for you right now?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I get up when my kid needs me. Try to keep him fed. That's it.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "At least I'm not completely failing him, I guess"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're still managing to take care of your son, which shows you're functioning even when things feel impossible. What thoughts go through your mind when you're getting through those daily tasks?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "That I'm barely doing enough. That he deserves better than this.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "See, even the therapist can see I'm failing him"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "That's a really harsh way to judge yourself. Let's examine that thought - 'he deserves better than this.' What evidence do you have for and against that belief?",
+      "therapist_move": "examining evidence for beliefs"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "This isn't going to work. You can't just logic away the truth.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "They think they can fix everything with questions but they don't understand"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I hear your frustration with this approach. You're right that we can't just logic away pain. But sometimes our thoughts can make the pain even heavier than it needs to be. What would you say to a friend who was in your exact situation?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I don't have friends anymore. They all leave eventually.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "Even thinking about friends just reminds me that Marcus left too"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "That sounds connected to what you mentioned before about your friend Marcus moving away. That was a significant loss for you. How has that affected your view of relationships?",
+      "therapist_move": "identifying cognitive distortions"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "It just proves what I already knew. Nothing good stays.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Marcus was the only one who really got me and now he's gone"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "So Marcus leaving has reinforced this belief that good things don't last. Can you think of any good things in your life that have lasted? Even small ones?",
+      "therapist_move": "examining evidence against beliefs"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "My son, I guess. But I'm probably messing him up too.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "Even when something good exists, I find a way to ruin it"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Your son has been in your life consistently, and you're still caring for him every day. That's evidence against the belief that nothing good lasts. For homework this week, would you be willing to notice one small thing you do well as a parent each day?",
+      "therapist_move": "behavioral activation suggestion"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I won't remember to do that.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "Another assignment I'll fail at, just like everything else"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That's okay if you forget sometimes. The goal isn't perfection. We'll check in about it next week, and if it doesn't work, we'll try something different. What feels manageable for you between now and then?",
+      "therapist_move": "collaborative planning"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Just... getting through each day, I guess.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "That's all I can promise right now"
+    }
+  ],
+  "persona_id": "P047",
+  "severity": "severe",
+  "therapist_orientation": "cbt",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0114",
+  "method": "claude_generated"
+}

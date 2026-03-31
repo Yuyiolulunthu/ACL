@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Jennifer. Thank you for coming in today. I know it took courage to be here. How are you feeling right now, in this moment?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here because I have to be. Not really feeling much of anything.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "This is pointless, they don't know what I'm dealing with"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear that you're here because you feel you have to be, and that you're not feeling much right now. That numbness can be really difficult to experience. What brought you to seek therapy at this time?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My doctor said I needed to talk to someone after... everything. I told him it won't help, but here I am wasting both our time.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "They always think talking will magically fix things"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like your doctor was concerned about you and suggested this, even though you have doubts about whether it will be helpful. You mentioned 'after everything' - would you feel comfortable sharing what's been happening in your life recently?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "My husband died two years ago. Then I got diagnosed with lupus six months ago. Now I can barely function and I'm useless to everyone.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "I'm just a burden on everyone now"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "Jennifer, I can only imagine how overwhelming and painful it must be to lose your husband and then receive a chronic illness diagnosis. Those are both profound losses. When you say you feel useless, what does that look like in your daily life?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I can't work like I used to. I'm tired all the time. People have to help me with things I should be able to do myself.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "I'm not the person I used to be and never will be again"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're grieving not just the loss of your husband, but also the loss of your previous capabilities and independence. That's a tremendous amount to carry. How has accepting help from others felt for you?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I hate it. I've always taken care of myself. Now I'm just this pathetic person who can't even... I don't want to talk about this anymore.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "This is too painful and they're making me feel worse"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I can see this is really painful to talk about, and I want to respect that. You don't have to share more than feels right for you. I'm struck by how you describe yourself as 'pathetic' - that seems like such a harsh word for someone who's been through so much.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "It's the truth though, isn't it? I can't even take care of myself anymore. What's the point of any of this?",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "They're trying to make me feel better but they can't change reality"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "When you ask 'what's the point,' I hear such deep pain and exhaustion. It sounds like you're questioning whether life has meaning for you right now. That's an incredibly heavy feeling to carry alone.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I am alone. My husband is gone, my body is failing, and I'm just... existing. Barely.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "At least they seem to understand how dark this is"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "Jennifer, thank you for sharing that with me. I can feel the depth of your loneliness and despair. When you say you're barely existing, what keeps you going from one day to the next?",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I don't know. Habit, maybe? It's not like I have a choice. I just keep going because stopping would be... I don't know.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "I can't even explain why I bother anymore"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "It takes strength to keep going even when you can't see the reason why. I want you to know that your presence here today, sharing these difficult feelings with me, shows courage even if it doesn't feel that way to you.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Courage? I'm here because I have to be. There's nothing brave about that. I already know this isn't going to change anything.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "They're trying to make me feel better about myself but it's not real"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I hear your skepticism about therapy helping, and I want to honor that. You don't have to believe in this process for me to sit with you in your pain. As we wrap up today, I'm wondering what it was like to share some of these feelings out loud?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Exhausting. And pointless. Nothing's changed. I'm still sick, still alone, still useless. Same as when I walked in.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "I knew this would be a waste of time"
+    }
+  ],
+  "persona_id": "P002",
+  "severity": "severe",
+  "therapist_orientation": "person_centered",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0229",
+  "method": "claude_generated"
+}

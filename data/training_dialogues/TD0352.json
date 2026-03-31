@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good afternoon, Nadia. Thank you for coming in today. I know it can be difficult to take that first step. How are you feeling right now, being here?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Honestly, I'm not sure this is going to help. I've been trying to figure out what to say for days, and I just keep thinking I'm wasting your time. I know you probably have patients with real problems, and here I am complaining about a breakup like some teenager. I feel ridiculous even being here.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I shouldn't be taking up space when others need help more"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "Your problems are real and valid, Nadia. There's no hierarchy of suffering here. Can you tell me what's been most difficult for you since the breakup three months ago?",
+      "therapist_move": "validation and open-ended questioning"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "I suppose it's not just the breakup itself, though that was devastating enough. It's more like it confirmed everything I've always suspected about myself. That I'm fundamentally broken, that people can only tolerate me for so long before they realize what a mess I am. My ADHD makes me scattered and overwhelming, and eventually everyone gets tired of dealing with it.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "See, I'm already oversharing and being too much"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "I hear you saying that the breakup feels like evidence that you're broken or too much for people. Those are pretty strong conclusions to draw. What specifically happened that makes you feel this way?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Well, he said he needed space, that our relationship had become too intense and draining for him. He said I was always spiraling about something, always needing reassurance. And the worst part is, he wasn't wrong. I was constantly anxious about whether he still loved me, whether I was being too needy. I guess I became exactly what I was afraid of becoming.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 8
+      },
+      "internal_thought": "I'm proving his point right now by being so emotional about this"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "It sounds like you were experiencing a lot of anxiety in the relationship, which can be exhausting for both partners. When you say you became 'exactly what you were afraid of becoming,' what do you mean by that?",
+      "therapist_move": "clarifying and exploring automatic thoughts"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I mean, I've always been terrified of being too much, of being a burden. And then I spent the whole relationship being anxious about being too much, which made me actually become too much. It's like this horrible self-fulfilling prophecy. I'm cautious about getting close to people because I know they'll eventually see how damaged I am, but then my caution makes me clingy and desperate for reassurance.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "At least I can see the pattern, even if I can't fix it"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "That's a really insightful observation about the cycle you found yourself in. You mentioned being 'damaged' - what evidence do you have that supports this belief about yourself?",
+      "therapist_move": "examining evidence for negative beliefs"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Where do I even start? I'm 57 and single, raising a teenager on my own because their father couldn't handle my chaos either. I can't maintain relationships, I struggle with basic adult things because of my ADHD, I'm constantly forgetting important things or getting overwhelmed by simple tasks. My kid has to remind me to eat dinner half the time. What kind of mother needs her child to take care of her?",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 8
+      },
+      "internal_thought": "I'm just listing facts here - this isn't even negativity, it's reality"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I can hear how much pain you're in about these perceived failures. Let's examine this more closely. You mentioned your child reminding you to eat - could there be other ways to interpret that behavior besides seeing it as evidence that you're failing as a mother?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I suppose you could say they're being caring or that we have a close relationship where we look out for each other. But honestly, that feels like putting a positive spin on something that's clearly a problem. A functioning adult shouldn't need their teenager to manage their basic needs. It's embarrassing, and I worry constantly about what kind of example I'm setting for them.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "They're trying to make me feel better, but that doesn't change the facts"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I understand your concern about modeling healthy behaviors. At the same time, I'm curious - what might your teenager say about your relationship with them? How do you think they view you as a mother?",
+      "therapist_move": "perspective-taking exercise"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "They tell me I'm a good mom, but I think they're just being kind. They're probably worried about hurting my feelings or making me even more unstable. Sometimes I catch them watching me with this concerned look, like they're monitoring my mood. A teenager shouldn't have to walk on eggshells around their parent. They should be able to be a normal kid instead of worrying about whether mom is going to have a breakdown.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "Even when they're kind to me, I'm probably damaging them"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You're interpreting their care and concern as evidence of your inadequacy. What if we considered that teenagers naturally become more aware of their parents' emotions as they develop? Could their attentiveness reflect emotional intelligence rather than fear?",
+      "therapist_move": "alternative perspective exploration"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I want to believe that, I really do. But it's hard when I feel like such a mess most of the time. Even at work, I'm barely keeping it together. I miss deadlines, I forget meetings, I have to work twice as hard as everyone else just to appear minimally competent. How am I supposed to believe I'm a good mother when I can barely function as an adult?",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "Maybe they have a point, but my daily reality tells a different story"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're carrying an enormous burden of self-criticism. You mentioned working twice as hard to appear competent - isn't that actually evidence of your dedication and effort, despite the challenges you face?",
+      "therapist_move": "reframing strengths"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I guess you could see it that way, but it feels more like evidence that I'm fundamentally not cut out for the life I'm trying to live. Other people don't have to work this hard just to be average. I'm constantly exhausted from trying to keep up, and I know it's only a matter of time before everything falls apart completely. I've been lucky so far, but luck runs out.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "They're trying to help, but they don't understand how precarious everything feels"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I hear your fear that things will fall apart. You've mentioned several times that you expect the worst to happen. As we wrap up today, I'm wondering if we could explore some strategies for managing these catastrophic thoughts between now and our next session.",
+      "therapist_move": "homework assignment preparation"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I'm willing to try, though I'm not optimistic about it working. I've tried positive thinking and gratitude journals and all that before. My brain just seems wired to expect disaster. But I suppose if there's even a small chance it could help, I should try. I owe it to my kid to at least attempt to be better, even if I'm probably doomed to fail.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I'll try for their sake, but I don't really believe anything will change"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I appreciate your willingness to try, even when you're feeling hopeless. For this week, could you simply notice when you have those catastrophic thoughts and write them down? No need to challenge them yet - just awareness. We'll work with what you observe next time.",
+      "therapist_move": "behavioral homework assignment"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I can do that. Writing things down actually helps sometimes with my ADHD anyway. I just hope I remember to do it consistently. Knowing me, I'll probably forget for days at a time and then feel guilty about that too. But I'll try my best, even though I'm not sure it'll make any real difference in how broken I feel.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "At least I can try to do this one small thing, even if it won't fix anything"
+    }
+  ],
+  "persona_id": "P010",
+  "severity": "mild",
+  "therapist_orientation": "cbt",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0352",
+  "method": "claude_generated"
+}

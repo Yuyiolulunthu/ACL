@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Kevin. I'm glad you decided to come in today. How are you feeling right now?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm... I don't know, really. I keep thinking about that exam I failed last month. It's like everything I touch turns to garbage. I shouldn't even be here taking up your time when there are people with real problems.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 6,
+        "hopefulness": 4,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Why am I even here? She probably thinks I'm just making excuses for being a failure."
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like failing that exam has really affected you deeply, and you're carrying a lot of pain about it. I hear you saying that you feel like you don't deserve to be here, but I want you to know that your struggles are real and valid.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "I appreciate you saying that, but honestly, I think you're just being nice. The exam was for a certification that could have changed my career trajectory. I studied for months, and I still bombed it. It just confirms what I've always suspected about myself - that I'm not good enough for anything that really matters.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "She's trying to make me feel better, but she doesn't understand how fundamentally flawed I am."
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "I can hear the disappointment and hurt in your voice when you talk about this exam. It seems like it represents something much bigger to you than just a test. Can you tell me more about what this certification meant to you?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "It was supposed to be my fresh start, you know? After Sarah died three years ago, I've been just... existing. Going through the motions at work, barely keeping my head above water. This certification was going to prove that I could still accomplish something meaningful. But I couldn't even do that right. I let her down, even now.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "I'm such a disappointment. Sarah would be ashamed of what I've become."
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "Kevin, I can feel the deep love you had for Sarah and how much her loss still affects you. It sounds like this exam became tied to your grief and your sense of honoring her memory. The pain of losing her and then feeling like you've failed again must be overwhelming.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Sometimes I wonder if she made a mistake choosing me. I mean, look at where I am now - a 49-year-old man who can't even pass a professional exam. She was so brilliant, so full of life. She deserved someone who could actually follow through on things. Maybe if I had been better, stronger, she wouldn't have... I know that's not logical, but I can't shake the feeling.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I'm spiraling again, but it feels true. I really wasn't worthy of her love."
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "Kevin, I can see how much pain you're carrying - both from losing Sarah and from these harsh judgments you're making about yourself. When you say she made a mistake choosing you, what do you think she would say if she could hear you talking about yourself this way?",
+      "therapist_move": "gentle exploration"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "She would probably tell me I'm being too hard on myself. She used to say that a lot, actually. But the thing is, she only saw what I wanted her to see. I was always performing, always trying to be the person I thought she needed. She never really knew how inadequate I felt inside. If she had known the real me, she might have made different choices.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "I was a fraud in our marriage too. She loved an illusion, not the real broken me."
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "It sounds like you've been carrying this belief that you had to hide parts of yourself, even from someone who loved you deeply. That must have been exhausting - feeling like you couldn't be fully known and still be loved. What would it be like to consider that maybe Sarah saw more of the real you than you think?",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I want to believe that, I really do. But every time something goes wrong - like this exam - it just reinforces what I've always known. I'm not the person people think I am. I'm not reliable, I'm not capable, I'm not... enough. Even sitting here talking to you, I feel like I'm wasting your time. You could be helping someone who actually has potential to get better.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "She's being patient with me, but I can see through the professional facade. I'm a lost cause."
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "Kevin, I want you to know that being here with you, hearing your story, witnessing your pain - this isn't a waste of time for me. Your suffering matters. Your life matters. I'm curious about this voice inside you that's so convinced of your worthlessness. When did you first start hearing those messages?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I guess... I've always felt this way, even as a kid. My parents weren't cruel or anything, but they had high expectations. Nothing I did was ever quite good enough. And maybe they were right to push me, because look how I turned out. I can't even maintain a simple study schedule or pass a test that people with half my experience manage just fine.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I keep coming back to the same conclusion - I'm fundamentally defective."
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "So this feeling of not being good enough has been with you for a very long time. It makes sense that failing this exam would bring up all those old feelings of disappointment and inadequacy. You've been carrying this burden for so many years, Kevin. How heavy that must feel.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "It is heavy. Some days I wonder what the point is. I go to work, I come home to an empty house, I try to study or improve myself, and I just fail again. The cycle never breaks. I know you're supposed to say that things can get better, but honestly, I don't see how. This is just who I am - someone who disappoints people, including myself.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I'm being too honest. She's going to realize how hopeless this really is."
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Kevin, I can feel the weight of that hopelessness you're carrying. You've been living with this pain for so long that it feels like the only truth about yourself. I'm not going to tell you that things will magically get better, but I am going to sit here with you in this difficult place. You don't have to carry this alone.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I appreciate that, I think. It's just... I've heard similar things before from well-meaning friends, and nothing really changes. The exam is still failed, Sarah is still gone, and I'm still the same person who can't seem to get anything right. I want to believe that talking helps, but part of me thinks I'm just going through the motions again.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Here I go again, pretending that therapy might work when deep down I know I'm beyond help."
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're feeling skeptical about whether this process can really help, and that makes complete sense given what you've been through. The fact that you're here, even with those doubts, tells me something important about you. Where would you like to go from here? What feels most important for you right now?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I don't really know. I guess I'd like to feel like less of a failure, but I'm not sure that's realistic at this point. Maybe we could talk about practical things, like how to handle the daily emptiness or how to stop disappointing myself so much. But honestly, I'm not holding my breath for any major breakthroughs. This is probably just who I am now.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "At least I'm being realistic about my limitations. Better to expect nothing than to be disappointed again."
+    }
+  ],
+  "persona_id": "P024",
+  "severity": "mild",
+  "therapist_orientation": "person_centered",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0202",
+  "method": "claude_generated"
+}

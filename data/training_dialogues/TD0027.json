@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Kevin. I'm glad you decided to come in today. How are you feeling right now, in this moment?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I suppose that's something. Though I'm not sure what good it'll do. I keep thinking about that exam I failed last month - it's like a constant reminder that I can't do anything right. My wife used to say I was capable of more, but she's not here anymore to lie to me about it.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 6,
+        "hopefulness": 4,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "They probably think I'm just making excuses again"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I notice you mentioned your wife and described her encouragement as 'lying to you.' That's quite a harsh way to characterize what sounds like her love and support. Tell me more about how you experience compliments or encouragement from others.",
+      "therapist_move": "exploring patterns across relationships"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Well, people say nice things because they feel sorry for you or because they're being polite. Sarah - my wife - she had to say those things because she was married to me. But deep down, she probably knew I was a disappointment too. I mean, look at me now - 49 years old and failing certification exams like some college kid.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Even talking about Sarah feels wrong, like I'm betraying her memory by admitting she was wrong about me"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like you have a very specific way of interpreting love and support - almost as if genuine care couldn't possibly be real. I'm curious about where this pattern might have started. What was it like for you as a child when someone showed you affection or praised you?",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "My parents weren't really the praising type. Dad was always working, and when he was home, he'd point out what I did wrong - homework mistakes, chores not done right. Mom would try to smooth things over sometimes, but it felt fake, like she was just trying to keep the peace. I guess I learned early that when people say nice things, there's usually a catch or they're just trying to manage you.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 7
+      },
+      "internal_thought": "I shouldn't be complaining about my childhood - other people had it worse"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "So you learned to be suspicious of praise and affection, to look for the hidden agenda. That makes sense given what you experienced. But I wonder - when Sarah said encouraging things to you during your marriage, part of you must have wanted to believe her, even while another part dismissed it. What was that internal conflict like?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "It was exhausting, honestly. There were moments where I'd almost let myself believe her, especially early in our marriage. But then I'd mess something up - forget an anniversary dinner reservation, or bomb a presentation at work - and it would confirm what I already knew. She'd still try to build me up afterward, but by then I could see through it. She was just trying to keep me functional, keep me from falling apart completely.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 6
+      },
+      "internal_thought": "I'm probably boring them with all this self-pity"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "Kevin, I'm hearing how you've constructed a very tight system where evidence of love gets reinterpreted as pity or management. It's almost like you've created a fortress against genuine care. What do you imagine would happen if you allowed yourself to believe that Sarah's love was real and unconditional?",
+      "therapist_move": "identifying patterns across relationships"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "That's a terrifying thought, actually. Because if I believed it was real and then lost it - which I did when she died - then what does that say about me? At least if I never really believed it, the loss doesn't hurt as much. But if she really did love me despite everything, and now she's gone... God, maybe I don't deserve to be loved if I can't even accept it when it's right in front of me.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 8
+      },
+      "internal_thought": "I'm getting too emotional, they're going to think I'm weak"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "What you just shared - that fear of believing in love because losing it would be unbearable - that's incredibly human and understandable. But notice how even in that vulnerable moment, you turned it back on yourself: 'maybe I don't deserve love.' It's like you can't allow yourself even a moment of grief without self-attack. Where did you learn that grief had to include self-punishment?",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I never thought about it that way, but you're right. When Sarah got sick, I kept thinking it was somehow my fault for not being a better husband, not making her happier, not catching the signs earlier. And when she died, instead of just missing her, I convinced myself she was probably relieved to be free of me. It's like I can't just feel sad - I have to feel worthless too.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "This is actually making some sense, but it doesn't change how I feel"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "Yes, exactly. You've learned to bundle grief with self-attack, as if pure sadness without self-blame would be somehow dangerous or unacceptable. I wonder if this connects to your father's criticism - did you learn that when something went wrong, someone had to be at fault, and that someone was usually you?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "That hits pretty close to home. Dad never just let things be accidents or bad luck - there was always someone to blame, and since I was the kid, it was usually me. Even when mom got sick with her headaches, he'd somehow make it about how I was too loud or demanding too much attention. So yeah, I guess I learned that when bad things happen, I must have caused them somehow.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 8
+      },
+      "internal_thought": "Talking about Dad makes me feel like that scared kid again"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "And now, when you fail an exam or lose someone you love, that same little boy inside you springs into action, taking responsibility for things that aren't your fault. But Kevin, what if your father was wrong? What if some things just happen, and grief can exist without blame, and love can be real without conditions?",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I want to believe that, I really do. But it's like you're asking me to throw away the only way I've ever made sense of the world. If bad things aren't my fault, then they're just random, and that's almost scarier. At least when I'm to blame, I have some control, some way to prevent it next time by being better. Without that... I don't know how to navigate anything.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "They want me to change everything about how I think, but what if they're wrong?"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That's such an important insight, Kevin. You've identified something crucial - that self-blame, as painful as it is, gives you an illusion of control. And giving up that illusion feels terrifying because then you'd have to face the genuine randomness and uncertainty of life. That's not an easy thing to contemplate.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Exactly. And honestly, even having this conversation feels dangerous. Like if I start believing that maybe Sarah really did love me, or that I'm not responsible for every bad thing that happens, what if I get my hopes up and then reality crashes down again? At least being miserable is predictable. I know how to be disappointed - I've had plenty of practice.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "I'm probably frustrating them by not just accepting what they're saying"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Kevin, what you're describing - choosing familiar misery over uncertain hope - that's not resistance to healing, that's your psyche trying to protect you from further hurt. But I wonder, as we wrap up today, if there might be a middle ground between blind optimism and complete despair. What would it be like to just sit with uncertainty for a while?",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Sit with uncertainty... that sounds terrifying, honestly. But maybe it's not worse than constantly beating myself up. I don't know if I can change how I think about things, but maybe I can notice when I'm doing it. Though knowing me, I'll probably mess that up too and then feel guilty about failing at therapy.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Even when I try to be open, I end up criticizing myself"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "And there it is again - even in considering a small step forward, you immediately turn it into another opportunity for self-attack. That pattern is so automatic, so deeply ingrained. I think our work together will be about noticing these moments with curiosity rather than judgment. What do you think about meeting again next week?",
+      "therapist_move": "exploring unconscious motivations"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Yeah, I suppose I should come back. Though I'm not sure how much progress I'll make - I've been this way for so long, it feels like trying to change the color of my eyes. But maybe Sarah would have wanted me to try, even if I don't think I deserve it. I'll see you next week, assuming I don't find a way to sabotage that too.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "At least I got through this session without completely falling apart"
+    }
+  ],
+  "persona_id": "P024",
+  "severity": "mild",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0027",
+  "method": "claude_generated"
+}

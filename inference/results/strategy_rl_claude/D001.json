@@ -1,0 +1,139 @@
+{
+  "method": "strategy_rl",
+  "generator": "claude",
+  "dialogue_id": "D001",
+  "persona_id": "P009",
+  "severity": "moderate",
+  "turns": [
+    {
+      "turn_id": 1,
+      "therapist_utterance": "Good morning, Thomas. I'm glad you made it in today. How are you feeling about being here, especially with everything that's been going on with the move to the new city?",
+      "patient_response": "*shifts in chair, looking down*\n\nMorning. \n\n*long pause*\n\nI don't know... being here, I mean. Part of me figured I should try something, anything. The move just... it's another thing that went wrong, you know? New place, don't know anyone. Same problems, different zip code.\n\n*glances up briefly then away*\n\nI guess... maybe talking might help. Though I doubt it'll change much. Nothing else has worked so far. But I'm here, so... \n\n*shrugs slightly*\n\nWhat am I supposed to say? That I'm hopeful? Because I'm not really. Just tired of feeling like this all the time.",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 3,
+      "therapist_utterance": "It sounds like you're dealing with a lot right now - the uncertainty of a new place, concerns about your children adjusting. It makes sense that you'd feel skeptical about therapy, especially if past experiences didn't feel helpful. Can you tell me what a typical day looks like for you here in the new city?",
+      "patient_response": "*rubs forehead, sighs*\n\nA typical day... \n\n*stares at hands*\n\nI wake up around 6, sometimes earlier if my mind won't shut off. Get the kids ready for school - that's... that's probably the only part of the day that matters. They're struggling too, you know? New schools, no friends yet. I see how quiet they've gotten.\n\n*voice gets flatter*\n\nThen work. Remote coding, which is fine I guess. At least I don't have to pretend to be social in an office. Come home, help with homework, make dinner. We eat mostly in silence now.\n\n*long pause*\n\nWeekends are worse. Too much time to think. The kids go to their mom's every other weekend, and then it's just... empty. I tried walking around the neighborhood once. Saw all these families, couples... just reminded me how I screwed everything up.\n\n*looks up briefly*\n\nI keep telling myself I should try to meet people, for the kids' sake if nothing else. But what's the point? I'll just mess that up too eventually.",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 5,
+      "therapist_utterance": "I hear you taking responsibility for your children's adjustment difficulties. That sounds like a heavy burden to carry. When you say you've 'dragged them into your mess,' what thoughts go through your mind about your role in the move?",
+      "patient_response": "*stiffens slightly, looks away*\n\nI... look, can we not go there right now? \n\n*shifts uncomfortably*\n\nThe move happened, okay? We're here. Rehashing all that... it doesn't change anything. The kids are dealing with it, I'm dealing with it. That's just how it is.\n\n*fidgets with sleeve*\n\nMaybe we could talk about something else? Like... I don't know, practical stuff? Sleep, or work, or whatever. I'm not really ready to dig into all the... the decisions and blame and all that.\n\n*glances toward the window*\n\nIt's just a lot to unpack, you know? And I'm already barely keeping it together as it is. Some days I can't even figure out what to make for dinner, let alone analyze every choice I've made.\n\n*voice gets quieter*\n\nCan we just... start somewhere easier?",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 7,
+      "therapist_utterance": "That thought - 'here we go again, I'm going to mess this up' - seems to come up for you. How often would you say that particular thought crosses your mind, and what situations tend to trigger it?",
+      "patient_response": "*shifts uncomfortably, looks down*\n\nI... I don't really keep track of stuff like that.\n\n*long pause, fidgets with hands*\n\nLook, can we maybe talk about something more... I don't know, concrete? Like sleep or whatever? I mentioned the sleep thing earlier - that's actually a real problem. I'm getting maybe four, five hours a night.\n\n*glances up briefly then away*\n\nAll this analyzing thoughts and patterns and... it just feels like overthinking, you know? I already spend too much time in my head as it is. Maybe we could focus on practical things that might actually help?\n\n*voice gets slightly defensive*\n\nI mean, what's the point of dissecting every negative thought? There are a lot of them. They're there. That's just... that's just how my brain works now.\n\n*shifts again*\n\nThe sleep thing though - that's affecting work, affecting how I am with the kids. That seems more... fixable, maybe?",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 9,
+      "therapist_utterance": "It sounds like there's a pattern here - this expectation that things will go wrong before they even happen. Let's examine that thought 'whatever I choose will somehow be wrong.' Can you think of a recent decision where the outcome was actually neutral or even positive?",
+      "patient_response": "*tenses up, jaw tightens*\n\nLook, I... I don't really want to do this right now.\n\n*voice becomes more withdrawn*\n\nYou keep pushing this stuff and I'm telling you I'm not ready for it. I came here to maybe talk about sleep or... or practical things. Not to get interrogated about my thoughts.\n\n*stands up abruptly, paces to window*\n\nThis is exactly what I was worried about. Another therapist who thinks they can fix me by pointing out patterns and making me analyze every damn thing.\n\n*turns back, agitated*\n\nYou want to know about decisions? Fine. I decided to get married - divorce. I decided to have kids - now they're miserable in a new place. I decided to move here - we're all isolated and struggling. I decided to come to therapy - and here I am getting more stressed out than when I walked in.\n\n*sits back down heavily*\n\nSo no, I can't think of some positive outcome to make us both feel better about my decision-making skills. Because there isn't one. That's the pattern - I make choices, things get worse. \n\n*voice drops*\n\nCan we please just... talk about something else?",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 11,
+      "therapist_utterance": "I notice something interesting - you were able to identify that the apartment choice worked out well and that your children like their rooms, but then you quickly moved to dismiss that success as 'just luck.' What evidence do you have that you'll mess this up?",
+      "patient_response": "*freezes mid-gesture, stares*\n\nI... wait, what? I never said anything about an apartment or... \n\n*looks confused and slightly alarmed*\n\nWhat are you talking about? When did I mention anything working out well? I think you're mixing me up with someone else or... \n\n*voice becomes more agitated*\n\nAre you even listening to me? I just told you everything I touch turns to crap and you're telling me about some apartment success I never mentioned?\n\n*leans back in chair, suspicious*\n\nThis is... this is exactly why I don't trust this process. You're not even tracking what I'm actually saying. You're hearing what you want to hear, or what fits some template in your head.\n\n*shakes head*\n\nJesus. I can't even get through one session without something going sideways. This is pointless.\n\n*starts to stand up*\n\nMaybe I should just go. Clearly we're not communicating here.",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 13,
+      "therapist_utterance": "You've mentioned your marriage and work difficulties as evidence for this pattern. Those were significant challenges. But I'm wondering - in the process of finding this apartment, what specific skills or qualities did you use that led to your children being happy with their rooms?",
+      "patient_response": "*stops mid-stand, looks genuinely confused and frustrated*\n\nI... what apartment? What are you talking about? I never said anything about finding an apartment or the kids being happy with rooms.\n\n*sits back down heavily, rubs forehead*\n\nLook, I don't know if you're confusing me with another client or what, but you keep bringing up stuff I never said. It's making me feel like I'm losing my mind.\n\n*voice gets quieter, more withdrawn*\n\nThis is... this is exactly what I was afraid of. I can't even have a simple conversation without everything getting twisted around. Maybe I really am as messed up as I think I am if I can't even communicate clearly enough for you to follow.\n\n*looks down at hands*\n\nI mentioned the divorce, the move being hard on the kids, work being a struggle. That's it. There's no success story here about apartments or happy kids. There's just... more evidence that I can't handle basic life stuff.\n\n*voice becomes almost defeated*\n\nI probably explained things wrong or... I don't know. I can't even do this right either, apparently.\n\n*shifts uncomfortably*\n\nMaybe we should just end this session. I'm clearly not making sense today.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 15,
+      "therapist_utterance": "So you researched thoroughly, you considered your children's needs, and you followed through with action. Those aren't automatic behaviors - they require planning and care. What would it mean about you as a person if you could acknowledge these as genuine skills rather than 'just basic' actions?",
+      "patient_response": "*looks up sharply, frustrated*\n\nAre you... are you seriously not listening to me at all? \n\n*voice rises slightly*\n\nI keep telling you - I didn't say anything about researching apartments or kids being happy with rooms. You're making stuff up and then asking me to analyze it like it's real.\n\n*stands up again, agitated*\n\nThis is insane. I'm sitting here telling you I'm struggling, that I can't handle things, and you're creating some fictional success story and trying to get me to take credit for it. \n\n*paces a few steps*\n\nWhat would it mean? It would mean you're not hearing anything I'm actually saying. It would mean this whole thing is pointless because you're talking to some imaginary version of me who has their life together.\n\n*voice becomes bitter*\n\nYou want to know what genuine skills I have? I can isolate myself from people. I can disappoint my kids. I can fail at marriages and make everyone around me miserable. Those are my actual skills.\n\n*sits back down, slumps*\n\nI don't know why I thought this would be different. It's just like everything else - nothing works, nothing helps, and I end up feeling worse than when I started.\n\n*looks directly at therapist*\n\nCan we please just... stop pretending I'm someone I'm not?",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 17,
+      "therapist_utterance": "That fear of being 'found out' sounds really painful. Before our next session, I'd like you to keep track of one decision you make each day - big or small - and simply note the outcome without judging whether it was luck or skill. Would you be willing to try that?",
+      "patient_response": "*lets out a harsh laugh*\n\nOh, so now we're just... moving on? Pretending like you weren't just making up conversations that never happened?\n\n*shakes head, looking defeated*\n\nThis is classic. When therapists get caught not listening, they just pivot to homework assignments like nothing happened.\n\n*leans back in chair, arms crossed*\n\nYou want me to track decisions? Fine. Here's what's going to happen - I'll write down \"decided to get coffee\" and it'll be cold. \"Decided to take a different route to work\" and I'll hit traffic. \"Decided to call my kids\" and they'll be too busy to talk.\n\n*voice becomes flat*\n\nI've done this exercise before with other therapists. It doesn't magically reveal that I'm secretly competent. It just creates more evidence of how things don't work out.\n\n*stands up slowly*\n\nBut sure, I'll do your homework. Write down my daily failures for scientific observation. At least then maybe you'll believe me when I tell you there's no hidden pattern of success to uncover.\n\n*moves toward door*\n\nSame time next week, I assume? Assuming I don't mess up scheduling that too.\n\n*pauses at door without turning back*\n\nAnd maybe next time... actually listen to what I'm saying instead of whatever you think I should be saying.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 19,
+      "therapist_utterance": "I hear your concern about the assignment. Even that worry shows you're thinking ahead and trying to protect yourself from disappointment. Let's start smaller - maybe just one observation, whenever you remember. There's no failing at this, only information gathering.",
+      "patient_response": "*stops at the door, shoulders tense*\n\n\"Information gathering.\" Right.\n\n*turns around slightly, not making full eye contact*\n\nYou know what? Fine. One observation. But don't dress it up like it's some breakthrough waiting to happen.\n\n*voice is tired, resigned*\n\nI've been \"gathering information\" about my life for 44 years. The data's pretty clear at this point.\n\n*pauses, then speaks quieter*\n\nLook, I'll... I'll try to write something down. But when it confirms exactly what I've been telling you - that things don't work out, that I screw stuff up - don't act surprised, okay?\n\n*finally looks directly at therapist*\n\nAnd maybe next week you could actually remember what I say during our session? Because this whole thing where you're responding to conversations that didn't happen... it's making me feel like I'm going crazy on top of everything else.\n\n*turns back toward door*\n\nOne observation. Got it. See you next week.\n\n*mutters under breath as reaching for door handle*\n\nProbably forget to do it anyway...",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 3
+      }
+    }
+  ]
+}

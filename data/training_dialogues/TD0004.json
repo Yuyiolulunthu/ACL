@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hi Hannah, thank you for coming in today. I know it's not always easy to make it to these appointments. How are you feeling right now?",
+      "therapist_move": "empathic opening"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "I don't even know why I bothered coming"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I can see this might be a difficult day for you. Can you tell me a little bit about what's been going on since we last met? How has your week been?",
+      "therapist_move": "gentle exploration"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Same as always. Nothing's changed.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "Why do they keep asking the same questions when nothing ever gets better"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "When you say nothing's changed, that sounds really frustrating. I'm wondering if you've had any thoughts about losing your photography job this week, or about the separation?",
+      "therapist_move": "identifying specific triggers"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I keep thinking about how I screwed everything up again. Lost another job, lost my relationship... it's just what I do.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "Here I go again, the same pattern repeating forever"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I notice you're saying 'it's just what I do' - that sounds like you're viewing this as a pattern that defines you. Can we look at that thought more closely? What evidence do you have that you 'screw everything up'?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "The evidence? Look at my life. Everything falls apart.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "They want evidence? My whole existence is evidence"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I can hear how much pain you're in when you look at your life that way. Let's try to examine this more specifically - you mentioned losing your photography job. Can you walk me through what actually happened there?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Budget cuts. They let three of us go... but still, I should have been better. Should have made myself indispensable.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Even when it wasn't my fault, it still feels like my fault"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "So there were budget cuts and three people were let go, not just you. But you're telling yourself you should have been better, should have made yourself indispensable. Is that a fair expectation to have of yourself?",
+      "therapist_move": "examining cognitive distortions"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I don't know... maybe not. But that doesn't change anything.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "Even if they're right, it doesn't matter because I'm still unemployed and alone"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You're right that recognizing the thought pattern doesn't immediately change your situation. But it might change how you feel about yourself in this situation. What would you tell a friend who lost their job due to budget cuts?",
+      "therapist_move": "perspective taking"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I'd probably tell them it wasn't their fault. But I'm not my friend.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "I can be kind to others but never to myself because I don't deserve it"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "That's a really important observation - you can extend compassion to others but not to yourself. What makes you different from your friend in this scenario? What makes you less deserving of that same kindness?",
+      "therapist_move": "challenging double standards"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Because... because everything I touch turns to crap. My relationship, my job, probably this therapy too.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 8,
+        "engagement": 4
+      },
+      "internal_thought": "I'm even going to mess this up and waste their time"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I hear you including this therapy in that list. Hannah, you've been coming to sessions consistently, you're engaging with difficult questions - that doesn't sound like someone who makes everything turn to 'crap.' What small steps could you take this week to challenge that all-or-nothing thinking?",
+      "therapist_move": "behavioral activation"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I don't know. What's the point? Even if I try something, it won't make a difference.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 2
+      },
+      "internal_thought": "Why bother trying when the outcome is already determined"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That thought - 'it won't make a difference' - seems to come up a lot for you. For this week, would you be willing to just notice when that thought appears? Not to change it, just to observe it happening?",
+      "therapist_move": "mindfulness homework"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess I can try to notice it. But I already know it's there all the time.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Fine, I'll do their homework but it won't change anything"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "That's a good start, Hannah. Just noticing is actually the first step in changing thought patterns. We'll pick up on this next week. Is there anything else you want to talk about before we end today?",
+      "therapist_move": "session closure"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "No. I'll see you next week, I guess.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "Another week of going through the motions"
+    }
+  ],
+  "persona_id": "P005",
+  "severity": "severe",
+  "therapist_orientation": "cbt",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0004",
+  "method": "claude_generated"
+}

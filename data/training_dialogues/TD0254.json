@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Nadia, thank you for coming in today. I know it's been a couple of weeks since our last session. How have you been feeling since we last spoke?",
+      "therapist_move": "check-in and assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know... the same, I guess.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 1
+      },
+      "internal_thought": "What's the point of even being here? Nothing's going to change."
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "When you say 'the same,' can you help me understand what that looks like for you day to day? Are you still having those low energy mornings we talked about?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Yeah, mornings are... hard. Getting the kids ready, getting to school. I just go through the motions.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 2
+      },
+      "internal_thought": "I can barely function but I have to keep pretending for everyone else."
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds exhausting to feel like you're just going through the motions. When you're at school teaching, do you notice any difference in how you're feeling or thinking?",
+      "therapist_move": "empathic reflection and exploration"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I'm failing them too. The kids can probably tell I'm not... I'm not really there. They deserve better.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "I'm letting everyone down - my students, my own children, my husband."
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I hear you saying that you're failing your students and that they deserve better. What evidence do you have that supports this thought? Have there been specific incidents or feedback that led you to this conclusion?",
+      "therapist_move": "examining evidence for beliefs"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I... no, not really. But I can feel it. I'm just going through the lesson plans, not connecting with them like I used to.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "She's trying to make me question what I know is true about myself."
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "So there haven't been specific incidents, but you're noticing this internal feeling that you're not connecting. Since your friend Sarah moved away last month, have you noticed these thoughts about failing becoming more frequent?",
+      "therapist_move": "identifying automatic thoughts and connecting to trigger"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Maybe... I don't know. Everything just feels... empty now. Like what's the point?",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 2
+      },
+      "internal_thought": "I don't want to talk about Sarah. It hurts too much."
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "That emptiness sounds really painful, Nadia. When you think about Sarah moving away, what thoughts come up for you? Sometimes our minds can jump to conclusions about what this means about us or our relationships.",
+      "therapist_move": "empathic validation and cognitive exploration"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "She was my only real friend and now she's gone. I drove her away somehow, didn't I? That's what I do.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "If I was a better friend, she would have stayed or asked me to come with her."
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I notice you're interpreting Sarah's move as something you caused - that you drove her away. What if we examined that thought? Did Sarah move for work reasons, family reasons, or did she specifically tell you it was because of something you did?",
+      "therapist_move": "cognitive restructuring and Socratic questioning"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Her husband got transferred for work. But still... if I mattered more to her, maybe she would have found a way to stay.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "The therapist is trying to make me see it differently but I know the truth - I'm not important enough to anyone."
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "So Sarah moved because of her husband's job transfer, but your mind is telling you that if you mattered more, she would have found a way to stay. How realistic is it to expect someone to turn down a career opportunity or major life change based on a friendship?",
+      "therapist_move": "examining evidence and challenging cognitive distortion"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I guess... I know it doesn't make sense when you say it like that. But it doesn't change how I feel.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Maybe she has a point, but knowing that doesn't make the emptiness go away."
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You're absolutely right that understanding something logically doesn't always change the emotional pain. The feelings are very real. What do you think Sarah would say if she knew you were blaming yourself for her move?",
+      "therapist_move": "perspective-taking exercise"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "She'd probably think I was being ridiculous. But she's not here anymore, so it doesn't matter what she'd think.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "I don't want to imagine what Sarah would say because it just reminds me that she's gone."
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're really missing that connection with Sarah. Have you considered reaching out to her since she moved? Sometimes we assume distance means the end of a relationship, but that's not always the case.",
+      "therapist_move": "behavioral activation suggestion"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Why would I bother her? She's probably busy with her new life. I don't want to be a burden.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "If I reach out, she'll just confirm what I already know - that I'm not that important to her."
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I'm hearing that automatic thought again - 'I don't want to be a burden.' That's a pattern we've noticed before. For our next session, would you be willing to try keeping track of when that thought comes up during the week?",
+      "therapist_move": "homework assignment and identifying patterns"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I suppose... but I already know it comes up a lot. This feels like a waste of time.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 1
+      },
+      "internal_thought": "She's giving me homework like I'm one of my students. This isn't going to help anything."
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "I understand you're feeling skeptical about the exercises. That's actually pretty common when depression is telling us that nothing will help. We'll start small - just noticing the pattern without having to change anything yet. How does that sound?",
+      "therapist_move": "addressing resistance and psychoeducation"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "Fine. I'll try to write it down, I guess.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 2
+      },
+      "internal_thought": "I'll do it because she expects me to, but it won't change anything. Nothing ever does."
+    }
+  ],
+  "persona_id": "P007",
+  "severity": "severe",
+  "therapist_orientation": "cbt",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0254",
+  "method": "claude_generated"
+}

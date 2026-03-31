@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Rachel. I'm glad you decided to come in today. How are you feeling right now, in this moment?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I guess that's something. Though I'm not really sure what I'm supposed to say or if this will even help. I feel like I'm just going through the motions because my doctor said I should try therapy.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I'm already doubting this will work, but maybe I should at least try"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like part of you is willing to be here, even though another part feels uncertain about whether this will be helpful. That takes courage, to show up even when you're not sure.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Courage? I don't know about that. I think it's more like desperation at this point. I moved to this new city six months ago and everything has just fallen apart. I thought a fresh start would help, but it's just proven that the problem is me, not my circumstances.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "See, I knew this move would just confirm that I'm the problem everywhere I go"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds really painful, Rachel. You hoped for something different with the move, and instead you're feeling like it confirmed some difficult beliefs about yourself. Can you tell me more about what it's been like for you in this new city?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "It's been lonely, mostly. I started teaching at a new school and I thought I'd connect with my colleagues, but I just feel like an outsider. They have their established groups and friendships, and I'm just the weird new teacher who doesn't fit in. I eat lunch alone most days and barely anyone talks to me unless it's work-related.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I'm being too open, they're going to think I'm pathetic"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "That loneliness sounds really hard to carry, especially when you're in a new environment where you were hoping to build connections. It makes sense that eating lunch alone and feeling like an outsider would be difficult.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "The thing is, this isn't new for me. It's the same pattern everywhere I go. I had the same problems at my old job, with old friends, in relationships. At some point you have to face the fact that if it happens everywhere, it's because of you. I must have some fundamental flaw that makes people not want to be around me.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I'm just confirming what I already know - that I'm unlovable"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I hear you making sense of these painful experiences by turning them inward, blaming yourself. That must feel heavy, carrying that belief that there's something fundamentally wrong with you. What does that feel like, to carry that?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "It feels exhausting, honestly. Like I'm constantly trying to prove that I'm worth knowing, but also convinced that I'm not. So I end up being awkward and trying too hard, which probably just pushes people away more. It's like a self-fulfilling prophecy, but I don't know how to break out of it.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I'm explaining it well but nothing will change - this is just who I am"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You're describing something really complex - this cycle where your fear of not being worth knowing might influence how you interact, which then seems to confirm your worst fears about yourself. That sounds incredibly draining.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Exactly, and talking about it doesn't seem to help. I can analyze it all I want, but at the end of the day I'm still going home to an empty apartment, eating dinner alone, and watching Netflix by myself every night. Understanding why I'm lonely doesn't make me less lonely.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Therapy is just another thing that won't work for me"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You're right that understanding alone doesn't take away the pain of those lonely evenings. It sounds like you're feeling frustrated that insight isn't enough to change how isolated you feel. That makes complete sense.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I just keep thinking about how other people seem to have this figured out. My old coworkers, they'd make plans together, go out for drinks, have these easy friendships. And here I am, 28 years old, starting over in a new city like some kind of failure who couldn't make it work anywhere else. What's wrong with me that I can't do what seems so natural for everyone else?",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I'm just proving more and more how defective I am compared to normal people"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're comparing your inner struggle to what appears to be others' ease with relationships, and that comparison feels really painful. You're asking yourself 'what's wrong with me' - that question seems to carry a lot of weight.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "It does carry weight because I think it's the right question. I mean, if I keep having the same problems everywhere I go, with different people, in different situations, then the common denominator is me. I've tried being more outgoing, I've tried being myself, I've tried being what I think people want - nothing works. Maybe some people are just meant to be alone.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I'm just accepting reality - that I'm not meant for connection like other people"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I can hear how much pain is in that conclusion - that maybe you're just 'meant to be alone.' That sounds like a way of protecting yourself from more disappointment, but also like it comes with its own kind of hurt.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Yeah, it does hurt, but at least it's predictable hurt. It's better than getting my hopes up that things might be different and then being disappointed again. I've been disappointed so many times that I think I'm just done hoping for things to change. It's easier to accept that this is just how my life is going to be.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Hope just leads to more pain, so why bother with it"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "It makes sense that you'd want to protect yourself from more disappointment. Hoping and then being let down can feel more painful than not hoping at all. And yet, here you are, sitting in this room with me. What brought you here today?",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Honestly? I think part of me is still stupidly holding onto some tiny shred of hope, even though I know better. My doctor was concerned about me and basically insisted I try therapy. I guess I figured what do I have to lose at this point? But I don't really expect anything to change. I'll probably just keep coming here for a few weeks, realize it's not helping, and then go back to my lonely little life.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I'm setting myself up for another disappointment but I can't seem to stop myself"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "So there's a part of you that your rational mind calls 'stupid,' but that still brought you here today. That part that still has some hope, even when the rest of you feels certain nothing will change. I'm grateful that part of you exists, and that it brought you here to share this with me.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I don't know if I'd call it hope exactly. Maybe it's more like desperation or stubbornness. But I guess I'm here, and I did talk about some things I don't usually talk about. I still don't think anything will really change though. I've been this way for too long, and I've tried too many things that haven't worked. But I suppose I can keep showing up for a while and see what happens, even if I don't expect much.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I'm willing to go through the motions but I won't let myself believe this will actually help"
+    }
+  ],
+  "persona_id": "P016",
+  "severity": "mild",
+  "therapist_orientation": "person_centered",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "D010",
+  "method": "claude_generated"
+}

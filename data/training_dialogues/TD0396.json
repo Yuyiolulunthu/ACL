@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Kevin. I'm glad you decided to come in today. How are you feeling about being here?",
+      "therapist_move": "opening rapport building"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm not really sure why I'm here, to be honest. My wife made the appointment and said I needed to talk to someone. I guess I'm just taking up your time.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "She probably thinks I'm a burden too, just like everyone else"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like your wife cares about you and wanted you to have support. You're not taking up my time - this is exactly what I'm here for. Can you tell me a bit about what's been going on for you lately?",
+      "therapist_move": "empathic reflection and gentle exploration"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Everything just feels... heavy. I got diagnosed with this chronic condition a few months ago, and I can't seem to get my head around it. I'm supposed to be taking care of things at home, but I can barely take care of myself.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I'm failing at the one thing I'm supposed to be good at"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds incredibly overwhelming, Kevin. Receiving a chronic illness diagnosis can shake up everything you thought you knew about yourself and your future. What has been the hardest part for you?",
+      "therapist_move": "validation and focused exploration"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "The hardest part? I don't know where to start. I feel like I'm letting everyone down, especially my wife. She works so hard, and I'm supposed to handle the house, but some days I can barely get out of bed.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I'm supposed to be the strong one at home, but I'm completely useless"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I hear you saying that you're 'letting everyone down' and that you're 'supposed to' handle everything perfectly. Let's explore that a bit. When you think about not being able to do everything you used to do, what thoughts go through your mind?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I think about how everyone else seems to manage just fine when they get sick. My neighbor has the same condition and she's out gardening every day. What's wrong with me that I can't even do basic things anymore?",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "I'm clearly weaker than everyone else - there must be something fundamentally wrong with me"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're comparing yourself to others and concluding that you should be handling this the same way they do. But each person's experience with illness is different - their symptoms, their support system, their other life circumstances. What evidence do you have that you should be handling this exactly like your neighbor?",
+      "therapist_move": "Socratic questioning and examining evidence"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I... I don't know. I mean, we have the same diagnosis, don't we? I just feel like if I was stronger, or better somehow, I'd be able to push through it. Maybe I'm just making excuses for being lazy.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Even when someone tries to help me see it differently, I keep coming back to the same conclusion - I'm just not good enough"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "Kevin, I notice you keep coming back to this idea that you're 'not good enough' or 'making excuses.' If a close friend came to you with the exact same diagnosis and was struggling in the same way, what would you tell them?",
+      "therapist_move": "perspective taking and cognitive restructuring"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I'd probably tell them to be patient with themselves, that it's a big adjustment. But that's different - they'd actually deserve compassion. I should be able to handle this better than I am.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "Nice try, but I know the truth about myself - I don't deserve the same kindness I'd give others"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I hear you saying that others deserve compassion but you don't. That's a pretty harsh double standard you're applying to yourself. What makes you different from your hypothetical friend? What makes you less deserving of patience and understanding?",
+      "therapist_move": "challenging cognitive distortions"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I just... I've always been the one people could count on. Now I can't even count on myself. Every day I wake up thinking maybe today will be better, and then by noon I'm exhausted and haven't accomplished anything.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I keep disappointing myself over and over - how can I expect anyone else to believe in me?"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're measuring your worth by your productivity and feeling like you're failing when you can't meet those old standards. Let's look at what 'accomplishing something' means to you now. On a day when you're exhausted by noon, what have you actually done, even if it feels small?",
+      "therapist_move": "behavioral activation and reframing"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Well, I guess I get up, make coffee, sometimes I'll do a load of laundry or make lunch. But those are just basic things anyone should be able to do. Before, I used to manage the whole household, do yard work, run errands.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Even when I try to list what I do, it just proves how little I'm actually accomplishing"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Kevin, you just listed several things you accomplish - getting up, making coffee, doing laundry, making lunch. With a chronic illness, those aren't 'just basic things' - they're real accomplishments. Your standards for yourself seem to be based on your pre-illness capabilities. How might we adjust those expectations to match your current reality?",
+      "therapist_move": "cognitive restructuring and goal adjustment"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I don't know if I can accept that those small things are enough. It feels like I'm just giving up and making excuses. My wife deserves better than someone who celebrates doing laundry.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "They're trying to make me feel better about being useless, but I know what I used to be capable of"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "It seems like there's a lot of fear underneath this - fear that if you adjust your expectations, you're somehow giving up or becoming less worthy of love. Have you talked to your wife about how she actually feels about your contributions now?",
+      "therapist_move": "exploring underlying fears and communication patterns"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Not really. I'm afraid to bring it up because I don't want to burden her more than I already am. She never complains, but I can see how tired she is when she gets home from work.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "If I ask her how she really feels, she might finally tell me the truth about how disappointed she is in me"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "So you're making assumptions about how she feels without actually checking with her. That's understandable - it feels safer to assume the worst than to risk hearing something painful. But it also keeps you isolated with these difficult thoughts. What would it be like to have an honest conversation with her about how you're both adjusting to this change?",
+      "therapist_move": "examining assumptions and suggesting behavioral experiments"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Terrifying, honestly. What if she confirms what I already think - that I'm not the person she married anymore? I used to be someone who could take care of things, and now I feel like just another thing she has to worry about.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I'm so afraid that talking to her will just confirm that I've become a burden she didn't sign up for"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "That's a really vulnerable fear, Kevin, and it makes sense that it would feel terrifying. As we wrap up today, I'm wondering if you might consider that there could be other possibilities too - that she might be worried about you, or wishing she could support you better. What would be one small step you could take this week, not necessarily a big conversation, but maybe just checking in with her about how she's doing?",
+      "therapist_move": "homework assignment and behavioral activation"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I suppose I could try asking how her day was and actually listening instead of just assuming she's frustrated with me. But I'm not sure I'm ready for anything bigger than that. I still feel like I'm just fooling myself if I think any of this will actually help.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Maybe I can try this tiny step, but I doubt it will change the fundamental problem - that I'm not the person I used to be"
+    }
+  ],
+  "persona_id": "P029",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0396",
+  "method": "claude_generated"
+}

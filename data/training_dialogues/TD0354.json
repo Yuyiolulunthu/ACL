@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Yuki, I'm glad you decided to come in today. I know it can be difficult to take that first step. How are you feeling about being here?",
+      "therapist_move": "establishing rapport"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know... my daughter made me come. Said I needed to talk to someone.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "This won't help anything, but I guess I have to be here"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like your daughter is concerned about you. Sometimes others can see our pain before we're ready to acknowledge it ourselves. What do you think she's noticed?",
+      "therapist_move": "exploring family dynamics"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "She thinks I'm falling apart since I retired. Says I don't do anything anymore... she's probably right.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "Even my own daughter thinks I'm useless now"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "Retirement can be a significant transition. You spent many years working as a janitor - that was meaningful work, taking care of spaces where people lived and worked. What has it been like to step away from that role?",
+      "therapist_move": "validating work identity"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I was good at it... kept things clean, organized. Now I just sit around the house all day. What's the point?",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "I had one thing I was decent at and now it's gone"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I hear that work gave you a sense of competence and purpose. When you think about losing that structure and identity, what feelings come up for you? Sometimes retirement can feel like a kind of loss.",
+      "therapist_move": "exploring underlying emotions"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I guess... empty. Like there's nothing left of me that matters.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 3,
+        "engagement": 4
+      },
+      "internal_thought": "Why am I even saying this? They can't fix what's broken"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "That emptiness sounds profound and painful. I'm wondering if this feeling of 'nothing left that matters' connects to other times in your life when you've felt invisible or unimportant. Can you think of earlier experiences where you felt this way?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I don't know... maybe. People always looked through me, even at work. Janitors are invisible.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "I don't want to dig into all that old stuff"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You mention people looking through you, being invisible. That suggests this feeling goes back further than retirement. I notice you seem hesitant to explore this - what makes it difficult to look at those earlier experiences?",
+      "therapist_move": "interpreting resistance"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "What's the point? Talking about it won't change anything. I am who I am.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "They want me to relive all the ways I've been a disappointment"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You're protecting yourself from something painful - that makes sense. But I'm curious about this belief that you can't change. That sounds like something you learned early, perhaps from relationships where you felt you had to accept being overlooked or dismissed.",
+      "therapist_move": "exploring defense mechanisms"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "My husband used to say I was... difficult to live with. Maybe that's just how I am.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "Even he couldn't stand me in the end"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You mentioned your husband said you were difficult to live with. That must have been painful to hear repeatedly. I'm wondering if you've internalized his view of you as your own truth. What was your relationship like with him?",
+      "therapist_move": "exploring internalized criticism"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "He left six months ago... said he was tired of my negativity. Forty years together and he just... gave up on me.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 3,
+        "engagement": 4
+      },
+      "internal_thought": "I drove away the one person who stayed with me this long"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That abandonment, after forty years, must feel devastating. I'm noticing how you seem to accept his judgment of you as fact - that you're negative, difficult. But I wonder if his leaving says more about his limitations than yours. What do you think?",
+      "therapist_move": "challenging internalized blame"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I... no, he was right. I complained too much, wasn't grateful enough. I ruined everything.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "They're trying to make excuses for me but I know the truth"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "You're holding onto his version of events very tightly, as if questioning it would be dangerous somehow. I wonder if accepting all the blame feels safer than risking more abandonment. What would it mean to consider that you weren't entirely at fault?",
+      "therapist_move": "exploring unconscious motivations"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "It doesn't matter now. He's gone and I'm alone. That's just... how it is.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 2
+      },
+      "internal_thought": "I don't want to hope for anything different"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I hear you retreating into that resigned place - 'that's just how it is.' It seems like hope feels too risky right now. We're going to need to continue exploring these patterns of how you see yourself. Would you be willing to meet again next week?",
+      "therapist_move": "planning continuation"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I suppose... if you think it might help. Though I doubt it will.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "Maybe I should try, even though nothing ever really changes"
+    }
+  ],
+  "persona_id": "P033",
+  "severity": "severe",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0354",
+  "method": "claude_generated"
+}

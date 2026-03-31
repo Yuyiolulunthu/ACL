@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Ahmed. I'm glad you came in today. How are you feeling right now, in this moment?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here. That's about it.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 1
+      },
+      "internal_thought": "Just getting through another session"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear that you showed up, and that seems like it took some effort today. Can you tell me what it's been like for you since our last session?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Same as always. Nothing changes. Work, home, sleep... repeat.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "Why do they keep asking when they know nothing will be different"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds exhausting, living each day feeling like it's the same pattern over and over. When you say nothing changes, what does that feel like for you?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Empty. Like I'm just... existing.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "At least they're not trying to fix me yet"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "Just existing... that sounds like such a heavy way to move through your days. I'm wondering if there's been anything on your mind lately about your dad, especially with it being over a year now since he passed?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "He wouldn't recognize me now. I've become nothing... just like he always said I would.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "He was right about me all along"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "Those are such painful words to carry, Ahmed. It sounds like you're hearing his voice and feeling like you're somehow proving him right. What's it like to hold onto those thoughts about yourself?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "It's the truth though. Look at me. Sarah deserves better than this... than me.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "She's going to leave eventually anyway"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You're in so much pain right now, and you're turning that pain toward yourself. When you think about Sarah, what comes up for you about your relationship with her?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "She keeps trying to help, but I just... I can't. I'm dragging her down with me.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "I'm poison to everyone around me"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "It sounds like you care deeply about Sarah, and you're worried about how your struggles are affecting her. What would it be like to imagine that she chooses to be with you because she sees something valuable in you?",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "She's just... she feels sorry for me. That's not love.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "Pity isn't the same as caring"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I can hear how difficult it is for you to believe that someone could genuinely care about you. That must feel so isolating, even when you're not alone. What does it feel like to push away the possibility that she truly loves you?",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Safer, I guess. Can't get hurt if you don't expect anything.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "At least I won't be disappointed again"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That makes so much sense - protecting yourself from more hurt when you've already experienced so much loss and pain. And yet here you are, still showing up, still engaged to Sarah. There's something in you that keeps going, even when it feels safer to shut down.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I don't know why I bother. Nothing I do matters anyway.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "Just going through the motions like always"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Even saying that nothing matters, you're still here. You still go to work, you still come to these sessions. I wonder what that part of you that keeps showing up needs from you right now.",
+      "therapist_move": "sitting with silence"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I don't know... maybe just to stop feeling like this.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Maybe there's something... but probably not"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "That wish to stop feeling this way - that sounds like such an important part of you speaking. What would it mean to you if some of this heaviness could shift, even just a little?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I can't imagine it anymore. It's been too long.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "Hope is just setting myself up for more disappointment"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "It has been a long, difficult journey for you, especially this past year. As we wrap up today, I want you to know that I see your struggle and I see you continuing to show up despite how hard everything feels. What's it like to sit with that for a moment?",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I'll see you next week, I guess.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "Same time, same emptiness, same routine"
+    }
+  ],
+  "persona_id": "P042",
+  "severity": "severe",
+  "therapist_orientation": "person_centered",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0162",
+  "method": "claude_generated"
+}

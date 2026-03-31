@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Yuki. I'm glad you decided to come in today. How are you feeling about being here?",
+      "therapist_move": "opening engagement"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm not really sure why I'm here, to be honest. My partner keeps saying I should talk to someone, but I don't think it'll make much difference. I'm probably just wasting your time.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "This is exactly what I expected - I already sound pathetic"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like there's a part of you that's skeptical about therapy, and another part that brought you here today. That ambivalence is completely understandable. What's been happening in your life that led your partner to suggest you speak with someone?",
+      "therapist_move": "exploring ambivalence"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "I got passed over for a promotion at work a few months ago. It shouldn't be such a big deal - people get rejected all the time. But I can't seem to shake it off like I should.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "I'm making a mountain out of a molehill, just like always"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "You say you 'should' shake it off, but it sounds like this promotion meant something important to you. Can you tell me more about what that rejection felt like?",
+      "therapist_move": "challenging should statements"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "It felt like... like confirmation of what I already knew, I guess. That I'm not good enough. I've been at that company for fifteen years, and they chose someone younger, someone better. Maybe they're right to overlook me.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "At least I'm being honest, even if it makes me sound pathetic"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I'm hearing you conclude that being passed over means you're 'not good enough.' That's a powerful interpretation. I wonder if there have been other times in your life when you've felt overlooked or not chosen - perhaps going back to earlier experiences?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I don't really see how digging up old stuff is going to help with my work situation. The past is the past, isn't it? What's done is done.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "Here we go with the therapy clich\u00e9s - this is exactly why I didn't want to come"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I notice you're pushing back on exploring the past, which makes sense - it can feel irrelevant or even overwhelming. But sometimes our reactions to current situations carry echoes from earlier experiences. What feels risky about looking back?",
+      "therapist_move": "working with resistance"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I suppose... I mean, I was always the quiet one growing up. My siblings were more outgoing, more successful. Maybe I learned early that I wasn't the one who got picked first. But that's just how families are, right?",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "I shouldn't be complaining about my family - they did their best"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You're sharing something important - that feeling of being the quiet one, not getting picked first. It sounds like that pattern of being overlooked has been with you for a long time. How do you think that early experience might be connected to how you felt about the promotion?",
+      "therapist_move": "interpreting patterns"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I don't know... maybe. But knowing that doesn't change anything, does it? I'm still the same person who didn't get promoted. I still have to go to work every day and see the person who got my job.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Even if there's a pattern, I'm still stuck with who I am"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You're right that understanding doesn't automatically change the external situation. But I'm curious about something - you say you're 'still the same person.' What if that person has more value and capability than you're currently able to see?",
+      "therapist_move": "challenging core beliefs"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "That's nice in theory, but fifteen years of being reliable, competent Yuki didn't matter when it came down to it. They wanted someone fresh, someone with new ideas. I'm just... dependable. That's not enough anymore.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "Being dependable is just another way of saying boring and replaceable"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I hear you dismissing being dependable as 'not enough,' but I wonder about that. Fifteen years of reliability suggests someone trustworthy and committed. It sounds like you're having trouble seeing your own worth through the disappointment of this rejection.",
+      "therapist_move": "reframing strengths"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Maybe you're right, but it doesn't feel that way. When I look at my life, I just see someone who plays it safe, who doesn't rock the boat. My partner tries to tell me I'm valuable too, but I think they're just being kind.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Even the people who love me might just be saying what they think I need to hear"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "It's striking how quickly you dismiss both your partner's perspective and my observations. There seems to be a strong voice inside you that insists you're not valuable. Where do you think that voice learned to be so convinced?",
+      "therapist_move": "exploring internal critic"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I guess... maybe from always being the responsible one, the one who cleaned up messes but never got credit. But that's just how life is, isn't it? Someone has to do the unglamorous work.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "I don't want to blame anyone else for how I turned out"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "As we wrap up today, I'm struck by how hard you are on yourself, and how difficult it seems for you to accept that you might deserve recognition and value. This pattern we've identified - of feeling overlooked and concluding you're not enough - seems worth exploring further. How does it feel to have talked about this today?",
+      "therapist_move": "session summary"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Exhausting, honestly. I came in thinking I was just having trouble with work stress, and now I feel like there's this whole web of... I don't know, issues. I'm not sure I'm ready to untangle all of that.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "This feels overwhelming - maybe some things are better left alone"
+    }
+  ],
+  "persona_id": "P025",
+  "severity": "moderate",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0314",
+  "method": "claude_generated"
+}

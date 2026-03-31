@@ -1,0 +1,165 @@
+{
+  "method": "ablation_random",
+  "generator": "claude",
+  "dialogue_id": "D040",
+  "persona_id": "P037",
+  "severity": "moderate",
+  "turns": [
+    {
+      "turn_id": 1,
+      "therapist_utterance": "Hi Lisa, thank you for coming in today. I know it takes courage to be here. How are you feeling right now, in this moment?",
+      "patient_response": "*looks down at hands, fidgeting with sleeves*\n\nI feel... empty. Like there's this huge hollow space inside my chest that just aches all the time. \n\n*voice gets quieter*\n\nI keep waiting for it to get better, you know? People say it will, but it's been months and I just... I wake up every morning and the first thing I feel is this crushing weight. Like I'm drowning before I even get out of bed.\n\n*pauses, still not making eye contact*\n\nI'm tired of pretending I'm okay at work. Smiling at customers, acting normal... when inside I feel like I'm falling apart. Sometimes I go to the bathroom just to cry for a few minutes, then wash my face and go back out there like nothing happened.\n\n*finally glances up briefly*\n\nI don't even know why I'm telling you this. Nothing's going to change anyway.",
+      "strategy_selected": "emotional_expression",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 3,
+      "therapist_utterance": "There's no right or wrong thing to say. I'm curious about what brought you here today - what's been happening in your life that made you decide to seek therapy?",
+      "patient_response": "*shifts uncomfortably in chair, crossing arms*\n\nI dunno... my manager kept saying I seemed \"off\" lately. Said I should talk to someone.\n\n*shrugs*\n\nWork's been fine though. I mean, whatever. It's just serving food, right? \n\n*glances toward the window*\n\nSo um... how long do these sessions usually last? I have to pick up an extra shift later and I don't want to be late. Being late just gives them another reason to... \n\n*trails off, then changes direction*\n\nDo you have any water or something? It's really warm in here.\n\n*fidgets with phone*\n\nThis is my first time doing this therapy thing. Is there like... paperwork I'm supposed to fill out or whatever?",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 5,
+      "therapist_utterance": "It sounds like these financial pressures are weighing heavily on you, and you're also carrying some difficult feelings about being a burden. Can you tell me more about what it's like to feel that way with your boyfriend?",
+      "patient_response": "*stiffens and looks confused*\n\nWait, what? I didn't... I never mentioned a boyfriend. Or financial pressures.\n\n*voice gets sharper, more defensive*\n\nWere you even listening to what I said? I just told you my manager thinks something's wrong with me and you're talking about some boyfriend I don't have.\n\n*crosses arms tighter*\n\nThis is exactly what I was afraid of. You're just going through some script in your head, aren't you? Probably thinking \"oh, depressed teenage girl, must be boyfriend problems and money issues.\"\n\n*looks away, voice getting quieter but bitter*\n\nI knew this was pointless. You don't actually care what I'm saying. You're just waiting to check off boxes on whatever form you have to fill out about me.\n\n*pause*\n\nCan we just... can we start over? Or should I just leave now and save us both the time?",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 7,
+      "therapist_utterance": "I notice you seem very certain about what he's thinking and feeling, even though he's told you otherwise. This pattern of assuming others see you negatively - I wonder if this is something you've experienced before, perhaps earlier in your life?",
+      "patient_response": "*stares blankly for a moment, then lets out a hollow laugh*\n\nYou're doing it again. \"He\"? There is no \"he.\" I don't have a boyfriend. I don't know where you're getting this from.\n\n*voice gets flat and tired*\n\nBut you're right about one thing. I do assume people see me negatively. Because they do. It's not some pattern or whatever - it's just reality.\n\n*slumps back in chair*\n\nMy whole life, people look at me and see... nothing worth keeping around. My parents barely tolerate me. Coworkers think I'm weird and quiet. Customers get annoyed when I don't smile bright enough.\n\n*voice cracks slightly*\n\nSo yeah, I assume you think I'm pathetic too. Because why wouldn't you? I can't even get through a simple conversation without screwing it up. I'm sitting here falling apart in front of a stranger because I'm too broken to handle basic life stuff.\n\n*looks directly at therapist for first time, eyes watery*\n\nThat's not a pattern from my childhood. That's just... who I am. Some people are smart, some are pretty, some are successful. And some people are just... defective. That's me.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 9,
+      "therapist_utterance": "So as a child, you learned that needing things made you a burden to people you loved. That must have been a lonely way to grow up - having to suppress your own needs to protect others from what you saw as your impact on them.",
+      "patient_response": "*stares blankly, then shakes head slowly*\n\nI don't know.\n\n*long pause, picking at fingernails*\n\nWhatever.",
+      "strategy_selected": "minimal_response",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 11,
+      "therapist_utterance": "I'm struck by how quickly you moved to minimize your childhood experience and then turned the criticism back on yourself. It seems like there's a part of you that works very hard to protect others from any negative feelings, even at the cost of your own emotional truth.",
+      "patient_response": "*looks down at hands, voice barely above a whisper*\n\nI... maybe. I don't know.\n\n*long pause, still not looking up*\n\nI guess... I mean, when I was little, my mom would get these headaches. Really bad ones. And if I was too loud or needed something when she was having one of those days, she'd just... go to her room and not come out.\n\n*shifts uncomfortably*\n\nSo yeah, I learned to just... not need things. Not ask for stuff. Because what's the point? It just makes everything worse for everyone.\n\n*finally glances up briefly, then back down*\n\nBut that's just being considerate, right? Not making other people deal with your problems?\n\n*voice gets smaller*\n\nI mean... maybe you're right that I do that. But it's not like it matters anyway. Even if I tried to... I don't know, be different or whatever... it wouldn't change anything. People still wouldn't want to deal with me.\n\n*pauses*\n\nI doubt talking about my mom's headaches is going to magically fix whatever's wrong with me.",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 13,
+      "therapist_utterance": "There's something powerful happening right now - you're dismissing your own emotional experience while simultaneously attacking yourself for not measuring up to some standard. What would it be like to just sit with the sadness about feeling like a burden, without having to fix it or judge it?",
+      "patient_response": "*tenses up, looks away*\n\nI... I don't know what you mean. Sit with it? \n\n*voice gets defensive*\n\nLook, I've been \"sitting with\" feeling like crap my whole life. That's all I do. It doesn't help anything. It just... it just makes everything worse.\n\n*fidgets with sleeves*\n\nAnd I'm not attacking myself, I'm just being realistic. You therapists always want people to feel their feelings or whatever, but what's the point? Feeling sad about being a burden doesn't make me less of one.\n\n*pause, voice getting flatter*\n\nI've tried that stuff before. The whole \"be kind to yourself\" thing. It's just... it's fake. It doesn't work when you know what you really are.\n\n*looks directly at therapist with tired eyes*\n\nYou can sit here and tell me to feel my feelings all you want, but at the end of the day I'm still going to go home to the same life, same job, same... everything. Nothing changes just because I cry about it.\n\n*crosses arms*\n\nSo what's the point?",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 15,
+      "therapist_utterance": "That exhaustion you're describing - it sounds like you've been carrying this weight for a very long time. The part of you that says 'just keep pushing through' might be the same part that learned as a child that your needs were too much for others to handle.",
+      "patient_response": "*sits very still for a long moment, something flickering across face*\n\nI... \n\n*voice gets quieter, more uncertain*\n\nMaybe. I mean... I guess I have been carrying it for a while.\n\n*looks down, fidgeting*\n\nSometimes I do get tired of just... pushing through everything. Like, really tired. Where even getting up feels impossible.\n\n*pause, glances up briefly*\n\nAnd maybe... maybe that thing about my needs being too much... I don't know. When I was little, I used to think if I could just be quieter, better, less... then maybe mom wouldn't get so overwhelmed.\n\n*voice cracks slightly*\n\nBut even when I was perfect, she'd still disappear into her room. So I figured I just... wasn't good enough at being less.\n\n*quickly shakes head*\n\nBut I mean, that doesn't really change anything now, does it? Knowing that doesn't make me less exhausting to be around. It doesn't make people suddenly want to deal with me.\n\n*looks directly at therapist with a mix of hope and skepticism*\n\nDoes it? I mean... you're saying this like it might help somehow, but I don't see how talking about old stuff changes who I am now.\n\n*voice gets smaller*\n\nThough I guess... maybe I am tired of always pushing through alone.",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 17,
+      "therapist_utterance": "I hear your fear that without constantly pushing, you'll become even more of what you most dread - a burden. But I'm wondering if this relentless self-criticism is actually keeping you stuck in the very patterns that make you feel so worthless.",
+      "patient_response": "*stiffens, face hardens*\n\nNo, you don't get it. \n\n*voice gets sharper*\n\nThe self-criticism isn't what's keeping me stuck. I'm stuck because that's just what I am. The criticism is just... it's just me being honest about it.\n\n*looks away, jaw clenched*\n\nYou think if I stopped \"being mean to myself\" I'd suddenly become this different person? Someone worth being around? That's not how it works.\n\n*voice drops to almost a whisper*\n\nI've tried being nicer to myself before. You know what happened? I got lazy. I stopped trying as hard at work, stopped watching what I said around people... and guess what? Things got worse. People noticed I was slacking off.\n\n*looks back with tired, defeated eyes*\n\nSo no, the self-criticism isn't the problem. It's the only thing keeping me from being even more of a mess than I already am.\n\n*pause, voice breaking slightly*\n\nWithout it, I'd just... I'd just prove to everyone what I already know - that I really am worthless. At least this way I catch myself before I disappoint people too much.\n\n*wraps arms around self*\n\nThe fear isn't wrong. I would be more of a burden. Because that's what I am underneath all this trying.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 9,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 19,
+      "therapist_utterance": "You're analyzing that pause like a detective looking for evidence of your own unworthiness. What if that pause had nothing to do with you being a burden? What if he was just thinking about logistics, or his own day, or any number of other things?",
+      "patient_response": "*freezes, then looks away quickly*\n\nI... what? No, I wasn't... I mean...\n\n*voice gets defensive and rushed*\n\nLook, can we just... can we talk about something else? I don't want to get into all this analyzing every little thing people do. It's exhausting.\n\n*shifts uncomfortably in chair*\n\nBesides, I came here because I can't sleep and I hate my job, not to dissect every conversation I've ever had. This stuff doesn't help.\n\n*fidgets with sleeves, voice getting smaller*\n\nAnd anyway, even if you're right about the pause thing - which I'm not saying you are - it doesn't matter. People still don't want to be around me. That's just a fact.\n\n*looks at therapist briefly, then away*\n\nCan we maybe talk about... I don't know, something practical? Like how to get through work without wanting to disappear? Or why I can't fall asleep at night? \n\n*voice gets flat*\n\nAll this deep diving into my childhood and analyzing conversations just makes me feel worse. Like I'm broken in ways I can't even see.",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 9,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 21,
+      "therapist_utterance": "Even here, in this space that's meant for you, you're trying to minimize your own needs and make room for imaginary others who deserve it more. This self-erasure you've mastered - it's both a survival strategy and a prison.",
+      "patient_response": "*body language shifts, becoming more tense and closed off*\n\nStop. Just... stop.\n\n*voice gets sharp and defensive*\n\nYou don't know what you're talking about. I'm not \"self-erasing\" or whatever. I'm just being realistic about what I deserve.\n\n*looks directly at therapist with anger*\n\nAnd this space isn't \"meant for me.\" You're getting paid to be here. It's your job. Don't make it sound like some gift I should be grateful for.\n\n*voice gets harder*\n\nYou want to know what's a prison? Pretending I'm something I'm not. Pretending I deserve the same things as other people when I clearly don't.\n\n*crosses arms tightly*\n\nI've seen what happens when people like me take up too much space. We get abandoned. We get left behind. So yeah, maybe I minimize my needs - because they're not as important as everyone else's.\n\n*voice cracks slightly but stays defensive*\n\nThat's not a survival strategy gone wrong. That's just... that's just the truth about who I am in the world. Some people matter more than others, and I'm not one of the ones who matters.\n\n*looks away*\n\nSo don't sit there and tell me it's a prison when it's just reality.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 9,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 23,
+      "therapist_utterance": "We're coming to the end of our time today. I want you to know that this struggle you're carrying - this deep belief that you're too much and not enough at the same time - it makes sense given what you learned so early about your place in the world. Would you be willing to continue exploring this together?",
+      "patient_response": "*sits in silence for a long moment, looking down at hands*\n\nI... \n\n*voice comes out small and defeated*\n\nWhat's the point? We'll just keep going in circles. You'll keep trying to convince me I'm wrong about myself, and I'll keep knowing better.\n\n*looks up briefly, then away again*\n\nBesides, this costs money I don't really have. And I'm probably just wasting your time anyway. You could be helping someone who actually... who might actually get better.\n\n*pause, voice getting quieter*\n\nBut I guess... I guess I don't really have anywhere else to go with this stuff. Work just makes everything worse, and I can't keep lying awake at 3am thinking about every stupid thing I said that day.\n\n*fidgets with sleeve*\n\nSo yeah. Fine. I'll come back.\n\n*looks directly at therapist for just a moment*\n\nBut don't expect some big breakthrough or whatever. I am what I am. This is probably just... this is probably just how I'm always going to be.\n\n*stands up slowly*\n\nSame time next week?\n\n*voice drops to almost a whisper*\n\nThough you'll probably realize between now and then that I'm not worth the trouble.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 9,
+        "engagement": 4
+      }
+    }
+  ]
+}

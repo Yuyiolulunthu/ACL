@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Maria. I'm glad you could make it in today. How are you feeling right now, and what's been on your mind since we last spoke?",
+      "therapist_move": "open-ended assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I guess that's something. But honestly, I feel like I'm just going through the motions. Everything feels pointless since I lost my job. I keep thinking about how I messed everything up and now I can't even provide for my daughter properly.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 4
+      },
+      "internal_thought": "Here I am complaining again, they probably think I'm pathetic"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I can hear how much pain you're carrying right now, especially around losing your job and the impact on your ability to care for your daughter. When you say you 'messed everything up,' what specifically comes to mind?",
+      "therapist_move": "empathic reflection and Socratic questioning"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Well, I was late a few times because my daughter was sick and I couldn't find childcare. Then I made some mistakes on reports because I was so stressed and distracted. My supervisor kept giving me these looks like she was disappointed in me. I should have been able to handle it all better, but I just couldn't keep up.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Even explaining it makes me sound like I'm making excuses"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like you were dealing with some very challenging circumstances - a sick child, childcare issues, work pressure. Many parents struggle with balancing these demands. What do you think a friend might say about your situation?",
+      "therapist_move": "cognitive restructuring through perspective-taking"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I don't know, maybe they'd try to be nice about it. But deep down they'd probably think the same thing I do - that I just can't handle adult responsibilities. I mean, other single mothers manage just fine. There's something wrong with me that I couldn't make it work.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 4
+      },
+      "internal_thought": "I'm just making more excuses and they can see right through me"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I notice you're comparing yourself to other single mothers and concluding there's something wrong with you. Let's examine that thought more closely. What evidence do you have that other single mothers don't struggle with similar challenges?",
+      "therapist_move": "examining evidence against negative beliefs"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I guess I don't really know what goes on behind closed doors for other people. But it feels like everyone else has it figured out and I'm just stumbling around making mistake after mistake. Even sitting here talking to you feels like proof that I can't handle things on my own.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Now I'm admitting I don't even know what I'm talking about"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You mentioned that being here feels like proof you can't handle things alone. I'm curious - what would it mean if seeking support was actually a sign of strength and good judgment rather than weakness?",
+      "therapist_move": "cognitive restructuring through reframing"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I suppose logically that makes sense, but it doesn't feel that way. It feels like admitting defeat. And honestly, I'm not even sure this is helping. I keep having the same thoughts over and over, nothing really changes. I still wake up every day feeling like a failure.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "They're trying to make me feel better but it's not working and now I feel worse for not responding to their help"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "It makes sense that change feels slow and difficult right now. Depression often makes us feel stuck in those negative thought cycles. Can you tell me more about what those mornings are like - what specific thoughts go through your mind when you wake up?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Every morning I wake up and the first thing I think is 'another day I have to pretend I have my life together.' Then I look at my daughter and think about how she deserves so much better than me. I wonder what's going to go wrong today, because something always does. It's like I'm just waiting for the next disaster.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "At least I'm being honest about how awful I feel"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "Those are very painful thoughts to start each day with. Let's look at one of them - 'my daughter deserves better than me.' What evidence supports this thought, and what evidence might contradict it?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Well, evidence that supports it is pretty obvious - I lost my job, I can barely afford rent, I'm always stressed and probably not the fun mom she needs. But I guess... I don't know, maybe the fact that I worry about her so much shows I care? But that feels like setting the bar pretty low.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I'm trying to see their point but it still doesn't feel real"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You identified that your worry and care for her might be evidence of your love and dedication as a mother. What are some specific things you do for your daughter, even when you're struggling?",
+      "therapist_move": "behavioral evidence gathering"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I mean, I get up every day and make sure she has breakfast and gets to school. I help with her homework even when I'm exhausted. I read to her at bedtime. But any mother would do those things - they're just basic requirements. It's not like I'm doing anything special or meaningful.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 4
+      },
+      "internal_thought": "I'm just describing the bare minimum, nothing impressive about that"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I hear you minimizing these actions as 'basic requirements,' but I wonder if your daughter experiences them that way. For our next session, would you be willing to try a small experiment - perhaps keeping track of moments when your daughter seems happy or content with you?",
+      "therapist_move": "behavioral experiment assignment"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I guess I could try that, but I'm not sure what it would prove. She's seven - she's happy when she gets ice cream or watches cartoons. That doesn't mean I'm a good mother, it just means I give her what she wants sometimes. And honestly, tracking things usually just makes me more aware of my failures.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Another homework assignment that's probably going to backfire and make me feel worse"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I understand your hesitation about tracking exercises. What if we modified it - instead of formal tracking, just notice if there are any moments this week where you feel even slightly less overwhelmed or where something goes better than expected?",
+      "therapist_move": "collaborative modification of homework"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I can try to notice, but I'm not optimistic. It feels like I'm programmed to see the negative stuff - it's like that's all my brain knows how to do anymore. Even if something good happens, I immediately think about how it won't last or how I'll probably ruin it somehow.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "I'm agreeing to try but we both know nothing will change"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "That pattern of immediately jumping to negative predictions is something we can continue working on together. It's understandable given what you've been through. Before we wrap up, how are you feeling about taking care of yourself this week?",
+      "therapist_move": "summarizing and checking self-care"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Taking care of myself feels like a luxury I can't afford right now. I'm barely keeping my head above water with my daughter and job searching. I know you're going to say self-care is important, but honestly, I feel guilty spending time or energy on myself when everything else is falling apart. It just feels selfish.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "They want me to prioritize myself but that just proves how out of touch they are with my reality"
+    }
+  ],
+  "persona_id": "P041",
+  "severity": "mild",
+  "therapist_orientation": "cbt",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0284",
+  "method": "claude_generated"
+}

@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good afternoon, Victor. I appreciate you taking the time to come in today. I know we've discussed your recent retirement and how that's been affecting you. How are you feeling right now as we begin our session?",
+      "therapist_move": "exploratory opening"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Honestly? I'm questioning why I'm even here. I keep thinking this is just another thing I'm going to fail at, like everything else lately. I mean, what's the point of talking about problems that aren't going to change? I'm probably just wasting your time and my money.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "This is a waste of their time"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear you expressing doubt about whether this process will be meaningful for you. That feeling of futility sounds quite heavy. You mentioned failing at things lately - can you tell me more about what that experience has been like for you since retirement?",
+      "therapist_move": "empathic reflection with exploration"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "It's like I've lost my entire identity. For twenty-five years, I was the guy who had everything organized, who people came to with their financial problems. Now I wake up and there's just... nothing. My ex-wife was right when she said I was married to my job more than to her. Now I don't even have that.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "They probably think I'm pathetic for defining myself by work"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "You've described a profound loss - not just of your daily structure, but of how you understood yourself and your value. When you say your ex-wife was 'right' about you being married to your job, I'm curious about how that sits with you emotionally.",
+      "therapist_move": "exploring emotional impact and self-perception"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "It hurts because deep down I know she was right, but it also makes me angry because work was the one thing I was actually good at. Everything else - marriage, being a father, connecting with people - I've always been terrible at those things. So when she criticized me for focusing on work, it felt like she was taking away the only thing that made me worth anything.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 6,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 7
+      },
+      "internal_thought": "I'm opening up too much, they'll see how weak I really am"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You've touched on something important - this belief that work was the only arena where you felt competent and valuable. I'm wondering about the origins of this pattern. When you think back to earlier relationships, perhaps in your family of origin, do you recall similar feelings about needing to achieve or perform to feel worthy?",
+      "therapist_move": "connecting past to present patterns"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "My father was always critical of everything I did. Nothing was ever good enough - my grades, my sports, even how I helped around the house. The only time he seemed proud was when I got accepted to college for accounting. But even then, it was more about how it reflected on him than actually being proud of me. I guess I've been chasing that approval ever since, and now there's no one left to impress.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "Here I go again, blaming my father like I'm still a child"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "That sounds like an incredibly painful way to grow up - constantly striving for approval that felt conditional and hard to earn. I notice you said 'there's no one left to impress' - as if your sense of worth still depends on external validation. What do you make of that connection?",
+      "therapist_move": "interpreting defense mechanisms and patterns"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I can see the connection intellectually, but knowing it doesn't change anything. I'm forty-five years old - isn't it a bit late to be figuring out daddy issues? Besides, even if I understand why I am the way I am, it doesn't make me any less alone or give me a purpose. Understanding the problem isn't the same as fixing it, and some things just can't be fixed.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 6
+      },
+      "internal_thought": "Nothing ever changes no matter what I do"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I hear your skepticism about whether understanding can lead to change, and perhaps some shame about still being affected by these early experiences. Your resistance to the idea that things can be different might itself be protective - if you don't hope, you can't be disappointed again. Does that resonate?",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "That's exactly right. Hope is dangerous because it just sets you up for more disappointment. I hoped my marriage would work, I hoped retirement would be this great new chapter, I even hoped my kids would want to spend more time with me after the divorce. Every time I let myself believe things could get better, life proves me wrong. It's safer to just accept that this is how things are.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "If something good happens, it won't last"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You've developed what seems like a protective stance against further hurt - expecting disappointment as a way to guard against it. Yet I notice you're still here, talking about these painful experiences with me. Part of you must still be seeking something, even as another part warns against hoping. What do you make of that contradiction?",
+      "therapist_move": "exploring unconscious motivations"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Maybe there's some tiny, stupid part of me that still thinks things could be different. But that part feels foolish and naive. It's the same part that thought my ex-wife really loved me, or that my father would eventually show he was proud of me. That part of me has been wrong so many times that I don't trust it anymore. It feels safer to listen to the realistic voice that says this is just who I am.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I'm being too vulnerable, they'll use this against me somehow"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You describe this internal conflict with such clarity - between the part that still hopes and the part that's trying to protect you from further pain. I'm struck by how you call the hopeful part 'stupid' and 'naive.' That sounds very much like your father's critical voice. Are you perhaps doing to yourself what he did to you?",
+      "therapist_move": "interpreting internalized criticism"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "God, you're probably right about that. I can hear his voice in my head sometimes, telling me I'm being ridiculous or expecting too much. But even if I'm being my own worst critic, that doesn't change the facts. I'm still alone, I still don't have a purpose, and I still don't know how to connect with people. Recognizing the pattern doesn't magically make me better at relationships or give me back twenty years.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Here we go again, I'm going to mess this up"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You're right that insight alone doesn't immediately change external circumstances. But I wonder if you notice how quickly you moved from recognizing your father's internalized criticism to dismissing any possibility that this recognition could matter. It's as if you won't allow yourself even a moment to sit with a new understanding.",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Because sitting with it feels dangerous. If I start to think that maybe I'm not as fundamentally flawed as I believe, then what? Do I have to try again? Do I have to risk putting myself out there and failing again? It's exhausting just thinking about it. At least when I accept that I'm broken, I know what to expect. There's a weird comfort in that certainty, even if it's painful.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "If I show weakness, people will abandon me"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That makes so much sense - there is a kind of safety in that painful certainty, isn't there? The unknown feels more frightening than the familiar suffering. As we wrap up today, I'm curious what it was like to talk about these things, to sit with some of these contradictions within yourself.",
+      "therapist_move": "processing the session experience"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "It was... difficult. Part of me feels like I've just confirmed what I already knew - that I'm stuck in these patterns and probably always will be. But there's also something unsettling about seeing the connections so clearly. I'm not sure if that's progress or just another way to intellectualize my problems without actually changing anything. I suppose we'll see if any of this matters next week.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Nothing ever changes no matter what I do"
+    }
+  ],
+  "persona_id": "P035",
+  "severity": "mild",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0092",
+  "method": "claude_generated"
+}

@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hi Maria, thank you for coming in today. I'm glad you're here. How are you feeling right now, in this moment?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Honestly? I'm not sure why I'm here. My sister keeps saying I need to talk to someone, but I don't think it's going to help. I've tried therapy before and it didn't really change anything. I'm just going through the motions at this point.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "Here we go again, another person who thinks they can fix me"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're feeling skeptical about whether this will be helpful, and that makes complete sense given your past experiences. You mentioned your sister encouraged you to come - what's been going on that made her feel concerned?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "I lost my job three weeks ago. They said it was budget cuts, but I know it was really because I wasn't good enough. I've been barely keeping it together for my daughter, but my sister sees right through me. She thinks I'm falling apart, and honestly, she's probably right. I can't seem to handle anything anymore.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 4
+      },
+      "internal_thought": "I'm such a failure, I can't even keep a simple job"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "Losing your job must have been really difficult, especially when you're caring for your daughter. I hear you saying that you believe it was about not being good enough, and also that you feel like you can't handle things right now. That sounds incredibly overwhelming.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "It is overwhelming. I keep thinking about how I'm going to pay rent next month, and what if I can't find another job? What if this is it for me? My daughter deserves so much better than a mother who can't even keep her life together. I feel like I'm failing her every single day.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "She's going to see what a mess I really am"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I can hear how much you love your daughter and how much you want to provide for her. The worry about the future, about being able to take care of her - that must be weighing so heavily on you right now.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I do love her, more than anything. But love doesn't pay the bills, does it? I used to think I was doing okay as a single mom, that I had things figured out. But now I realize I was just fooling myself. One little setback and everything falls apart. Maybe I'm just not cut out for this.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I'm proving once again that I can't handle real life"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It sounds like this job loss has really shaken your confidence in yourself. You mentioned that you used to feel like you had things figured out - can you tell me more about that time?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Well, for a while there I thought I was actually managing okay. I had my routine, my daughter was happy, I was paying the bills on time. But I guess I was just lucky, not actually competent. The moment something real happened, I crumbled. It makes me wonder if I've ever really been in control of anything, or if I've just been stumbling through life pretending I know what I'm doing.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I've been living a lie about being capable"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You're being really honest about how you're seeing things right now, and I appreciate that. When you look back at that time when you felt you had things figured out, I'm curious - what was different then? What was working for you?",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I mean, I had structure, I guess. But now I'm wondering if that structure was just an illusion. Maybe I was always one step away from disaster and just didn't realize it. Even when things seemed stable, there were signs I was struggling. I was always tired, always stressed about money, always worried I wasn't doing enough for my daughter. I just ignored all the warning signs.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Even my 'good' times were actually bad - I can't trust my own judgment"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I'm noticing that even when you describe times that were working better, you're finding ways to question or minimize them. It seems like you're really hard on yourself right now. What would it be like to just acknowledge that you were doing your best with what you had?",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I don't know if my best was ever really good enough though. I keep thinking about all the things I could have done differently, all the ways I could have been more prepared. Maybe if I had saved more money, or worked harder, or been better at my job, none of this would have happened. But that's the thing - I always find a way to mess things up eventually.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "She's trying to make me feel better but she doesn't understand that I really am the problem"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I hear you taking responsibility for so many things that may have been outside your control. Job loss, especially due to budget cuts, isn't typically something that happens because someone wasn't good enough. It sounds like you're carrying a lot of blame that might not actually belong to you.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Maybe, but it's hard to see it that way. I feel like there's this pattern in my life where things start out okay and then I somehow ruin them. Relationships, jobs, friendships - they all seem to end the same way, with me being alone and feeling like I've failed again. Maybe that's just who I am.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "This is just another thing I'm going to mess up"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That sounds like such a painful pattern to experience - this sense that things inevitably end in failure and loneliness. I wonder what it's like to sit with those feelings right now, here with me.",
+      "therapist_move": "sitting with silence"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "It's exhausting, honestly. I'm tired of feeling like this, tired of always expecting the worst, but I can't seem to stop. Even sitting here talking to you, part of me is just waiting for you to realize that I'm wasting your time, that I'm beyond help. I want to believe things could be different, but I've been disappointed so many times before.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I shouldn't be so negative but I can't help it"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Thank you for sharing that with me - the exhaustion, the waiting for disappointment, even your worry about wasting my time. I want you to know that you're not wasting my time, and I'm here with you in this difficult place. As we wrap up today, I'm wondering what it was like to share some of these feelings out loud.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess it felt okay to say it out loud, even though nothing's really changed. I still have the same problems, the same fears about the future. I still don't know how I'm going to get through this or find another job. But I suppose it was something to get it out of my head for a little while, even if it doesn't actually fix anything.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "At least she listened, but this doesn't solve my real problems"
+    }
+  ],
+  "persona_id": "P041",
+  "severity": "mild",
+  "therapist_orientation": "person_centered",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0133",
+  "method": "claude_generated"
+}

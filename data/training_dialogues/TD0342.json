@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Leo, I'm glad you decided to come in today. I know this can feel difficult, especially given everything you've been going through. How are you feeling about being here right now?",
+      "therapist_move": "establishing rapport"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I guess I'm here, so that's something. Honestly, I'm not really sure what I'm supposed to say or if this will even help. My sister keeps telling me I need to talk to someone, so here I am. I feel like I'm just going through the motions.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 4,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I'm here but I don't really believe this will change anything"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like there's a part of you that's ambivalent about therapy - you're here physically, but emotionally you're holding back. That's completely understandable. Can you tell me what's been weighing most heavily on you lately?",
+      "therapist_move": "exploring ambivalence"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Everything just feels pointless right now. My girlfriend and I separated a few months ago after we lost the baby, and I can't shake the feeling that it's all my fault somehow. Like I failed at the one thing that was supposed to matter most. Even at work, I just go through the motions - lift boxes, stack shelves, go home to an empty apartment.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "I'm such a failure, I couldn't even keep my family together"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "You've experienced a profound loss, Leo. A miscarriage and the end of your relationship - those are enormous changes. When you say you feel it's your fault, what comes up for you about that? What makes you feel responsible?",
+      "therapist_move": "exploring guilt and responsibility"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I don't know exactly, but I keep thinking there must have been something I could have done differently. Maybe I wasn't supportive enough when she was stressed, or maybe I said the wrong things. After we lost the baby, everything just fell apart between us. She said we needed space, but I think she just realized what kind of person I really am - someone who can't handle when things get tough.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "She saw through me and realized I'm not worth staying with"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I'm hearing you interpret her need for space as evidence of your inadequacy. That's a very harsh conclusion to draw about yourself. I'm curious - this feeling of not being able to handle tough situations, is this something you've experienced before in relationships or other areas of your life?",
+      "therapist_move": "identifying patterns across relationships"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Yeah, I guess it's always been like this. Growing up, whenever my parents fought, I'd just disappear into my room and eat. Even now when things get stressful, I find myself binge eating until I feel sick. It's like I can't deal with conflict or pain in a normal way. My ex used to get frustrated because I'd shut down instead of talking things through. I know she was right to leave.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 7
+      },
+      "internal_thought": "I'm just repeating the same broken patterns over and over"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "So there's a pattern here - when faced with emotional pain or conflict, you retreat and use food to cope, just like you did as a child. It sounds like you learned early on that withdrawing felt safer than staying present with difficult emotions. What was it like in your family when conflict arose?",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "My parents argued constantly about money, about my dad's drinking, about everything really. I learned that staying quiet and invisible was the safest option. If I tried to intervene or express my feelings, things would just get worse. So I'd hide in my room with whatever food I could sneak from the kitchen. I guess I'm still that scared kid, just in an adult body now.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 8
+      },
+      "internal_thought": "I'm still just as helpless as I was back then"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "That makes so much sense, Leo. You developed these coping strategies as a child to protect yourself from chaos and conflict. But now those same strategies - withdrawing, using food for comfort - may be creating distance in your adult relationships. What do you think about that connection?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I mean, logically I can see the connection, but knowing that doesn't make it easier to change. Every time something stressful happens, I still just want to disappear. When my girlfriend was grieving the miscarriage, I should have been there for her, but instead I just felt overwhelmed and shut down. Then I'd binge eat and hate myself even more. It's like I'm programmed to fail.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Understanding why I do this doesn't make me any less broken"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You say you're 'programmed to fail,' but I'm wondering if that's your way of protecting yourself from the risk of trying and potentially being hurt again. If you expect failure, then disappointment feels less devastating. Does that resonate with you at all?",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Maybe, but what's the alternative? Every time I've tried to be optimistic or hopeful about something, it's blown up in my face. The pregnancy felt like a new beginning, a chance to build something meaningful, and then we lost the baby. If I don't expect things to work out, at least I can't be completely blindsided when they fall apart. It's just easier to assume I'll mess things up.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "Hope is just setting myself up for more pain"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I can understand why hope feels dangerous after such a devastating loss. But I'm noticing something - you keep taking responsibility for things that may not have been entirely within your control, like the miscarriage. What would it mean for you to consider that some painful things just happen, without it being evidence of your defectiveness?",
+      "therapist_move": "challenging cognitive distortions"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I don't know, it almost feels worse to think that bad things just happen randomly. At least if it's my fault, there's some logic to it, some reason. If it's just random, then what's to stop more terrible things from happening? At least when I blame myself, I feel like I have some control, even if it's through self-punishment. The alternative feels too scary to consider.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 6
+      },
+      "internal_thought": "If I'm not responsible, then nothing makes sense and anything could happen"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That's a profound insight, Leo. Self-blame, as painful as it is, gives you a sense of control and predictability. The alternative - accepting that some things are beyond our control - can feel terrifying because it means we're vulnerable. This seems like something we'll need to explore more as we continue working together.",
+      "therapist_move": "validating insight"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Yeah, I suppose it is something worth looking at, though I'm not sure how much I can really change at this point. I've been thinking and feeling this way for so long, it's hard to imagine being different. Sometimes I wonder if some people are just meant to struggle more than others. Maybe this is just who I am - the guy who screws up the important stuff.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "This might be interesting to explore but I doubt it will really change anything about me"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I hear both a curiosity about change and a deep skepticism that it's possible for you. That push and pull makes sense given what you've been through. As we wrap up today, I'm wondering what it was like to talk about these things - the patterns, the connections between your past and present?",
+      "therapist_move": "processing the session"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "It was... I don't know, kind of draining but also somehow relieving to say it all out loud. I guess it helps to connect the dots, even if it doesn't magically fix anything. I still feel pretty hopeless about most things, but maybe there's something to understanding why I do what I do. Though I'm not holding my breath that anything will really change. I'll probably just go home and order way too much takeout tonight.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "This was somewhat helpful but I doubt I'll actually do anything different"
+    }
+  ],
+  "persona_id": "P012",
+  "severity": "mild",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0342",
+  "method": "claude_generated"
+}

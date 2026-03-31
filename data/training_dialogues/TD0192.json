@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Erik. I'm glad you made it in today. How are you feeling right now as we start our session?",
+      "therapist_move": "opening check-in"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I guess. My parents pretty much insisted I come. I don't really know what to say.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I shouldn't have come here today"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like coming here wasn't entirely your choice. That can make it feel challenging to know where to begin. Can you tell me what's been going on that led your parents to encourage you to seek therapy?",
+      "therapist_move": "empathic reflection and exploration"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "I've been struggling since I graduated college last year. I thought I'd have everything figured out by now, but instead I'm just stuck living at home, barely managing graduate school. Everything feels pointless and I can't seem to get motivated to do anything. My parents are probably just tired of having me around.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "They only tolerate me out of obligation"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That transition from college to graduate school can be really difficult, especially when things don't unfold as we expected. You mentioned feeling stuck and unmotivated - can you help me understand what a typical day looks like for you right now?",
+      "therapist_move": "normalizing and behavioral assessment"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I sleep until noon most days, then force myself to do some schoolwork. But I just stare at my computer screen for hours without really accomplishing anything. Then I feel guilty about wasting the day, which makes me want to just go back to bed. It's the same cycle over and over.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Nothing ever changes no matter what I do"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're caught in a cycle where low motivation leads to difficulty concentrating, which then creates guilt and reinforces the pattern. When you think about this cycle, what thoughts typically go through your mind during those hours at the computer?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Mostly that I'm a failure. Other people my age are excelling in their careers or programs, and here I am barely keeping up with basic coursework. I tell myself I should be doing better, but then I think what's the point - I'll probably just mess it up anyway.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I don't deserve good things"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "Those are some pretty harsh thoughts you're having about yourself. Let's examine that thought 'I'm a failure' - what evidence do you have that supports this belief, and what evidence might contradict it?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Well, I got into graduate school, so I guess that's something. But that was probably just luck or they needed to fill spots. The evidence that I'm failing is pretty clear - I can't even get through a normal day productively. I'm 22 and living with my parents while everyone else is moving forward with their lives.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "If something good happens, it won't last"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I notice you quickly dismissed getting into graduate school as 'probably just luck.' What if we looked at that accomplishment differently? What qualities or efforts on your part contributed to being accepted into your program?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I mean, I did work hard in undergrad and spent time on my application essays. But that feels like a different person now. I can't access that motivation anymore, so what does it matter? I'm just going to disappoint everyone eventually.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I am too weak to cope"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You're describing yourself as if you're two different people - the motivated undergrad and the current you. What do you think has changed between then and now? And is it possible that person is still there, just struggling right now?",
+      "therapist_move": "exploring cognitive distortions"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Maybe the stress of transition and all the uncertainty? But I should be able to handle this stuff. Other people don't fall apart like this. I feel like I'm just making excuses for being weak and lazy.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "If things go wrong, it's because I'm not enough"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You keep using words like 'weak' and 'lazy' to describe yourself. I'm wondering - if a close friend was going through exactly what you're experiencing, would you call them weak and lazy, or might you have more compassion for their struggle?",
+      "therapist_move": "perspective-taking exercise"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I'd probably tell them it's understandable and that transitions are hard. But that's different - they would deserve compassion. I should know better and be stronger than this. Plus, I doubt anyone would actually want to help me if they knew how pathetic I really am.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 4
+      },
+      "internal_thought": "If I express my needs, I'll be rejected"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That's a really important distinction you just made - that others deserve compassion but you don't. Can you help me understand where that belief comes from? What makes you different from others in terms of deserving understanding?",
+      "therapist_move": "exploring core beliefs"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I guess I've always felt like I have to earn people's care or attention. Like if I'm not performing well or being useful, then I'm just a burden. My parents work so hard and here I am just... existing and taking up space in their house.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "People only tolerate me out of obligation"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That sounds like a heavy burden to carry - feeling like you have to earn love and that your worth is tied to your productivity. For our remaining time today, I'd like to suggest we work on one small behavioral experiment. What's one tiny thing you could do differently tomorrow?",
+      "therapist_move": "behavioral activation suggestion"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I don't know... maybe get up before noon? But I've tried that before and it never sticks. I'll probably just end up disappointing myself again when I sleep in. Why set myself up for another failure?",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Nothing ever changes no matter what I do"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I hear your skepticism, and it makes sense given your past experiences. Instead of focusing on the outcome, what if we just focused on the attempt itself? Even trying is data we can work with, regardless of whether you succeed.",
+      "therapist_move": "reframing and psychoeducation"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I guess I could try, but I really doubt it will make any difference. Everything feels so overwhelming and pointless right now. Even sitting here talking about it just reminds me how stuck I am.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "I'm too tired to even think about this"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "I can see this feels overwhelming right now. That's actually valuable information about where you are today. Let's plan to meet again next week and see what happens between now and then - no pressure, just observation. How does that sound?",
+      "therapist_move": "session closing and scheduling"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "Okay, I guess. I'll probably end up canceling anyway, but I'll try to come back. Thanks for listening, even though I don't think any of this is going to help.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "I should just keep quiet and not bother anyone"
+    }
+  ],
+  "persona_id": "P018",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0192",
+  "method": "claude_generated"
+}

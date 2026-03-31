@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Jennifer. Thank you for coming in today. How are you feeling right now, in this moment?",
+      "therapist_move": "assessment and rapport building"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I guess. Don't really know why I bothered.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 2
+      },
+      "internal_thought": "This is pointless but everyone keeps telling me I need to be here"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear that it took effort to get here today, and that you're questioning whether it's worth it. Can you tell me what's been going on for you lately?",
+      "therapist_move": "empathic reflection and open-ended questioning"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Same stuff as always. Work, sleep, try to keep it together for the kids when I have them. Everything feels... heavy.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "At least she's not pushing me to be more positive right away"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That heaviness sounds really difficult to carry. You mentioned trying to keep it together for your kids - that tells me you care deeply about being there for them, even when you're struggling.",
+      "therapist_move": "empathic reflection and strength identification"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I try, but I'm probably screwing them up too. They deserve better than... this.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 3,
+        "engagement": 3
+      },
+      "internal_thought": "Here I go again, being a burden even to my own kids"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I notice you said 'they deserve better than this.' When you think about yourself as a parent, what specific thoughts go through your mind?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "That I'm failing them. Other parents have their act together, take their kids on trips, do fun stuff. I can barely get through a weekend without wanting to crawl back into bed.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "See, I'm comparing myself to everyone else again and coming up short"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're comparing yourself to other parents and concluding you're falling short. What evidence do you have that other parents 'have their act together' all the time?",
+      "therapist_move": "Socratic questioning and examining evidence"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I don't know... I see them at school pickup looking put together, posting pictures of family adventures. Meanwhile I'm in my work clothes half the time.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "She's making me think but this still feels like making excuses for being a mess"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "So you're seeing snapshots - people at their best moments on social media, put-together appearances at pickup. Do you think those snapshots show the full picture of their lives?",
+      "therapist_move": "cognitive restructuring and perspective taking"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Maybe not, but... I still feel like I'm barely keeping my head above water. The breakup just made everything worse.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "She's trying to make me feel better but it doesn't change how hard everything is"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "The breakup three months ago - that's been weighing heavily on you. What thoughts come up when you think about that relationship ending?",
+      "therapist_move": "exploring triggering event and automatic thoughts"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "That I drove him away, like I always do. I get too needy, too much to handle. Story of my life.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "Here's the truth she wanted - I'm unlovable and everyone figures it out eventually"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You're telling yourself a story that you 'always' drive people away and that you're 'too much.' Let's examine that - can you think of any relationships where you didn't drive the person away?",
+      "therapist_move": "challenging all-or-nothing thinking and examining evidence"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I... well, my kids still want to see me. But that's different, they have to.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "She's trying to poke holes in what I know is true about myself"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Your kids choose to spend time with you - that's not just obligation. What about friendships, coworkers, other family members? Are there people who choose to be in your life?",
+      "therapist_move": "continuing to examine evidence against negative beliefs"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Some of the guys at work are decent to me, I guess. But they don't really know me. If they did...",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "If they knew the real me, how broken I am, they'd keep their distance too"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I'm hearing this pattern where you predict that if people really knew you, they'd reject you. That's a heavy burden to carry. What would it be like to test that prediction in small ways?",
+      "therapist_move": "identifying patterns and suggesting behavioral experiments"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Test it how? I'm not about to dump my problems on people at work.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "She wants me to set myself up for more rejection and disappointment"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I'm not suggesting dumping problems on anyone. Maybe something smaller - like accepting an invitation to grab coffee, or sharing one small genuine thing about your day. Very low risk.",
+      "therapist_move": "clarifying and scaling down behavioral suggestions"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I don't get invited to things anyway. And I'm usually too tired after work to be good company.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 2
+      },
+      "internal_thought": "Why is she pushing this when I clearly don't have the energy for social stuff"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "I can see you're feeling drained, and that makes social connection feel overwhelming right now. Let's focus on what might help you get through this week. What's one small thing that used to bring you even a tiny bit of comfort?",
+      "therapist_move": "behavioral activation and scaling expectations"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I used to like driving the long routes, seeing different places. But even that feels like just going through the motions now.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "Nothing feels good anymore, even the things that used to help me cope"
+    }
+  ],
+  "persona_id": "P019",
+  "severity": "severe",
+  "therapist_orientation": "cbt",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0201",
+  "method": "claude_generated"
+}

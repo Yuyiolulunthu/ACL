@@ -1,0 +1,139 @@
+{
+  "method": "ablation_no_verifier",
+  "generator": "claude",
+  "dialogue_id": "D023",
+  "persona_id": "P032",
+  "severity": "severe",
+  "turns": [
+    {
+      "turn_id": 1,
+      "therapist_utterance": "Good morning, Robert. I'm glad you decided to come in today. How are you feeling right now, in this moment?",
+      "patient_response": "*slouches in chair, avoiding eye contact*\n\nHow do you think I'm feeling? I wouldn't be here if things were going great, would I? \n\n*lets out a bitter laugh*\n\nYou're \"glad I decided to come in\" - right. I'm sure you say that to everyone. Probably already planning how you're going to bill my insurance for another failed session. \n\n*crosses arms defensively*\n\nAnd \"in this moment\"? In this moment I'm sitting in another sterile office with another therapist who thinks they can fix what's fundamentally broken. In this moment I'm wondering why I even bothered dragging myself out of bed when we both know this is just going to be another hour of me talking and nothing changing.\n\n*stares at the floor*\n\nBut sure, let's pretend this is going to help somehow.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 3,
+      "therapist_utterance": "I can hear that you're skeptical about being here, and that's completely understandable. Many people feel that way initially. Can you tell me what's been going on that led your wife to suggest therapy?",
+      "patient_response": "*shifts uncomfortably, jaw tightening*\n\nOh, so you already know about that. Of course. Let me guess - she called ahead, told you all about her \"difficult\" husband who can't get his act together.\n\n*voice becomes more bitter*\n\nWhat's been going on? Everything, apparently. According to Sarah, I'm \"not the same person\" anymore. I don't talk to her, I snap at the kids, I can barely function at work... The list goes on and on.\n\n*runs hands through hair roughly*\n\nAnd you know what? She's right. About all of it. I'm failing at everything - as a husband, as a father, as a teacher. Thirty-five years of marriage and I've turned into this... this burden she has to deal with.\n\n*looks up briefly with angry eyes*\n\nShe \"suggested\" therapy like it was some kind of gift, but we both know what she really means. She's tired of dealing with me. And honestly? I don't blame her. Who would want to be around someone who ruins everything they touch?\n\n*voice drops*\n\nSo there's your answer. I'm here because I've become impossible to live with, and this is probably her last attempt before she gives up completely. Which she should.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 5,
+      "therapist_utterance": "That sounds like a significant transition. Empty nest can be really difficult for parents. What's been different about you since they left?",
+      "patient_response": "*looks up sharply, eyes flashing with anger*\n\nEmpty nest? You think this is some textbook case about missing my kids? \n\n*laughs harshly*\n\nYeah, they're gone. Both of them off living their lives, probably grateful they don't have to deal with their screwed-up father anymore. And you know what? Good for them. They deserve better than what I gave them.\n\n*voice becomes more agitated*\n\nBut don't sit there and tell me this is just some normal \"adjustment period.\" This isn't about the house being quiet or missing soccer games. This is about finally seeing myself clearly without all the distractions.\n\n*leans forward, voice intense*\n\nFor years I could pretend I was doing okay because I was busy - work, kids' activities, family stuff. But now? Now there's nowhere to hide from the fact that I'm fundamentally defective. Sarah doesn't need to fake being happy around the dinner table anymore. She can see what she's really stuck with.\n\n*slumps back*\n\nThe difference isn't that they left. The difference is that without them there as a buffer, it's obvious that I'm the problem. I always was. I just had better cover before.\n\n*voice drops to almost a whisper*\n\nSome people aren't meant to be happy. Some people just... poison everything around them.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 7,
+      "therapist_utterance": "Those are significant changes - the insomnia and loss of appetite, and that feeling of pointlessness. When you say everything feels pointless, what thoughts go through your mind?",
+      "patient_response": "*looks confused and irritated*\n\nWhat? I didn't say anything about insomnia or appetite. Are you even listening to me, or are you just going through some mental checklist?\n\n*voice becomes more hostile*\n\nBut since you brought it up - yeah, I barely sleep. Lie there for hours thinking about every mistake I've ever made, every way I've let people down. And food? What's the point of eating when you're just... existing?\n\n*stares at hands*\n\nYou want to know what thoughts go through my mind? It's a constant loop of how I've wasted my life. How I've been fooling myself for 61 years thinking I mattered to anyone.\n\n*voice becomes quieter but more intense*\n\nI think about my students - how they probably dread coming to my class. How Sarah looks at me like she's counting the years until retirement when she can figure out what to do with the rest of her life. Without me dragging her down.\n\n*looks up with hollow eyes*\n\nI think about how everyone would be better off if I just... wasn't here anymore. How much easier their lives would be. How much happier they'd be without having to pretend they care about someone who's fundamentally unlovable.\n\n*voice breaks slightly*\n\nThat's what goes through my mind. Every damn day.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 9,
+      "therapist_utterance": "That's a really painful thought - that your only value was as a father. Let's examine that belief. What evidence do you have that supports this idea that you're only valuable in that role?",
+      "patient_response": "*eyes narrow, voice becoming sharp and defensive*\n\nOh great, here we go. \"Let's examine that belief.\" You're going to sit there and try to convince me I'm wrong about myself, aren't you? Like I haven't been living in my own skin for 61 years.\n\n*leans back with arms crossed tightly*\n\nEvidence? You want evidence? How about the fact that Sarah barely talks to me anymore unless it's about practical stuff - bills, schedules, what needs fixing around the house. When's the last time she looked at me the way she used to? When's the last time she seemed genuinely happy to see me walk through the door?\n\n*voice becomes more bitter*\n\nOr how about my colleagues? They tolerate me because they have to. I see how they interact with each other - laughing, making plans, actually enjoying themselves. Then I walk up and the conversation dies. They're just waiting for me to leave.\n\n*stares at the ceiling*\n\nAnd my students? Half of them are on their phones, the other half counting minutes until class ends. Thirty-seven years of teaching and this is what I've become - some burned-out old man they have to endure.\n\n*voice drops, filled with pain*\n\nThe only time I felt like I had any purpose was when my kids needed me. Now they call out of obligation, maybe once a week if I",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 11,
+      "therapist_utterance": "I hear that their limited contact feels like evidence they don't need you. But could there be other explanations for why college students might not call home frequently?",
+      "patient_response": "*rolls eyes and lets out an exasperated sigh*\n\nOh, come on. Really? You're going to give me the standard therapist speech about how \"college kids are just busy finding themselves\" or whatever?\n\n*voice becomes more cynical*\n\nLook, I've heard all this before. From Sarah, from friends, from that other counselor Sarah dragged me to three years ago. \"They're just establishing independence.\" \"It's normal for young adults to pull away.\" \"They'll come back around when they're ready.\"\n\n*shakes head dismissively*\n\nYou know what? Maybe that works for other families. Maybe other kids call their parents because they actually want to talk to them. But my kids? They call because Sarah probably guilt-trips them into it. When they do call, it's perfunctory - \"How's school? Good. How's work? Fine. Okay, gotta go.\"\n\n*leans forward with bitter intensity*\n\nI've been teaching teenagers for nearly four decades. I know the difference between a kid who's just busy and one who's relieved to be away from home. And I know which category my own children fall into.\n\n*voice becomes flat and resigned*\n\nSo no, there aren't \"other explanations.\" There's just the truth that I've been too pathetic to face until now. They don't need me, they never really did, and they're",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 13,
+      "therapist_utterance": "It sounds like you're equating 'not needing you in the same way' with 'not needing you at all.' What about your role as a husband, or as a teacher? Do those relationships suggest anything about your value?",
+      "patient_response": "*lets out a harsh, bitter laugh*\n\nMy role as a husband? Are you serious right now?\n\n*voice becomes cold and cutting*\n\nSarah stays with me out of habit. Maybe pity. Definitely not because she values me as a husband. When's the last time we had a real conversation that wasn't about logistics? When's the last time she touched me without it being some obligatory peck on the cheek?\n\n*stares down at hands, voice filled with self-loathing*\n\nShe married a different person 30 years ago. Someone who had potential, who she thought might actually become something. Instead she got stuck with... this. A shell of a man who can barely get through the day.\n\n*voice becomes more agitated*\n\nAnd teacher? Christ, don't make me laugh. I'm a glorified babysitter collecting a paycheck until they can push me into retirement. Those kids see right through me - they know I'm just going through the motions. Half the time I can't even remember why I cared about literature in the first place.\n\n*looks up with hollow eyes*\n\nYou want to know what my \"value\" is? I'm a cautionary tale. I'm what happens when someone who was never meant for happiness tries to pretend they deserve a life.\n\n*voice drops to almost a whisper*\n\nSarah would be better off with someone who could actually",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 15,
+      "therapist_utterance": "You mentioned that you can barely function in class. Have you received any feedback from students or administrators about your teaching performance this year?",
+      "patient_response": "*shifts uncomfortably and looks away*\n\nI don't know. Whatever.\n\n*long pause, staring at the floor*\n\nFine.",
+      "strategy_selected": "minimal_response",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 17,
+      "therapist_utterance": "So you're predicting that people will eventually see through you, but right now there's no actual evidence of that happening. I wonder if we could try a small experiment - maybe keeping track of one positive interaction each day this week?",
+      "patient_response": "*barely lifts eyes, voice flat and exhausted*\n\nI don't know.\n\n*shrugs slightly, then looks back down*\n\nWhatever.",
+      "strategy_selected": "minimal_response",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 10,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 19,
+      "therapist_utterance": "I can see this feels overwhelming right now. Let's just focus on getting through each day for now. Would you be willing to come back next week so we can continue working together on this?",
+      "patient_response": "*stares at the floor for a long moment*\n\nFine.\n\n*doesn't look up, voice completely drained*\n\nI guess.",
+      "strategy_selected": "minimal_response",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 10,
+        "engagement": 1
+      }
+    }
+  ]
+}

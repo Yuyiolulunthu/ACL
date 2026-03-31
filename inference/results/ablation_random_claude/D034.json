@@ -1,0 +1,139 @@
+{
+  "method": "ablation_random",
+  "generator": "claude",
+  "dialogue_id": "D034",
+  "persona_id": "P036",
+  "severity": "severe",
+  "turns": [
+    {
+      "turn_id": 1,
+      "therapist_utterance": "Hi David, I'm glad you decided to come in today. I know it can feel difficult to take that first step. How are you feeling right now, being here?",
+      "patient_response": "I don't know. Just tired.",
+      "strategy_selected": "minimal_response",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 3,
+      "therapist_utterance": "It sounds like you're feeling pretty skeptical about being here, and maybe like others have been encouraging you to come. That must feel frustrating, to be somewhere you're not sure you want to be.",
+      "patient_response": "*shifts uncomfortably in chair, stares at hands*\n\nYeah... my sister kept saying I needed to \"talk to someone.\" Like talking's gonna fix anything. \n\n*voice gets quieter, more strained*\n\nBut I... I can't keep pretending I'm okay anymore. I wake up every morning and it's like there's this weight sitting on my chest. Everything just feels... empty. Like I'm walking around in this fog and nothing matters. \n\n*pauses, swallows hard*\n\nI used to care about things. My work, fixing up the house... now I can barely get myself out of bed. And the worst part is watching everyone around me get tired of dealing with me. I see it in their eyes - they're just waiting for me to get better so they don't have to worry anymore.\n\n*voice breaks slightly*\n\nI don't even recognize myself anymore. I feel like I'm drowning and I don't know how to... I don't know how to come back from this.",
+      "strategy_selected": "emotional_expression",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 5,
+      "therapist_utterance": "So your girlfriend cares about you and wants to see you get some support, but for you right now, talking doesn't feel like it would make a difference. Can you tell me a bit about what's been going on that brought you to this point?",
+      "patient_response": "*looks up briefly, then back down*\n\nIt wasn't my girlfriend. My sister. \n\n*long pause*\n\nAnd yeah, she \"cares\" until she gets tired of it. They all do eventually.\n\n*rubs face with hands*\n\nI don't know... it's been building for a while. Lost my job six months ago when the company downsized. Been picking up whatever work I can find, but it's not steady. Can't even provide for myself anymore.\n\n*voice flat*\n\nThen Sarah - my girlfriend - she said she needed \"space\" last month. Said I've been different, distant. Like it's my fault I can't just snap out of it.\n\n*shakes head*\n\nSo now I'm living in this crappy apartment, barely making rent, and everyone keeps telling me to just... talk about it. Like words are gonna pay my bills or bring people back.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 0,
+        "defensiveness": 9,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 7,
+      "therapist_utterance": "That sounds like a really significant loss for you. Losing someone who's been such an important part of your life - that can shake everything up. What was your friendship like with them?",
+      "patient_response": "*looks confused for a moment*\n\nFriendship? Sarah wasn't... she was my girlfriend. We were together for three years.\n\n*voice gets more bitter*\n\nBut I guess that's the problem, right? I can't even keep relationships straight anymore. My head's all messed up.\n\n*hunches forward*\n\nSarah... she tried at first. But I could see her getting frustrated when I couldn't just \"get better.\" When I stopped wanting to go out, stopped talking much. She'd ask what was wrong and I'd just... I had nothing to say.\n\n*long pause*\n\nShe deserved better than what I became. Someone who could actually be there for her instead of this... empty shell. I don't blame her for leaving. I would've left me too.\n\n*voice barely audible*\n\nThat's what I do - I drag people down until they can't stand being around me anymore. Sarah, my coworkers, my sister... they all figure it out eventually. That I'm just... broken.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 0,
+        "defensiveness": 9,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 9,
+      "therapist_utterance": "It sounds like he was more than just a friend - he was someone who really understood you, who you could be yourself with. And now that he's gone, you're feeling stuck and alone. That must be incredibly painful.",
+      "patient_response": "*stops mid-thought, looks up with irritation*\n\nWhat? Who are you talking about? There's no \"he.\" \n\n*voice gets sharper*\n\nI was talking about Sarah. My girlfriend. The woman who left me because I couldn't keep it together.\n\n*rubs temples*\n\nSee, this is what I mean. Nobody actually listens. You're not even hearing what I'm saying. Just like everyone else - they pretend to care but they're not really there.\n\n*slumps back in chair*\n\nI keep going over it in my head... what I should've done different with Sarah. Maybe if I'd tried harder to fake being okay. Maybe if I'd just pushed through and acted normal. But I couldn't... I just couldn't pretend anymore.\n\n*voice gets quieter, more bitter*\n\nAnd now I'm sitting here talking to someone who can't even keep track of what I'm saying. This is pointless. Just like everything else.",
+      "strategy_selected": "rumination",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 0,
+        "defensiveness": 9,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 11,
+      "therapist_utterance": "You're being really hard on yourself right now. It sounds like this experience with your friend leaving has confirmed something you already believed - that people eventually leave. But I hear you calling yourself stupid, and I wonder if that's really fair to you.",
+      "patient_response": "*stares blankly, voice gets flat and defeated*\n\nYou're still not listening. There's no friend. It was Sarah. My girlfriend. The person I thought... \n\n*trails off, shakes head*\n\nBut you know what? It doesn't matter. Friend, girlfriend, whatever. They all leave eventually anyway.\n\n*voice gets quieter, more hollow*\n\nAnd yeah, I am stupid. Stupid for thinking she'd stick around. Stupid for thinking I deserved someone like her in the first place. Stupid for not seeing the signs that she was already done with me.\n\n*looks down at hands*\n\nI keep replaying everything... all the ways I screwed it up. How I stopped being the person she fell for. How I became this pathetic mess who couldn't even fake a smile anymore.\n\n*voice barely audible*\n\nShe tried to be patient, but I could see it wearing her down. Having to deal with me, my moods, my complete inability to function like a normal person. Of course she left. I would've left me too.\n\n*long pause*\n\nMaybe that's just who I am. The guy people leave. The burden everyone eventually gets tired of carrying.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 0,
+        "defensiveness": 10,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 13,
+      "therapist_utterance": "I'm hearing you say that you see yourself as a burden, that people would be better off without you. Those are such heavy, painful thoughts to carry. When you think about your girlfriend specifically, what makes you feel like you're dragging her down?",
+      "patient_response": "*shifts uncomfortably*\n\nWhat makes me feel like it? Because I was. I am.\n\n*voice gets more agitated*\n\nShe used to laugh all the time, you know? Had this... this light about her. And then I lost my job and everything just... fell apart. I'd sit on the couch for hours, couldn't even pretend to care about the things she wanted to do.\n\n*rubs face roughly*\n\nShe'd try to get me to go out with her friends, or just watch a movie, and I'd just... nothing. I had nothing to give her. She'd come home excited about her day and I'd barely look up.\n\n*voice gets quieter, more bitter*\n\nI should've tried harder. Should've faked it better. Should've been the man she needed instead of this... dead weight.\n\n*long pause*\n\nBut then I think - no, maybe I should've been honest sooner. Told her how bad it was getting. But then she would've left sooner anyway, so what's the point?\n\n*looks up briefly, then back down*\n\nI keep going over it... what I should've done, what I could've said different. But it always ends the same way - with her realizing she's better off without me dragging her down.\n\n*voice hollow*\n\nThat's what I do. I take good things and I r",
+      "strategy_selected": "rumination",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 0,
+        "defensiveness": 10,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 15,
+      "therapist_utterance": "I can respect that you don't want to go into detail about your relationship right now. It sounds like being around people has become really difficult, and you mentioned feeling like you might panic. That must make everything feel even more isolating.",
+      "patient_response": "*looks up with confusion and frustration*\n\nWhat are you talking about? I never said anything about panicking. I was telling you about Sarah - about how I ruined everything with her.\n\n*voice gets more agitated*\n\nYou're doing it again. Not listening. Making up things I didn't say. This is exactly what I'm talking about - nobody actually hears me.\n\n*slumps forward*\n\nI was trying to explain how I destroyed my relationship. How I should've done something different but I keep going in circles about what that would've been. Should I have tried harder? Should I have been honest sooner? Should I have just let her go before she got tired of me?\n\n*voice gets quieter, more defeated*\n\nBut it doesn't matter what I should've done because I did what I always do - I became a burden until she couldn't take it anymore. And now I sit here replaying every mistake, every moment I failed her, over and over and over.\n\n*rubs temples*\n\nThree years. Three years she tried to deal with me getting worse and worse. And I keep thinking maybe if I'd just... but then I think no, maybe I should've... \n\n*trails off*\n\nIt's like a broken record in my head. The same thoughts, the same regrets, the same realization that I'm just not worth the effort.",
+      "strategy_selected": "rumination",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 0,
+        "defensiveness": 10,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 17,
+      "therapist_utterance": "You keep coming back to that thought - that everyone leaves. It sounds like your friend's move, even though it was for work, felt like another confirmation of something you've experienced before. Like this pattern of loss feels very familiar to you.",
+      "patient_response": "*looks up with visible frustration, voice getting sharper*\n\nWhat friend? What are you even talking about? There is no friend moving for work. I keep telling you about Sarah - my girlfriend who LEFT me. Not moved away, LEFT me. Because I'm a mess she couldn't deal with anymore.\n\n*voice gets louder*\n\nAre you even paying attention or are you just making stuff up now? This is exactly why I don't talk to people anymore. Nobody actually listens. You're supposed to be helping but you can't even keep straight what I'm saying.\n\n*stands up abruptly, paces a few steps*\n\nForget it. This is pointless. Just like everything else I try to do. Can't even have a conversation without screwing it up somehow.\n\n*sits back down heavily*\n\nYou want to know about patterns? Here's the pattern - I try to connect with people, I mess it up because that's what I do, and then they're done with me. Sarah, my crew at work before I got laid off, hell even my own family barely calls anymore.\n\n*voice gets quieter, more bitter*\n\nSo yeah, maybe there's a pattern. Maybe the common denominator is me being a screw-up who can't do anything right. Including this conversation apparently.",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 0,
+        "defensiveness": 10,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 19,
+      "therapist_utterance": "It sounds like you're feeling resigned, like this pattern of people leaving is just an inevitable part of life for you. I want you to know that the pain you're feeling about losing your friend is completely understandable. As we wrap up today, I'm wondering how it felt to share some of this with me.",
+      "patient_response": "*stares at you with a mix of exhaustion and disbelief*\n\nAre you... are you even in the same room as me right now? There's no friend. There was never a friend. It's Sarah. My girlfriend. The woman I loved who couldn't stand being around me anymore.\n\n*voice gets flat and defeated*\n\nThis is exactly what I mean. I can't even get someone whose job it is to listen to actually hear what I'm saying. How am I supposed to connect with anyone if I can't even do that?\n\n*sits in silence for a moment*\n\nHow did it feel to share this? Like talking to a wall. Like screaming into the void and having someone tell me they heard something completely different.\n\n*looks down*\n\nBut you know what? Maybe that's on me too. Maybe I can't even communicate properly anymore. Add that to the list of things I'm failing at.\n\n*voice barely audible*\n\nI don't know why I bothered. Nothing changes. Nothing gets better. I just... I keep thinking maybe if I try one more thing, talk to one more person, but it's always the same.\n\n*long pause*\n\nI guess... I guess part of me hoped maybe someone would actually understand. But even that's too much to ask for apparently.\n\n*shrugs*\n\nSame as always. Just me, alone with all this mess in my head",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 0,
+        "defensiveness": 9,
+        "engagement": 2
+      }
+    }
+  ]
+}

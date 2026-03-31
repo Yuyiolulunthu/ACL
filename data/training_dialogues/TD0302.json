@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hi Ian, thanks for coming in today. How are you feeling right now, and what would you like to focus on in our session?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm... I don't know, okay I guess. My wife keeps saying I should talk about Marcus moving away, but I feel like I'm just making a big deal out of nothing. I mean, people move all the time, right? I should be able to handle this better than I am.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 6,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "She's going to think I'm pathetic for being so upset about a friend moving"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're being pretty hard on yourself about your reaction to Marcus moving. Losing a close friendship through distance can be a significant loss. Can you tell me more about what Marcus meant to you?",
+      "therapist_move": "empathic validation and exploration"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Marcus was... he was really my only close friend. We worked together before I switched to insurance, and he just got me, you know? But now I'm thinking maybe I was more invested in the friendship than he was. I mean, he seems fine with the move, posting pictures of his new life like nothing happened. Maybe I'm just clingy and pathetic.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "I'm probably reading too much into this friendship - he probably never cared as much as I did"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "I'm hearing you interpret Marcus's social media posts as evidence that he didn't value your friendship as much as you did. What other explanations might there be for someone posting positive updates after a big move?",
+      "therapist_move": "Socratic questioning about alternative interpretations"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I guess... maybe he's just trying to make the best of it? But honestly, I keep thinking if I was a better friend, maybe he would have tried harder to stay in touch. We used to text every day, and now it's been two weeks since I heard from him. I don't want to be that needy person who keeps reaching out first.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 6,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe there are other explanations, but deep down I know I wasn't important enough to him"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You mentioned not wanting to be 'that needy person.' What do you think would happen if you reached out to Marcus first? What's the worst case scenario you're imagining?",
+      "therapist_move": "examining catastrophic thinking"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "He'd probably respond out of politeness but then take even longer to reply next time. Or worse, he might not respond at all and I'd know for sure that I was just fooling myself about our friendship. At work, I see people all the time who think they're closer to others than they really are, and it's just... sad. I don't want to be that guy.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 7
+      },
+      "internal_thought": "I already know how this would go - I'd just be confirming that I'm not as important to people as I think"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're predicting rejection before it happens. Have you and Marcus ever had issues with communication before, or is this pattern of thinking something that shows up in other relationships too?",
+      "therapist_move": "pattern identification and exploration"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Actually, yeah. I do this with my wife too sometimes. Like when she's quiet after work, I automatically think I did something wrong or that she's getting tired of me. And with my kids... God, they're so young, but sometimes when my daughter wants mommy instead of daddy, I think it's because I'm just not good enough. I know it sounds stupid when I say it out loud.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 8
+      },
+      "internal_thought": "Great, now she knows I'm a mess in all my relationships, not just with Marcus"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "It doesn't sound stupid at all - you're noticing a pattern where you interpret neutral or ambiguous situations as evidence that you're not valued. This is actually a common thinking pattern called 'mind reading.' What evidence do you have that your wife and daughter actually do value you?",
+      "therapist_move": "psychoeducation and evidence examination"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Well, my wife did push me to come to therapy because she was worried about me. And my daughter... she does run to me when she gets hurt, and she always wants me to read her bedtime stories. But I keep thinking that's just because I'm there, you know? Like, if someone better came along, they'd choose them instead. I feel like I'm always waiting for people to figure out I'm not worth their time.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "Even when I can see the evidence, I can't shake the feeling that it's all temporary"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You're able to identify some clear evidence of being valued, but then you discount it by saying 'they'd choose someone better' or 'it's just because I'm there.' What would it mean about you as a person if your wife and daughter genuinely chose to be close to you?",
+      "therapist_move": "challenging discounting and exploring core beliefs"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I... I don't know. Part of me wants to believe that I'm worth choosing, but it feels dangerous to think that way. Like, what if I start believing I'm actually a good husband and father, and then something happens to prove I'm not? At least if I expect the worst, I won't be blindsided when it happens. But then I'm miserable all the time, so maybe I'm already blindsided, just by my own thoughts.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 8
+      },
+      "internal_thought": "I can see how this thinking hurts me, but changing it feels too risky"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "That's a really insightful observation - you're protecting yourself from potential future pain by staying in current pain. What do you think would be different in your daily life if you could hold onto the evidence that people value you, even just 10% more than you do now?",
+      "therapist_move": "exploring behavioral change and incremental thinking"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Maybe I'd actually text Marcus instead of just thinking about it. Maybe I wouldn't feel so anxious when my wife comes home quiet, or when the kids prefer one parent over the other on any given day. But honestly, even imagining that feels exhausting. Like I'd have to constantly fight against my brain telling me I'm wrong about everything. I don't know if I have the energy for that kind of battle.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Change sounds good in theory but feels impossible to maintain in reality"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "It makes sense that changing long-held thought patterns feels overwhelming. What if we started really small - maybe just noticing when you're mind reading, without trying to change the thought yet? Just catching yourself in the moment and saying 'I'm mind reading right now.'",
+      "therapist_move": "behavioral activation with small steps"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I guess I could try that. Though knowing me, I'll probably forget to notice, or I'll notice and then beat myself up for doing it in the first place. It's like I can't win either way. But yeah, maybe just noticing is something I can handle. I already noticed it today talking about Marcus and my family, so maybe I'm already doing it a little bit.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I'll probably mess this up too, but at least it's a small step"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "You are already doing it - you caught yourself mind reading several times today. That's actually the first step in making any change. For next week, would you be willing to just notice when it happens, without any pressure to change it? We can talk about what you observe.",
+      "therapist_move": "homework assignment and session summary"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Yeah, I can try to just notice. I mean, I'll probably still feel terrible when it happens, and I doubt noticing will actually make me feel better about anything. But I guess it's better than doing nothing. I just... I don't want to get my hopes up that this will actually help, you know? I've been disappointed by my own expectations too many times.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I'll go through the motions, but I don't really believe anything will change"
+    }
+  ],
+  "persona_id": "P008",
+  "severity": "mild",
+  "therapist_orientation": "cbt",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0302",
+  "method": "claude_generated"
+}

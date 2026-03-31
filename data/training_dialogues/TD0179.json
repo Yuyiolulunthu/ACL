@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Erik. I'm glad you decided to come in today. How are you feeling right now, being here in this moment?",
+      "therapist_move": "establishing rapport and presence"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't really know. I guess I'm here because my parents kept pushing me to come. I shouldn't have bothered you with this.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "This was a mistake, I'm just wasting everyone's time"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like there's a part of you that feels you don't deserve to take up space here. Can you tell me more about what's been happening that led your parents to encourage you to seek support?",
+      "therapist_move": "exploring underlying feelings and patterns"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "I've been struggling in grad school, can't focus on my research. My advisor probably thinks I'm incompetent. Everything feels pointless right now.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "He's going to see right through me and realize how pathetic I really am"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "You mentioned your advisor might think you're incompetent - that sounds like a painful assumption to carry. I'm curious about this pattern of anticipating rejection or judgment from others. When did you first notice yourself thinking this way?",
+      "therapist_move": "exploring historical patterns and origins"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I don't know, maybe always? Even as a kid I felt like I had to be perfect or people would see I wasn't worth keeping around. My parents worked so much, I figured they'd rather not deal with me unless I was achieving something.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "Why am I telling him this? He's probably judging how pathetic my childhood was"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "That sounds like you developed a belief very early that love and acceptance were conditional on your performance. What was it like for that young boy who felt he had to earn his place in his own family?",
+      "therapist_move": "connecting past experiences to current patterns"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Exhausting, I guess. But that's just how life works, isn't it? People have better things to do than deal with someone who can't get their act together. Even now, I keep thinking about all the ways I'm failing.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "He's going to tell me I'm wrong but he doesn't know what it's really like"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I notice how quickly you moved from describing that exhausted little boy to defending that painful worldview as 'just how life works.' It seems like there might be a part of you protecting against the vulnerability of imagining things could be different.",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Maybe, but what's the point of hoping for something different? Every time I've tried to believe things could get better, something goes wrong and proves I was stupid for thinking that way.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "He's trying to give me false hope like everyone else"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "So hope itself has become dangerous for you - it feels safer to expect disappointment than to risk being hurt again. I wonder if this hopelessness serves as a kind of armor, protecting you from the pain of unmet expectations.",
+      "therapist_move": "exploring defensive function of symptoms"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I suppose... but even if that's true, what am I supposed to do about it? I can't just flip a switch and suddenly believe everything will work out. That feels fake and dangerous.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe he has a point but I can't just change how I think"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You're absolutely right - authentic change can't be forced or rushed. I'm struck by how you describe hope as 'fake and dangerous.' What do you imagine might happen if you allowed yourself even a small opening to possibility?",
+      "therapist_move": "exploring unconscious fears about change"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I'd probably just get disappointed again, and then I'd feel even more stupid than I do now. It's like, why set myself up for that? At least when I expect nothing, I can't be surprised by how badly things go.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "He's trying to trick me into being vulnerable so I'll get hurt worse"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "There's something profound in what you just said - that expecting nothing protects you from surprise disappointment. It sounds like disappointment has been so painful that you've organized your entire emotional life around avoiding it, even if that means giving up joy or connection.",
+      "therapist_move": "interpreting the cost of defensive patterns"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Yeah, well, joy and connection aren't really meant for people like me anyway. I watch other people have relationships and succeed at things, and it's like watching something through a window that I'll never be able to reach.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "At least I'm being honest about what I really am"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That image of watching life through a window is so poignant, Erik. I can feel the loneliness and longing in that. Yet even as you describe this isolation, you're here, sharing these deeply personal thoughts with me. What does that tell us about this person you say isn't meant for connection?",
+      "therapist_move": "examining transference and present moment connection"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I don't know. Maybe I'm just desperate enough to try anything, even though I know it probably won't make a difference. I keep going in circles with the same thoughts and nothing changes.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I'm just going to disappoint him too when he realizes I can't be fixed"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Even your desperation speaks to something alive in you, something that hasn't given up entirely. I notice how you anticipate disappointing me, as if you're already preparing for me to give up on you the way you imagine others have. What would it mean if someone didn't give up?",
+      "therapist_move": "working with transference expectations"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I can't even imagine that. It would probably just make me more anxious, waiting for the other shoe to drop. People always leave eventually when they realize what I'm really like.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "I need to change the subject before I say something that makes him see how broken I am"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I hear you pulling back just as we touched on something tender - the possibility that someone might stay. That withdrawal makes sense given what you've experienced. As we wrap up today, I want you to know that this relationship doesn't have to follow the same pattern as others. I'll be here next week.",
+      "therapist_move": "addressing resistance and providing consistent presence"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Okay. I mean, I'll probably come back, but I don't want you to expect too much from me. This stuff is really hard and I'm not sure I'm strong enough to keep digging into it.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I'll come back but I need to protect myself from expecting anything to actually change"
+    }
+  ],
+  "persona_id": "P018",
+  "severity": "moderate",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0179",
+  "method": "claude_generated"
+}

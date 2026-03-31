@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hi Hannah, thank you for coming in today. I know it can be difficult to take that first step. How are you feeling right now, being here?",
+      "therapist_move": "empathic opening"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know. Fine, I guess.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "This is pointless. I shouldn't have come."
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I can see this might feel uncomfortable. Can you tell me what brought you here today? What's been going on in your life recently?",
+      "therapist_move": "gentle exploration"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Lost my job. My boyfriend left. Same old story.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Here we go again, everything falling apart like always."
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds like a lot of significant changes happening close together. Losing a job and ending a relationship can both be really challenging. How long ago did these things happen?",
+      "therapist_move": "validation and clarification"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Job was two weeks ago. He left last month. Nothing good lasts in my life anyway.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Why am I even surprised anymore? This always happens."
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I noticed you said 'nothing good lasts in my life.' That sounds like a belief you hold strongly. Can you help me understand what makes you feel that way?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Because it's true. Every job, every relationship, everything just... ends. I mess it up somehow.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I can't even explain this right. I'm wasting their time."
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're taking responsibility for things ending. Can you walk me through what happened with your job? What led to you losing it?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Budget cuts. But I should have seen it coming. I should have worked harder.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Even if it was budget cuts, I probably wasn't good enough anyway."
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "So the company had budget cuts - that's an external factor beyond your control. But you're telling yourself you should have worked harder. What evidence do you have that working harder would have changed the outcome?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I... I don't know. Maybe they would have kept me if I was better at my job.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I keep going in circles about this. I can't stop thinking about what I did wrong."
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I hear you going over this in your mind repeatedly. When companies have budget cuts, they often have to let go of employees regardless of performance. Have you considered other explanations for what happened?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Even if that's true, it doesn't matter. I'll just mess up the next job too.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "They're trying to make me feel better but it won't change anything."
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You're predicting the future there - that you'll mess up the next job. What would you tell a friend who was thinking this way about themselves?",
+      "therapist_move": "perspective shifting"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I don't have friends to give advice to.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "I don't want to play these games. This isn't helping."
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I can see you're feeling guarded right now, and that's understandable. You mentioned your photography work earlier. Is that something you've been able to do recently, even without the formal job?",
+      "therapist_move": "behavioral activation exploration"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "What's the point? I'm not good enough to make it as a photographer anyway.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "They're trying to find something positive but there isn't anything."
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "It sounds like you've been telling yourself some very harsh things. For our next session, would you be willing to notice when these thoughts come up and write them down? Just observing them, not trying to change them yet.",
+      "therapist_move": "homework assignment"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess. But it won't make a difference.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "Even if I try, it won't change how things always go wrong."
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I hear your doubt about whether this will help. That's actually a common feeling when starting therapy. We'll take things slowly and see what we discover together. How does it feel to schedule our next appointment?",
+      "therapist_move": "normalizing and planning"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Fine. Same time next week?",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "I'll go through the motions but nothing will change. It never does."
+    }
+  ],
+  "persona_id": "P005",
+  "severity": "severe",
+  "therapist_orientation": "cbt",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0082",
+  "method": "claude_generated"
+}

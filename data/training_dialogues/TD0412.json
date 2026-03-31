@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello James, thank you for coming in today. I know it can be difficult to take that first step. How are you feeling right now, being here?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Honestly, I'm not sure why I'm here. My wife made the appointment and said I needed to talk to someone. I guess I'm here, but I don't really know what good it's going to do.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "This feels like another obligation I have to fulfill for someone else"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you have some doubts about whether therapy will be helpful, and that's completely understandable. Many people feel that way initially. Can you tell me what's been going on that led your wife to suggest you come here?",
+      "therapist_move": "normalizing and Socratic questioning"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "There's been some tension at home lately. We've been arguing more, and I know it's probably my fault. I've been more irritable and distant, I guess. I just feel like I'm failing at being a good husband and father.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "See, even talking about it proves I'm the problem"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "I hear you saying that you feel responsible for the tension and that you're failing as a husband and father. Those are really heavy feelings to carry. When did you first start noticing these feelings of irritability and distance?",
+      "therapist_move": "empathic reflection and assessment"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "It's been building for months, maybe longer. I can analyze it logically - work stress, financial pressures, the kids getting older and needing more. But knowing the reasons doesn't seem to help. I still feel like I'm drowning.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I can explain what's wrong but I can't fix it"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "It sounds like you have good insight into the external stressors, but you're still struggling with how you're feeling despite understanding the causes. That disconnect between knowing and feeling better is actually very common in depression. What does 'drowning' feel like for you day to day?",
+      "therapist_move": "psychoeducation and exploration"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Like I'm going through the motions but not really present. I get up, go to work, come home, help with dinner and homework, but it's all automatic. I feel disconnected from everything, even from my family. They deserve better than what I'm giving them.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I'm just going through the motions of being alive"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "That sense of going through the motions and feeling disconnected sounds really difficult. You mentioned that your family 'deserves better.' Can you help me understand what 'better' would look like from your perspective?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Someone who's actually engaged, who doesn't snap at them over little things. Someone who can provide for them properly instead of just scraping by as a janitor. I see other fathers at school events who seem so confident and successful, and I just feel inadequate.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Everyone else has it figured out except me"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I notice you're comparing yourself to other fathers and making some assumptions about their lives versus yours. Let's explore this thought about being 'just a janitor.' What does your work mean to you, and how do you think your family views your job?",
+      "therapist_move": "identifying automatic thoughts and challenging assumptions"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I suppose my work is honest and necessary, but it's hard not to feel embarrassed when other parents talk about their careers. My kids don't seem ashamed of me, but I wonder if they will be when they're older and understand more about status and success.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I'm already worried about disappointing them in the future"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "So you're not just dealing with how you feel about your work now, but you're also worrying about how your children might feel about it in the future. That's a lot of weight to carry. Have your children ever actually expressed embarrassment about your job, or is this more of a fear you have?",
+      "therapist_move": "examining evidence and distinguishing thoughts from facts"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "No, they haven't said anything like that. In fact, my daughter told her teacher I 'keep the school clean so kids can learn.' But I still can't shake the feeling that it's just a matter of time before they realize I'm not successful like other dads.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe I'm being too hard on myself, but the feeling is still there"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "That's interesting - your daughter actually expressed pride in your work and its importance. Yet you're still holding onto this belief that they'll eventually see you as unsuccessful. What would have to happen for you to believe that your worth isn't determined by your job title?",
+      "therapist_move": "highlighting contradictory evidence and cognitive restructuring"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I don't know. Logically, I understand that jobs don't define worth, but emotionally it feels different. It's like my brain knows the right answer but my heart doesn't believe it. Even if I tried to change how I think about it, I doubt it would stick.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I can see what you're trying to do but it won't work for me"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That disconnect between logical understanding and emotional belief is really common in depression. The thoughts have become so automatic that they feel like facts. What if we started small - maybe just noticing when these thoughts come up, without trying to change them right away?",
+      "therapist_move": "psychoeducation and behavioral suggestion"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I suppose I could try that. I'm pretty good at noticing patterns and analyzing things - it's just that usually when I notice these thoughts, it just confirms how messed up I am. But maybe there's something to just observing them differently.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "This might be worth trying but I'm not optimistic"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That's a great start, James. Your ability to analyze and notice patterns could actually be a real strength in this process. For this week, would you be willing to just keep track of when those self-critical thoughts come up, without judging yourself for having them?",
+      "therapist_move": "homework assignment and reframing strengths"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Yeah, I can do that. Though I have a feeling I'm going to be writing a lot. These thoughts seem to be pretty constant. I just hope this actually leads somewhere and isn't just another thing I'll end up failing at.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I'm already predicting this won't work like everything else"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I hear that worry about failing at this too. That's actually valuable information - it shows us how pervasive these self-critical thoughts are. Remember, there's no way to fail at simply observing your thoughts. How are you feeling about coming back next week to talk about what you notice?",
+      "therapist_move": "normalizing concerns and scheduling follow-up"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I'll come back. My wife will make sure of that anyway. I guess I'm curious to see what I'll discover, even though I'm not expecting any miraculous changes. At least talking about it today didn't make things worse.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "Small steps, but I still don't see how this changes anything fundamental"
+    }
+  ],
+  "persona_id": "P021",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0412",
+  "method": "claude_generated"
+}

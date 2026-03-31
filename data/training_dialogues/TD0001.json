@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Ian. Thank you for coming in today. I know it's not always easy to take that first step. How are you feeling about being here today?",
+      "therapist_move": "rapport building"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm fine, I guess. My daughter kept pushing me to come, said it might help. I don't really know what I'm supposed to say here.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 4,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "This feels awkward and pointless already"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like your daughter cares about you and wants to see you feeling better. It's completely normal to feel uncertain about what to expect in therapy. Can you tell me a bit about what's been going on that led to this decision to come in?",
+      "therapist_move": "empathic reflection and gentle exploration"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Well, we moved here about six months ago for my job. New city, don't know anyone. I thought I'd handle it fine - I mean, I'm 56 years old, I should be able to adapt. But everything just feels... harder than it should be. I keep thinking there's something wrong with me that I can't just get over it.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I sound pathetic complaining about something so basic"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "Moving to a new city is actually one of life's major stressors, especially when you're leaving behind familiar connections and routines. It's not a sign of weakness that you're struggling with this adjustment. What has felt the hardest about the transition?",
+      "therapist_move": "normalizing and psychoeducation"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I don't know, just everything feels different. The routes to work, where to get groceries, no familiar faces. My daughter's in college now, so it's just me in this new place. I keep telling myself I should be grateful - better paying job, nice apartment - but I just feel empty most of the time.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Why can't I just appreciate what I have like a normal person"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "That emptiness sounds really difficult to carry. You mentioned feeling like you should be grateful, which suggests you might be having some thoughts about how you 'should' be handling this. What goes through your mind when you notice yourself feeling empty or struggling?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I think about how other people would handle this just fine. My coworkers seem to adjust to new routes and locations without any problem. I start wondering what's fundamentally wrong with me that I can't do something so basic. Then I think about how I'm probably wasting everyone's time - yours included - complaining about something I should just power through.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Here I go again, proving how pathetic I am"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I notice you're making some comparisons to others and some assumptions about how they handle change. Let me ask you this - do you actually know how your coworkers felt when they moved or faced major changes? Is it possible they struggled too but didn't show it openly?",
+      "therapist_move": "Socratic questioning and examining evidence"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I mean, I suppose I don't really know what goes on in their heads. But they just seem so... competent. They make jokes, seem settled. Maybe some people are just better at life than others, you know? I've always felt like I'm missing some manual that everyone else got.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Even when she makes a good point, I can't help but think I'm still the problem"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "That's such a powerful image - feeling like you're missing some manual for life. It sounds like you've been carrying this belief for a while, maybe even before the move. When did you first start noticing this feeling that others had something figured out that you didn't?",
+      "therapist_move": "exploring core beliefs and history"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "God, probably since I was a kid. My parents divorced when I was eight, and I always felt like I was the reason somehow. Even as an adult, in relationships, I'd always wait for the other person to realize I wasn't worth the trouble. That's probably why I'm single now - who wants to deal with someone who can't even handle a simple move?",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "I'm just confirming everything negative about myself"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "Ian, I want to pause here for a moment. You just connected some really important dots - linking your current struggles with the move to much deeper beliefs about yourself that started in childhood. That takes insight. But I'm hearing you conclude that you're 'not worth the trouble.' What evidence do you have that supports that belief?",
+      "therapist_move": "cognitive restructuring and examining evidence"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I appreciate what you're trying to do, but the evidence is pretty clear, isn't it? I'm 56, single, struggling with something as basic as moving. My daughter has to push me to get help because I can't figure it out myself. I mean, what kind of evidence would I need that I'm not handling life very well?",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "She's trying to make me feel better but the facts speak for themselves"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I can see why those facts feel very compelling to you. But let me offer a different perspective - you raised a daughter who cares enough about you to encourage you to seek help. You've maintained steady employment as a truck driver, which requires responsibility and reliability. You took a better-paying job to improve your situation. Are these the actions of someone who's 'not worth the trouble'?",
+      "therapist_move": "presenting alternative evidence and reframing"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I guess... I mean, my daughter did turn out pretty well. And I have been working steadily for over thirty years. But that just feels like basic stuff anyone should do. I keep coming back to the fact that I'm sitting here needing therapy for something that shouldn't be this hard. Other people don't fall apart over a move.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe she has a point, but I still feel like I'm failing at something basic"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You keep returning to this idea that other people don't struggle with moves, that this 'shouldn't be this hard.' Where did you learn that asking for help or having difficulty with major life changes means failure? Is it possible that many people struggle with transitions but we just don't see it?",
+      "therapist_move": "challenging cognitive distortions and exploring origins"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Maybe you're right that other people struggle too, but it doesn't change how I feel. I still wake up every morning in this place that doesn't feel like home, go to work with people I barely know, come back to an empty apartment. I keep thinking about all the ways I've messed up my life to end up here, alone at 56. The thoughts just go round and round.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Even if she's right about other people, I'm still stuck feeling this way"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Those repetitive thoughts sound exhausting, Ian. When you find yourself in those cycles of thinking about past mistakes and current loneliness, what would it be like to try interrupting that pattern? Perhaps by doing something small but concrete, like taking a short walk or calling your daughter?",
+      "therapist_move": "behavioral activation suggestion"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I could try that, I suppose. Though honestly, when I'm in that headspace, even small things feel overwhelming. And I don't want to burden my daughter with my problems - she's got her own life to worry about. I just don't see how a walk is going to fix the fact that I'm fundamentally not good at connecting with people.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "These suggestions feel too simple for how broken I feel inside"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "You're right that a walk won't fix everything - that's not the goal. The goal is to give you small moments of relief from those overwhelming thoughts. And about your daughter - what makes you so certain that she'd see your reaching out as a burden rather than an opportunity to support someone she loves?",
+      "therapist_move": "clarifying goals and challenging assumptions"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I don't know, maybe I'm making assumptions about her too. She did push me to come here, so maybe she wouldn't mind hearing from me more. But it's hard to shake the feeling that I should be able to handle this stuff on my own. That needing support means I'm weak or defective somehow.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Part of me wants to believe her, but it goes against everything I've always thought about myself"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "That belief about needing support equaling weakness is something we'll continue to explore. For now, I'd like you to try keeping track of those repetitive thoughts this week - just notice when they start and what triggers them. We don't need to change them yet, just become aware of the patterns. How does that sound?",
+      "therapist_move": "homework assignment and thought monitoring"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I can try to pay attention to when those thoughts happen. Though I have to be honest, I'm not convinced this is going to lead anywhere. I've been thinking this way for so long, it feels like it's just who I am. But I guess my daughter would want me to at least try.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I'm going through the motions for her sake, but I don't really believe anything will change"
+    }
+  ],
+  "persona_id": "P004",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0001",
+  "method": "claude_generated"
+}

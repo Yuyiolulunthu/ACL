@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Ahmed. I'm glad you made it in today. How are you feeling right now?",
+      "therapist_move": "open-ended assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I guess. Not really sure why I bothered though. Nothing's going to change.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "They'll give up on me like everyone else"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear that you're feeling doubtful about being here. That's actually pretty common - many people feel uncertain about therapy at first. What brought you in today specifically?",
+      "therapist_move": "normalizing and exploring"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My separation papers came through last week. And next Tuesday... it's the anniversary of something bad that happened. Everything just feels cursed.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "They'll see how damaged I am"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're dealing with some really significant stressors right now - the separation and this upcoming anniversary. When you say everything feels cursed, what does that mean to you?",
+      "therapist_move": "empathic reflection and clarification"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Like I'm jinxed or something. Bad things just keep happening to me, over and over. My wife left, work is terrible, and now this anniversary is coming up again.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "See? Even they can see the pattern now"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I can see how these events feel connected to you, like there's a pattern. Let's look at that thought - 'bad things keep happening to me.' Can you tell me more about this anniversary that's coming up?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "It's when my brother died in that car accident five years ago. Every year around this time, everything falls apart. It's like the universe is reminding me.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Now they'll understand why I'm hopeless"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I'm very sorry for the loss of your brother. That's a tremendous grief to carry. When you say everything falls apart around this time, what evidence do you have that supports that pattern?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Well, last year I got written up at work in March. The year before, my mom got sick. And now my marriage is over. It's obvious, isn't it?",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "They can't argue with facts"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I can see why those events would feel connected, especially during an already difficult time. Let's examine this more closely - are there any months or times when good things happened, or when things went smoothly?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I don't know. Maybe some small stuff, but nothing that matters. The big things always go wrong. That's just how my life works.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "They're trying to make me see things that aren't there"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I notice you dismissed the smaller positive things as not mattering. What if we tried an experiment - keeping track of both positive and negative events over the next week, just to see what the actual data shows us?",
+      "therapist_move": "behavioral experiment proposal"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I guess I could try it, but I already know what it's going to show. More bad stuff than good. Why waste time proving what I already know?",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Maybe I should try, but it won't change anything"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I appreciate your willingness to consider it, even with your doubts. Sometimes our minds can play tricks on us, focusing more on the negative. What would it mean to you if the data showed something different than you expect?",
+      "therapist_move": "exploring implications"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I don't know. It won't though. And even if some good things happen, the big stuff - my brother, my marriage - that's still ruined. Those don't just go away.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "I don't want to think about false hope"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You're absolutely right that those losses are real and significant - I'm not suggesting we minimize them. But perhaps we can work on how you're carrying that pain while still being open to other experiences in your life.",
+      "therapist_move": "validation and reframing"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Maybe. I just feel so tired of trying. Every time I think things might get better, something else happens. It's exhausting.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I'm too weak to keep fighting this"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That exhaustion makes complete sense given everything you've been through. Let's start small - would you be willing to try that tracking exercise for just three days instead of a week? And we can schedule our next session for early next week, before the anniversary date.",
+      "therapist_move": "scaling down and planning"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Three days, okay. I can probably manage that. But I'm still not convinced this is going to help. I'll see you next week though.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "I shouldn't have come here today"
+    }
+  ],
+  "persona_id": "P011",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0050",
+  "method": "claude_generated"
+}

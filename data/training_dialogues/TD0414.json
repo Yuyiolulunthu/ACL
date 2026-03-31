@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello James, thank you for coming in today. I know it can be difficult to take that first step. How are you feeling about being here right now?",
+      "therapist_move": "rapport building"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I guess I'm here, aren't I? My wife said I should talk to someone, so here I am. I'm not really sure what I'm supposed to say or if this will actually help anything.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "She probably just wants me out of the house for an hour"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're here partly because your wife encouraged you, but also like you might have some doubts about whether therapy can be helpful. Those feelings are completely normal. Can you tell me a bit about what's been going on that led to this conversation with your wife?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "There was this big argument a few weeks ago. I just... I lost it, you know? Started yelling about everything that's been building up. Now everyone's walking on eggshells around me, and I feel like I've ruined everything again.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "I always mess up the good things in my life"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds like a really difficult situation, and I can hear how much pain you're in about it. When you say you 'ruined everything again,' it sounds like this pattern of feeling like you've messed things up is familiar to you. Is that accurate?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Yeah, it's always something. I mean, logically I know one argument doesn't destroy a twenty-year marriage, but it feels like I'm always the one causing problems. My wife and kids deserve better than having to deal with my moods all the time.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "They'd probably be happier without me around"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I notice you said 'logically I know' but then described how it feels different. That's a really important distinction. When you're in those moments of feeling like you're causing all the problems, what specific thoughts go through your mind about yourself?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I think about how I'm just a janitor who can't even keep his own family happy. Like, what's the point of working all these years if I can't even be a decent husband and father? Sometimes I wonder if they just stick around because they feel sorry for me.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "Why would anyone choose to be with someone like me?"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "Those are really painful thoughts, James. I'm hearing this belief that your worth as a person is tied to your job and your ability to keep everyone happy. Let's examine that thought about your family staying out of pity - what evidence do you have that supports that belief?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Well, I mean, they don't really have much choice, do they? We've been together so long, the kids need stability. I guess I don't have concrete proof, but when I see how tired my wife looks, how the kids avoid me when I'm in one of my moods... it just makes sense.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I'm probably just reading into things that aren't there, but it feels so real"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "So when you're feeling down, you notice your wife looking tired and your kids being distant, and your mind connects those observations to the idea that they're just tolerating you. What might be some other possible explanations for their behavior?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I suppose my wife could just be tired from work, and maybe the kids are being normal teenagers who don't want to hang around their dad anyway. But when I'm feeling low, those other explanations don't feel real, you know? The negative stuff always seems more true.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I can see other possibilities but they feel like wishful thinking"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "That's a really insightful observation - that when you're feeling low, the negative interpretations feel more true even when you can logically see other possibilities. This is actually very common in depression. What do you think happens to your mood when you focus on those negative interpretations?",
+      "therapist_move": "psychoeducation about depression"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "It gets worse, obviously. I start spiraling and then I'm even more irritable with everyone, which just proves my point that I'm the problem. It's like this cycle I can't break out of, even when I can see what's happening.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Knowing about the cycle doesn't seem to help me stop it"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You're describing what we call a negative thought cycle, and the fact that you can recognize it is actually a strength. For homework this week, I'd like you to try keeping a simple thought record - just noting when you have those 'I'm the problem' thoughts and what was happening right before. Would you be willing to try that?",
+      "therapist_move": "homework assignment"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I guess I could try, but honestly, I have those thoughts pretty much constantly. I'm not sure writing them down is going to change anything. Seems like it might just make me focus on them more.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Another assignment that probably won't help, just like everything else"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I hear your skepticism, and that's understandable given how constant these thoughts feel right now. The goal isn't to eliminate them immediately, but to start noticing patterns - maybe certain times of day or situations where they're stronger. Even small awareness can be a first step.",
+      "therapist_move": "addressing resistance"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Yeah, okay, I can see the logic in that. I'll give it a try, but I'm not expecting any miracles. Twenty years of thinking this way doesn't just change because I write it down for a week.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "At least I'm trying, even if it won't work"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "You're absolutely right that change takes time, and I appreciate your willingness to try despite your doubts. That actually takes courage. Let's plan to meet again next week to see how the thought record goes and continue working on understanding these patterns. How does that sound?",
+      "therapist_move": "planning next steps"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Sure, I'll come back. My wife will want to know how it went anyway, and I guess one session isn't enough to know if this helps or not. Maybe next week I'll have something more useful to talk about.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "I'll go through the motions but I don't really expect things to change"
+    }
+  ],
+  "persona_id": "P021",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0414",
+  "method": "claude_generated"
+}

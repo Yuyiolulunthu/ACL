@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Erik. I'm glad you made it in today. How are you feeling right now, coming into this space?",
+      "therapist_move": "opening and assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I guess. My parents keep asking if I'm going to therapy, so here I am. I don't really know what I'm supposed to feel.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "This feels like another obligation I have to fulfill for everyone else"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like there's some pressure from your parents to be here. I'm curious about what that's like for you - feeling like you're here for them rather than yourself.",
+      "therapist_move": "exploring external pressures"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Yeah, well, they're worried about me since I dropped out of my program. They think talking will fix everything, but I don't see how rehashing all my problems is going to change anything. Nothing ever really changes.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "They're just going to tell me the same things everyone else does"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "You mentioned dropping out of your program. That sounds like it was a significant decision. Can you tell me more about what led to that?",
+      "therapist_move": "exploring significant life events"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I just couldn't keep up anymore. Everyone else seemed to know what they were doing, and I felt like I was drowning. I kept thinking about how I was wasting everyone's time and money.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I'm such a failure compared to everyone else"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "That sense of drowning while others seem to navigate easily - I wonder if that's a familiar feeling for you. Have you experienced that dynamic in other areas of your life?",
+      "therapist_move": "identifying patterns across relationships"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I don't know, maybe. I keep going over and over it in my head - like, why can't I just be normal? Why do I always mess things up when they matter most? It's like this constant loop in my brain that never stops.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I can't stop thinking about all the ways I've failed"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "This loop you describe, this questioning of why you can't be 'normal' - it sounds exhausting. I'm wondering about your earliest memories of feeling different or not good enough compared to others.",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I guess I've always felt like that. Even as a kid, I remember my parents comparing me to my older brother - he was the smart one, the successful one. I just tried to stay out of the way and not cause problems.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I never felt like I was enough for them"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "So staying out of the way became a way of managing those comparisons. And now, dropping out of your program - I wonder if part of you might see that as staying out of the way before you could disappoint anyone further.",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Maybe, I don't know. It's just easier to quit before everyone realizes I'm not cut out for it. At least then I have some control over when the disappointment happens.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "At least if I quit first, I don't have to wait for them to reject me"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "That makes sense - quitting first as a way to have some control over the inevitable disappointment. But I notice you seem quite certain that disappointment is inevitable. What makes you so sure others would see you as not cut out for it?",
+      "therapist_move": "examining defense mechanisms"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Because that's how it always goes. People start out being nice, but eventually they see who I really am and they just... tolerate me. Like my parents - they love me because they have to, but I can tell they're disappointed.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Everyone eventually sees through me and realizes I'm not worth much"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "It sounds like you've developed a very particular lens through which you interpret people's responses to you - that their care is obligation rather than genuine. I'm wondering what it would mean if that weren't always true.",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I... I don't know. That's a scary thought, actually. Because then what if I mess it up? What if they really do care and I disappoint them anyway? That seems worse somehow.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "I don't want to think about this - it's too risky to hope"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "So there's something protective about believing people only tolerate you - it keeps you from having to risk real disappointment. And yet, sitting here with me now, I notice you seem to be risking something by sharing these thoughts.",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Yeah, well, you're paid to listen to me complain. It's not like you have a choice. I shouldn't have said all that - you probably think I'm pathetic too.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "Now they see how messed up I really am"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Even here, in this moment, you're interpreting my listening as obligation rather than interest. And you're anticipating my judgment. This pattern seems to follow you everywhere - this expectation of rejection. We have more work to explore here.",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess. I just don't see how talking about it changes anything though. I still feel the same way I did when I walked in here.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "Nothing's different - I'm still the same broken person"
+    }
+  ],
+  "persona_id": "P018",
+  "severity": "moderate",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0268",
+  "method": "claude_generated"
+}

@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Kevin. I'm glad you're here today. How are you feeling right now, in this moment?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm... I don't know, honestly. I keep thinking about that exam I failed last month. It just keeps playing in my head over and over. I know I should be moving past it, but I can't seem to shake the feeling that I'm just not cut out for advancement in my career. Maybe I'm wasting your time being here.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 6,
+        "hopefulness": 4,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I shouldn't be taking up her time with my failures"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "Kevin, first I want you to know that you're not wasting my time at all. I hear how much pain you're carrying about this exam, and how it's affecting your view of yourself and your future. That sounds really difficult to live with.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "It is difficult. Since my wife passed three years ago, work has been one of the few things that gave me any sense of purpose. I thought if I could get that promotion, maybe I'd feel like I was moving forward instead of just... existing. But failing that exam just confirmed what I've always suspected - that I'm not good enough for the things that matter.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I'm opening up too much, but it feels good to say it out loud"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "I can hear the deep grief in your words, Kevin - both for your wife and for the sense of purpose you felt you lost with that exam. It sounds like this failure has touched something much deeper than just a career setback.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Exactly. It's like... when Sarah was alive, I felt like I mattered to someone. Even when work was stressful or I made mistakes, I had her believing in me. Now it's just me, and when something like this happens, there's no one to tell me it's okay. There's just this voice in my head saying 'of course you failed, what did you expect?' I try to fight it, but most days it feels true.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "I miss having someone who saw good in me when I couldn't see it myself"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "That voice sounds so harsh and unforgiving, Kevin. I'm wondering what it would feel like if you could hear Sarah's voice instead in those moments. What do you think she might say about this exam, about who you are?",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "She'd probably say something like 'Kevin, one test doesn't define you' or 'you're being too hard on yourself.' But here's the thing - even when she was alive, I wondered if she really knew me. Like, what if she only loved the version of me I showed her? The part that seemed competent and put-together. If she could see how I really am inside, all the doubts and fears, maybe she wouldn't have thought so highly of me.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Even my memories of her love feel contaminated by doubt"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It sounds like there's this belief that the 'real you' - the one with doubts and fears and struggles - is somehow unlovable. That must feel incredibly lonely, to feel like even your wife's love was based on a version of yourself that wasn't completely authentic.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "It is lonely. And I know it sounds crazy, but sometimes I'm almost glad she's not here to see me like this. These past few years since she died, I've just been going through the motions. I show up to work, I pay my bills, I exist. But I don't feel alive. And now with this exam failure, it's like proof that I can't even do the basics right anymore.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "I'm failing at everything that used to matter"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "Kevin, I'm struck by how much pain you're carrying - the grief of losing Sarah, the weight of feeling like you're just surviving rather than living, and now this sense that failing the exam confirms your worst fears about yourself. That's an enormous burden for one person to bear.",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "It does feel heavy. Some days I wonder if this is just how life is going to be now - this gray existence where nothing really matters. I mean, I'm not suicidal or anything, but I don't feel excited about anything either. Even things I used to enjoy, like reading or watching movies, feel pointless. It's like the exam failure was just the latest reminder that I shouldn't expect good things.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe this emptiness is just who I am now"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "That gray existence you describe sounds so different from how you lived when Sarah was with you. I'm curious about that shift - when did you start feeling like you shouldn't expect good things? Was that something you felt before her death, or did it emerge afterward?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I think it was always there, lurking underneath. Even as a kid, I remember feeling like I had to earn love, like if I made mistakes, people would see the real me and leave. With Sarah, I guess I felt safe enough to push those thoughts down. But when she died, it wasn't just grief - it was like confirmation. Good things don't last. People leave. And maybe that's because I don't deserve to keep them.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "Her death proved what I always suspected about myself"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "So losing Sarah didn't just bring grief - it seemed to validate this long-held belief that you're not worthy of lasting happiness or love. That connection between her death and your sense of not deserving good things... that sounds like it's been shaping how you see everything since, including this exam.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Yes, exactly. It's like I'm waiting for the other shoe to drop all the time now. When I was studying for that exam, part of me was already preparing to fail. Not consciously, but... I kept thinking 'what's the point?' Even if I passed, something else would go wrong eventually. And when I did fail, it was almost a relief. Like, 'there it is, the disappointment I was expecting.' At least now I don't have to pretend things might work out.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "Failure feels safer than hoping and being disappointed again"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "It sounds like expecting failure has become a way of protecting yourself from the pain of disappointment. But I'm hearing that this protection comes at a cost - it's keeping you from fully engaging with life, from taking risks, from believing good things are possible for you.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "That's true, but I'm not sure I know how to live any other way anymore. When you've been disappointed as deeply as losing Sarah, it changes you. I can sit here and talk about it, and maybe I can understand intellectually that I'm being too hard on myself, but emotionally? I still feel like that person who doesn't deserve good things. I still feel like the exam failure was inevitable because that's just who I am.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Understanding doesn't change how it feels inside"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I hear you, Kevin. Understanding something intellectually and feeling it in your heart are very different things. The pain of losing Sarah, the years of feeling unworthy - those experiences have shaped you deeply. It makes sense that changing those feelings wouldn't happen quickly or easily.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Right. And sometimes I wonder if I even want to change. This sadness, this expectation of failure - it's familiar. It's who I've become. If I tried to be hopeful again, if I tried to believe I deserved good things, what if I'm wrong? What if I set myself up for another devastating loss? At least this way, I know what to expect. The pain is consistent, predictable.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe staying in this pain is safer than risking more loss"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "Kevin, I want to honor where you are right now. The grief, the fear of more loss, the way you've learned to protect yourself - these all make sense given what you've been through. You don't have to rush into hope or change before you're ready. Our time together can be a place to sit with these feelings and explore them at your own pace.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I appreciate that. I guess I was expecting you to try to convince me to think differently or feel better. But you're right - I'm not ready to believe things can be different yet. Maybe someday, but not today. For now, it helps just to have someone listen and not judge me for being stuck. Though I still worry I'm taking up time you could spend helping someone who actually wants to get better.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "It's a relief not to be pushed, but I still don't feel deserving of this attention"
+    }
+  ],
+  "persona_id": "P024",
+  "severity": "mild",
+  "therapist_orientation": "person_centered",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0339",
+  "method": "claude_generated"
+}

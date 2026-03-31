@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Thomas, thank you for coming in today. I know this is our first session since your move to the city. How are you feeling about being here, and what's been going on for you lately?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I guess. My ex-wife thinks I need this after the move. Everything's just... different now, and not in a good way.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "This feels like another obligation I have to fulfill"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like this move has been really challenging for you, and I hear that your ex-wife encouraged you to seek support. Can you tell me more about what's been different or difficult since the move?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Everything's falling apart, just like I knew it would. The new job is overwhelming, I barely see my kids now with the distance, and I don't know anyone here. This whole move was probably just another mistake I made.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Here we go again, I'm going to mess this up too"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "You're dealing with a lot of major changes all at once - new job, new city, less time with your children. That would be overwhelming for anyone. When you say this move was 'another mistake,' what other situations come to mind?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "My marriage, obviously. I thought I was doing the right thing then too, but I just ended up hurting everyone, especially the kids. I keep thinking about how I could have done things differently, but it's too late now.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I can't stop replaying all the ways I failed them"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I can see you're carrying a lot of pain about your marriage ending and how it's affected your children. You mentioned thinking about how you could have done things differently - how often do you find yourself going over these thoughts?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "All the time. Especially at night when I'm alone in this new place. I just replay conversations, arguments, moments where I should have been better. It's like my brain won't let me forget what a failure I am.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "Why can't I just stop thinking about this?"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "Those repetitive thoughts about past events can be really exhausting and painful. When you call yourself 'a failure,' what evidence are you using to support that belief about yourself?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Look at my track record. Divorced, kids who barely know me now, moved away from everything familiar. I can't even handle simple things anymore without having panic attacks. What more evidence do you need?",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "They're going to try to convince me I'm wrong, but the facts speak for themselves"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I hear how much pain you're in, and those experiences have been really difficult. Let me ask you this - if a friend of yours went through a divorce, moved for work, and was struggling with panic attacks, would you tell them they were a complete failure?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "That's different though. They wouldn't have made all the same stupid choices I did. I don't know... maybe I'd try to be supportive, but their situation wouldn't be as hopeless as mine is.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I see what they're trying to do, but my situation really is different"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You were able to show compassion for a hypothetical friend, but you're applying much harsher standards to yourself. What makes your situation more hopeless than someone else's who went through similar challenges?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I just... I feel like I'm drowning and I don't know how to swim anymore. Every time I think things might get better, something else goes wrong. Like last week when I had that panic attack during my first team meeting at work.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "Maybe they need to understand how bad things really are"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "That panic attack at work must have been really frightening and embarrassing. Can you tell me what was going through your mind right before and during that meeting?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I kept thinking 'they're going to figure out I don't belong here' and 'I'm going to say something stupid and prove I was a bad hire.' Then my chest got tight and I couldn't breathe. I had to leave the room, which probably just confirmed their worst assumptions about me.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Now they definitely think I can't handle the job"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Those thoughts about not belonging and being judged are really common when we're in new, stressful situations. Has anyone at work actually said or done anything that suggests they think poorly of you, or are these assumptions you're making?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Well, no one's said anything directly, but that doesn't mean they're not thinking it. People are polite, but I can tell they're probably wondering why they hired someone who can't even sit through a meeting. I should probably start looking for another job before they fire me.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "I need to get out before they realize their mistake"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're planning to leave before giving yourself a chance to settle in or see if your fears come true. Thomas, we're coming to the end of our time today. What feels most important for you to work on between now and when we meet again?",
+      "therapist_move": "behavioral activation suggestions"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I don't know if any of this is going to help, honestly. I keep having the same thoughts, the same problems. Maybe I should focus on not having another panic attack at work, but I'm not sure that's even possible at this point.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "This is a waste of their time - I'll probably just keep spiraling anyway"
+    }
+  ],
+  "persona_id": "P009",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0015",
+  "method": "claude_generated"
+}

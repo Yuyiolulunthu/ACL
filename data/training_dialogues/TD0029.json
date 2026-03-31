@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good afternoon, Hiroshi. Thank you for coming in today. I know it took some courage to schedule this appointment. How are you feeling right now, being here?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know why I'm here, honestly. My wife insisted before she... before we separated. I guess I'm here but I don't see how talking is going to fix anything.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "This is pointless, but I promised I'd try"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're feeling skeptical about therapy, and that's completely understandable. Many people feel that way initially. You mentioned your separation - that must be a really difficult time for you right now.",
+      "therapist_move": "validation and exploration"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Yeah, well, everyone leaves eventually. That's just how it goes for me. My best friend Kenji moved to Japan last month, now my wife wants a divorce. I should have seen it coming.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Nothing good ever lasts in my life"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That's a lot of significant losses in a short period of time. When you say 'everyone leaves eventually,' it sounds like you might be noticing a pattern. Can you tell me more about what that feels like for you?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "It feels like I'm cursed or something. Like I'm the problem. Normal people don't have everyone important just disappear from their lives, you know?",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "There's something fundamentally wrong with me"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I hear you saying that you see yourself as 'the problem' and that there's something different about you compared to other people. Let's explore that thought a bit. What evidence do you have that supports the idea that you're the reason people leave?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Well, Kenji got a job opportunity he couldn't pass up, and my wife... she said we grew apart. But still, if I was a better friend, a better husband, maybe they would have found a way to stay.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I keep going over what I could have done differently"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "So Kenji left for a career opportunity, and your wife mentioned growing apart. These sound like complex situations with multiple factors involved. What would you say to a friend who was blaming themselves for similar circumstances?",
+      "therapist_move": "perspective shifting"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I'd probably tell them it's not their fault, but... that's different. I know myself, I know how I am. I get too tired to put in effort, I don't talk about feelings much. Who wants to be around someone like that?",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I'm too weak to be what people need"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You mentioned getting 'too tired to put in effort' - that fatigue sounds really challenging. When did you first notice feeling this way? And I'm curious about your statement that you 'don't talk about feelings much' - yet here you are, sharing some pretty deep feelings with me.",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I guess it started getting worse after Kenji left. Everything just feels... heavy. And talking here doesn't count - you're paid to listen to me complain.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "This isn't real connection, it's just their job"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I understand you might see our interaction as 'just my job,' but I want you to know that your willingness to be vulnerable here, even while feeling skeptical, shows real strength. Let's focus on that heaviness you mentioned. Can you describe what a typical day looks like for you now?",
+      "therapist_move": "behavioral activation exploration"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I drag myself to work, fix cars, come home to an empty house, watch TV until I fall asleep on the couch. Weekends are worse because there's nothing to distract me. I used to work on my own car with Kenji, but now...",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I miss having someone to share things with"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "It sounds like losing those shared activities with Kenji has left a real void in your life. Working on cars together was meaningful to you. What is it about that activity that you valued most?",
+      "therapist_move": "exploring values and meaning"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "We could just work side by side, you know? Didn't have to talk much, but we understood each other. Now when I look at my car, I just think about how I'll probably mess something up without him there to help.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I can't even do the things I used to enjoy"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "So you're anticipating that you'll 'mess something up' without Kenji there. That's an interesting prediction. You've been a mechanic for years - what does your professional experience tell you about your actual mechanical abilities?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I mean, I'm decent at work, I guess. But that's different - those aren't my cars, and if I screw up, the shop covers it. With my own stuff, if I break it, that's on me. I can't afford to replace anything right now.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe I am competent at work, but personal stuff feels scarier"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That makes sense - there's more personal risk involved with your own belongings, especially during financial stress. It sounds like you do recognize your competence at work though. What would it look like to start with something very small on your own car - maybe just checking fluids or something low-risk?",
+      "therapist_move": "behavioral experiment suggestion"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I don't know. Even small stuff feels overwhelming right now. And what's the point? It's not like doing an oil change is going to bring Kenji back or fix my marriage.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Nothing I do will change the big problems in my life"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "You're absolutely right that an oil change won't bring Kenji back or fix your marriage. Those are huge losses that can't be undone. But sometimes when we're in deep pain, small actions can help us feel a tiny bit more capable, even when the big picture still hurts. What do you think?",
+      "therapist_move": "validation and reframing"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Maybe. I just don't have much faith in feeling better anymore. Every time I think things might improve, something else falls apart. Why should this time be different?",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Nothing good lasts, so why even try"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "That hopelessness makes complete sense given what you've been through lately. I'm not asking you to have faith that everything will be fine - that would be unrealistic. But would you be willing to consider that maybe we can work together to help you cope with the pain you're carrying right now?",
+      "therapist_move": "realistic goal setting"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I guess I can keep coming to these sessions. Not because I think it'll cure everything, but because I did promise I'd try. Maybe that's something, even if it doesn't feel like much.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "I don't believe this will help, but I'll keep my word"
+    }
+  ],
+  "persona_id": "P015",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0029",
+  "method": "claude_generated"
+}

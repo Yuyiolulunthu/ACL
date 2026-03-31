@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Lisa. I'm glad you could make it in today. How are you feeling as we begin our session?",
+      "therapist_move": "opening assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I guess. Not really sure what I'm supposed to say. Everything just feels heavy today.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "Why did I even come here? This isn't going to help anything."
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "That heaviness you're describing sounds quite difficult to carry. Can you tell me more about what that feels like for you right now?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "It's like everything is just too much, you know? Work, bills, trying to keep up with everyone else. I feel like I'm drowning and everyone else is swimming just fine. There's probably something fundamentally wrong with me that I can't handle what normal people handle.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "I'm already complaining too much. She's going to think I'm weak."
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're experiencing a lot of pressure and comparing yourself to others. I'm curious about this feeling of being different or fundamentally flawed - when did you first remember having thoughts like these about yourself?",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I don't know, maybe always? My parents were always stressed about money too. I remember feeling like if I just stayed quiet and didn't ask for anything, maybe things would be easier for everyone. But I guess that didn't work either since here we are.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I shouldn't have brought up my parents. Now she's going to think it's all their fault."
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "It sounds like you learned very early that your needs might be a burden to others. That must have been a lonely way to grow up. How do you think this pattern of staying quiet and not asking for things shows up in your relationships now?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I mean, with my boyfriend I try not to complain about work or money stuff because he has his own problems. Sometimes I feel so sad and tired, but what's the point of saying anything? He'd probably just get tired of dealing with me eventually anyway.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I'm being too open. I should stop talking about this."
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You mentioned that he'd probably get tired of dealing with you. That suggests you see yourself as someone who would be burdensome or too much to handle. What do you imagine would happen if you did share more of what you're feeling with him?",
+      "therapist_move": "exploring unconscious motivations"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "He'd realize what I already know - that I'm just this anxious, depressed mess who can't even handle a basic job without falling apart. Why would anyone want to stay with someone like that? I don't even want to be with someone like that.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "I'm proving her point about being too much. I should just shut up now."
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I notice how harshly you speak about yourself, as if you're the judge and jury of your own worth. It seems like there's a part of you that's very critical and unforgiving. Where do you think that voice comes from?",
+      "therapist_move": "identifying patterns across relationships"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I guess it's just realistic? I mean, everyone else seems to have their life together and I'm barely keeping my head above water. Maybe that voice is just telling me the truth about what I am. But honestly, I don't really want to dig into where it comes from - what's the point?",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 4
+      },
+      "internal_thought": "She's trying to make me analyze everything and it's exhausting. Some things just are what they are."
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I can hear your resistance to exploring this further, and that resistance itself tells us something important. Perhaps looking deeper feels dangerous or pointless right now. What do you think you might be protecting yourself from by not wanting to dig deeper?",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Maybe I just don't want to get my hopes up that anything could actually change. Every time I've tried to feel better about myself or my situation, something happens to remind me that this is just who I am. It's easier to just accept it than keep getting disappointed.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I'm being vulnerable again and I hate it. This is exactly what I was trying to avoid."
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "That makes so much sense - hope can feel dangerous when you've been disappointed before. It sounds like you've developed this protective stance of expecting the worst as a way to shield yourself from further hurt. But I wonder what the cost of that protection might be?",
+      "therapist_move": "exploring defense mechanisms"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "The cost? I don't know, maybe I just end up stuck feeling miserable all the time. But at least it's predictable misery, you know? I guess I'd rather feel consistently bad than get my hopes up just to have them crushed again. That's probably messed up, isn't it?",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "I'm actually thinking about what she's saying, but I don't want to admit she might be onto something."
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "It's not messed up at all - it's actually quite understandable given what you've experienced. This protective pattern makes perfect sense. I'm curious though, as you sit here with me right now, what's it like to notice that you chose to come to therapy despite expecting disappointment?",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I don't know why I keep coming back honestly. Part of me wants to believe something could be different, but then I remember all the times I've tried to feel better and failed. Maybe I'm just setting myself up for another disappointment. Why do I keep doing this to myself?",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I'm going in circles again. This is exactly the kind of thinking that gets me nowhere."
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Perhaps that part of you that keeps coming back, despite your fears, is trying to tell you something important. Even in the midst of feeling stuck, there seems to be something in you that hasn't given up entirely. What do you make of that contradiction?",
+      "therapist_move": "exploring unconscious motivations"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess there's this tiny part of me that's still fighting, but it feels so small and weak compared to everything else. Like, what's the point of having hope the size of a grain of sand when everything else feels like a mountain crushing me? That little bit of hope almost makes it worse because it reminds me of what I'm missing.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "I can't believe I just admitted to having any hope at all. Now I feel exposed and stupid."
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "That grain of sand of hope you described - even though it feels painful right now, it brought you here today. As we wrap up, I want to acknowledge how difficult it must be to sit with these contradictory feelings. How are you feeling as our session comes to an end?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Tired, mostly. And kind of raw, like I've been picking at a wound. I don't know if talking about all this stuff actually helps or just makes me more aware of how stuck I am. I'll probably just go back to work and pretend this conversation never happened.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "I shared too much today. I need to put my walls back up before I leave here."
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're already preparing to protect yourself from the vulnerability you experienced here today. That makes complete sense given how exposed this kind of conversation can feel. I'd like to see you again next week if you're willing. Same time?",
+      "therapist_move": "identifying patterns across relationships"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "Yeah, I guess I'll be back. Though I can't promise I'll be any different than I was today. Sometimes I think I just come here to prove to myself that nothing can actually help. But I'll see you next week.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "Another week, another session where I'll probably just complain and nothing will change. Why do I keep doing this?"
+    }
+  ],
+  "persona_id": "P037",
+  "severity": "moderate",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0044",
+  "method": "claude_generated"
+}

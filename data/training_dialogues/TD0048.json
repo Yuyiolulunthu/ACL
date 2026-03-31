@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Carmen. I'm glad you could make it today. How are you feeling as we begin this session?",
+      "therapist_move": "opening assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I guess. Not really sure what good it's going to do, but my sister keeps insisting I need to talk to someone. I feel like I'm just going through the motions most days. Everything feels so empty now that the kids are gone.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 6,
+        "hopefulness": 4,
+        "defensiveness": 3,
+        "engagement": 4
+      },
+      "internal_thought": "This probably won't help but I promised my sister I'd try"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like there's a real sense of loss and emptiness you're experiencing. Your sister's concern suggests she cares about you, yet you seem doubtful about whether this process can help. Can you tell me more about what it's been like since your children left for college?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "It's like my whole purpose just vanished overnight. For eighteen years, I was Mom first, everything else second. Now I come home to this quiet house and I don't know who I'm supposed to be anymore. I keep thinking I failed them somehow, that maybe if I'd been a better mother they would have stayed closer to home. I'm probably just being dramatic though.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I sound pathetic complaining about something so normal"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "I notice you ended by minimizing your pain, calling it 'dramatic.' But what you're describing - this profound shift in identity and role - sounds genuinely difficult. You mentioned feeling like you failed them. What makes you think that about yourself as a mother?",
+      "therapist_move": "exploring defense mechanisms"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I don't know, maybe because I couldn't keep their father around either. The divorce was hard on them, and now they're both at schools across the country. Part of me wonders if they're trying to get as far away from the mess I made as possible. I mean, who wants to stick around for someone who can't even keep a marriage together?",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Everything I touch falls apart eventually"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You're connecting your children's choice of distant colleges to your divorce, as if they're fleeing from you personally. I'm curious about this pattern - this tendency to see yourself as the cause of others leaving. Has this feeling of being left or abandoned shown up elsewhere in your life?",
+      "therapist_move": "identifying patterns across relationships"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Well, yeah, I suppose it has. My dad left when I was twelve, said he needed space to figure himself out. My ex-husband said almost the same thing when he moved out. And now my kids are gone too. I guess I just have this effect on people where they realize they'd be better off without me around. Maybe it's something about me that drives people away.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "There must be something fundamentally wrong with me"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You've experienced significant losses - your father leaving when you were quite young, your marriage ending, and now your children naturally growing up and leaving home. Yet you're interpreting all of these as evidence of some fundamental flaw in yourself. What was it like for you as a twelve-year-old when your father left?",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "It was devastating. I kept thinking if I had been a better daughter, if I hadn't argued with him so much or gotten better grades, maybe he would have stayed. My mom was so broken after he left, and I felt like I had to take care of her instead of the other way around. I learned pretty quickly that depending on people just leads to disappointment. Even when things seem good, they don't last.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 2,
+        "engagement": 8
+      },
+      "internal_thought": "I've been taking care of everyone else my whole life"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "So at twelve, you took on the responsibility for your father's leaving and became your mother's caretaker. That's an enormous burden for a child. I wonder if this early experience taught you to expect abandonment and to blame yourself when relationships change or end, rather than seeing these as separate from your worth as a person.",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I mean, maybe, but it's hard to see it any other way when it keeps happening. Even if you're right about the pattern, knowing about it doesn't really change anything, does it? I still come home to an empty house. I still failed at marriage. My kids are still gone, and I'm still alone trying to figure out what the point of any of this is.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "Understanding doesn't fix anything, I'm still stuck"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You're questioning whether insight alone can create change, and that's a fair concern. But I notice something - you say you 'failed at marriage' as if the entire responsibility was yours alone. What role did your ex-husband play in the marriage ending?",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "He... he wasn't really present even when he was there. Always working late, always had somewhere else to be. But maybe that's because I wasn't enough to make him want to come home. I tried so hard to be the perfect wife, to not need too much from him, but clearly it wasn't working. When someone keeps finding reasons to avoid you, the message is pretty clear, isn't it?",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "I wasn't worth staying for"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You're describing trying to be 'perfect' and not need 'too much' - almost making yourself smaller to try to prevent abandonment. Yet you're taking full responsibility for his choice to be absent. What do you think might happen if you allowed yourself to have needs in a relationship?",
+      "therapist_move": "exploring unconscious motivations"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "If I have needs? Well, based on my experience, people get overwhelmed and leave. My mom always said I was too much, too sensitive, too needy after my dad left. I learned to keep things to myself, to handle my own problems. But even when I try to be low-maintenance, people still find reasons to go. So what's the point of being vulnerable when the outcome is the same either way?",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Being vulnerable just gives people more reasons to leave"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Your mother called you 'too much' when you were a grieving child who had just lost her father. That must have been incredibly painful and confusing. I'm wondering if part of you might be afraid that I'll find you 'too much' as well, that if you show me your real needs and feelings, I too might give up on you.",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I... yeah, actually, that thought has crossed my mind. I keep waiting for you to tell me my time is up or that I should try to be more positive or something. I guess I'm always braced for people to get tired of my problems. It's easier to expect disappointment than to hope things might be different and get hurt again. At least when I expect nothing, I'm not surprised when that's exactly what I get.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "Maybe they understand but it still won't last"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "It takes courage to acknowledge that fear with me directly. You've learned to protect yourself by expecting nothing, but that protection also keeps you isolated in your pain. As we continue working together, we'll likely bump up against this expectation that I'll abandon you too. That will be important material for us to explore.",
+      "therapist_move": "acknowledging therapeutic relationship"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I suppose we'll see. Part of me wants to believe this could help, but honestly, I've been disappointed so many times that hope feels dangerous. I'll keep coming, but I can't promise I won't be waiting for the other shoe to drop. That's just how I'm wired at this point, I think. Some people get happy endings, and some people get me.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I want to believe but I'm probably just setting myself up for more disappointment"
+    }
+  ],
+  "persona_id": "P026",
+  "severity": "mild",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0048",
+  "method": "claude_generated"
+}

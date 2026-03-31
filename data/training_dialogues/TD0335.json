@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good afternoon, Nadia. I'm glad you could make it in today. How are you feeling right now, being here?",
+      "therapist_move": "opening assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here. That's about it.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 1
+      },
+      "internal_thought": "I don't want to be here but everyone keeps pushing me to come"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I can sense that being here might feel difficult for you right now. What brought you to therapy at this particular time in your life?",
+      "therapist_move": "exploring motivations"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My husband said I should come. Everyone thinks something's wrong with me.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "They're all going to find out I'm broken"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like there's been some concern from people who care about you. I'm wondering what your own experience has been like recently - what's been happening in your inner world?",
+      "therapist_move": "exploring internal experience"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I don't know. Everything feels... empty. Like I'm just going through the motions.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "I shouldn't have said that much"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "That emptiness sounds profoundly painful. When you think about when this feeling of going through the motions started, what comes to mind? Are there any particular events or changes in your life?",
+      "therapist_move": "exploring origins"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "My friend moved away a few months ago. But that's stupid - people move all the time.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "I can't even handle a normal life event like an adult"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I notice you're quick to dismiss the significance of your friend moving away. Can you tell me about this friendship? What did it mean to you?",
+      "therapist_move": "examining defense mechanisms"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "She was... she was the only person who really knew me. But I guess that wasn't enough to make her stay.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "If I was worth anything, she wouldn't have left"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're interpreting her move as somehow being about your worth to her. I'm curious about this pattern - have you experienced similar feelings of abandonment before, perhaps earlier in your life?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I don't want to talk about that.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "They're getting too close to things I can't handle"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I can respect that. Your resistance to exploring the past tells me something important - that there may be some very tender places there. What does it feel like when I ask about earlier experiences?",
+      "therapist_move": "working with resistance"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "It feels like... like you're trying to make me fall apart. I can't do that.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 9,
+        "engagement": 3
+      },
+      "internal_thought": "If I let myself feel it, I'll completely break down"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "That fear of falling apart - it sounds like you've learned to hold yourself together very tightly. I wonder if that's been a survival strategy for you, keeping everything contained so you can function?",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "What choice do I have? I have kids, students... people depending on me.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "But I'm failing them all anyway"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "So you carry this tremendous sense of responsibility for others, even while you're struggling internally. I'm wondering if this pattern of putting others' needs first while ignoring your own pain might be familiar from other relationships in your life?",
+      "therapist_move": "identifying patterns across relationships"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "That's just... that's what you do. You don't burden people with your problems.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "I learned a long time ago that my needs don't matter"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That belief - that sharing your struggles would burden others - sounds like it runs very deep. As we near the end of our time today, I'm struck by how isolated you must feel, carrying all of this alone.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "This was pointless. I'm still the same mess I was when I walked in.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 2
+      },
+      "internal_thought": "I knew this wouldn't help - nothing ever does"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I can hear your frustration and disappointment. The work we do here isn't about quick fixes - it's about slowly understanding these deep patterns that have protected you but also kept you isolated. What you shared today wasn't pointless.",
+      "therapist_move": "psychoeducation about process"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I don't know if I can do this again.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 2
+      },
+      "internal_thought": "This hurts too much and nothing's going to change"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "That uncertainty makes complete sense given how difficult this feels. The very fact that you're questioning whether to continue tells me you're taking this seriously. I'd like to explore that ambivalence with you next time - both the pull to protect yourself and the part that brought you here today.",
+      "therapist_move": "planning next steps"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "Maybe. I can't promise anything.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "At least they're not trying to convince me I'm getting better when I'm not"
+    }
+  ],
+  "persona_id": "P007",
+  "severity": "severe",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0335",
+  "method": "claude_generated"
+}

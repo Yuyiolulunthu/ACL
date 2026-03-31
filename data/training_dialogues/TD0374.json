@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Olivia, thank you for coming in today. I know it can be difficult to make that first step. How are you feeling right now, being here?",
+      "therapist_move": "opening engagement"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know. Fine, I guess.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "I shouldn't be taking up their time with this"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I can sense some hesitation. That's completely normal. What brought you here today? What's been going on that made you decide to reach out for support?",
+      "therapist_move": "gentle exploration"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My husband said I should come. We're having money problems and he thinks I'm... I don't know, depressed or whatever.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "Great, now they'll know I can't even handle basic life stuff"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like your husband is concerned about you, which suggests he cares. Financial stress can be really overwhelming. How have these money problems been affecting you day to day?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Everything's just... hard. I can barely get through work. We're behind on bills and it's my fault.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "If I was better at my job, made more money, we wouldn't be in this mess"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "When you say it's your fault, what specifically makes you feel responsible for the financial situation? Let's look at what's actually contributing to these money problems.",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I don't make enough at the warehouse. I should be doing more, working harder.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Everyone else seems to manage just fine, what's wrong with me"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You're working at the warehouse - that's physical, demanding work. Are there other factors affecting your finances beyond just your income? Economic conditions, unexpected expenses, your husband's work situation?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Well... his hours got cut. And the car needed repairs. But still, I should be able to handle this.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "They're trying to make me feel better but I know the truth"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "So his hours were reduced and there were unexpected car repairs - those are significant financial stressors that many couples struggle with. When you think 'I should be able to handle this,' what does 'handling it' look like to you?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I don't know. Other people don't fall apart like this.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "I'm weak and pathetic compared to everyone else"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "That thought - 'other people don't fall apart like this' - I'm curious about the evidence for that. How do you know how other people handle financial stress? Do you think people typically share their struggles openly?",
+      "therapist_move": "examining evidence for beliefs"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I guess not. But they seem fine at work. They're not... like me.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "They're trying to make me feel normal but I know I'm not"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "When you're at work, do you share your personal struggles with your coworkers? Do you talk about feeling overwhelmed or your financial worries?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "No. I keep quiet.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "I don't want them to see how much of a failure I am"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "So you keep your struggles private at work. Is it possible that your coworkers are doing the same thing - that they might be facing their own challenges but, like you, they're keeping quiet about them?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Maybe. But that doesn't change anything for me.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "Even if others struggle, I'm still failing at my life"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I hear that you're feeling stuck. One thing we could work on together is identifying these thoughts that tell you you're failing and examining whether they're completely accurate. Would you be willing to try keeping track of these thoughts between now and next session?",
+      "therapist_move": "homework assignment"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I don't know if I'll remember to do that.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "I'll probably mess this up like everything else"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "That's understandable - when we're feeling overwhelmed, it can be hard to take on new tasks. What if we started very small? Maybe just noticing one negative thought each day, nothing elaborate?",
+      "therapist_move": "behavioral activation"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I guess I could try. But I don't think it'll help.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Nothing ever changes no matter what I do"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "I appreciate your willingness to try, even with your doubts. Those feelings of skepticism are completely normal. We'll take this one step at a time and see how it goes. How are you feeling about coming back next week?",
+      "therapist_move": "session closing"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "Okay, I'll come back. But I still don't think this is going to fix anything.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "I'm just going through the motions because I have to"
+    }
+  ],
+  "persona_id": "P027",
+  "severity": "severe",
+  "therapist_orientation": "cbt",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0374",
+  "method": "claude_generated"
+}

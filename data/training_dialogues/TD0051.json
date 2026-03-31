@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Ian, I'm glad you could make it today. How have you been feeling since our last session? I notice you seem a bit more restless than usual.",
+      "therapist_move": "exploring current state"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I guess I'm okay, I mean, I'm here aren't I? It's just been really hard since Marcus moved to Portland last month. I keep thinking I should be handling this better, you know? Like, I'm a grown man with a wife and kids, and I'm falling apart because my friend moved away. It's pathetic really.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 6,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I sound like a child complaining about this, but I can't help how empty everything feels"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "You describe yourself as 'pathetic' for missing your friend. I'm curious about that word choice. What do you imagine would happen if you allowed yourself to simply grieve this loss without judgment?",
+      "therapist_move": "exploring defense mechanisms"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "I don't know, maybe I'd just completely fall apart? Sarah's already worried about me, and the kids need me to be strong. If I let myself really feel this, what if I can't stop? What if everyone sees that I'm just... not as capable as they thought I was? Marcus was the one person who really got me, and now he's gone and I feel so exposed.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 7
+      },
+      "internal_thought": "I'm already saying too much, they're going to think I'm weak"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "You mention feeling 'exposed' without Marcus. It sounds like he served an important function - perhaps as a buffer or shield in some way. Can you tell me more about what it was like to be 'gotten' by him?",
+      "therapist_move": "exploring relationship patterns"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "With Marcus, I didn't have to pretend to be okay all the time. He knew about my anxiety, how hard it is for me to talk to people sometimes, especially at work. But now when Sarah asks how I'm doing, I just say fine because what else am I supposed to say? That I'm struggling to get through basic conversations with clients? She'd probably think I'm not cut out for this job either.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "At least I can be honest about Marcus, even if I can't be honest with Sarah"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I notice a pattern emerging - with Marcus you could be authentic, but with Sarah you feel you must perform being 'fine.' This reminds me of what you've shared about your childhood, always trying to be the 'good son' for your parents. Do you see any connections there?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Yeah, I see it, but knowing that doesn't really help, does it? I mean, my parents always said I was too sensitive, that I needed to toughen up. And look where that got me - I'm 22 and I can barely function when my friend moves away. Maybe they were right and I just never learned how to be strong enough. Sarah deserves better than someone who falls apart over something like this.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "Even when I understand the pattern, I'm still the same weak person"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You say 'knowing doesn't help,' yet you continue to engage with these insights. Part of you seems to be fighting against another part that wants to understand. What do you make of this internal struggle?",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I guess... I don't know, maybe part of me wants to believe things could be different? But every time I think that, reality hits and I remember that I'm the same person who's always struggled with this stuff. Like, I want to open up to Sarah, but then I imagine her face when she realizes how messed up I really am inside. It's safer to just keep pretending, even if it's killing me.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 7
+      },
+      "internal_thought": "There's a tiny part of me that hopes, but it feels dangerous to hold onto that"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You speak of Sarah seeing how 'messed up' you are, yet you've also described her as someone who worries about you, who cares. I wonder if your fear of her rejection is partly a projection of your own harsh judgment of yourself?",
+      "therapist_move": "exploring unconscious motivations"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Maybe you're right about that, but what if you're not? What if I tell her everything and she realizes she made a mistake marrying me? I can barely handle losing Marcus - I definitely couldn't handle losing her and the kids. At least right now, when I'm pretending to be okay, there's still a chance she might stay. If I show her who I really am, that chance goes away.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 6
+      },
+      "internal_thought": "The therapist doesn't understand how high the stakes are"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "Your fear feels very real and protective. Yet I'm struck by how you describe your authentic self as something that would inevitably drive Sarah away. Where do you think this belief about your 'true self' being unlovable originated?",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Probably from my dad, honestly. Whenever I'd get upset as a kid, he'd just walk away or tell me to stop being dramatic. And my mom would try to fix me instead of just... I don't know, accepting that I was sad. I learned pretty early that my feelings were too much for people. Marcus was different, but now he's gone and I'm back to feeling like I'm too much for everyone else.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "This feels important but also terrifying to acknowledge"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "So you learned early that your emotional needs were 'too much' - and now you find yourself recreating that dynamic with Sarah, assuming she'll react like your parents did. But what if the little boy who needed comfort was never actually 'too much' at all?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I want to believe that, I really do, but it's hard to shake something you've believed your whole life. And honestly, even if my parents were wrong, I'm still the same person who can't handle basic adult challenges without falling apart. Like, look at me now - I'm in therapy because my friend moved away. That's not exactly evidence that I'm not too much, you know?",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Even if they were wrong then, I'm proving them right now"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I notice how you dismiss your own pain - calling it 'just' a friend moving away. But losing someone who truly understood you is a significant loss. Your grief makes sense, Ian. What would it mean to honor that grief instead of judging it?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I mean, I guess it would feel better to not constantly beat myself up about it. But I still don't know how to actually do that. Like, when I wake up feeling sad about Marcus being gone, my first instinct is still to tell myself I'm being ridiculous. It's like there's this voice in my head that won't let me just feel things without making it into evidence of how weak I am.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "I can see what they're saying but I don't know how to actually change this pattern"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That critical voice sounds very familiar - perhaps an internalized version of those early messages about your feelings being 'too much.' As we wrap up today, I'm curious what it was like to share these deeper feelings about Marcus and your relationship patterns with Sarah.",
+      "therapist_move": "working with transference"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "It was scary but also kind of relieving, I guess. Part of me keeps waiting for you to tell me I'm overreacting or being dramatic, but you haven't. Still, I'm not sure how much any of this actually helps when I go home and still feel like I have to pretend everything's fine. I know we've talked about patterns and all that, but I still don't feel any less broken than when I walked in here.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I can talk about it here but nothing really changes in my real life"
+    }
+  ],
+  "persona_id": "P008",
+  "severity": "mild",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0051",
+  "method": "claude_generated"
+}

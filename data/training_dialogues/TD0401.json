@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Thomas. I'm glad you made it in today. How are you feeling about being here, especially with everything that's been going on with the move to the new city?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Honestly, I'm not sure this is going to help. I've tried therapy before and it didn't really change anything. The move just made everything worse - I don't know anyone here, the kids are struggling with the transition.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "Another therapist who's going to tell me to think positive thoughts"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're dealing with a lot right now - the uncertainty of a new place, concerns about your children adjusting. It makes sense that you'd feel skeptical about therapy, especially if past experiences didn't feel helpful. Can you tell me what a typical day looks like for you here in the new city?",
+      "therapist_move": "validation and assessment"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "I get up, work from home, pick up groceries, try to make dinner. Same routine every day. The kids come over every other weekend and I can see they're not happy here either. It's like I've dragged them into my mess too.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "I've ruined their lives too, just like I ruin everything"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "I hear you taking responsibility for your children's adjustment difficulties. That sounds like a heavy burden to carry. When you say you've 'dragged them into your mess,' what thoughts go through your mind about your role in the move?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I keep thinking 'here we go again, I'm going to mess this up.' Like, I had to move for work, but now I'm second-guessing everything. Maybe I should have stayed where we were, even if the job wasn't great.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I always make the wrong choices"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "That thought - 'here we go again, I'm going to mess this up' - seems to come up for you. How often would you say that particular thought crosses your mind, and what situations tend to trigger it?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Pretty much daily. Whenever I have to make any decision, big or small. Even something like choosing what to make for dinner when the kids visit. It's exhausting because I know whatever I choose will somehow be wrong.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "See, even she's going to realize I'm hopeless"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It sounds like there's a pattern here - this expectation that things will go wrong before they even happen. Let's examine that thought 'whatever I choose will somehow be wrong.' Can you think of a recent decision where the outcome was actually neutral or even positive?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I mean, I guess the apartment I found is okay. The kids seem to like their rooms. But that was probably just luck, you know? And it won't last - they'll get tired of it, or I'll do something to mess it up.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "Any good thing is just temporary anyway"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I notice something interesting - you were able to identify that the apartment choice worked out well and that your children like their rooms, but then you quickly moved to dismiss that success as 'just luck.' What evidence do you have that you'll mess this up?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Well, I always do eventually. My marriage fell apart, I've had job issues before. I just have this pattern of starting okay and then everything goes downhill. It's like I'm waiting for the other shoe to drop.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "She's trying to make me feel better but she doesn't know my history"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You've mentioned your marriage and work difficulties as evidence for this pattern. Those were significant challenges. But I'm wondering - in the process of finding this apartment, what specific skills or qualities did you use that led to your children being happy with their rooms?",
+      "therapist_move": "behavioral activation"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I don't know, I just... I looked at a lot of places, I guess. Asked the kids what they wanted. But that's just basic parenting, isn't it? Anyone would do that. It doesn't mean I'm good at it or that it'll work out long-term.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "She's trying to make something out of nothing"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "So you researched thoroughly, you considered your children's needs, and you followed through with action. Those aren't automatic behaviors - they require planning and care. What would it mean about you as a person if you could acknowledge these as genuine skills rather than 'just basic' actions?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I... I don't know. It's hard to see it that way. Maybe it would mean I'm not completely useless, but it still feels like I'm just going through the motions. Like I'm pretending to be a competent person but eventually everyone will figure out I'm not.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "This feels dangerous, like I'm setting myself up for disappointment"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That fear of being 'found out' sounds really painful. Before our next session, I'd like you to keep track of one decision you make each day - big or small - and simply note the outcome without judging whether it was luck or skill. Would you be willing to try that?",
+      "therapist_move": "homework assignment"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I can try, but I already know what's going to happen. I'll either forget to write it down, or I'll just see more evidence of how I mess things up. This feels like setting myself up to fail.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Here comes another homework assignment I'll disappoint her with"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I hear your concern about the assignment. Even that worry shows you're thinking ahead and trying to protect yourself from disappointment. Let's start smaller - maybe just one observation, whenever you remember. There's no failing at this, only information gathering.",
+      "therapist_move": "validation and modification"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Okay, I'll try. But I'm still not convinced this is going to change anything. I've been thinking this way for so long, it just feels like who I am now. Maybe that's just reality.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I'll go through the motions but nothing really changes"
+    }
+  ],
+  "persona_id": "P009",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0401",
+  "method": "claude_generated"
+}

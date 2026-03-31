@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Nadia, thank you for coming in today. I know it can be difficult to take this first step. How are you feeling right now, being here in this moment?",
+      "therapist_move": "establishing rapport"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Well, I'm here, which I suppose is something. Though honestly, I keep wondering if this is just another thing I'm going to mess up. I mean, I couldn't even keep my relationship together after eight years, so what makes me think I can figure out how to fix myself? But my sister insisted I try therapy, and I guess I owe it to her to at least show up.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 5,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I'm already rambling and probably annoying them with my problems"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear you expressing some doubt about your ability to succeed here, and also some sense of obligation to your sister. It sounds like there's a part of you that questions whether you deserve this kind of care and attention. What comes up for you when I say that?",
+      "therapist_move": "exploring defense mechanisms"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "You're probably right about that. I've always been the one who takes care of everyone else - my daughter, my ex, even my coworkers when they're struggling with code. But when it comes to taking care of myself, it feels selfish somehow. Like I should be able to handle this on my own, and if I can't, then maybe I'm just not as strong as I thought I was. It's weird how asking for help feels like admitting defeat.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 4,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "They seem to understand something about me, but this probably won't actually change anything"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "There's something very telling in how you describe yourself as the caretaker for others, yet struggle to extend that same compassion to yourself. I'm curious about the origins of this pattern. Can you tell me about your earliest memories of being the one who takes care of others?",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Oh God, that goes way back. My mom had these episodes - we didn't really have a name for it then, but looking back it was clearly depression. My dad would just shut down when she got like that, so I became the little helper. Making sure mom ate something, keeping my younger brother quiet so she could rest. I was maybe seven or eight when I realized that if I was really good and really helpful, sometimes the house felt less scary. But no matter how hard I tried, I could never actually fix her sadness.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 2,
+        "engagement": 8
+      },
+      "internal_thought": "Great, now I'm just dumping my childhood trauma on this poor person"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "What a tremendous burden for a young child to carry - feeling responsible for your mother's emotional well-being and your family's stability. That little girl learned that her worth was tied to how much she could give to others. I wonder if that same little girl is still operating within you today, still believing that if you just try hard enough, you can fix everyone's pain.",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "That's... that's probably exactly what happened with Marcus, my ex. I kept thinking if I just anticipated his needs better, if I managed my ADHD symptoms so they wouldn't inconvenience him, if I could be the perfect partner, then he wouldn't leave. But he did anyway, and I can't shake the feeling that it's because there's something fundamentally broken about me. Like I'm carrying some kind of curse that makes people eventually realize I'm too much work.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 7
+      },
+      "internal_thought": "I'm explaining it but it doesn't make me feel any less broken"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You speak of yourself as 'cursed' and 'too much work' - these are harsh judgments. I'm struck by how you've internalized the message that your ADHD and your emotional needs make you burdensome. What would it mean to consider that Marcus's leaving might say more about his capacity for relationship than about your worth as a person?",
+      "therapist_move": "examining unconscious motivations"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I mean, intellectually I can see that might be true, but it doesn't feel true. It feels like I scared him away with my intensity, my need for reassurance, the way my brain jumps from topic to topic. He used to say I was 'a lot' and I tried so hard to be less, to take up less space, to need less attention. But apparently even that wasn't enough. So what does that say about me? Maybe I really am just fundamentally too much for anyone to love long-term.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "Even talking about it this way doesn't make it hurt less - I'm still the problem"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I notice how quickly you return to self-blame, even when presented with alternative perspectives. This pattern of making yourself responsible for others' limitations seems deeply ingrained. What do you imagine would happen if you truly believed you weren't the problem in that relationship?",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "That's a scary thought, honestly. If it wasn't my fault, then that means I had no control over it, and I hate feeling powerless. At least when it's my fault, there's something I could theoretically do differently next time. But if it was just... incompatibility or his issues, then what? I'm supposed to just trust that someone else won't do the same thing? That feels terrifying and naive. I'd rather believe I'm the problem because then I can try to fix myself.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 7
+      },
+      "internal_thought": "They're asking me to give up the only sense of control I have, which feels impossible"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You've just revealed something profound - that taking blame feels safer than accepting powerlessness. This connects to that little girl who believed she could control her mother's moods through being 'good enough.' The illusion of control through self-blame may feel safer than the vulnerability of trust. What comes up when I suggest that perhaps the work isn't about fixing yourself, but about tolerating uncertainty?",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Tolerating uncertainty sounds like a luxury I can't afford. I have a daughter who depends on me, a demanding job, and now I'm a single parent trying to figure out how to rebuild my life at 57. The idea of just... accepting that I can't control outcomes feels irresponsible. What if I make the wrong choices? What if I'm not enough for my daughter? What if I never find love again because I really am too damaged? At least when I'm trying to fix myself, I'm doing something.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 6
+      },
+      "internal_thought": "They don't understand the stakes - I can't afford to just accept uncertainty"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I hear the weight of responsibility you carry and how frightening it feels to consider letting go of that hyper-vigilant control. Your fear about your daughter, about the future - these aren't abstract concerns. They feel very real and immediate. I wonder if we might explore what it was like for you when your own mother couldn't provide that steady presence you needed.",
+      "therapist_move": "exploring transference dynamics"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "My mother... she tried, but she was so lost in her own darkness. I remember feeling like I was walking on eggshells, never knowing which version of her I'd get. The worst part wasn't even her sad days - it was the unpredictability. I swore I'd never put my daughter through that, but now I'm wondering if I already have. These past few months since the breakup, I've been crying more, sleeping poorly, struggling to focus at work. What if she's already learned to tiptoe around my moods the way I did with mom?",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 8
+      },
+      "internal_thought": "Now I'm not just broken, I'm probably damaging my daughter too"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "The pain in your voice as you consider potentially repeating your mother's patterns is palpable. Yet I also notice something different - your awareness of this dynamic, your concern for your daughter's experience. That consciousness itself suggests you're not simply repeating the past unconsciously. What do you make of that distinction?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I suppose there's some truth to that. My mom never went to therapy, never acknowledged that her moods affected us. At least I'm here, trying to understand this mess. But awareness doesn't feel like enough. My daughter still has to live with a mother who's struggling, who's probably not as emotionally available as she should be right now. I keep thinking about all the ways I'm already failing her, all the conversations we should be having that I'm too drained for. The damage might already be done.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Even when they point out something positive, I can still find the ways I'm failing"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Even when offered a different perspective, you return to self-condemnation. This pattern we've been exploring - taking responsibility for others' wellbeing while denying yourself compassion - seems to be playing out right here between us. I'm curious what it would be like to consider that both things can be true: you're struggling AND you're a caring mother doing her best.",
+      "therapist_move": "identifying patterns across relationships"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess... I guess I can see how I keep doing that, even with you. It's like I'm determined to prove that I'm the problem, even when you're suggesting otherwise. Maybe that's another way of trying to maintain control - if I'm the worst thing about every situation, then at least I know where the danger is coming from. But I honestly don't know how to stop doing this. It feels so automatic, so deeply wired into who I am. I want to believe things could be different, but it feels impossible from where I'm sitting right now.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 7
+      },
+      "internal_thought": "I can see the pattern but I still feel trapped in it - nothing has really changed"
+    }
+  ],
+  "persona_id": "P010",
+  "severity": "mild",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0074",
+  "method": "claude_generated"
+}

@@ -1,0 +1,152 @@
+{
+  "method": "strategy_rl",
+  "generator": "claude",
+  "dialogue_id": "D007",
+  "persona_id": "P048",
+  "severity": "severe",
+  "turns": [
+    {
+      "turn_id": 1,
+      "therapist_utterance": "Hi Raj, thank you for coming in today. I know it took some effort to make it here. How are you feeling right now, in this moment?",
+      "patient_response": "*shifts uncomfortably in chair, looking down at hands*\n\nWell, I... I suppose I'm here, aren't I? That's something, though I'm not entirely sure why I bothered. My wife kept saying I should talk to someone, kept pushing and pushing until I finally... *trails off with a slight shrug*\n\nRight now? I feel... heavy, I guess. Like everything takes so much more effort than it should. Even just sitting here, trying to find the right words - it's exhausting. I keep thinking this is probably just another thing that won't help, another dead end, but... \n\n*glances up briefly then back down*\n\nI don't know. Maybe there's a tiny part of me that's curious about what you might say, even though I'm fairly certain it won't change anything. Nothing really does, in my experience. But I'm here, so... I suppose that counts for something, though I can't imagine what.\n\n*fidgets with sleeve*\n\nI just feel tired. Tired of trying things that don't work, tired of disappointing people, tired of... well, everything really. But you asked how I'm feeling right now, so there it is.",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 3,
+      "therapist_utterance": "I can hear that just being here feels like a significant step for you. Can you tell me what's been going on that brought you to seek therapy at this time?",
+      "patient_response": "*lets out a long, weary sigh*\n\nWell, it's been... it's been building for a while now, really. Months, maybe longer. Everything just feels like it's falling apart, and I can't seem to stop it no matter what I do. \n\nMy work - I've been an accountant for nearly thirty years, you know? Used to take pride in it, getting the numbers right, helping people sort out their finances. But lately, I sit at my desk and just... stare. Making mistake after mistake. My supervisor pulled me aside last month, said my performance has been \"concerning.\" Thirty years, and now I'm concerning.\n\n*rubs forehead*\n\nAnd at home... my wife Sarah, she tries, she really does. But I can see it in her eyes - she's getting tired of me. Tired of coming home to find me on the couch, barely able to manage dinner or a conversation. She suggests things - going for walks, visiting friends, little trips - and I just... I can't. Everything feels pointless.\n\n*pauses, voice getting quieter*\n\nThe thing is, I keep thinking maybe if I just try harder, maybe if I force myself to do better at work, be a better husband... but it never works. Nothing I do seems to matter anyway. And now Sarah's threatening to... well, she says she needs space to think about",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 5,
+      "therapist_utterance": "That sounds like a really difficult setback, failing an exam that's important to you. When you say your fianc\u00e9e thinks talking will fix everything, what's your sense of whether this might be helpful?",
+      "patient_response": "*looks confused for a moment, blinking*\n\nI'm sorry, I think there might be some confusion... I don't have a fianc\u00e9e, and I haven't failed any exam recently. I'm married to Sarah - have been for twenty-six years now. And I'm an accountant, not a student.\n\n*shifts uncomfortably, looking away*\n\nBut to answer your question about whether talking will help... honestly? I doubt it. Sarah keeps saying the same thing - \"just talk to someone, Raj, it'll help you work through things.\" She makes it sound so simple, like words can just... fix whatever's broken inside me.\n\n*lets out a bitter laugh*\n\nI've tried talking before, you know. Had a few sessions with someone about five years ago when work was stressing me out. Spent weeks going over the same problems, the same feelings, and nothing changed. If anything, I felt worse afterward - like I'd wasted everyone's time, including my own.\n\n*fidgets with wedding ring*\n\nLook, I appreciate that you're trying to help, but I've been living with myself for fifty-four years. I know what works and what doesn't. And talking... well, talking doesn't change the fact that everything good in my life eventually crumbles, does it? It doesn't make me better at my job or a better husband. It just... makes me more aware",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 7,
+      "therapist_utterance": "It sounds like you've tried other approaches before. Can you help me understand what's been happening since you got the exam results? How has this been affecting you day to day?",
+      "patient_response": "*looks up with a furrowed brow, clearly frustrated*\n\nI... I'm sorry, but I think you have me confused with someone else. There are no exam results. I haven't taken any exams - I'm a 54-year-old accountant, not a student. I think maybe you're thinking of a different patient?\n\n*voice becomes slightly agitated*\n\nLook, I know I probably all sound the same to you - middle-aged men falling apart - but I'm here because my marriage is crumbling and I can barely function at work anymore. Not because of some exam.\n\n*shifts in chair, looking uncomfortable*\n\nThis is... this is exactly why I didn't want to do this. I spend twenty minutes trying to explain what's actually wrong, and you're asking me about things that have nothing to do with my life. It's like... like no one actually listens. Sarah doesn't listen when I try to tell her how empty everything feels, my boss doesn't listen when I try to explain why I can't focus, and now...\n\n*trails off, shaking head*\n\nMaybe we should just... can we talk about something else? Like how your day is going or the weather or something? Because clearly there's been some mix-up here, and I'm not sure this is going to work if we can't even get the basic facts straight.",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 9,
+      "therapist_utterance": "When you say you keep making mistakes at work, what kinds of thoughts go through your mind when that happens? What do you tell yourself?",
+      "patient_response": "*stares down at hands, voice getting quieter*\n\nOh, the thoughts... they're not very kind, I suppose. When I catch another error - maybe I've miscalculated someone's tax liability or entered the wrong figures in a spreadsheet - there's this immediate voice that just... it's relentless.\n\n*pauses, seeming to consider whether to continue*\n\n\"Of course you messed up again, Raj. Thirty years and you can't even do basic arithmetic anymore.\" That sort of thing. Or \"This client trusted you with their finances and you're going to cost them money because you're incompetent.\"\n\n*shifts uncomfortably*\n\nBut you know what? Maybe we don't need to dig into all this negative self-talk business. I've read about that in those self-help books Sarah keeps leaving around the house. \"Challenge your negative thoughts,\" \"practice positive self-talk\" - it all sounds very... clinical. Very textbook.\n\n*glances toward the window*\n\nActually, speaking of work, I should probably mention I might need to reschedule our next appointment if we have one. We're coming up on tax season and even though I'm... struggling... I still have deadlines. Clients who need their returns filed. \n\n*clears throat*\n\nHow long have you been doing this kind of work anyway? Therapy, I mean. Must be challenging",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 11,
+      "therapist_utterance": "That's a really painful way to think about yourself - feeling cursed. Let's look at that thought 'everyone else can handle their jobs fine.' Is that something you've observed directly, or might there be evidence that challenges that belief?",
+      "patient_response": "*shifts uncomfortably, looking down*\n\nI... I don't think I said anything about feeling cursed, did I? Though I suppose... *trails off with a hollow laugh* maybe that's not far from the truth.\n\n*rubs temples*\n\nBut you're asking about whether everyone else can handle their jobs fine... Look, I see my colleagues every day. I watch them come in, do their work efficiently, leave on time. They don't sit staring at spreadsheets for twenty minutes because the numbers keep swimming around. They don't have to double and triple-check every calculation because they can't trust their own brain anymore.\n\n*voice getting more agitated*\n\nSarah manages her job at the library just fine - thirty years there and she's never had a supervisor pull her aside for \"concerning performance.\" My neighbor Tom, he runs that contracting business, been doing it for decades without falling apart. Even the new hires at my firm - kids half my age - they pick things up faster than I can process them anymore.\n\n*shakes head*\n\nSo no, I don't think I need evidence to challenge that belief. The evidence is all around me every single day. I'm the one who's broken here. I'm the one who can't keep up anymore. And honestly? Maybe that's just... maybe that's just who I am now. Some people age gracefully, stay sharp - and others just...",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 0,
+        "defensiveness": 8,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 13,
+      "therapist_utterance": "The exam failure is clearly very significant to you. When you think about failing it three times, what does that mean about you as a person in your mind?",
+      "patient_response": "*stops mid-sentence and stares, looking genuinely bewildered*\n\nI... what? What exam? I'm sorry, but I'm really confused now. You keep bringing up this exam that I supposedly failed three times, but I haven't taken any exams. I'm not a student. I'm 54 years old, I've been an accountant for three decades.\n\n*voice becomes strained, almost desperate*\n\nAre you... are you even listening to what I'm saying? Or are you reading from someone else's file? Because this is the third time now that you've mentioned exams and results, and I keep telling you that's not my situation.\n\n*leans forward, looking distressed*\n\nThis is exactly what I was afraid would happen. I finally agree to come here, Sarah practically begs me to give therapy a chance, and now I'm sitting here feeling like I'm talking to a wall. It's like... like I don't even exist. Like my actual problems don't matter because you've already decided what my story is supposed to be.\n\n*voice breaking slightly*\n\nYou know what? Maybe this is just another sign that nothing I do matters. I can't even get a therapist to understand basic facts about my life. If I can't communicate something that simple, how am I supposed to fix anything else?\n\n*looks toward the door*\n\nShould I... should I just leave?",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 0,
+        "defensiveness": 8,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 15,
+      "therapist_utterance": "That's such a heavy conclusion to carry - that you're not good enough and never will be. Has there ever been a time in your life when you accomplished something difficult or overcame a challenge?",
+      "patient_response": "*lets out a long, weary sigh and looks down at hands*\n\nYou know, that's... that's the thing that makes this all so much worse, isn't it? Because yes, there were times. There were actually quite a few times when I thought I had accomplished something meaningful.\n\n*voice becomes increasingly bitter*\n\nI got my CPA certification on the first try - worked nights for two years studying while Sarah was pregnant with... well, we lost that baby, but at the time I thought I was building something. I helped my firm land that big municipal contract about fifteen years ago - worked weekends for months putting together proposals. Even got a small bonus and a handshake from the senior partner.\n\n*shakes head slowly*\n\nBut you see what I mean about nothing good lasting? That contract ended badly - budget overruns, missed deadlines, complaints. The firm barely broke even. And my certification? Well, clearly that didn't prevent me from becoming the liability I am now, did it?\n\n*voice getting quieter, more defeated*\n\nSarah used to say I was good at fixing things around the house. But now the gutters are falling off and I can't even motivate myself to call a repair service, let alone do it myself. Everything I thought I was capable of... it was all temporary. All just... postponing the inevitable realization that I'm fundamentally inadequate.\n\n*looks up",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 0,
+        "defensiveness": 10,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 17,
+      "therapist_utterance": "I'm curious about what makes those past accomplishments feel different to you now. It sounds like there might be a pattern in how you're interpreting your experiences. What would it be like to consider that failing this exam, while painful, doesn't define your entire worth as a person?",
+      "patient_response": "*looks up with a mixture of frustration and exhaustion*\n\nThere you go again with this exam. I... I honestly don't know what to say anymore. Are you testing me somehow? Seeing if I'll just agree with whatever you suggest?\n\n*rubs forehead wearily*\n\nLook, I've heard all this before. Sarah's been saying the same thing for months - \"one setback doesn't define you,\" \"your worth isn't tied to your performance.\" I've read it in those books she leaves around. I've heard it from my doctor when he prescribed the antidepressants that aren't working.\n\n*voice becomes flat, resigned*\n\nBut here's the thing - it's not just one thing, is it? It's a pattern that goes back years now. The mistakes at work getting more frequent, the energy disappearing, watching younger colleagues surpass me. You can call it \"interpreting experiences\" if you want, but some interpretations are just... accurate.\n\n*shakes head slowly*\n\nAnd honestly? Even if you were right - even if failing some hypothetical exam didn't define my worth - what difference would that make? I'd still wake up tomorrow feeling like I'm drowning. I'd still sit at my desk unable to focus. The thoughts would still be there.\n\n*looks toward the window*\n\nI appreciate what you're trying to do, but changing how I think about things",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 0,
+        "defensiveness": 10,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 19,
+      "therapist_utterance": "I hear how stuck you feel in this painful cycle. For our next session, would you be willing to keep track of some of these thoughts when they come up? Just noticing them, not trying to change them yet - we could start there.",
+      "patient_response": "*lets out a dry, humorless laugh*\n\nOh, a thought journal. Of course. I should have seen that coming.\n\n*shifts in chair, looking skeptical*\n\nYou know, Dr. Martinez - my primary care doctor - he suggested the same thing when he put me on the Zoloft. \"Just write down what you're thinking, Raj. Track your moods.\" I tried it for about two weeks. You know what I discovered? That I have the same miserable thoughts approximately every fifteen minutes, and writing them down just made me focus on them more.\n\n*voice becomes more weary*\n\nSarah bought me one of those fancy journals with the prompts - \"Three things you're grateful for today,\" \"One positive interaction you had.\" I filled out maybe four pages before I gave up. Because what's the point of documenting how empty everything feels? It's like... like taking inventory of all the ways you're failing.\n\n*looks down at hands*\n\nBut I suppose... *long pause* I suppose you're going to tell me this is somehow different than what I tried before? That just \"noticing\" thoughts is some breakthrough technique that's going to make a difference?\n\n*meets therapist's eyes briefly*\n\nI mean, I'll probably end up doing it anyway. Sarah will ask how the session went, and I'll feel guilty if I don't at least try whatever homework you give me",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 0,
+        "defensiveness": 10,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 21,
+      "therapist_utterance": "That's completely understandable - you don't have to believe it will change anything right now. Just the willingness to notice is enough to start with. We'll take this one small step at a time. How does it feel to end our session here today?",
+      "patient_response": "*sits back in chair, looking drained*\n\nHow does it feel? \n\n*pauses, staring at the ceiling for a moment*\n\nHonestly? Pretty much the same as when I walked in. Maybe a little more tired. That's... that's probably not what you want to hear, but you asked.\n\n*voice becomes quieter, more resigned*\n\nI keep waiting for that moment Sarah talks about - you know, when something clicks and I feel different. But it's just... more talking about the same dark thoughts, more suggestions I've heard before, more homework I'll probably start and abandon.\n\n*looks toward the door*\n\nThe drive home is going to be the worst part. Sarah will ask how it went, and I'll have to figure out what to say that won't disappoint her completely. She's so hopeful about this, about me getting better. And I'll sit there knowing that nothing really changed, that I'm still the same broken person who can barely function at work.\n\n*stands up slowly, gathering jacket*\n\nBut I suppose... I suppose I'll be back next week. Not because I believe it'll help, but because I promised Sarah I'd give it a real try. And failing at therapy would just be one more thing to add to the list, wouldn't it?\n\n*pauses at the door*\n\nThanks for... well, for listening, I guess. Even if we seem",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 0,
+        "defensiveness": 9,
+        "engagement": 2
+      }
+    }
+  ]
+}

@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Nadia, it's good to see you again. How have you been feeling since our last session?",
+      "therapist_move": "open-ended assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Oh, you know, same old really. I keep telling myself I should be doing better by now, but honestly I feel like I'm just wasting everyone's time here. My daughter keeps asking if I'm okay and I hate that I can't even fake being a good mom anymore. I'm probably just complaining about the same things over and over.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I should be better at this by now, but I'm just taking up space"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I can hear how hard you're being on yourself right now. When you say you're 'wasting everyone's time,' what evidence do you have for that thought?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Well, I mean, look at me. I'm 57 years old and I can't even handle a breakup like a normal person. I should be past all this drama by now, shouldn't I? And here I am, three months later, still falling apart. My ex was probably right when he said I was too much work. Maybe if I wasn't such a mess, he wouldn't have left in the first place.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "Everything he said about me was probably true"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "I notice you're making some pretty harsh judgments about yourself. Let's pause for a moment - is there a specific age by which people 'should' be immune to emotional pain from relationships?",
+      "therapist_move": "challenging cognitive distortion"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I guess when you put it like that, it sounds silly. But I can't shake this feeling that I'm just fundamentally broken somehow. Like there's something wrong with me that makes relationships impossible. I want to believe what you're saying makes sense, but it's hard when the evidence of my life suggests otherwise. Every relationship ends the same way.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 4,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "Maybe they have a point, but my track record speaks for itself"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You mentioned that 'every relationship ends the same way.' Can you help me understand what pattern you're seeing?",
+      "therapist_move": "exploring patterns"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "It's like I get close to someone and then they realize I'm just too much. Too needy, too emotional, too complicated with my ADHD and all my issues. They start pulling away and I can feel it happening, but I don't know how to fix it. Then they leave and I'm left wondering what's so fundamentally wrong with me that nobody can stick around. It's happened so many times now that I'm starting to think I'm cursed or something.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 2,
+        "engagement": 8
+      },
+      "internal_thought": "There must be something deeply wrong with me that drives people away"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "That sounds incredibly painful to experience repeatedly. When you say people realize you're 'too much,' what specific behaviors or needs are you referring to?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I don't know, maybe I ask for too much attention or support? With my ADHD, I sometimes need things repeated or I get overwhelmed and need reassurance. And when I'm stressed about work or my daughter, I probably talk about it too much. My ex used to get this look when I'd start explaining something for the third time, like he was just done with me. I keep replaying those moments and thinking maybe if I had been different, less needy, he would have stayed.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "I keep going over the same moments, trying to figure out where I went wrong"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're carrying a lot of responsibility for the relationship ending. What role do you think your ex played in the communication patterns between you two?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I mean, he tried at first, I guess. But I can see how exhausting I must have been. He had his own job stress and didn't need to come home to me needing constant validation. I suppose he could have been more patient, but honestly, why should he have to deal with all my baggage? There are plenty of women out there who don't come with all these complications. I can't really blame him for wanting something easier.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 2,
+        "engagement": 7
+      },
+      "internal_thought": "He deserved better than what I could offer"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I'm hearing you take on all the responsibility again. Let's try an experiment - if your best friend came to you with this exact situation, what would you tell her about her worth in a relationship?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "That's a good question, and I know what you're getting at. I'd probably tell her that she deserves someone who accepts her as she is, ADHD and all. But it feels different when it's me, you know? I can give good advice to others, but when it comes to my own life, I just see all the ways I fall short. Maybe I'm just making excuses because it's easier than admitting that I'm the problem. If I were really worth loving, wouldn't someone have figured that out by now?",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 8
+      },
+      "internal_thought": "I understand the logic, but it doesn't feel true for me"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You're noticing something important - that you have different standards for yourself than for others. That voice that says 'I'm the problem' - how long has it been with you?",
+      "therapist_move": "exploring core beliefs"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Forever, it feels like. Even as a kid, I remember thinking I was too much for my parents to handle. Too loud, too scattered, too emotional. And then my daughter's father left when she was little, and I thought, well, of course he did. Who wants to deal with a single mom who can barely keep her life together? It's like I have this internal narrator that just confirms over and over that I'm a burden. I wish I could turn it off, but it feels so true most of the time.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 8
+      },
+      "internal_thought": "This voice has been with me so long, it must be telling me the truth"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That voice has been very persistent, hasn't it? Let's examine it more closely - what evidence would we need to see to prove that voice wrong?",
+      "therapist_move": "behavioral experiment setup"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I don't know, maybe if someone actually stayed? But that feels impossible at this point. I'm getting older, I have more baggage, and I'm set in my ways. The dating pool gets smaller and the competition gets younger. Even if I could change that voice, what's the point? I'll probably just end up alone anyway, and maybe that's for the best. At least then I won't hurt anyone else with my neediness.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Why even try when the outcome seems inevitable?"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I hear how hopeless this feels right now. Before our next session, would you be willing to keep a thought record when that 'burden' voice shows up? Just notice it without trying to change it yet.",
+      "therapist_move": "homework assignment"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I suppose I could try, though I'm not sure what good it will do. That voice is pretty constant, so I'd probably be writing all day. But okay, I'll give it a shot. I mean, I'm here, so I might as well do the work, right? Even if it doesn't really change anything in the end. At least I can say I tried when my daughter asks what I'm doing to help myself.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I'll do it, but I don't expect it to make a difference"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I appreciate your willingness to try, even when you're not feeling hopeful about it. That takes courage. How are you feeling about where we are in our work together?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Honestly? Grateful that you listen, but also frustrated with myself that I'm not getting better faster. I feel like I'm going in circles, talking about the same things week after week. I know you're trying to help, and I don't want to waste the opportunity, but sometimes I wonder if I'm just too damaged to fix. Like maybe this is just who I am now - the woman who can't maintain relationships and burdens everyone around her.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 2,
+        "engagement": 7
+      },
+      "internal_thought": "I should be making more progress, but I keep falling back into the same patterns"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "Change often feels slower than we'd like it to, especially when we're in pain. The patterns we've talked about today have been with you for decades - they won't shift overnight. What would be most helpful to focus on in our next session?",
+      "therapist_move": "normalizing and planning"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "Maybe we could look at that thought record, if I actually manage to do it. And I guess I'd like to understand why that voice is so loud and persistent. I know intellectually that I'm probably being too hard on myself, but knowing it and feeling it are two different things. I just want to stop feeling like such a failure all the time, even though I'm not sure that's possible at this stage of my life.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "Maybe if I understand it better, it won't hurt so much"
+    }
+  ],
+  "persona_id": "P010",
+  "severity": "mild",
+  "therapist_orientation": "cbt",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0256",
+  "method": "claude_generated"
+}

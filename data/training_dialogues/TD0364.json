@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good afternoon, Ahmed. I'm glad you decided to come in today. How are you feeling right now, being here?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm not sure why I'm here, honestly. My sister made the appointment and kept pushing me to come. I guess I'm here, but I don't really think this is going to change anything.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "This is just another thing that won't work, but at least I showed up"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like there's some uncertainty about being here, and maybe some doubt about whether this will be helpful. That's completely understandable. Can you tell me what's been going on for you lately?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Everything's falling apart, same as always. My wife left me two months ago, work is just... work. And next week is the anniversary of my brother's accident. I keep thinking about how everything just goes wrong eventually.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Here I go again, talking about the same terrible things that never get better"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds like you're carrying a lot of pain right now - the separation from your wife, the upcoming anniversary of your brother's accident. It makes sense that you'd be feeling overwhelmed.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Yeah, well, that's just how it is for me. Bad things happen and then more bad things happen. I should be used to it by now.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Why am I even surprised anymore? This is just my life"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "It sounds like you've experienced a pattern of difficult experiences, and that's left you expecting more pain. Tell me more about what the separation has been like for you.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "She said I was too negative, too stuck in the past. Maybe she's right - I probably am impossible to live with. I keep going over all the fights we had, all the things I said wrong. I ruined it, like I ruin everything.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I really am toxic to everyone around me"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I hear you blaming yourself quite harshly. It sounds like you're in a lot of pain about the relationship ending. What was it like when she told you those things?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "It felt like confirmation of what I already knew - that I'm damaged goods. The worst part is I could see it coming for months, but I couldn't stop myself from being... me. I just kept waiting for her to realize she deserved better.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I saw this coming and couldn't prevent it because this is who I am"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "It sounds like you were living with this expectation that she would leave, almost waiting for it to happen. That must have been incredibly painful, feeling like you were just waiting for the inevitable.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "That's the thing though - it wasn't really painful because it was inevitable. It's like... when you know something bad is going to happen, you just go numb. I think I was already grieving the relationship while we were still together.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "At least I can admit how empty I felt even before she left"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "That numbness you describe - it sounds like a way of protecting yourself from the pain. You mentioned the anniversary of your brother's accident is coming up. How are those two losses connecting for you?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "It's like I'm cursed or something. First my brother dies in that stupid car accident three years ago, and now Sarah's gone too. Everyone I care about either dies or leaves. Maybe it's better that way - at least I can't hurt them anymore.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I'm poison to everyone I love"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I can hear how much you're hurting, Ahmed. You've experienced profound losses, and it sounds like you're trying to make sense of them by blaming yourself. What would it be like to consider that these painful things aren't because of who you are?",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I appreciate what you're trying to do, but that's just not realistic. Look at the evidence - my brother's dead, my wife left, I'm 47 working as a barista because I can't get my act together. The pattern is pretty clear.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "They're trying to be nice, but facts are facts"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You're pointing to real events, real pain. I'm not asking you to dismiss those experiences. I'm wondering what it's like to carry all of this weight, and how exhausting it must be to feel responsible for so much pain.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "It is exhausting. Sometimes I think about what it would be like to just... not feel responsible for everything anymore. But then I remember that someone has to be accountable, and it's usually me. I can't just pretend I'm not the common denominator in all this mess.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe I could imagine not carrying this weight, but that would be irresponsible"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "There's something important in what you just said - that sometimes you can imagine not carrying all this responsibility. Even for a moment, you can picture what that might feel like. That seems significant.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Maybe for a second, but then reality kicks in. I have to go home to my empty apartment, go to work tomorrow and pretend everything's fine, and next week I have to get through another anniversary of losing my brother. The fantasy doesn't last long.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "I can't afford to get lost in wishful thinking when real life is waiting"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "The weight of all these upcoming challenges feels overwhelming. You're facing the anniversary, adjusting to living alone, managing work - that's a lot for anyone. How do you usually get through difficult anniversaries?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Usually I just try to stay busy, keep my mind occupied. But this year feels different because Sarah isn't there. She used to help me get through it, even when things were bad between us. Now it's just me and my thoughts, and that never ends well.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Without her there to distract me, I'm going to fall apart completely"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "So this anniversary will be the first one without Sarah's support, and that makes it feel even more daunting. You've been through this before though, and you've survived it. That says something about your strength, even when you don't feel strong.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I survived, but barely. And each year it feels like I have less left to give. I'm not sure I'm strong - I think I'm just stubborn. But I guess... I guess I'll figure out how to get through next week somehow. I always do, even when I don't want to.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "I'll endure it because I have to, not because I'm getting better"
+    }
+  ],
+  "persona_id": "P011",
+  "severity": "moderate",
+  "therapist_orientation": "person_centered",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0364",
+  "method": "claude_generated"
+}

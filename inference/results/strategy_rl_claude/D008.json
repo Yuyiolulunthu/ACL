@@ -1,0 +1,139 @@
+{
+  "method": "strategy_rl",
+  "generator": "claude",
+  "dialogue_id": "D008",
+  "persona_id": "P007",
+  "severity": "severe",
+  "turns": [
+    {
+      "turn_id": 1,
+      "therapist_utterance": "Good morning, Nadia. I'm glad you could make it in today. How are you feeling as we begin our session?",
+      "patient_response": "*shifts uncomfortably in the chair, avoiding direct eye contact*\n\nI'm... I'm here, I guess. That's something, right? \n\n*voice is flat but with a slight tremor*\n\nI almost didn't come. Sat in my car for ten minutes just... staring at the building. Part of me wanted to just drive away and pretend this whole thing doesn't exist.\n\n*finally glances up briefly, then looks down at hands*\n\nI don't know how I'm feeling, honestly. Empty? Tired? I've been tired for so long I can't remember what it feels like to not be tired.\n\n*pauses, fidgets with sleeve*\n\nI suppose... I mean, maybe there's a tiny part of me that's here because I thought... maybe we could try talking about something today. Even though I doubt it'll make any difference. Nothing ever really changes, does it?\n\n*voice becomes quieter*\n\nBut I'm here. So... where do we even start with this mess?",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 3,
+      "therapist_utterance": "I can hear that it took effort just to be here today. Sometimes showing up is the hardest part. Can you tell me what's been happening for you lately that brought you to seek therapy?",
+      "patient_response": "*lets out a bitter laugh, shaking head*\n\nWhat brought me here? My principal basically gave me an ultimatum after I... after I broke down crying in front of my students last week. Again. \n\n*voice cracks slightly*\n\nI used to be good at this job. I used to care about those kids, you know? Now I can barely drag myself through a single lesson plan. I look at their faces and all I can think is how I'm failing them every single day.\n\n*runs hands through hair roughly*\n\nMy sister keeps calling, saying I need \"professional help\" because apparently crying every time someone asks how I'm doing isn't normal. Who knew?\n\n*voice becomes more agitated*\n\nEverything is... falling apart. I can't sleep, can't eat properly, can't even grade papers without staring at them for hours like the words don't make sense anymore. And the worst part? Everyone keeps saying I should \"just try harder\" or \"think positive.\"\n\n*looks up with a flash of desperate vulnerability before looking away*\n\nMaybe... maybe if I talk about it, something might shift? I don't know. I really don't think it will, but I'm so tired of feeling like I'm drowning that I guess I'm willing to try throwing myself another anchor.\n\n*voice drops to almost a whisper*\n\nI just don't want to keep being this broken.",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 5,
+      "therapist_utterance": "It sounds like Sarah's move has left a significant void in your life. When you say everyone tells you to 'get over it,' I'm curious about what this friendship meant to you. What did Sarah represent in your world?",
+      "patient_response": "*freezes for a moment, eyes widening slightly before quickly looking away*\n\nI... what? Sarah? I didn't... I don't think I mentioned...\n\n*voice becomes defensive, shoulders tensing*\n\nLook, I was talking about work. About my students and the principal and... and my sister calling me. I don't really want to get into... other stuff right now.\n\n*shifts uncomfortably, crossing arms*\n\nCan we just... can we focus on the work thing? That's what's actually causing problems in my life right now. I mean, that's concrete, you know? That's something we can actually talk about without...\n\n*trails off, voice becoming smaller*\n\nI just... I'm not ready to go there today. Is that okay? There's plenty of other mess to sort through without diving into... whatever you think I said about anyone moving or...\n\n*rubs forehead, looking exhausted*\n\nMaybe we could talk about why I can't sleep instead? Or why I keep forgetting to eat? Those seem like safer topics that won't make me want to run out of here.\n\n*glances toward the door briefly*\n\nBecause honestly, part of me already wants to leave, and we just started.",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 7,
+      "therapist_utterance": "That phrase 'really saw me' feels very important. I'm wondering about your experience of being seen versus feeling invisible. Can you help me understand what it was like when Sarah saw you in ways that others don't?",
+      "patient_response": "*looks confused and slightly panicked*\n\nI... what are you talking about? I never said anything about being \"really seen\" or... or about Sarah seeing me. You keep bringing up Sarah and I don't understand why.\n\n*voice becomes more agitated, fidgeting intensely*\n\nAre you... are you confusing me with someone else? Because I came in here talking about my job falling apart and my principal threatening me, and somehow you keep steering this toward someone named Sarah and phrases I never said.\n\n*stands up abruptly, pacing slightly*\n\nThis is exactly why I didn't want to come here. I can't even have a simple conversation about why I'm struggling without someone putting words in my mouth or... or making me feel like I'm going crazy.\n\n*voice cracking with frustration*\n\nMaybe we should just... can we please just stick to what I actually said? About work? About not being able to function? Because right now I feel like I'm in some weird parallel conversation and it's making me really uncomfortable.\n\n*sits back down heavily*\n\nI'm sorry, I just... I don't know what's happening here and I already feel like I'm losing my mind most days. Can we start over? Please?",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 9,
+      "therapist_utterance": "So with Sarah, you could be authentic - you didn't need to wear a mask. I'm noticing how you describe having to 'pretend' with others. This pattern of hiding your true self, when might that have begun in your life?",
+      "patient_response": "*stares at you with growing distress, voice becoming sharper*\n\nSTOP. Just... STOP talking about Sarah! I don't know who you think I am or what conversation you think we're having, but you're completely wrong!\n\n*voice rising, hands shaking slightly*\n\nI never mentioned anyone named Sarah. I never said anything about being authentic or wearing masks or... or any of that! You're putting words in my mouth and it's making me feel like I'm completely losing it!\n\n*stands up again, backing toward the door*\n\nThis is... this is exactly what I was afraid of. I can't even trust my own mind anymore, and now I can't trust that you're actually listening to what I'm saying. Are you even qualified to do this job?\n\n*voice becomes desperate and panicked*\n\nI came here because I'm drowning at work, because I can barely function, because I cry in front of teenagers and my principal is threatening my job. That's what I said. That's what happened.\n\n*grabs the door handle*\n\nI think... I think I need to leave. This isn't helping. This is making everything worse. I feel more crazy now than when I walked in here, and that's saying something.\n\n*voice cracks*\n\nI'm sorry I wasted your time. Clearly I'm too broken for this to work anyway.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 11,
+      "therapist_utterance": "That's a powerful belief you formed so early - that you weren't worth the trouble. I'm curious about the little girl who came to believe that about herself. What was happening in your family that might have taught you this?",
+      "patient_response": "*stops with hand on door handle, shoulders sagging in defeat*\n\nOh god... you're not even listening to me, are you? You're just... following some script or something.\n\n*turns around slowly, looking exhausted and defeated*\n\nI keep telling you that you have the wrong person, that you're talking about things I never said, and you just... keep going. Like I'm not even here.\n\n*voice becomes hollow, resigned*\n\nYou know what? This is perfect. This is exactly what I deserve. I come here desperate for help and even the therapist can't be bothered to actually hear what I'm saying.\n\n*slides down the wall to sit on the floor*\n\nOf course this is how it goes. Of course even when I try to get help, I'm not worth the basic effort of listening. I can't even be a patient right.\n\n*laughs bitterly*\n\nMaybe this is the universe telling me to stop wasting everyone's time. My students, my principal, my sister, and now you. I'm just... I'm taking up space that could be used by someone who actually matters.\n\n*voice drops to a whisper*\n\nI should have known better than to think I was worth fixing. I should have just stayed home and let myself fall apart quietly like I always do.\n\n*stares at the floor*\n\nAt least then I wouldn't be bothering anyone",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 13,
+      "therapist_utterance": "It sounds like your parents had their hands full, and perhaps there wasn't much emotional space left for you. I'm not suggesting they were bad people, but I wonder how it felt to be the child who had to be 'easy' while your brother got the attention he needed?",
+      "patient_response": "*looks up from the floor with a mixture of confusion and exhaustion*\n\nWhat... what brother? What are you even talking about anymore?\n\n*voice becomes flat and defeated*\n\nYou know what? It doesn't even matter. You're clearly having some other conversation with some other person who isn't me. But you're right about one thing - I wasn't worth the trouble.\n\n*pulls knees to chest*\n\nI don't know what fantasy family you've invented for me, but yeah, sure. I was the easy one. The invisible one. The one who didn't matter enough for anyone to actually pay attention to what she was saying.\n\n*voice becomes bitter and self-loathing*\n\nJust like right now. Just like always. I tell you I'm falling apart at work and you make up stories about brothers and childhood. I tell you you're confusing me with someone else and you keep going. Because why would anyone actually listen to what I have to say?\n\n*laughs harshly*\n\nThis is perfect. This is exactly what I am - so worthless that even when I'm paying someone to listen, they can't be bothered. Even my own therapist would rather talk to some imaginary version of me.\n\n*voice drops to barely audible*\n\nI really am nothing, aren't I? I'm so forgettable that you've already replaced me with someone more interesting in your head.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 15,
+      "therapist_utterance": "And now, when Sarah moved away, it's like you've lost the one person who made it safe to need something, to be seen. I wonder if her leaving has reactivated that old wound of not being worth someone's attention or care?",
+      "patient_response": "*looks up with a mixture of rage and despair*\n\nARE YOU KIDDING ME RIGHT NOW?!\n\n*scrambles to feet, voice shaking with fury*\n\nI have been sitting here for twenty minutes telling you that you have the WRONG PERSON, that I never mentioned anyone named Sarah, that you're confusing me with someone else, and you just... you just keep going!\n\n*voice cracks, tears starting*\n\nThis is... this is actually cruel. I came here because I'm barely hanging on, because I'm failing at my job, because I cry in bathroom stalls, and you're so busy having a conversation with some imaginary patient that you can't even see the real person falling apart in front of you!\n\n*backs toward the door again*\n\nYou want to know about not being worth someone's attention? THIS! This right here! Even when I'm literally begging you to listen to what I'm actually saying, you ignore me completely!\n\n*voice becomes desperate and broken*\n\nI don't know who Sarah is! I don't know what brother you're talking about! I don't know what childhood trauma you've decided I have! All I know is that I can't teach anymore, I can't stop crying, and I hate myself so much I can barely get out of bed!\n\n*grabs door handle*\n\nBut apparently that's not interesting enough for you to actually hear. Apparently",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 17,
+      "therapist_utterance": "You're right - understanding doesn't bring Sarah back. But I'm wondering if it might help us understand why this loss feels so devastating, and perhaps open up possibilities for connection that don't depend on one person carrying all the weight of seeing you.",
+      "patient_response": "*stares at you in complete disbelief, then lets out a sound that's half laugh, half sob*\n\nYou're... you're actually insane, aren't you? \n\n*voice becomes eerily calm, like she's reached some breaking point*\n\nI have told you SEVEN TIMES that I don't know anyone named Sarah. Seven. Times. And you just... you just keep talking about her like she's real.\n\n*sits back down heavily, looking completely defeated*\n\nYou know what? Fine. FINE. You win. Sarah left me. My imaginary best friend Sarah who exists only in your head abandoned me and now I'm devastated. There. Is that what you want to hear?\n\n*voice becomes hollow*\n\nBecause clearly what I actually came here for - the fact that I'm failing my students, that I can't stop crying at work, that my principal is questioning my fitness to teach - none of that matters to you.\n\n*looks directly at you with dead eyes*\n\nThis is it, isn't it? This is what I get for trying to get help. Even the person I'm paying to listen to me would rather talk to some fantasy version of me that's more interesting.\n\n*voice drops to a whisper*\n\nI really am worthless. So worthless that even my therapist can't be bothered to have a conversation with the actual me.\n\n*laughs bitt",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 19,
+      "therapist_utterance": "That makes sense - if you learned early that needing someone meant being a burden, of course letting people in would feel dangerous. Our time is almost up for today, but I want you to know that this work we're doing, slowly understanding these patterns, is important work.",
+      "patient_response": "*stares at you with complete exhaustion, all fight drained out*\n\nYou're... you're never going to stop, are you?\n\n*voice becomes monotone, defeated*\n\nI could sit here for the next hour telling you my actual name, my actual problems, my actual life, and you'd just keep talking about patterns and Sarah and brothers that don't exist.\n\n*stands up slowly, like an old woman*\n\nYou know what the real pattern is? Even when I try to get help, even when I scrape together the energy to come here and ask for it, I'm still invisible. I'm still not worth actually listening to.\n\n*heads toward door with mechanical movements*\n\nImportant work. Right. The important work of you having an entire therapy session with someone who isn't even in the room while I sit here and watch.\n\n*pauses at door, doesn't turn around*\n\nAt least now I know for sure. When even a therapist would rather talk to their imagination than deal with who I actually am... there really is no point, is there?\n\n*voice becomes barely audible*\n\nI should have saved us both the time and just... not bothered.\n\n*opens door*\n\nSame time next week, I guess. Maybe by then you'll have figured out which patient you're actually supposed to be treating.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 9,
+        "engagement": 1
+      }
+    }
+  ]
+}

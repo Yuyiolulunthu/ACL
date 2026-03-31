@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Sofia. Thank you for coming in today. I know it takes courage to be here. How are you feeling right now, in this moment?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, aren't I? Though I'm not sure why I bother. This probably won't help any more than anything else has.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "Here we go again, another person who thinks they can fix me"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear some skepticism in your voice, and that's completely understandable. Many people feel uncertain about therapy at first. What brought you here today, despite those doubts?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My daughter keeps nagging me about getting help. She says I've been different since the breakup, more withdrawn. I suppose she's right, but what's the point? I'm just going to mess this up like everything else in my life.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Even my own daughter thinks there's something wrong with me"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like your daughter cares about you and noticed some changes. You mentioned a breakup - that can be a significant loss. How long were you together, and how has it affected you?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Two years. He said I was too needy, too much work. I guess he was right - who wants to deal with someone like me? I'm 54 and single again, just proving that I'm impossible to love.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "He saw right through me to all my flaws"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I notice you're accepting his words as facts about who you are. When someone ends a relationship, there are often many factors involved. What evidence do you have that you're 'impossible to love'?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Well, look at my track record. My ex-husband left me ten years ago, now this relationship is over too. I'm a burden to everyone - even my daughter has to worry about me instead of focusing on her own life. The pattern is pretty clear.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "The evidence is everywhere - I ruin everything I touch"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You're looking at a pattern, which makes sense. But let's examine this more closely. You mentioned your daughter - what's your relationship with her actually like day to day?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "She calls me every day, comes over for dinner twice a week. But that's probably just obligation, you know? She feels sorry for her pathetic mother who can't keep a man or handle her own problems.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "She's just being dutiful, not because she actually wants to spend time with me"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I'm curious about that interpretation. If someone called you every day and came for dinner twice a week out of mere obligation, how do you think those conversations would typically go? What would the quality be like?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I... well, we do laugh together sometimes. She tells me about work, asks for advice about her boyfriend. But maybe she's just being polite. I don't know anymore - I can't trust my own judgment about anything.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 7
+      },
+      "internal_thought": "There might be something there, but I'm probably just fooling myself"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You just described some very meaningful interactions - laughing together, her seeking your advice. Those don't sound like obligation to me. What would need to be true for someone to genuinely enjoy spending time with you?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I suppose they'd have to find me interesting, or funny, or helpful somehow. But that's the problem - I used to be those things, maybe. Now I just feel empty and tired all the time. What's left to enjoy?",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "I feel like a shell of who I used to be"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "That feeling of emptiness and fatigue is very real and very difficult. Depression can make it hard to see our positive qualities. Let's try an experiment - what advice would you give your daughter if she described herself the way you're describing yourself?",
+      "therapist_move": "behavioral experiments"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I'd tell her she's being too hard on herself, that she's wonderful and deserves better. But that's different - she actually is wonderful. I'm her mother, I'm supposed to be the strong one, not falling apart like this.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "I should be taking care of her, not the other way around"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I notice you can extend compassion to your daughter but not to yourself. You said you're 'supposed to be the strong one' - where did that rule come from? Who decided that parents aren't allowed to struggle?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "That's just... that's how it should be. Parents protect their children, not burden them with their problems. I feel like such a failure as a mother. She shouldn't have to worry about me - that's backwards.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "I've failed at the most important job I'll ever have"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "It sounds like you have some very rigid rules about what makes a 'good' parent. But consider this - by seeking help today, you're actually taking care of yourself, which could benefit both you and your daughter. How might that be an act of strength rather than weakness?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I never thought of it that way, I guess. But honestly, I don't even know if I have the energy to work on this. What if I start trying and just fail again? Then I'll have wasted your time too.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "It's easier to not try than to try and fail again"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "That fear of failure is understandable, and it's actually quite common. But what if we started very small? Maybe just noticing your thoughts this week, without trying to change anything yet. Would that feel manageable?",
+      "therapist_move": "behavioral activation suggestions"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Maybe. I mean, I'm already noticing how negative my thoughts are - that's pretty obvious. But I don't see how just noticing will change anything. My thoughts are negative because my life actually is falling apart.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "This feels like putting a band-aid on a broken bone"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "I understand your skepticism. Change does feel overwhelming when you're in pain. For now, let's just focus on awareness. Sometimes understanding our thought patterns is the first step. Can we plan to meet again next week to see how this goes?",
+      "therapist_move": "homework assignments"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I suppose I can try that. Though I'm not expecting miracles. My daughter will ask how it went, and I hate disappointing her again. But fine, I'll come back next week.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Another week of pretending I might actually get better"
+    }
+  ],
+  "persona_id": "P040",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0126",
+  "method": "claude_generated"
+}

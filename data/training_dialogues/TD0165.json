@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Kevin, thank you for coming in today. I'm glad you're here. How are you feeling right now, in this moment?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm not really sure why I'm here. My wife made the appointment and I just... I guess I showed up. I don't think there's much point to this.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "She probably thinks I'm broken and need fixing"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like coming here wasn't entirely your choice, and that can feel uncomfortable. I hear some uncertainty about whether this will be helpful for you. What would it be like for you if this time together could be worthwhile?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "I don't know. Everything feels... heavy lately. Since the diagnosis, I can't seem to do anything right. I used to be the one who took care of things at home, but now I can barely get out of bed some days.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Maybe if I tell them how bad it is, they'll understand why I'm useless"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That heaviness you're describing sounds really difficult to carry. A chronic illness diagnosis can turn everything upside down. You mentioned not being able to do things right - can you tell me more about what that's been like for you?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I used to handle all the household stuff, the finances, everything. Now I mess up simple things like paying bills on time or even making dinner. My wife has to pick up all my slack and she's already working full time. I'm just... I'm worthless now.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I'm just confirming what everyone already knows about me"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I hear you saying that you feel worthless, and that must be incredibly painful. Before your diagnosis, it sounds like being able to manage the household gave you a sense of purpose and contribution. What has it been like to have that role change so dramatically?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "It's like I lost who I was supposed to be. I keep thinking about how things were just six months ago, and I can't stop going over all the signs I missed, all the things I should have done differently. Maybe if I'd caught it earlier, maybe if I'd taken better care of myself...",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I keep going in circles but I can't stop thinking about it"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It sounds like your mind keeps returning to those 'what if' and 'maybe if' thoughts. That kind of looking back and wondering can be exhausting. When you find yourself in those thoughts, what does that feel like in your body?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Tired. Just... so tired. Like there's this weight on my chest and I can't breathe properly. But then I think, other people deal with chronic illness all the time and they manage fine. What's wrong with me that I can't handle this?",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Everyone else is stronger than me"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "That exhaustion sounds overwhelming, and comparing yourself to others seems to add another layer of pain. I'm wondering - when you think about 'other people' managing fine, do you really know what their inner experience is like? Or might you be seeing their outside while feeling your inside?",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I... maybe you're right about that. I don't really know what other people go through. But I still feel like I should be stronger. My wife tries to be supportive, but I can see it in her eyes sometimes. She's disappointed in who I've become.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe they have a point, but I still think my wife deserves better"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You're noticing something in your wife's eyes that you interpret as disappointment. That must feel very isolating. I'm curious about what it would be like to check that interpretation with her directly, rather than carrying that assumption alone.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I can't do that. What if I'm right? What if she confirms that she's disappointed in me? I'd rather not know for sure. Besides, she's got enough to deal with without me adding more problems to her plate.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "I can't risk finding out the truth"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "So there's this fear that asking might confirm your worst fears, and also a sense that you're already burdening her. It sounds like you're trying to protect both of you, even though it means carrying this uncertainty alone. What's it like to hold all of that by yourself?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Lonely, I guess. Really lonely. But that's probably what I deserve anyway. I mean, look at me - I can't work, I can barely function some days, I'm supposed to be taking care of the house and I'm failing at that too. Why would anyone want to be around that?",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I'm just stating facts about how useless I am"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Kevin, I hear so much pain in what you're saying, and also a lot of harsh judgment toward yourself. You mentioned loneliness and feeling like you deserve it. If a friend of yours was going through what you're going through, would you tell them they deserved to be lonely?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "No, of course not. I'd probably tell them they're being too hard on themselves. But that's different - they wouldn't be as much of a mess as I am. They'd probably handle it better, be stronger about it. I just... I don't know how to be anything other than what I am right now.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I can see the logic but it doesn't apply to me"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "You can extend compassion to a friend, but it feels impossible to offer that same kindness to yourself. Right now, this is who you are - someone dealing with a life-changing diagnosis, grief over lost abilities, and trying to figure out a new way of being. That's not a mess, Kevin. That's human.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I want to believe that, I really do. But when I wake up every morning and I can barely get myself to the kitchen to make coffee, when I see my wife doing everything I used to do... it's hard to feel human. It's hard to feel like anything other than a burden.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "They're trying to help but they don't understand how bad this really is"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "Those mornings sound really difficult, and witnessing your wife taking on what used to be yours must be painful in a way that's hard to put into words. As we near the end of our time today, I'm wondering what it's been like to share these feelings with me.",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Strange, I guess. I don't usually talk about this stuff. It feels weird to say it all out loud, but maybe... maybe not as terrible as I thought it would be. Though I'm not sure anything's really changed. I still have to go home and face all the same problems.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Nothing's actually different, I still have to deal with everything"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "You're right that the external circumstances are still there. And it sounds like talking about these feelings was less terrible than expected, even if it felt strange. Would you be open to continuing to explore these feelings and experiences together in another session?",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I... yeah, I think so. I mean, I'm not expecting miracles or anything, but maybe it's worth trying again. My wife will probably be happy to hear I'm willing to come back. I just hope I don't disappoint you like I disappoint everyone else.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "At least if I keep coming, my wife might think I'm trying"
+    }
+  ],
+  "persona_id": "P029",
+  "severity": "moderate",
+  "therapist_orientation": "person_centered",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0165",
+  "method": "claude_generated"
+}

@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Grace, it's good to see you today. I'm wondering how you're feeling as we begin our session together?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I guess that's something. Though I'm not really sure why I keep coming back. It feels like we just talk in circles and nothing really changes. I had a particularly rough week, but then again, most of my weeks seem rough lately.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "Another session where I'll probably just complain and nothing will get better"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear you expressing some doubt about our work together, and also that this week has been particularly difficult for you. It sounds like you're carrying a lot of weight right now.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Weight is a good word for it. Sometimes I feel like I'm drowning in it all. Work has been demanding, and then there's the usual struggles with my ex about the kids. I try to be present for them, but I worry they can see right through me to how empty I feel inside. Maybe it would be better if I wasn't around to mess things up.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "I shouldn't be telling her this, but the words just keep coming out"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "Grace, I'm really hearing the pain in your voice right now. You mentioned feeling empty inside and worrying about your children seeing that. That sounds incredibly painful and isolating.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "It is isolating. I feel like I'm pretending to be okay all the time, especially at work. Everyone there thinks I'm the reliable one, the one who has it together. If they knew how often I cry in the bathroom or how I have to check the same transactions over and over because I can't focus, they'd probably think differently. But then again, maybe they already do and they're just too polite to say anything.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 2,
+        "engagement": 6
+      },
+      "internal_thought": "Why am I sharing so much? She's going to think I'm pathetic"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're working so hard to maintain this facade of being okay, while inside you're struggling with focus and overwhelming emotions. The checking behaviors you mentioned - can you tell me more about what that's like for you?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "The checking... it's gotten worse since everything happened. I'll count the money three, sometimes four times before I'm satisfied it's right. My manager hasn't said anything yet, but I know it slows me down. It's like my brain won't trust itself anymore. I used to be so confident in my work, but now everything feels uncertain. Even simple tasks feel like they could go wrong at any moment.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "She's going to think I'm losing my mind with all this checking"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "Your brain not trusting itself anymore - that's such a powerful way to describe what you're experiencing. It sounds like the loss you went through really shook your sense of certainty about things.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "The miscarriage changed everything. I thought I was past wanting more children, but when it happened, it felt like the universe was telling me I don't deserve good things. My ex said maybe it was for the best since we were already divorced, and maybe he's right. Maybe I would have just messed up another child's life. I can barely handle the two I have.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 2,
+        "engagement": 7
+      },
+      "internal_thought": "I'm such a failure as a mother, I can't even carry a pregnancy to term"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "Grace, I can hear how much pain you're carrying around this loss, and how you've internalized some very harsh judgments about yourself. Your ex's comment sounds particularly hurtful.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "His words hurt, but maybe they were honest. I mean, look at our marriage - I drove him away too. He used to say I was too much, too needy, always worrying about everything. And now with the kids, I see them getting frustrated with me when I ask them to check their homework twice or when I call to make sure they got to their dad's safely. I'm turning into this anxious, clingy person that nobody wants to be around.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Everyone gets tired of me eventually, even my own children"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I'm hearing you take on so much responsibility for the end of your marriage and for how others respond to you. It sounds like you're viewing your care and concern for your children through a lens of being 'too much' rather than seeing it as love.",
+      "therapist_move": "gentle challenge through reflection"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I suppose you could call it love, but it doesn't feel loving when I see my daughter roll her eyes when I ask her to text me when she gets somewhere safe. It feels suffocating, even to me. But I can't seem to stop myself. What if something happens and I wasn't careful enough? What if I lose them too? I know logically that my checking and worrying won't prevent bad things, but I can't seem to turn it off.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "She's trying to reframe this, but she doesn't understand how exhausting it is to live in my head"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You're describing this constant tension between your logical mind knowing that checking and worrying won't prevent loss, and this deeper part of you that feels compelled to keep trying to control outcomes. That sounds exhausting.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Exhausting is exactly right. I'm tired all the time, but then I can't sleep because my mind won't stop racing through all the things that could go wrong. And when I do sleep, I have these dreams about the baby I lost, or about something happening to my kids. I wake up feeling like I've been hit by a truck. Some days I wonder if it's worth getting out of bed at all.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 2,
+        "engagement": 6
+      },
+      "internal_thought": "I shouldn't admit how dark my thoughts get, but I'm so tired of pretending"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Grace, you've shared so much with me today about the depth of your pain and exhaustion. I want you to know that your willingness to be here, to keep talking, even when it feels pointless - that takes courage.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Courage feels like too generous a word. Most days it feels more like stubbornness or just not knowing what else to do. I keep coming here because my sister says I should, and because maybe there's a tiny part of me that hopes something might shift. But honestly, I leave most sessions feeling just as stuck as when I arrived. Maybe that's just how it's going to be for me.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "I want to believe therapy can help, but nothing really changes week after week"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That tiny part of you that hopes something might shift - I hear that, even alongside your frustration with feeling stuck. Your sister's encouragement matters, and so does that small flame of hope, however dim it might feel right now.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess that's something. Though some weeks that flame feels more like a dying ember than actual hope. Like this week - I had a moment where I thought maybe I was feeling slightly better, and then my ex made some comment about how I'm still 'dealing with my issues' when I asked him to confirm pickup times for the kids. It just reinforced that nothing really changes. I'm still the same anxious, broken person I was months ago.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Even when I have a good moment, reality comes crashing back in"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "It sounds like that comment from your ex really knocked you back down just when you were starting to feel a glimmer of something different. That's so painful when we're already vulnerable. As we wrap up today, I'm wondering what it was like for you to share all of this with me?",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Sharing it feels both relieving and terrifying, if that makes sense. Part of me feels lighter for having said it all out loud, but another part worries I've revealed too much, that you're probably thinking what everyone else thinks - that I'm just a mess who can't get her life together. I'll probably spend the rest of the day replaying everything I said and wondering if I should have kept my mouth shut.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Now she knows how broken I really am, and she's probably judging me just like everyone else"
+    }
+  ],
+  "persona_id": "P006",
+  "severity": "mild",
+  "therapist_orientation": "person_centered",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0231",
+  "method": "claude_generated"
+}

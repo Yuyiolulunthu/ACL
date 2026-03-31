@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Leo, thank you for coming in today. I'm wondering how you've been feeling since our last session, and what's been on your mind lately.",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I've been thinking about Dad a lot again. It's been over a year now, and I keep telling myself I should be past this, but I'm not. Sarah keeps asking if I'm okay, and I just say yes because what else am I supposed to say? That I'm still falling apart?",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I should be stronger than this by now, everyone else moves on"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're carrying a lot of weight right now - both the grief for your father and the pressure you're putting on yourself to be 'past it.' When you say Sarah keeps asking if you're okay, I'm hearing that she cares about you and notices you're struggling.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "She does care, I know that logically. But sometimes I wonder if she's just asking because she feels obligated to, you know? Like she's stuck with me and my baggage. I mean, who wants to be engaged to someone who can barely function some days?",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "She's probably getting tired of dealing with my problems"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "I can hear how much pain you're in, and how hard it is to trust that Sarah's care is genuine. Grief doesn't have a timeline, Leo. The fact that you're still hurting a year later doesn't mean there's something wrong with you.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I just feel like I'm broken somehow. Everyone else at work seems to handle their problems fine, and here I am having panic attacks in the supply closet. Yesterday I had to excuse myself from a patient because my hands were shaking so badly.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I'm failing at everything, even my job"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "That sounds terrifying and overwhelming. Having panic attacks at work must feel so isolating, especially when you're trying to care for patients. Can you tell me more about what was happening before your hands started shaking?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I was doing a routine cleaning, and the patient mentioned their father had just passed away. Something about that just hit me, and suddenly I couldn't breathe. But see, that's exactly what I mean - a normal person would offer condolences and move on. Instead, I fall apart.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "Any competent person would have handled that better"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "Leo, what you experienced sounds like a very human response to grief being triggered unexpectedly. Your heart recognized the pain of loss, and that's not weakness - that's your capacity for empathy and connection, even in the midst of your own pain.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Maybe, but it doesn't change the fact that I can't do my job properly anymore. And it's not just work - I can't sleep, I can't focus, and I feel like I'm just going through the motions with Sarah. She deserves someone who can actually be present.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I keep failing everyone who depends on me"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You're describing feeling disconnected from the things that matter to you - your work, your sleep, your relationship with Sarah. When you say you're 'going through the motions,' what does that feel like for you?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "It's like I'm watching my life happen from the outside. I say the right things, I do what I'm supposed to do, but nothing feels real anymore. And then I feel guilty because Sarah is trying so hard to help, and I can't even pretend to be the person she fell in love with.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "I'm not the same person anymore and I don't know how to get back"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "That sounds so lonely and exhausting - feeling like you're performing your own life while being disconnected from it. The grief and trauma of losing your father has changed you, and that makes sense. You don't have to be the same person you were before.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "But what if this is just who I am now? What if I never get back to being someone worth being around? I keep thinking about all the ways I let my dad down before he died, and now I'm doing the same thing to Sarah.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "I'm just repeating the same patterns of failure"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I hear you carrying so much guilt and fear about letting people down. When you think about your relationship with your father, what comes up for you? What does 'letting him down' mean to you?",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I should have visited more, called more. The last few months he was sick, I was so caught up in work stress and wedding planning that I didn't spend enough time with him. Now I can't fix that, and I'm making the same mistakes with Sarah.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I always prioritize the wrong things until it's too late"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "The regret you're carrying sounds so heavy, Leo. It's understandable that you wish you'd had more time with your father. I'm curious - if your father could see you now, struggling with this grief and guilt, what do you think he would want you to know?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "He'd probably tell me to stop being so hard on myself, but that's easy to say. The reality is I failed him when it mattered, and now I'm failing Sarah too. She keeps trying to plan the wedding, and I can barely participate. What's the point of getting married if I can't even be a decent partner?",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "Even Dad's hypothetical advice can't change what I did wrong"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're holding yourself to an impossible standard - both as a son and as a partner. The wedding planning feels overwhelming when you're grieving, and that's completely understandable. Have you been able to share any of these feelings with Sarah?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Some of it, but I don't want to burden her more than I already have. She's been so patient, but I can see it wearing on her. Sometimes I think she'd be better off without me. At least then she could find someone who isn't completely damaged.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I'm just dragging her down with me"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "Leo, I can hear how much you love Sarah in the way you're trying to protect her, even from yourself. The grief and depression you're experiencing don't make you damaged or unworthy of love. As we wrap up today, what feels most important for you to hold onto as you leave here?",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I don't know. Maybe that it's okay to not be okay right now? Though honestly, I'm not sure I believe that yet. I guess I'll keep trying to show up, even when it feels pointless. That's about all I can manage.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I want to believe things can get better, but it still feels impossible"
+    }
+  ],
+  "persona_id": "P017",
+  "severity": "moderate",
+  "therapist_orientation": "person_centered",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0387",
+  "method": "claude_generated"
+}

@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Robert. I'm glad you decided to come in today. How are you feeling right now, and what brought you here to see me?",
+      "therapist_move": "opening assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Well, my wife moved out last month and my kids aren't talking to me. I suppose I should be doing something about it, but honestly I don't see the point. Everyone keeps telling me I need help, so here I am.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "This is probably just another person who'll give up on me eventually"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you've experienced some significant losses recently with your separation and the distance from your children. That must be incredibly painful. When you say you don't see the point, what thoughts go through your mind about getting help?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "I keep thinking about how I messed everything up with Sarah and the kids. It's always the same thoughts going around and around - how I wasn't there enough, how I let my drinking get in the way, how I said things I can't take back. I can't stop thinking about it, but thinking about it doesn't change anything.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "These thoughts never stop, no matter what I do"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "Those repetitive thoughts about what went wrong sound exhausting and painful. It's understandable that you'd feel stuck when your mind keeps cycling through the same regrets. On a scale of 1 to 10, how much would you say these thoughts interfere with your daily life?",
+      "therapist_move": "psychoeducation about depression"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Probably an 8 or 9. I can barely focus at work anymore. I mean, I go through the motions, but my head's not really there.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "Even at work I can't escape from my own head"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "That level of interference is really significant, Robert. It sounds like these thoughts have a powerful grip on you. I'm curious - when you have the thought 'I messed everything up,' what evidence comes to mind that supports that belief, and is there any evidence that might contradict it?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Evidence that supports it? Where do I even start? I chose work over family dinners, I drank too much when I was stressed, I lost my temper with the kids. As for evidence against it... I mean, I provided for them, I guess. But that's what you're supposed to do anyway. That's just basic responsibility, not something special.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "Even the good things I did were just what anyone would do"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I notice you quickly dismissed providing for your family as 'just basic responsibility.' Is it possible that you're being harder on yourself than you would be on someone else in your situation? What would you tell a friend who was going through a similar separation?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I'd probably tell them that everyone makes mistakes, that they're not a terrible person. But it's different when it's me, you know? I should have known better. I'm 57 years old - I should have figured out how to be a decent husband and father by now. Instead, I'm sitting here talking to a therapist because I couldn't handle my own life.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I'm too old to be this much of a failure"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You mentioned that you'd be more compassionate to a friend, but you hold yourself to a different standard. This sounds like what we call a 'double standard' - where we're much harsher on ourselves than others. What do you think makes it so difficult to extend that same compassion to yourself?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I don't know, maybe I feel like I should have learned from my father's mistakes. He wasn't around much either, and I swore I'd be different. But here I am, repeating the same patterns. It's like I'm destined to let people down no matter what I do.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I'm just like my father, which means I'll never change"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're carrying a lot of pain about repeating patterns from your childhood. When you say you're 'destined to let people down,' that's a very absolute way of thinking. Can you think of any times, even small ones, when you didn't let someone down?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I mean, there are probably some instances, but they don't really count when you look at the bigger picture. Sure, maybe I helped a coworker fix his car last week, but that doesn't make up for twenty years of putting work before family. The good things feel so small compared to all the damage I've done.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Any good I do is just a drop in the ocean compared to my failures"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I hear you minimizing the positive actions, like helping your coworker, while magnifying the negatives. This is actually a common pattern in depression called 'mental filtering.' What if we tried an experiment - for the next week, could you notice and write down one small positive action you take each day, without dismissing it?",
+      "therapist_move": "behavioral experiments"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I suppose I could try that, though I'm not sure what the point would be. Even if I write down some good things, it's not going to change the fact that my marriage is over and my kids don't want to see me. But I guess it couldn't make things worse.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I'll try it but it won't actually change anything important"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I appreciate your willingness to try, even while feeling skeptical. That skepticism makes sense given how much pain you're in right now. Along with noticing positive actions, I'm wondering if we could also start to notice when those 'messed everything up' thoughts arise and what triggers them. Would you be open to that?",
+      "therapist_move": "homework assignments"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I guess so, but honestly those thoughts are pretty much constant. It's not like they need much of a trigger anymore. Sometimes I wake up and they're already there, you know? Like my brain just automatically goes to that place.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "These thoughts are like a prison I carry with me everywhere"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That sounds incredibly draining, Robert - to wake up already carrying that weight. As we wrap up today, I want to acknowledge the courage it took to come here and be so honest about your pain. Before our next session, try the positive action log and notice when those automatic thoughts kick in. Even just observing them is a first step.",
+      "therapist_move": "summarize and plan next steps"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Yeah, I'll give it a shot. Though I have to be honest, I'm not holding my breath for any major breakthroughs. I've been stuck in this pattern for so long, I'm not sure anything can really change it. But I said I'd try, so I'll try.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I'll go through the motions but I don't expect this to actually help"
+    }
+  ],
+  "persona_id": "P022",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0031",
+  "method": "claude_generated"
+}

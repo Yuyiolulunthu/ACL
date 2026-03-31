@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "David, I'm glad you decided to come in today. I know this might not be easy for you. How are you feeling right now, being here?",
+      "therapist_move": "establishing rapport"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Don't really know why I'm here. My girlfriend made me come.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 8,
+        "engagement": 1
+      },
+      "internal_thought": "This is pointless. I shouldn't be here."
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like coming here wasn't your choice. That can make it feel even more difficult. What do you think your girlfriend was hoping for when she suggested you come?",
+      "therapist_move": "exploring motivations"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "She thinks talking will fix everything. It won't.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "Nothing can fix this mess I am."
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "You seem pretty certain that talking won't help. I'm curious about what's led you to feel so sure about that. Have you had experiences with trying to talk through problems before?",
+      "therapist_move": "exploring patterns"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Yeah. Talked to my buddy Mike about stuff. Then he moved away.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Even Mike left. Everyone leaves eventually."
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "Mike was your friend who recently moved away. It sounds like he was someone you could open up to, and then he left. That must have been really painful, especially after you'd trusted him with personal things.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Shouldn't have trusted him. Should've known better.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 0,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "I'm an idiot for thinking someone would stick around."
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You're blaming yourself for trusting Mike, as if you should have predicted he would leave. I wonder if this pattern of self-blame when relationships end is something that goes back further in your life. What was it like for you growing up when people you cared about weren't available?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Don't want to talk about that stuff.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 9,
+        "engagement": 1
+      },
+      "internal_thought": "Not going down that road. Too much pain there."
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I notice you shut down when I brought up the past. That's understandable - sometimes looking backward feels too overwhelming. But I'm wondering if your reluctance to go there might be connected to how you're protecting yourself now, like with Mike, and even here with me.",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I'm not protecting myself. I just don't see the point.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 0,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "They think they know me but they don't."
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You say you don't see the point, but I'm struck by how quickly you dismissed my observation about protection. It's almost like there's a part of you that needs to reject help before it can reject you. Does that resonate at all?",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Maybe... I don't know. People always leave anyway.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "They might be onto something but it doesn't matter."
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "There's something important in what you just said - 'people always leave anyway.' It sounds like you've learned to expect abandonment, maybe as a way to brace yourself for the inevitable pain. But I'm wondering what it costs you to live with that expectation.",
+      "therapist_move": "exploring unconscious motivations"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Costs me? I'm already a burden. At least this way I don't drag people down longer than I have to.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "I'm just making everyone's life worse by being in it."
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "David, you see yourself as a burden, someone who drags others down. I'm hearing how much pain you're in, carrying that view of yourself. But I'm also noticing how this belief might serve as armor - if you're convinced you're a burden, you don't have to risk hoping that someone might actually want to stay.",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Hope just makes it hurt more when they go.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "Why set myself up for more pain?"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "So hope feels dangerous to you because it opens you up to disappointment. That makes sense given what you've experienced. We're going to need to explore this more, this tension between your need for connection and your fear of being hurt again. Would you be willing to continue working on this next week?",
+      "therapist_move": "planning next steps"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess. Don't know if it'll help though.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "Another week of this. Nothing's going to change."
+    }
+  ],
+  "persona_id": "P036",
+  "severity": "severe",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0290",
+  "method": "claude_generated"
+}

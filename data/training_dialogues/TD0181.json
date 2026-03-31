@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Erik. I notice you seem a bit hesitant today. How are you feeling about being here?",
+      "therapist_move": "exploring resistance"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm fine, I guess. I shouldn't have come here today though. I'm probably just wasting your time like I do with everyone else.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "I already regret coming here. This therapist probably thinks I'm pathetic."
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like there's a part of you that believes you're a burden to others. I'm curious about that feeling - when did you first notice this pattern of thinking you waste people's time?",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "I don't know, maybe always? My parents are retired now and they don't really have anything else to do, so they just... tolerate me being around. It's not like they actually want me there.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Even my own parents just put up with me out of obligation."
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "You mentioned your parents' retirement - that sounds like it might have been a significant change for your family. How has their transition affected your relationship with them?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Yeah, it's weird. They used to have their own lives, their own purposes. Now they're just... there. And I'm still living with them like some kind of failure who can't make it on his own.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "I'm 22 and still living at home. What kind of adult does that make me?"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I hear you describing yourself as a failure, but I'm wondering if there might be more complexity to your situation. What was it like for you when your parents first retired?",
+      "therapist_move": "identifying patterns across relationships"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "It was confusing, I guess. They suddenly had all this time and attention, but it felt suffocating. Like they were watching me, waiting for me to do something with my life. But what's the point? Nothing ever changes no matter what I do anyway.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "They're probably disappointed in me just like everyone else."
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "That sense of being watched and evaluated sounds quite painful. I'm noticing how you seem to anticipate disappointment from others. What do you imagine your parents are thinking when they look at you?",
+      "therapist_move": "exploring unconscious motivations"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Probably that I'm a waste of space. I mean, here I am in graduate school but I can barely get out of bed most days. They probably wish they had a different son, one who actually accomplishes things.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I can see it in their eyes - the disappointment, the regret."
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "Erik, you're describing yourself through what you imagine to be your parents' eyes, but I'm curious about your own voice in this. What would it mean to you if your parents did see you as worthwhile?",
+      "therapist_move": "examining defense mechanisms"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I... I don't know. It probably wouldn't last anyway. If something good happens, it never lasts. Maybe they'd see something decent in me for a moment, but then I'd just disappoint them again.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Even if they did care, I'd just mess it up eventually."
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I notice how you protect yourself from hope - as if expecting disappointment keeps you safe somehow. What do you think might happen if you allowed yourself to believe you deserve good things?",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I'd just get hurt worse when reality hits. Look, I appreciate what you're trying to do here, but I've been down this road before. Hope is just setting myself up for a bigger fall.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "This therapist is trying to fill me with false hope just like the others."
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "Your resistance to hope feels protective, and that makes sense given what you've experienced. I'm wondering about the early relationships that taught you that hoping was dangerous - perhaps we could explore those together?",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Maybe... I mean, I guess I used to get excited about things when I was younger. But then things would always go wrong, or people would let me down. After a while, you just learn to keep expectations low.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Should I really be opening up about this? It probably won't help anyway."
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That young part of you that used to get excited - he's still there, even if he's learned to stay hidden for protection. What was it like for that younger Erik when people let him down?",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "He was probably too much for people. Too needy, too emotional. I remember always asking my parents for attention and they'd get this look... like I was bothering them. So I learned to just be quiet and not ask for anything.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "I can still feel how small and unwanted that made me feel."
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That little boy learned that his needs were too much, that expressing them led to rejection. I can see how that shaped your belief that people only tolerate you. How does it feel to connect with that part of your story?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "It feels... heavy. And kind of pointless, honestly. I mean, knowing why I'm messed up doesn't really change anything, does it? I'm still the same person who can't function properly.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Understanding this doesn't magically fix me. I'm still broken."
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I hear your doubt about whether understanding can lead to change. That skepticism itself might be another way that younger part of you learned to protect himself from disappointment. We're coming toward the end of our time today - what has it been like to share this with me?",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Honestly? Exhausting. I keep waiting for you to get that look my parents used to give me, like I'm too much work. But you haven't yet, which is... confusing.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe this therapist is just better at hiding their annoyance with me."
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "That expectation of rejection is so strong that even when it doesn't happen, it feels confusing rather than reassuring. This pattern we've explored today - between you and your parents, and now between us - this is important work. What would it be like to continue exploring this next week?",
+      "therapist_move": "identifying patterns across relationships"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I guess I could come back. Though I'm not sure it's really helping. I still feel just as tired and worthless as when I walked in here. But maybe... maybe it's worth trying again, even if nothing changes.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I'm probably just fooling myself that this could help, but I don't know what else to do."
+    }
+  ],
+  "persona_id": "P018",
+  "severity": "moderate",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0181",
+  "method": "claude_generated"
+}

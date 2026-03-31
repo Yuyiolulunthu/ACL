@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Victor. Thank you for coming in today. I know it's been a few weeks since your last session. How have you been feeling since we last spoke?",
+      "therapist_move": "opening assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I've been... well, about the same I guess. The days just keep blending together since I stopped working. I keep thinking I should be feeling better by now, but honestly, I feel like I'm just wasting everyone's time - yours included. My ex-wife keeps asking if I'm 'getting help' like it's some magic fix, but nothing really changes.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Here I am again, pretending this will help when deep down I know it won't"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear that you're feeling stuck and questioning whether therapy is helpful. Those feelings are understandable, especially when you're going through such a significant life transition. You mentioned the days blending together - can you tell me more about what a typical day looks like for you now?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "A typical day? Well, that's the problem - there's nothing typical about it anymore. I wake up around 8 or 9, sometimes later, and just... exist. I used to have structure, purpose, deadlines that mattered. Now I make coffee, read the news, maybe watch some TV. The kids are with me every other weekend, and those are the only times I feel like I have any reason to get dressed properly. It's pathetic really, a 45-year-old man with nothing to show for his life.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "Look at me, complaining about having free time when people would kill for retirement"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "Victor, I notice you're being quite hard on yourself - calling yourself 'pathetic' and saying you have 'nothing to show' for your life. After 20 years as an accountant and raising children, that seems like a harsh assessment. What thoughts go through your mind when you wake up in the morning?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "The first thing I think? 'Another day of nothing.' Then usually something like 'what's the point of getting up?' I know it sounds dramatic, but that's honestly what goes through my head. I used to wake up knowing exactly what needed to be done, who was counting on me. Now? Nobody needs me for anything important. Sure, I raised kids, but they're practically adults now and my ex-wife has made it clear she's better off without me.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 7
+      },
+      "internal_thought": "Why am I even sharing this - it just confirms how pathetic I am"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "Those morning thoughts - 'another day of nothing' and 'what's the point' - sound really painful and overwhelming. I'm wondering though, when you say 'nobody needs me for anything important,' could we examine that thought? What evidence do you have that supports this belief, and what evidence might contradict it?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Evidence that contradicts it? I mean, I suppose my kids still call me sometimes, but they call their mother more. They need rides occasionally or help with something practical, but that's not the same as being truly needed. At work, I had people depending on me for accurate reports, deadlines, financial decisions that actually mattered. Now the most important decision I make is what to have for lunch. You're trying to get me to see some silver lining, but honestly, the evidence is pretty clear that I've become irrelevant.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "They're doing that therapist thing where they try to make me see the positive, but they don't understand"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I can see how the transition from having clear professional responsibilities to retirement has left you feeling like your value has diminished. But I'm curious about something - you mentioned your children still call you and ask for help. Even if it feels 'just practical,' what might it mean that they choose to reach out to you when they need something?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I suppose... I mean, they could ask their mother or figure it out themselves. But when my son needed help with his taxes last month, he did call me first. And my daughter asks my opinion about her job sometimes. But see, this is what I mean about nothing lasting - these moments feel good for about five minutes, then I go right back to feeling useless. It's like I get these little glimpses of mattering, but they just make the emptiness worse because they remind me of what I used to have consistently.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 4,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "I can admit they need me sometimes, but it just makes me feel worse about everything else"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "That's a really important insight, Victor - that you do have these moments where you matter to your children, but then you find yourself dismissing them or focusing on how temporary they feel. This sounds like what we call 'discounting the positive' - a thinking pattern where good experiences get minimized. What do you think might happen if we worked on noticing and holding onto those positive moments a bit longer?",
+      "therapist_move": "psychoeducation about depression"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Honestly? I think I'd just be setting myself up for disappointment. When I try to hold onto good feelings, they slip away anyway, and then I feel even more stupid for believing things might actually get better. It's like... why get excited about a sunny day when you know it's going to rain tomorrow? I've learned it's better to keep expectations low. At least that way I'm not constantly let down by reality. My marriage taught me that lesson pretty thoroughly.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "Here they go trying to fix my thinking, but my thinking is based on experience"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "It sounds like your divorce was particularly painful and taught you that hoping for good things can lead to hurt. That makes sense as a protective strategy. But I'm wondering - if keeping expectations low was meant to protect you from disappointment, how is that working for you now? Are you feeling less pain, or are you maybe trading one kind of pain for another?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "That's... that's actually a fair point. I mean, I'm not exactly feeling great keeping expectations low either. I wake up every day expecting nothing good to happen, and surprise - nothing good does happen, or when it does, I don't let myself enjoy it. So I guess I'm in pain either way. But at least this pain is predictable. I know what to expect from disappointment and emptiness. Hope? Hope is terrifying because I know how much it hurts when it gets crushed.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 8
+      },
+      "internal_thought": "They're making me think about things I don't want to think about, but maybe they have a point"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "Victor, what you just said - that you're in pain either way but at least the current pain is predictable - that shows real self-awareness. You're recognizing that your current coping strategy isn't actually eliminating pain, it's just making it familiar. I wonder if we could think of a small experiment - not asking you to suddenly become hopeful, but maybe just noticing when those moments with your kids happen without immediately pushing them away?",
+      "therapist_move": "behavioral experiments"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I suppose I could try that, but I don't know how to just 'not push them away.' It's like an automatic reaction - something good happens and immediately my brain goes 'yeah, but...' or 'this won't last' or 'don't get used to this.' I've been doing this for so long, especially since the divorce, that I don't even know what it would feel like to just... let a good moment be good. It feels almost dangerous, like I'm setting myself up to be blindsided again.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 7
+      },
+      "internal_thought": "I want to try but I'm scared of what happens if I let my guard down"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That automatic 'yeah, but...' reaction makes perfect sense given what you've been through. What if we started even smaller than trying to hold onto good moments? What if you just tried to notice when that 'yeah, but' voice kicks in? Not changing it, not fighting it, just becoming aware of it. Like a scientist observing your own thoughts. Would that feel manageable?",
+      "therapist_move": "homework assignments"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Just noticing? I guess that doesn't sound too threatening. Though knowing me, I'll probably mess that up too or forget to do it half the time. But yeah, I can try to catch myself when I do the 'yeah, but' thing. I probably do it more than I realize. Actually, I just did it right now, didn't I? 'I guess I can try' immediately followed by 'knowing me, I'll probably mess it up.' It's like I can't just agree to something without adding a disclaimer about how I'll fail at it.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 8
+      },
+      "internal_thought": "At least I can see the pattern, but that doesn't mean I can change it"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Exactly! You just caught yourself doing it in real time - that's actually remarkable awareness, Victor. That's the kind of noticing we're talking about. For our next session, just try to catch those moments when you can. No pressure to change them, just observe. We have a few minutes left - how are you feeling about what we've discussed today?",
+      "therapist_move": "summarize"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I feel... I don't know, maybe slightly less hopeless? But also scared that I'm just setting myself up for another cycle of disappointment. Part of me thinks this awareness stuff might actually help, but then there's this voice saying 'you've tried everything before and nothing works, why would this be different?' I guess I'm willing to try the noticing thing, but I'm not expecting miracles. At least talking about it today didn't make me feel worse, which is something, I suppose.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 4,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "I want to believe this could help but I've been disappointed so many times before"
+    }
+  ],
+  "persona_id": "P035",
+  "severity": "mild",
+  "therapist_orientation": "cbt",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0430",
+  "method": "claude_generated"
+}

@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Erik. I'm glad you decided to come in today. How are you feeling right now, in this moment?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm okay, I guess. I mean, I'm here, so that's something. Though honestly, I'm not really sure why I bothered coming.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I shouldn't have come here today"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like part of you wanted to be here, and another part is questioning that choice. That ambivalence makes sense - it can be really hard to reach out when you're struggling.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Yeah, I suppose. My parents keep asking if I'm okay, and I just got tired of pretending everything's fine. But talking about it just makes me feel more pathetic.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "I'm too weak to cope with this on my own"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "You mention feeling pathetic for needing to talk. That sounds like you're being really hard on yourself. What would you say to a friend who was going through something similar?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I don't really have friends to worry about that. But I guess I'd tell them it's normal or whatever. It's different when it's me though - I should be able to handle this stuff.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "People only tolerate me out of obligation anyway"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I hear you saying that you hold yourself to different standards than you would others. It sounds like you're carrying a heavy burden of expectations for yourself. Can you tell me more about what's been weighing on you lately?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Everything just feels pointless, you know? I'm in grad school, but I keep thinking about how my dad just retired and he seems so lost now. Like, what's the point of working toward something if it all ends up meaning nothing?",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Nothing ever changes no matter what I do"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It sounds like watching your father's retirement has stirred up some deep fears about meaning and purpose for you. That's a profound thing to be grappling with. What do you see when you look at your dad now?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "He just sits around the house all day. Mom says he's adjusting, but he looks so... empty. I keep thinking that's going to be me someday. Like, what if I spend all this time studying and working and then just end up feeling hollow?",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "If something good happens, it won't last"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "That image of emptiness seems to really frighten you. It makes sense that seeing someone you care about struggle with purpose would bring up questions about your own path. How long have you been carrying these fears?",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I don't know, maybe since he retired six months ago? But honestly, it probably started before that. I've always felt like I was just going through the motions anyway. School, work, whatever - none of it feels real.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I'm too tired to even think about this"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You've been carrying this feeling of going through the motions for a while now. That sounds exhausting - to be doing all the right things on the outside while feeling disconnected from them on the inside. What keeps you going day to day?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Honestly? Just not wanting to disappoint my parents more than I already have. They're paying for school, letting me live at home. I can't just give up now, even though I want to.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I don't deserve good things they're giving me"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "It sounds like you feel a real responsibility to your parents, but also like you're trapped by that obligation. There's something painful about feeling like you're disappointing them just by being who you are right now.",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Yeah, exactly. And the worst part is they probably don't even realize how much I'm struggling. They ask how school's going and I just say 'fine' because what else am I supposed to say? That their son is a failure?",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "If I express my needs, I'll be rejected"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You're protecting them from your pain, but that leaves you carrying it all alone. It sounds like you believe that sharing your struggles would make you a burden or a failure in their eyes. What do you think would happen if they knew how you were really feeling?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "They'd probably try to fix it, you know? My mom would worry constantly and my dad would give me some lecture about pushing through tough times. But they can't fix this - nobody can. It would just make everything worse.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "If things go wrong, it's because I'm not enough"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "You seem very certain that nothing can help, that you're beyond fixing. That belief itself sounds really painful - to feel so alone with something that feels impossible to change. I wonder what it's like to sit with that certainty.",
+      "therapist_move": "sitting with silence"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "It's... heavy, I guess. Like carrying around this secret that I'm fundamentally broken somehow. Sometimes I think about what it would be like to just disappear, not have to pretend anymore.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I should just keep quiet and not bother anyone"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "Thank you for sharing something so difficult with me. When you talk about disappearing, about not having to pretend anymore - that tells me how exhausted you are from this struggle. You're not alone in this room right now, even if it feels that way everywhere else.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I appreciate you saying that, but I'll probably just go home and pretend this conversation never happened. That's what I always do - nothing really changes. I'll be back to the same patterns tomorrow.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Nothing ever changes no matter what I do"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "I hear your doubt about whether anything can really change. That skepticism makes sense given how long you've been carrying this pain. Our time is coming to an end today, but I'm wondering if there's any small part of you that might be willing to continue exploring this together.",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I don't know. Maybe. I mean, I came today, so I guess that's something. But I can't promise I won't just cancel next time. This stuff is hard and I'm not sure I'm strong enough for it.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I'm too weak to cope with this process"
+    }
+  ],
+  "persona_id": "P018",
+  "severity": "moderate",
+  "therapist_orientation": "person_centered",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0124",
+  "method": "claude_generated"
+}

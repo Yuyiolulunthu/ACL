@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Mei, I'm glad you could make it in today. How are you feeling right now?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here. That's about it.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 9,
+        "engagement": 4
+      },
+      "internal_thought": "They're just going through the motions like everyone else"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like just being here took some effort today. I can hear that you're not feeling very energetic right now.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Everything takes effort. Even sitting here feels... heavy.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 5
+      },
+      "internal_thought": "Why did I even bother coming here?"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That heaviness you're describing - it sounds really difficult to carry. Can you tell me more about what that feels like for you?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Like I'm underwater. Everything's slow and... I can't breathe right.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 6
+      },
+      "internal_thought": "They probably think I'm being dramatic"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "That underwater feeling sounds incredibly overwhelming. I'm wondering if something specific has been weighing on you lately, or if this is how things have been feeling in general?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Failed my certification exam last month. But it's not just that... it's everything. I mess up everything I touch.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 5
+      },
+      "internal_thought": "Here I go again, proving I'm worthless"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It sounds like that exam failure has become part of a much larger story you're telling yourself about who you are. When you say you mess up everything - that feels like such a heavy burden to carry.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "It's not a story if it's true. I can't keep a marriage together, can barely handle my kids half the time, and now I can't even pass a stupid test.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 9,
+        "engagement": 4
+      },
+      "internal_thought": "They're going to tell me I'm wrong but they don't know my life"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I can hear how much pain you're in when you look at your life that way. Each of those experiences - your marriage, parenting, the exam - they all feel connected to this sense of failure. That must be exhausting.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Exhausted doesn't even cover it. I keep thinking about that test... going over every question I probably got wrong.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 6
+      },
+      "internal_thought": "I can't stop replaying it in my head"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "Your mind keeps returning to that exam, replaying those moments. It sounds like you're trapped in that experience, unable to step away from it. What's it like to be stuck in that loop?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Like torture. But I deserve it... I should have studied harder, should have been smarter.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "I'm such a failure, of course I deserve to feel this way"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You're being so harsh with yourself, Mei. It's like you're both the prisoner and the guard in this torture you're describing. What would it be like if you could show yourself even a tiny bit of the compassion you'd show a friend?",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I wouldn't. My friends wouldn't be stupid enough to fail like I did.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "They don't get it - I'm different, I'm worse"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "It sounds like you've created a category just for yourself - one where you're uniquely flawed in ways others aren't. That must be such a lonely place to exist.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Maybe that's where I belong. Alone. At least then I can't disappoint anyone else.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Everyone's better off without me anyway"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Mei, I can feel how much pain you're in right now. The way you see yourself, the isolation you're describing - it's heartbreaking. I want you to know that sitting here with you, I don't see someone who belongs alone.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "You have to say that. It's your job.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 9,
+        "engagement": 3
+      },
+      "internal_thought": "They're just being professional, they don't actually care"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I understand why it's hard to believe that anyone could genuinely care or see value in you when you're feeling this low. We're going to need to end for today, but I wonder if you'd be willing to come back next week?",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I guess. Not like it matters either way.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "Nothing's going to change anyway"
+    }
+  ],
+  "persona_id": "P049",
+  "severity": "severe",
+  "therapist_orientation": "person_centered",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0362",
+  "method": "claude_generated"
+}

@@ -1,0 +1,165 @@
+{
+  "method": "strategy_rl",
+  "generator": "claude",
+  "dialogue_id": "D029",
+  "persona_id": "P011",
+  "severity": "moderate",
+  "turns": [
+    {
+      "turn_id": 1,
+      "therapist_utterance": "Good morning, Ahmed. I appreciate you coming in today. How are you feeling right now, and what brought you here today?",
+      "patient_response": "*shifts in chair, looking down at hands*\n\nMorning... I guess. \n\n*long pause*\n\nHow am I feeling? Like I always do. Empty. Tired. My sister... she kept pushing me to come here. Said I need to \"talk to someone.\" \n\n*glances up briefly, then away*\n\nI don't really think this will... I mean, talking doesn't change anything, does it? But she wouldn't stop, so... here I am.\n\n*fidgets with sleeve*\n\nI suppose... maybe there's a tiny chance it could help. Though I doubt it. Nothing else has worked so far.",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 4,
+        "defensiveness": 7,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 3,
+      "therapist_utterance": "It sounds like you're feeling pretty low right now, and it makes sense that you might feel uncertain about being here. Can you tell me a bit about what's been going on in your life recently that's contributing to these feelings?",
+      "patient_response": "*exhales slowly, staring at the floor*\n\nRecently? It's not really... it's just everything. Same as always.\n\n*pauses, fidgets*\n\nWork's... work. I make coffee, people take it, leave. Day after day. Been doing it for years and I'm still just... there. Going nowhere.\n\n*voice gets quieter*\n\nAnd I come home to an empty apartment every night. Watch TV, go to bed, repeat. My sister has her family, her life. Everyone else seems to... move forward. Have people. \n\n*brief glance up*\n\nMaybe if I try to explain it... I don't know. Feels pointless though. Like, what's talking going to do? Change that I'm 47 and alone? Make the coffee shop suddenly care about promoting me?\n\n*shrugs*\n\nBut... I guess I'm here, so... I might as well say something. Even though it won't matter in the end.",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 4,
+        "defensiveness": 9,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 5,
+      "therapist_utterance": "That's a lot of significant losses and stressful events happening close together. The anniversary of your father's death and your separation - those are both major life changes that would be difficult for anyone to handle. How are you coping with all of this?",
+      "patient_response": "*looks confused, shifts uncomfortably*\n\nWhat? No, I... I didn't say anything about my father or... or a separation. \n\n*rubs forehead, looking annoyed*\n\nI just said work is the same and I'm alone. That's... that's just how things are. Have been for a while.\n\n*crosses arms defensively*\n\nLook, can we... I don't want to get into all that heavy stuff. That's not why I'm here. My sister just thinks I need to talk to someone because I seem \"sad\" all the time.\n\n*voice becomes flatter*\n\nMaybe we could just... I don't know, talk about something else? Like how to sleep better or something. I haven't been sleeping great lately.\n\n*glances toward the door briefly*\n\nAll that other stuff... it doesn't help to dig into it.",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 4,
+        "defensiveness": 9,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 7,
+      "therapist_utterance": "I notice you mentioned that you 'always' push people away and that you're 'trapped in a cycle.' These sound like some pretty strong thoughts about yourself and your relationships. When you think about your marriage ending, what specific thoughts go through your mind?",
+      "patient_response": "*tenses up visibly, looks away*\n\nI... I didn't say anything about a marriage ending. You keep bringing up things I didn't...\n\n*voice becomes more withdrawn*\n\nLook, I don't want to talk about relationships or... whatever you think I said. That's not... \n\n*fidgets with hands, speaking quietly*\n\nCan we just stick to simple stuff? Like I said, maybe just the sleep thing. I've been having trouble falling asleep, staying asleep. That's manageable, right?\n\n*glances at the clock on the wall*\n\nAll that deep relationship stuff... it's too much. And it doesn't change anything anyway. Some people just end up alone. That's just how it is for some of us.\n\n*crosses arms tighter*\n\nI thought this would be more like... tips for feeling less tired or something. Not digging into... personal things.",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 4,
+        "defensiveness": 9,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 9,
+      "therapist_utterance": "Those are really painful thoughts, Ahmed. I can hear how much hurt you're carrying. Let's examine that thought about being 'meant to be alone.' What evidence do you see that supports this belief, and what evidence might challenge it?",
+      "patient_response": "*immediately looks uncomfortable, shakes head*\n\nNo, I... I don't want to examine it. It's not a \"thought\" - it's just reality.\n\n*voice becomes more distant*\n\nLook, can we talk about something else? Like... I don't know, what time I should go to bed or something practical like that?\n\n*shifts in chair, avoiding eye contact*\n\nAll this analyzing stuff... it just makes me feel worse, okay? I came here because my sister wanted me to, not to dig into... whatever this is.\n\n*pause, fidgeting*\n\nMaybe we could talk about work instead? The coffee shop's been busier lately. That's... that's something, right? More customers means more tips sometimes.\n\n*glances toward the window*\n\nI just... I don't see the point in picking apart why I think certain things. Some things just are what they are. Can't we focus on easier stuff?",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 4,
+        "defensiveness": 10,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 11,
+      "therapist_utterance": "I hear your skepticism, and that makes sense given your experiences. I'm not here to convince you of anything, but rather to help you explore these thoughts. You mentioned your sister calls - even if you think it's obligation, she's choosing to maintain contact. What do you think that might say about you as a person?",
+      "patient_response": "*shifts uncomfortably, voice becomes flatter*\n\nShe calls because... because she feels like she has to. That's what family does, right? It's obligation.\n\n*looks down at hands*\n\nAnd honestly? It probably makes her feel better about herself. Like she's being a good sister by checking on the screwup.\n\n*voice gets quieter, more bitter*\n\nIf anything, it just proves my point. She has to force herself to call me. Her husband probably reminds her - \"Hey, don't forget to call Ahmed.\" Like I'm some chore on her list.\n\n*shrugs*\n\nI don't blame her for it. I mean, what would we even talk about? Her kids are doing great in school, her husband got promoted... and I'm still making lattes at 47.\n\n*pause*\n\nShe's a good person. She deserves better than having to worry about me. That's probably why she wanted me to come here - so someone else can deal with it and she doesn't have to feel guilty.\n\n*glances up briefly*\n\nSee? It's not evidence of anything good about me. It's just... duty.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 4,
+        "defensiveness": 10,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 13,
+      "therapist_utterance": "I'm noticing a pattern in how you interpret social interactions - you tend to assume the most negative explanation. This is something we call 'mind reading' - assuming we know what others are thinking. What if we tried a small experiment this week to test some of these assumptions?",
+      "patient_response": "*shakes head immediately, looking resistant*\n\nNo, I... I'm not assuming anything. I know how people are. I've been dealing with this my whole life.\n\n*voice becomes more withdrawn*\n\nAnd I'm not \"mind reading\" - I'm just being realistic. When you mess up as much as I do, you learn to see the signs.\n\n*looks away*\n\nBesides, what kind of experiment? Ask my sister if she really wants to talk to me? That's just... that would make everything worse. She'd have to lie to make me feel better, or tell the truth and confirm what I already know.\n\n*crosses arms defensively*\n\nI don't want to put people in awkward situations like that. They don't deserve to have to deal with my... whatever this is.\n\n*voice gets quieter*\n\nAnd honestly? I don't think I could handle finding out I'm right. At least now I can just... know it without having proof thrown in my face.\n\n*fidgets with sleeve*\n\nCan we please just talk about something else? This is making me feel worse, not better. Isn't this supposed to help somehow?",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 4,
+        "defensiveness": 10,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 15,
+      "therapist_utterance": "I appreciate your willingness to consider it, even with your doubts. How about this - when you notice yourself assuming someone is thinking something negative about you, could you write down what you think they're thinking, and then consider one alternative explanation? Just as an observation, not trying to force yourself to believe it.",
+      "patient_response": "*looks down, shaking head slowly*\n\nI... I don't think that would work. When I mess up at work - like when I made that customer's order wrong yesterday - I don't need to guess what they're thinking. I can see it on their faces.\n\n*voice becomes quieter, more defeated*\n\nAnd writing it down... that just feels like more proof of how broken I am. Like I need worksheets to figure out basic human interaction that everyone else just knows.\n\n*fidgets uncomfortably*\n\nPlus, what's the point of coming up with \"alternative explanations\"? That's just... lying to myself. The customer was annoyed because I screwed up their morning. My coworkers probably think I'm incompetent. That's not assumptions - that's just consequences.\n\n*glances up briefly, then away*\n\nI've tried that kind of thing before, you know? Trying to think positive or whatever. It just makes me feel worse when reality hits. Like I'm not just a failure, I'm a delusional failure.\n\n*voice gets even smaller*\n\nMaybe some people can do that kind of exercise, but I... I just end up feeling more pathetic. Like I need tricks and games just to get through a normal day.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 4,
+        "defensiveness": 10,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 17,
+      "therapist_utterance": "That's a very honest response, and I respect that you're willing to try despite your doubts. Sometimes the goal isn't to feel better immediately, but just to become more aware of our thought patterns. Can you tell me more about those repetitive thoughts you mentioned - when do they tend to be strongest?",
+      "patient_response": "*sighs heavily, looks tired*\n\nThey're... they're worst at night. When I'm trying to fall asleep and it's quiet. That's when everything just... replays.\n\n*voice becomes monotone*\n\nLike yesterday - that customer I messed up the order for? At night I kept thinking about how annoyed she looked, how she probably went to work complaining about the incompetent barista. Then I start thinking about all the other times I've screwed up, and then... it just spirals.\n\n*rubs forehead*\n\nMornings are bad too. Waking up and remembering I have to go through another whole day of... this. Of probably messing something else up.\n\n*voice gets quieter*\n\nAnd when I see people my age with their families, their careers... like when couples come in with their kids, looking happy. That's when it really hits - that I'm 47 and alone and making coffee for people who have actual lives.\n\n*looks down*\n\nThe thoughts just... they don't stop. Even when I'm busy at work, they're there in the background. Like static on a radio that you can't quite tune out.\n\n*pauses*\n\nI know you probably want me to say there are times when they're not there, but... honestly? I can't remember the last time my brain was actually quiet.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 4,
+        "defensiveness": 10,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 19,
+      "therapist_utterance": "Those quiet moments can definitely be when our minds are most active with difficult thoughts. It sounds like you're dealing with grief from multiple losses. As we wrap up today, what feels most important for you to focus on between now and next week?",
+      "patient_response": "*looks up with a slightly confused, almost annoyed expression*\n\nGrief? I... what losses? Nobody died.\n\n*voice becomes more withdrawn*\n\nI mean, I guess I lost the chance at a normal life, but that's just... that's just how things turned out. That's not really grief, is it? That's just reality.\n\n*shifts uncomfortably*\n\nAs for what to focus on... I don't know. Probably just trying to get through the week without screwing up too badly at work. Keep my head down, don't bother anyone.\n\n*pause, voice gets smaller*\n\nMaybe try to sleep better, but... that's probably not going to happen. The thoughts don't really care if I need rest.\n\n*looks away*\n\nI guess I could try that writing thing you mentioned, but I already told you - I don't think it'll help. It'll probably just make me feel more pathetic.\n\n*fidgets with hands*\n\nIs this... is this how it's supposed to go? Because I don't feel any different. Actually, talking about all this just makes it feel more real somehow. More permanent.\n\n*voice becomes flat*\n\nMaybe next week we can just... I don't know. Talk about something easier.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 4,
+        "defensiveness": 10,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 21,
+      "therapist_utterance": "That sounds like a reasonable starting point - just noticing, without pressure to change anything dramatically. The fact that you're here today and willing to try something new, even with doubts, says something about your strength. How does it feel to consider meeting again next week?",
+      "patient_response": "*looks skeptical, almost irritated*\n\nStrength? I... no, that's not what this is. I'm here because my sister made the appointment and keeps asking about it. This isn't strength - it's just... going through the motions so people stop worrying.\n\n*voice becomes flatter*\n\nAnd \"trying something new\"... I'm not really trying anything. I'm just sitting here talking, same as I'd talk to anyone who asked. It's not like I have a choice in how my brain works.\n\n*shifts uncomfortably*\n\nNext week... I guess I'll come back. Not because I think it'll help, but because now there's this... expectation. And I don't want to deal with the questions if I don't show up.\n\n*looks down*\n\nBut honestly? I feel the same as when I walked in here. Maybe a little more tired from talking about all this stuff. I don't know what you think you see, but it's not strength. It's just... existing. Showing up because that's what you're supposed to do.\n\n*voice gets quieter*\n\nI'll be here next week, but I don't want you to get your hopes up or anything. This is probably just how I am now. How I'll always be.\n\n*glances toward the door*\n\nShould I... is that it for today?",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 4,
+        "defensiveness": 10,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 23,
+      "therapist_utterance": "That's completely understandable, Ahmed. Managing expectations after disappointment is a natural protective response. I appreciate your honesty about your doubts, and I think it's actually helpful that you can express them. We'll take this one session at a time, no pressure for dramatic changes.",
+      "patient_response": "*nods slightly, still looking down*\n\nYeah... one session at a time. I guess that's about all I can handle anyway.\n\n*stands up slowly, pauses*\n\nLook, I don't want you to think I'm trying to be difficult or anything. It's just... I've been disappointed too many times to get excited about things anymore.\n\n*voice stays quiet and flat*\n\nBut you seem... decent. Not pushy like some people can be. So I'll keep coming, at least for a while.\n\n*moves toward the door, then stops*\n\nJust... don't expect miracles, okay? I'm pretty sure this is just who I am now. Forty-seven years old and this is what I have to show for it.\n\n*looks back briefly*\n\nSame time next week?\n\n*doesn't wait for an answer, already reaching for the door handle*\n\nI should get back to work anyway. The afternoon shift probably thinks I abandoned them.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 4,
+        "defensiveness": 9,
+        "engagement": 4
+      }
+    }
+  ]
+}

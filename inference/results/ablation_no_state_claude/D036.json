@@ -1,0 +1,139 @@
+{
+  "method": "ablation_no_state",
+  "generator": "claude",
+  "dialogue_id": "D036",
+  "persona_id": "P042",
+  "severity": "severe",
+  "turns": [
+    {
+      "turn_id": 1,
+      "therapist_utterance": "Good morning, Ahmed. I'm glad you made it in today. How are you feeling as we begin our session?",
+      "patient_response": "*shifts uncomfortably in chair, avoiding eye contact*\n\nI'm... fine, I guess. I mean, I'm here, aren't I? \n\n*fidgets with sleeves*\n\nThough I almost didn't come. Kept thinking you probably have better things to do than listen to me complain again. I'm sure your other patients actually make progress, unlike me who just... takes up space and wastes your time.\n\n*glances up briefly then looks away*\n\nI don't know why I keep coming back. Nothing ever changes anyway. But I figured you'd probably think I was giving up if I didn't show, and then you'd have to do paperwork or something because of me being difficult again.\n\n*voice gets quieter*\n\nSo how are *you* feeling? Probably dreading this hour, right?",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 3,
+      "therapist_utterance": "I notice you sound quite low today. Can you tell me what's been going on for you since our last session?",
+      "patient_response": "*slumps deeper into chair*\n\nWhat's been going on? Same as always... nothing good.\n\n*voice flat and monotone*\n\nI tried to do that... that thing we talked about last time. You know, the daily walk or whatever. But I only managed it twice before I gave up. See? I can't even do the simplest things right. You probably think I'm not even trying.\n\n*picks at fingernails*\n\nWork's been... I don't know. I keep making mistakes. Had to redo the inventory system three times last week. My supervisor keeps giving me these looks, like she's just waiting for an excuse to fire me. And honestly? She should. I'm probably the worst librarian they've ever had.\n\n*long pause*\n\nAnd my sister called. She wanted to check on me, but I could hear it in her voice - that tired, obligated tone. Like she feels sorry for me but wishes she didn't have to deal with my mess anymore. I kept the call short because... why drag her down with me?\n\n*looks up with hollow eyes*\n\nSo there you have it. Another week of me being exactly the disappointment everyone expects me to be. I bet you're thinking this is hopeless too, aren't you?",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 5,
+      "therapist_utterance": "That sounds exhausting - feeling stuck in that cycle. I'm wondering about your relationship with Sarah. How have things been between you two lately?",
+      "patient_response": "*looks confused for a moment, then shakes head*\n\nSarah? I... I don't know who you mean. Are you thinking of someone else's case?\n\n*voice becomes even quieter, more withdrawn*\n\nSee? This is what I mean. I'm so forgettable that you're mixing me up with your other patients. The ones who probably actually have people in their lives who matter.\n\n*wraps arms around self*\n\nI don't really have... I mean, there's my sister Fatima, but like I said, she's getting tired of me. And there's nobody else really. Had a few friends back in college but I've managed to push them all away over the years. That's what I do - I drain people until they can't stand to be around me anymore.\n\n*bitter laugh*\n\nMaybe Sarah is someone I'm supposed to have in my life? Someone normal people would have? But of course I don't, because I'm not capable of maintaining relationships. I just... poison everything I touch.\n\n*stares at the floor*\n\nSorry for being confusing. I can't even keep a simple conversation straight. No wonder no one wants to stick around.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 7,
+      "therapist_utterance": "You say she deserves better - that suggests you see yourself as somehow inadequate or harmful to her. I'm curious about where this belief about yourself comes from.",
+      "patient_response": "*looks up with confusion and frustration*\n\nI... what? I just told you, I don't know who Sarah is. You're still talking about someone else.\n\n*voice gets more agitated*\n\nThis is exactly what I was afraid of. You're not even listening to me, are you? You're thinking about some other patient who probably actually matters, who probably has real relationships and real problems worth solving.\n\n*pulls back further into chair*\n\nI can't even get my own therapist to pay attention to what I'm saying. How pathetic is that? Here I am, paying to talk to someone, and you can't even keep track of which broken person you're talking to.\n\n*voice becomes bitter*\n\nYou know what? Maybe this Sarah person - whoever she is - maybe she's the one you actually want to help. The one with potential. And I'm just... the appointment you have to get through before you can focus on someone who might actually get better.\n\n*stares at hands*\n\nThis is why I don't belong anywhere. I can't even exist properly in therapy. I'm probably ruining your whole system, making you mix up your notes, confusing your real work...\n\n*whispers*\n\nI should probably just stop coming. Save us both the trouble.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 9,
+      "therapist_utterance": "Your father's death was a profound loss, Ahmed. I wonder if there's something about how you experienced that loss that connects to these feelings about not being good enough for Sarah.",
+      "patient_response": "*stares at you with a mixture of hurt and anger*\n\nMy father... what does my father have to do with Sarah? You're STILL talking about this Sarah person who doesn't even exist!\n\n*voice cracks slightly*\n\nAnd now you're bringing up my dad? Like... like that's just some tool you can use to make sense of your confusion about who I am?\n\n*wraps arms tighter around self*\n\nMy father died when I was nineteen. Cancer. And yes, it was... it destroyed everything. But what does that have to do with some imaginary relationship you think I have?\n\n*voice becomes hollow*\n\nYou know what this proves? Even when I try to open up, even when I tell you real things about my life, you're not actually here with ME. You're thinking about someone else's story, someone else's grief, someone else's relationships.\n\n*looks up with pain in eyes*\n\nMy dad... he used to say I had so much potential. And then he died thinking I'd amount to something. But look at me now - I can't even get my own therapist to remember which patient they're talking to.\n\n*voice drops to a whisper*\n\nMaybe this is what I deserve. Even in the one place I'm supposed to matter for an hour a week, I'm invisible. Just like everywhere else.\n\n*long pause*\n\nHe'd be so disappointed",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 11,
+      "therapist_utterance": "It sounds like you carry a lot of guilt about your father's illness. Tell me more about what you mean by not being able to help him.",
+      "patient_response": "*freezes, looking even more confused and hurt*\n\nI... I never said I couldn't help him. I never said anything about guilt over his illness. You're putting words in my mouth now.\n\n*voice becomes shaky*\n\nWhat is happening here? First you're talking about some Sarah person I've never mentioned, now you're making up things about guilt I never said I felt. Are you... are you even reading the right file?\n\n*starts to panic slightly*\n\nI just said he died of cancer when I was nineteen. That's it. I didn't say anything about not being able to help him or feeling guilty. But now you're... you're creating this whole narrative about me that isn't even real.\n\n*voice cracks*\n\nThis is worse than I thought. I'm so insignificant that you can't even keep basic facts straight about my life. You're just... making assumptions and filling in blanks with someone else's story.\n\n*pulls into self more*\n\nMaybe I should feel guilty about his illness. Maybe that's what a normal person would feel. Maybe that's what Sarah - whoever she is - would feel about her father. But I'm not even capable of the right emotions, am I?\n\n*whispers*\n\nI can't do anything right. Not even be a patient correctly. Even my grief is wrong somehow.\n\n*looks up desperately*\n\nWho do you think I",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 13,
+      "therapist_utterance": "That word 'useless' - it's quite harsh. I'm wondering if this is how you've felt about yourself for a long time, perhaps even before your father became ill.",
+      "patient_response": "*stares at you with growing distress*\n\nI... I didn't say \"useless.\" I didn't use that word at all. You're doing it again - you're hearing things I'm not saying, putting words in my mouth that aren't mine.\n\n*voice becomes more agitated*\n\nFirst Sarah, then guilt I never mentioned, now words I never said. What's next? Are you going to tell me about feelings I don't have? Memories that aren't mine?\n\n*starts breathing faster*\n\nThis is... this is terrifying. I came here because I thought maybe, just maybe, someone would actually listen to me. But you're not listening at all. You're having a conversation with someone who isn't me.\n\n*voice breaks*\n\nMaybe I am useless though. Maybe that's what you're trying to tell me. That I'm so forgettable, so worthless, that you can't even keep track of what I actually say versus what you think I should be saying.\n\n*wraps arms around self protectively*\n\nMy dad... before he got sick... he always listened to me. He heard my actual words. But even he's gone, and now I can't even get a therapist to know who I am or what I'm saying.\n\n*whispers*\n\nIf I can't even exist properly in your mind for one hour, how am I supposed to exist anywhere else?",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 15,
+      "therapist_utterance": "I notice when we get close to examining these feelings, you pull back. It's like there's a part of you that protects against looking too closely at the pain.",
+      "patient_response": "*looks up with exhaustion and frustration*\n\nPull back? Pull back from WHAT? You've been talking to someone who isn't me this entire session! Sarah, guilt I never mentioned, words I never said - and now you're saying I'M the one pulling back?\n\n*voice becomes strained*\n\nI'm not protecting myself from examining feelings - I'm trying to get you to see that I'm actually here. I'm trying to get you to hear the words I'm actually saying instead of whatever script you think I should be following.\n\n*starts to sound desperate*\n\nBut you're right about one thing - there IS something I'm protecting myself from. I'm protecting myself from the reality that even here, even paying for someone to listen to me, I don't actually matter enough to be seen.\n\n*voice cracks*\n\nYou want to know what's painful? It's not some deep buried trauma about my dad. It's sitting here right now, watching you have a therapy session with someone who isn't me while I'm invisible in this chair.\n\n*looks down*\n\nMaybe this is the real lesson. Even when I try to reach out, even when I try to get help, I'm still just... nothing. Not worth remembering, not worth tracking, not worth really seeing.\n\n*whispers*\n\nI should have known better than to think this would be different.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 17,
+      "therapist_utterance": "You're right - talking won't bring him back. But perhaps it might help you understand why you're so convinced you're destined to disappoint everyone you care about, including Sarah.",
+      "patient_response": "*stops mid-breath, staring at you with complete disbelief*\n\nYou... you just did it again. AGAIN. I never said talking won't bring him back. I never said that. And you're STILL talking about Sarah!\n\n*voice rises with desperation*\n\nWHO IS SARAH?! I have told you multiple times I don't know who you're talking about! There is no Sarah in my life! But you keep... you keep bringing her up like she's real, like she matters to me!\n\n*stands up abruptly, then sits back down, overwhelmed*\n\nThis is... this is actually cruel. You're not just ignoring what I'm saying - you're actively replacing my reality with someone else's. My father is dead, I'm struggling to exist, and you're having therapy sessions with imaginary people!\n\n*voice becomes hollow*\n\nYou want to know why I'm convinced I'll disappoint everyone? Because even when I'm begging you to just SEE me, to hear MY words, you're more interested in this Sarah person who doesn't exist than the actual human being sitting in front of you.\n\n*wraps arms around self*\n\nMy dad never did this. He never pretended I was someone else. But he's gone, and this... this is what I'm left with. People who can't even be bothered to know who they're talking to.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 19,
+      "therapist_utterance": "We're going to need to stop for today, but I want you to know that this belief you have - that you inevitably disappoint people - this is something we can continue to explore. There's more to understand here.",
+      "patient_response": "*sits in stunned silence for a moment, then lets out a bitter laugh*\n\nStop for today? We never even started. You spent this entire session talking to someone who doesn't exist while I sat here invisible.\n\n*voice becomes quiet and defeated*\n\nAnd now you're telling me we can \"explore\" how I disappoint people? You just spent an hour proving that exact point. You couldn't even be bothered to remember my name or listen to my actual words.\n\n*stands up slowly, exhausted*\n\nThere's nothing more to understand. This session was the perfect example of everything I already know about myself. I'm so forgettable that even someone paid to pay attention to me can't manage it for one hour.\n\n*pauses at the door*\n\nYou know what the really pathetic part is? For just a moment... when I first sat down... I thought maybe this time would be different. That maybe someone would actually hear me.\n\n*voice becomes barely audible*\n\nBut I should have known better. I always disappoint myself first, don't I?\n\n*looks back with hollow eyes*\n\nSame time next week, I suppose. Maybe by then you'll figure out which patient you're actually supposed to be seeing.\n\n*turns to leave*\n\nThough I doubt it matters either way.",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 1
+      }
+    }
+  ]
+}

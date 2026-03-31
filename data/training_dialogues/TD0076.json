@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good afternoon, Robert. Thank you for coming in today. I know it took some courage to be here. How are you feeling right now, in this moment?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I guess. Been better, been worse. My wife... well, ex-wife now, she said I should talk to someone. Don't really know what good it'll do.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Another person who's going to tell me what I already know"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like there's been some significant changes in your life recently with the separation. You mentioned not knowing if this will help - that's actually pretty common. Can you tell me what's been the hardest part about everything that's happened?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "The hardest part? Hell, where do I even start. Lost my marriage, kids barely talk to me anymore, and I can't seem to fix anything. I fix cars all day, but I can't fix my own damn life.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I'm such a failure at everything that actually matters"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That metaphor really captures something important - you have skills and competence in one area, but you're feeling helpless when it comes to your relationships and personal life. When you say you can't fix anything, what specifically comes to mind?",
+      "therapist_move": "examining evidence for beliefs"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Every time I tried to make things better with Sarah, I just made it worse. Tried to talk, she'd get mad. Tried to give her space, she said I didn't care. Whatever I did was wrong.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "It's the same pattern over and over - I mess everything up"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "It sounds like you were caught in a really difficult pattern where nothing felt right. Let's explore this a bit more. When you think about those interactions with Sarah, what thoughts were going through your mind in those moments?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Mostly that I was screwing up again. That she was already done with me and just looking for reasons to leave. I kept thinking I should know what to do, but I'm just... I don't know, too weak to handle any of it.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "There's that word again - weak. That's what I am"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You used the word 'weak' - that seems like it carries a lot of weight for you. I'm curious, when you're at work fixing complex mechanical problems, would you describe that version of yourself as weak?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Well, no, but that's different. That's just mechanical stuff - there's a manual, procedures to follow. Relationships don't come with a repair guide. I've been trying to figure out what went wrong for months now, going over every conversation, every fight.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "They're trying to make me feel better but it's not the same thing at all"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You're right that relationships are more complex than mechanical systems. But I notice you've been spending months analyzing what went wrong. How has all that thinking and reviewing helped you feel or move forward?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "It hasn't helped at all. If anything, it makes me feel worse. But I can't stop doing it. Maybe if I think about it enough, I'll figure out where I went wrong and... I don't know, learn something I guess.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "I know it's pointless but what else am I supposed to do?"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "It makes sense that you'd want to understand what happened. But it sounds like this constant reviewing has become more like a trap than a solution. What if we tried something different - what if instead of focusing on the past, we looked at what you might want for your future?",
+      "therapist_move": "behavioral activation suggestions"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Future? I can barely get through each day right now. Besides, even if I could imagine something good happening, it wouldn't last anyway. That's just how things go for people like me.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Good things are for other people, not me"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You mentioned 'people like me' - I'm wondering what you mean by that. What makes you different from people who you think do get to have good things last?",
+      "therapist_move": "examining evidence for beliefs"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I don't know... maybe I'm just not built for happiness. Look at my track record - marriage failed, kids are distant, I drink too much when things get tough. Some people just aren't meant for the good stuff, you know?",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "The evidence is pretty clear - I mess up everything I touch"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I hear how much pain you're in, Robert. You mentioned drinking when things get tough - can you tell me more about how alcohol fits into all of this? How often are you using it to cope right now?",
+      "therapist_move": "psychoeducation about depression"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Not every day, but... more than I should. Maybe three, four times a week. It's the only time my brain shuts up, you know? The only time I'm not thinking about how I screwed everything up.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "At least I'm being honest about this - maybe that's something"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Thank you for being so honest about that. The drinking makes sense as a way to find some relief from all those painful thoughts. As we wrap up today, I'd like to suggest we work together on finding other ways to quiet that critical voice in your head. What would you think about keeping track of those harsh thoughts this week?",
+      "therapist_move": "homework assignments"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I suppose I could try that. Though honestly, I'm not sure writing them down will change anything. They'll still be true. But I guess... maybe it's worth a shot.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I want to believe this could help, but I've been disappointed before"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I appreciate your willingness to try, even with your doubts. That actually takes courage. We'll explore whether those thoughts are as true as they feel when you're caught up in them. For now, just noticing them is a good first step. How does it feel to have shared all of this today?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Heavy, I guess. Part of me feels a little lighter having said it out loud, but mostly I just feel tired. Like I've been carrying this stuff around for so long, I don't remember what it's like not to.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Maybe talking about it helped a tiny bit, but I'll probably feel worse again tomorrow"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "That tiredness makes complete sense - you have been carrying this for a long time. The fact that you feel even a little lighter suggests something shifted today, even if it's small. Let's plan to meet again next week and see how the thought tracking goes. Is the same time good for you?",
+      "therapist_move": "behavioral activation suggestions"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "Yeah, same time works. I'll try the homework thing, though don't expect miracles. I've got forty-seven years of evidence that this is just who I am. But I'll give it a shot.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "They seem nice enough, but they don't really know how deep this goes"
+    }
+  ],
+  "persona_id": "P022",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0076",
+  "method": "claude_generated"
+}

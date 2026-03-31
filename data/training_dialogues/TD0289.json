@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Ian, I'm glad you could make it today. I know this move to a new city has been challenging for you. How are you feeling right now, in this moment?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm fine, I guess. Just tired from the drive over here. This whole thing feels like I'm going through the motions, you know?",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "This is probably a waste of their time, but I'm here now"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like there's a part of you that's questioning whether this will be helpful. That feeling of going through the motions - can you tell me more about that?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Well, I mean, I've been dealing with things on my own for years. Moving here was supposed to be a fresh start for me and my kid, but it's just the same problems in a different place. I keep thinking about how everyone else seems to handle these transitions just fine.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "What's wrong with me that I can't handle what everyone else does easily"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "Moving to a new place, especially as a single parent, is a significant life change. It makes sense that you'd be struggling with this transition. When you say 'the same problems,' what comes up for you?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "The loneliness, I suppose. Being on the road all the time doesn't help, but even when I'm home, I feel disconnected from people. In the old town, at least I had some routines, some familiar faces. Here, it's like starting from zero, and honestly, I'm not even sure it's worth the effort.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "Why am I even bothering to explain this - they can't fix loneliness"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "That loneliness sounds really painful, Ian. You mentioned feeling disconnected even when you're home. What's that like for you - that sense of disconnection?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "It's like I'm watching life happen around me but not really participating. I see other parents at my kid's school events, they seem to connect so easily. I stand there thinking I should try to talk to someone, but then I convince myself they wouldn't be interested in getting to know someone like me anyway.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "They probably look at me and think I'm just another deadbeat trucker dad"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You say 'someone like me' - I'm hearing some judgment there about yourself. What do you imagine they see when they look at you?",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "A guy who doesn't really have his act together, I guess. I mean, I'm 56, single, driving trucks for a living. Not exactly impressive. And if they really knew me, knew how I struggle with basic things like making friends or feeling like I belong somewhere, they'd probably think I'm pretty pathetic.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I can't even explain what's wrong with me without sounding like I'm making excuses"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "Ian, I hear you being really hard on yourself. When you describe yourself that way - as not having your act together, as pathetic - how does that feel in your body?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Heavy, I suppose. Like there's this weight in my chest. But that's just how it is, isn't it? I can't change the facts about my life or who I am. Talking about feelings isn't going to make me more interesting or successful.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "This touchy-feely stuff isn't going to fix anything real"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You seem to have this belief that you need to be more interesting or successful to be worthy of connection. I wonder what it would be like to consider that maybe you're enough as you are right now?",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I appreciate what you're trying to do, but that's easy to say when you're not the one living it. Maybe some people are just meant to be on the outside looking in. I keep going over it in my head - what I could have done differently, what I'm doing wrong now. But I always come back to the same conclusion.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "They don't understand - this isn't about self-esteem, this is about reality"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "It sounds like your mind keeps circling back to that same painful place - that you're somehow defective or unworthy. That must be exhausting to carry around.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "It is exhausting. Sometimes I wonder if my kid would be better off if I just... I don't know, if I wasn't such a burden on everyone. But then I think about practical things, like who would pick them up from school, and I realize I can't even have a proper crisis without it being inconvenient for everyone else.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Even my depression is selfish and poorly timed"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Ian, I'm concerned when I hear you talking about being a burden. Your child needs you - not a perfect version of you, but you. You matter to them in ways you might not fully see.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Maybe. I mean, logically I know they need me for practical things. But I look at other families and wonder what it would be like for them to have a dad who actually enjoys life, who doesn't carry this heaviness around all the time. I can't shake the feeling that I'm shortchanging them somehow.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I want to believe them, but the evidence doesn't support it"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "As we wrap up today, I want you to know that I see someone who cares deeply about their child, who's trying to navigate a difficult transition. That takes courage, even when it doesn't feel like it.",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess I'll keep trying. Same time next week? Though I'm not sure what we'll accomplish - this is just who I am at this point.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "At least I showed up, even if nothing really changed"
+    }
+  ],
+  "persona_id": "P004",
+  "severity": "moderate",
+  "therapist_orientation": "person_centered",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0289",
+  "method": "claude_generated"
+}

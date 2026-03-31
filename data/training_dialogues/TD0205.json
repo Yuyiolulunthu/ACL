@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Ahmed. Thank you for coming in today. I know it's been a difficult time since your father's passing. How are you feeling about being here today?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know... fine, I guess.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 1
+      },
+      "internal_thought": "They're just asking because they have to"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I notice you seem a bit hesitant. That's completely understandable - starting therapy can feel overwhelming. What's been going through your mind this week?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Same thoughts, over and over. Nothing changes.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "Here we go again with the same circular thinking"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "When you say 'same thoughts,' can you help me understand what those thoughts are? What specifically keeps coming back to your mind?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Just... I should have been there. Should have done more. Now it's too late and I failed him.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "I'm such a failure as a son"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're carrying a heavy burden of guilt about your father's death. When these thoughts come up about 'should have been there' - what evidence do you have that supports this belief?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I was at work when it happened. I could have visited more.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "If only I hadn't been so focused on my stupid job"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You were at work - doing your job, being responsible. And you mentioned visiting - how often were you able to see him before he passed?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Every weekend. But that wasn't enough, was it?",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "Nothing I did was ever enough for anyone"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I hear you questioning whether visiting every weekend was enough. What would your father have said about your visits? How did he respond when you came to see him?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "He seemed happy. But he was just being nice.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "People always pretend to be happy to see me"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I'm noticing a pattern here, Ahmed. You're taking your father's happiness at seeing you and dismissing it as 'just being nice.' What if his happiness was genuine? What evidence do you have that he was just pretending?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I don't know... maybe there isn't any evidence. But it doesn't matter now anyway.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Even if they're right, what's the point now"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You just acknowledged there might not be evidence that he was pretending. That's an important observation. When you say 'it doesn't matter now' - what makes you feel that way?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Because he's gone. And my fianc\u00e9e... she's getting tired of this too. I can see it.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "I'm going to lose her too, just like I lost him"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You mentioned seeing signs that your fianc\u00e9e is getting tired. What specific behaviors or actions make you think that? Have you talked with her about how you've been feeling?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "She suggests things like going out or... I don't know. I just bring everyone down.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "I'm toxic to everyone around me"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "So she's suggesting activities, trying to engage with you. Could there be another way to interpret her suggestions - perhaps as caring rather than impatience? What would it mean if someone who was truly tired of you kept making efforts to include you?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess she wouldn't bother. But I still can't do those things right now.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "They don't understand how impossible everything feels"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "That's okay - you don't have to do big activities right now. What I'd like you to consider is keeping track of these thoughts we've been discussing. When you notice thoughts like 'I bring everyone down,' could you write them down and note what was happening at the time?",
+      "therapist_move": "homework assignments"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I can try, but I probably won't remember to do it.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "I'll mess this up like everything else"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "Even if you only catch a few thoughts, that would be helpful. We're not aiming for perfection here. I'd like to see you again next week - same time. How does that sound?",
+      "therapist_move": "behavioral activation suggestions"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "Okay. I'll be here.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "Going through the motions again next week"
+    }
+  ],
+  "persona_id": "P042",
+  "severity": "severe",
+  "therapist_orientation": "cbt",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0205",
+  "method": "claude_generated"
+}

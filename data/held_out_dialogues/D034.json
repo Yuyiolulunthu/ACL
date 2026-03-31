@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hi David, I'm glad you decided to come in today. I know it can feel difficult to take that first step. How are you feeling right now, being here?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know why I'm here. This isn't gonna help.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 8,
+        "engagement": 1
+      },
+      "internal_thought": "I already know this is pointless but everyone keeps pushing me to come"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're feeling pretty skeptical about being here, and maybe like others have been encouraging you to come. That must feel frustrating, to be somewhere you're not sure you want to be.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Yeah, my girlfriend keeps saying I need to talk to someone. I just... I don't see the point.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "She doesn't understand that talking won't fix anything"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "So your girlfriend cares about you and wants to see you get some support, but for you right now, talking doesn't feel like it would make a difference. Can you tell me a bit about what's been going on that brought you to this point?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "My best friend moved across the country last month. Everything's been... I don't know. Different.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "Even saying it out loud makes it feel more real and painful"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "That sounds like a really significant loss for you. Losing someone who's been such an important part of your life - that can shake everything up. What was your friendship like with them?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "We worked together, hung out every weekend. He was... the only person who really got me. Now he's gone and I'm just... stuck here.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "I shouldn't have let myself depend on someone so much"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It sounds like he was more than just a friend - he was someone who really understood you, who you could be yourself with. And now that he's gone, you're feeling stuck and alone. That must be incredibly painful.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I should've seen it coming. People always leave eventually. I'm just stupid for thinking it would be different.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "This is exactly why I shouldn't trust anyone"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You're being really hard on yourself right now. It sounds like this experience with your friend leaving has confirmed something you already believed - that people eventually leave. But I hear you calling yourself stupid, and I wonder if that's really fair to you.",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "It's just the truth. I'm a burden to everyone. Even my girlfriend... she'd be better off without me dragging her down.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "She's probably just staying out of pity at this point"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I'm hearing you say that you see yourself as a burden, that people would be better off without you. Those are such heavy, painful thoughts to carry. When you think about your girlfriend specifically, what makes you feel like you're dragging her down?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I don't want to talk about her. She's... she's trying, but I can't even be around people anymore without feeling like I'm gonna panic.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "I don't want to admit how bad the panic attacks have gotten"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I can respect that you don't want to go into detail about your relationship right now. It sounds like being around people has become really difficult, and you mentioned feeling like you might panic. That must make everything feel even more isolating.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I just keep thinking about how he left and didn't even... I mean, I know he had to go for work, but still. Everyone leaves.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "I can't stop going over it in my head, even though I know it's pointless"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You keep coming back to that thought - that everyone leaves. It sounds like your friend's move, even though it was for work, felt like another confirmation of something you've experienced before. Like this pattern of loss feels very familiar to you.",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Yeah, well... that's just how it is. I don't know why I expected anything different.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "This is exactly why I shouldn't have come here - it just makes me think about it more"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're feeling resigned, like this pattern of people leaving is just an inevitable part of life for you. I want you to know that the pain you're feeling about losing your friend is completely understandable. As we wrap up today, I'm wondering how it felt to share some of this with me.",
+      "therapist_move": "sitting with silence"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I don't know. Same as always, I guess. Nothing really changes.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "I knew this wouldn't help but at least I can tell my girlfriend I tried"
+    }
+  ],
+  "persona_id": "P036",
+  "severity": "severe",
+  "therapist_orientation": "person_centered",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "D034",
+  "method": "claude_generated"
+}

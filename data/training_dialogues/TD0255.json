@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Lisa. I'm glad you're here today. How are you feeling right now, in this moment?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm tired. I've been working doubles at the restaurant just to make rent, and I still came up short this month. I don't know why I'm even here.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "I shouldn't be wasting money on therapy when I can't even pay my bills"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're carrying a heavy burden right now, working so hard and still struggling financially. That exhaustion you're feeling makes complete sense. What's it like for you to be here despite feeling that way?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "I guess my boyfriend said I should try it. He thinks it might help, but honestly, talking isn't going to put money in my bank account.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "He probably just wants me to stop complaining to him about everything"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "Your boyfriend cares enough to suggest this, and you cared enough to show up. That tells me something important about both of you. You're right that talking won't directly solve the financial stress, but I'm curious about how this burden is affecting you emotionally.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I just feel like I'm failing at everything. Other people my age seem to have it figured out, and here I am barely scraping by as a server. I should be able to handle this better.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "I'm probably the most pathetic 19-year-old they've ever seen"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I hear you comparing yourself to others and finding yourself lacking. That voice that says you 'should be able to handle this better' - it sounds quite harsh. What would it be like if a friend of yours was in your exact situation?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I'd probably tell them it's not their fault, that the economy is tough and wages suck. But that's different - they'd actually deserve sympathy. I just make bad choices and can't get my life together.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "I can be kind to others but never to myself because I know the truth about me"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I notice something powerful there - you can extend compassion to others in the same situation, but you withhold it from yourself. You mentioned making 'bad choices' - can you tell me more about what that looks like for you?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I don't know, just everything I touch seems to go wrong. I picked this job, I picked this apartment I can't afford, I probably picked the wrong major in college before I dropped out. I should just keep quiet and stop making decisions.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Every choice I make just proves how incompetent I am"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're in a place where every decision feels dangerous, like it might lead to more pain. That must feel incredibly isolating and scary. When you think about keeping quiet and not making decisions, what does that give you?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Safety, I guess. If I don't try, I can't fail again. But then I also can't fix anything, so I'm just stuck. My boyfriend tries to help but I don't want to burden him with my problems.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe it's okay to admit I'm scared, but I still can't be a burden"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "That makes so much sense - choosing safety over risk when you're already feeling hurt. You mentioned not wanting to burden your boyfriend. What would it mean about you if you shared your struggles with him?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "It would mean I'm weak and needy. He has his own problems, and if I keep dumping mine on him, he'll realize what a mess I am and leave. People don't stick around for broken people.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 4
+      },
+      "internal_thought": "If he really knew how pathetic I am inside, he'd run"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "There's such fear in that belief - that being human and having struggles makes you unlovable. You're protecting yourself from abandonment by hiding parts of yourself. What has your experience actually been when you've been vulnerable with people who matter to you?",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I try not to be vulnerable, so I don't really know. The few times I've cried or gotten upset, people seemed uncomfortable. My mom always told me to stop being dramatic when I was sad.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "I learned early that emotions make people uncomfortable, so I should hide them"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That sounds like such a painful lesson to learn as a child - that your emotions were 'too much' or dramatic. No wonder you've learned to protect yourself by staying quiet. You're here today though, sharing these deep feelings with me.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Yeah, but you're paid to listen to this stuff. It's your job to sit here while I complain. That doesn't mean anything about whether I'm actually worth caring about.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "They have to pretend to care, but it's not real like it would be with someone who chose to be here"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I hear you protecting yourself there, questioning whether this caring is real. That makes sense given what you learned growing up. As we wrap up today, I'm wondering what it's been like to share these feelings, even in this 'paid' space?",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Exhausting, honestly. I feel drained and I still have to go work a dinner shift tonight. I don't know if this helps or just makes me more tired.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "I opened up and now I feel empty and raw, just like I expected"
+    }
+  ],
+  "persona_id": "P037",
+  "severity": "moderate",
+  "therapist_orientation": "person_centered",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0255",
+  "method": "claude_generated"
+}

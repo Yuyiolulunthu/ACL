@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Aaliyah. Thank you for coming in today. I know it's been a difficult year for you since your mother's passing. How have you been feeling lately?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I mean, I guess I'm managing okay. Work keeps me busy, which is probably good because it stops me from thinking too much. But honestly, I don't know if talking about this stuff is really going to change anything. I've tried to deal with it on my own, but I keep feeling like I'm just going through the motions of living.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "They seem nice enough but I doubt this will actually help me feel better"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're putting a lot of effort into keeping yourself functioning, but underneath you're struggling with whether things can actually get better. That feeling of 'going through the motions' - can you tell me more about what that's like for you day to day?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "It's like I wake up and I know exactly what the day will be - work, come home, maybe watch TV with my parents, go to bed, repeat. Everything feels so predictable and empty. I used to have things I looked forward to, but now it's like nothing really matters. Even when good things happen at work, like getting praise from my supervisor, I just think about how temporary it is and how I'll probably mess it up eventually anyway.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "See, even talking about it just confirms how pointless everything feels"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "I can hear how exhausting it must be to have that voice in your head telling you that good things won't last and that you'll mess them up. When you mentioned getting praise at work, what specific thoughts went through your mind in that moment?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I remember thinking 'they must not have much else to choose from if they're praising me' and 'just wait until they see me screw up the next shipment.' It's like I can't just accept that maybe I did something right. I immediately start thinking about all the ways I'm inadequate and how I'm probably fooling everyone into thinking I'm competent when I'm really not.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "This is exactly what I mean - I can't even take a compliment without turning it into evidence of how pathetic I am"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "Those thoughts about fooling people and being inadequate - they sound really harsh and automatic. Have you noticed this pattern in other areas of your life too, not just work? And I'm curious about when this inner critic became so prominent for you.",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Oh definitely, it's everywhere. Like with my parents - they keep saying they're glad I'm living with them and helping out, but I just feel like a burden who couldn't make it on her own. And it got so much worse after Mom died. I keep thinking that if I had been a better daughter, maybe I would have spent more time with her, or noticed something was wrong earlier. The voice was always there, but losing her just made it so much louder.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "Talking about Mom still hurts so much, and now they can see how messed up I really am"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "Grief has a way of amplifying that critical voice, and it sounds like you're carrying a heavy load of guilt about your mother's death. When you think about being a 'better daughter,' what evidence do you have that you weren't good enough? What would your mother say about that?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I mean, logically I know she would probably say I was a good daughter, but that doesn't change how I feel. I was so busy with work and my own problems that I didn't call as much as I should have. When she got sick, I tried to help more, but I felt so awkward and useless. I kept thinking other people would know what to do better than me. Even now, I feel like I'm disappointing her memory by being such a mess.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "They're trying to make me see it differently but the guilt is just too real to logic away"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "It sounds like there's a part of you that can recognize your mother would see you as a good daughter, but another part that's holding onto this guilt and self-criticism. What do you think maintains this pattern of being so hard on yourself? What purpose might this self-criticism serve?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I guess part of me thinks that if I'm critical enough of myself, maybe I'll actually change or do better next time. But honestly, it just makes me want to hide from everyone and not try anything new because I already know I'll fail. I've been turning down invitations from coworkers, avoiding dating completely, just staying in my safe little bubble at home. At least there I can't disappoint anyone new.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe they have a point about the criticism not helping, but changing seems impossible"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "So the self-criticism started as a way to motivate yourself, but instead it's become this protective shell that keeps you isolated. What do you think you might be missing out on by staying in that safe bubble? And what would it look like to take just one small step outside of it?",
+      "therapist_move": "behavioral activation suggestions"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I know I'm missing out on connections, maybe meeting someone special, having fun with coworkers. But the thought of putting myself out there just feels overwhelming. What if I say something stupid? What if they realize how boring and damaged I am? I've thought about maybe just saying yes to one lunch invitation, but then I imagine sitting there with nothing interesting to contribute and everyone feeling sorry for me.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Even thinking about trying makes me anxious because I can already picture how badly it would go"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I notice how quickly your mind jumps to the worst-case scenarios - saying something stupid, being boring, people feeling sorry for you. What if we tried to examine some evidence? Have there been times in the past when you've had positive social interactions, even small ones?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Well, I guess there have been some okay moments. Like when I helped train a new person at work last month, she seemed grateful and said I was patient. And sometimes my dad and I have good conversations while we're cooking dinner. But those feel like exceptions, and I worry that if I try to build on them, I'll just ruin whatever good impression I might have made.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Sure, there are some good moments, but they just prove how rare they are and how I can't sustain them"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Those moments you described - helping the new person, connecting with your father - those show real strengths. You were patient, helpful, engaging. I'm wondering if we could think of a small behavioral experiment, maybe accepting one social invitation, where we could test some of these predictions about how it would go.",
+      "therapist_move": "behavioral experiments"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I suppose I could try, but I already feel anxious just thinking about it. There's this voice that keeps saying 'why bother?' and 'you'll just prove yourself right about being socially awkward.' Maybe I could try the lunch thing, but I'd probably spend the whole time beforehand worrying about it and then analyzing every little thing I said afterward. It feels like setting myself up for more evidence of my own inadequacy.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Even agreeing to try feels like I'm walking into a trap I'm setting for myself"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "It takes courage to even consider trying something that feels so risky. For our next session, would you be willing to keep track of those automatic thoughts you mentioned - the 'why bother' voice and the predictions about being awkward? We could use a thought record to examine them more closely.",
+      "therapist_move": "homework assignments"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I can try to write them down, though I suspect there will be a lot of them. Sometimes I feel like my brain is just a broken record of self-doubt and criticism. But maybe seeing them on paper will help me realize how repetitive and harsh they are. I'm not optimistic that it will change how I feel, but I guess it can't make things worse than they already are.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I'll do the homework but I doubt it will actually help - this is just how my mind works"
+    }
+  ],
+  "persona_id": "P046",
+  "severity": "mild",
+  "therapist_orientation": "cbt",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0187",
+  "method": "claude_generated"
+}

@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, David. I appreciate you coming in today. How are you feeling right now, being here?",
+      "therapist_move": "opening rapport building"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Don't really know why I'm here. My partner made me come.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 0,
+        "defensiveness": 8,
+        "engagement": 1
+      },
+      "internal_thought": "This is pointless, just like I thought it would be"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like this wasn't entirely your choice to be here. That can feel frustrating. What's been going on that led your partner to suggest therapy?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Things have been... rough. Since Mike moved away.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "I don't want to get into this"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "Mike was important to you. Can you tell me a bit about your friendship with him and how his move has affected you?",
+      "therapist_move": "gentle exploration"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "He was my best friend for twenty years. Now he's gone and I'm... I'm just alone again.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "I shouldn't have said that much"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "Twenty years is a significant friendship. When you say you're alone again, what does that feel like for you day to day?",
+      "therapist_move": "exploring automatic thoughts"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Like there's no point in anything. Work, home... it's all the same gray mess.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "Everything really is pointless without him around"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "That sounds incredibly heavy - this feeling that everything has become meaningless. You mentioned your partner earlier. How are things between you two right now?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "She's trying, but I'm just dragging her down. She deserves better than this mess.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I really am a burden to her"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I hear you saying you're dragging her down, that you're a mess. What evidence do you have that supports this belief about yourself?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I barely talk anymore. Can't even... I just sit there when she tries to help.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "I can't even be a decent partner"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're interpreting your quietness and withdrawal as evidence that you're a burden. Are there other ways we could understand your partner's efforts to help - what might they tell us about how she sees you?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I don't know. Maybe she just feels obligated or something.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "She probably just pities me"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "So you're thinking she might be helping out of obligation rather than care. What would need to be true for that to make sense - that someone would stay in a long-term relationship purely out of obligation?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Look, I already know what you're trying to do. This isn't going to work.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 0,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "They're just trying to trick me into feeling better"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You're right that I'm trying something - I'm trying to understand how you see things and maybe look at them from different angles. But you seem convinced this won't help. What makes you so certain?",
+      "therapist_move": "addressing resistance"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Because I've tried everything before. Nothing changes. I'm still the same screwed up person.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "I've always been broken and always will be"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "It sounds like you've been carrying this pain for a long time, even before Mike moved away. That must be exhausting. What would it look like to take just one small step, even if you don't believe it will help?",
+      "therapist_move": "behavioral activation"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess... maybe I could try calling someone from work. But I probably won't.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Why am I even considering this when I know it won't matter"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "That's something - calling someone from work. What stops you from thinking you probably won't do it?",
+      "therapist_move": "examining barriers"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Because what's the point? They've got their own problems. I'd just be bothering them.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "I shouldn't burden other people with my problems"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "I can see how deeply you believe you're a burden to others. That's a heavy way to move through the world. As we wrap up today, what's one thing you're taking away from our conversation, even if you're skeptical about therapy?",
+      "therapist_move": "session summary"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I don't know. Maybe that someone listened for an hour. But I still feel the same.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "Nothing's really changed and nothing will"
+    }
+  ],
+  "persona_id": "P036",
+  "severity": "severe",
+  "therapist_orientation": "cbt",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0299",
+  "method": "claude_generated"
+}

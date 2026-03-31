@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Carmen, I'm glad you're here today. How are you feeling right now, in this moment?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I guess I'm okay. I mean, I'm here, right? That's something, I suppose. Though honestly, I'm not really sure what I'm expecting from this. People keep telling me I should talk to someone, but I don't know if it's going to make any difference.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 6,
+        "hopefulness": 4,
+        "defensiveness": 3,
+        "engagement": 4
+      },
+      "internal_thought": "Here I am again, going through the motions because everyone thinks this will help"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear that you're feeling uncertain about whether therapy can help, and yet you made the choice to come here today. That takes courage. What's been going on in your life that's brought you to this point?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Well, my kids just left for college last month. Emma and Jake - they're twins, both 18 now. The house feels so empty without them. I thought I'd be proud, you know? But instead I just feel... lost. Like my whole purpose is gone. I've been their mom for so long, and now I don't know who I am without them needing me.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 2,
+        "engagement": 6
+      },
+      "internal_thought": "At least I can talk about them without completely falling apart"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "The love and dedication you have for your children really comes through in how you talk about them. This transition sounds incredibly difficult - losing that daily connection and wondering who you are beyond being their mom. Can you tell me more about what this emptiness feels like?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "It's like I've been living for them for so long that I forgot how to live for myself. And honestly? I'm not sure I'm worth living for anyway. I mean, what do I have to offer? I work construction, I come home to an empty house, and that's it. They're off building these amazing lives, and I'm just... stuck. Same job, same routine, nothing exciting or meaningful about any of it.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "Why would anyone want to hear about my boring, meaningless life?"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "Carmen, I'm hearing so much pain in what you're sharing - this sense that you've lost your identity and purpose, and these harsh thoughts about your own worth. You've devoted yourself to raising two children who are now thriving enough to pursue their dreams. That speaks to something profound about who you are as a person.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I suppose they turned out okay, but that was probably more despite me than because of me. I made so many mistakes, especially after the divorce. There were times I was so overwhelmed I could barely function, and they had to grow up too fast because of it. Now they're probably relieved to be away from all my problems. I wouldn't blame them if they were.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "They're better off without me dragging them down with my issues"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're carrying a heavy burden of self-blame about the divorce and those difficult times. What would it be like to consider that your children might see your struggles differently than you do? That they might recognize your strength in getting through those challenges while still being there for them?",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I don't know. Maybe they do see it differently, but that doesn't change how I feel about it. I still messed up so much. And even if they don't blame me, I know the truth about myself. I'm just not the kind of person who gets to have a happy ending. Some people do, but I've accepted that I'm not one of them. Good things don't stick around in my life.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Even if the therapist is trying to help me see things differently, I know what's real"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "There's something so painful in hearing you say that you're not the kind of person who gets to have a happy ending. That belief seems to weigh heavily on you. I'm wondering where that understanding of yourself comes from - has this been a feeling you've carried for a long time?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Yeah, probably since I was a kid. My parents always seemed disappointed in me, no matter what I did. Then my marriage fell apart, and I thought maybe I could at least be a good mom, but even that feels like it wasn't enough. I try to tell myself that maybe things could be different, but every time I get my hopes up about something, it falls through. So I've learned it's safer to just not expect much.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "At least I'm being honest about how things really are for me"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You've learned to protect yourself by not hoping for too much, and that makes complete sense given the disappointments you've experienced. It sounds like you've been carrying these feelings of not being enough for a very long time. What's it like to share these thoughts with me right now?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "It's... strange, I guess. Part of me wants to believe that talking about it might help, but another part of me thinks you're probably just being nice because it's your job. I mean, you seem genuine, but I've been let down before by people who seemed to care. I don't want to get my hopes up that this will actually change anything, because it probably won't.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "I want to trust this person, but I can't afford to be disappointed again"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "Your caution makes so much sense, Carmen. You're protecting yourself from potential disappointment, and you've learned that from real experiences of being let down. I appreciate your honesty about your doubts, even about our work together. That takes courage to share.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I suppose it does take something to keep talking when part of me thinks it's pointless. But what else am I going to do? Sit at home and feel sorry for myself? At least here I'm trying, even if it doesn't lead anywhere. Maybe that's the best I can do - just keep going through the motions and hope something eventually sticks, though I doubt it will.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Even my attempts to get help are probably half-hearted and doomed to fail"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Even in your doubt, you're here, you're trying, you're opening up about deeply personal experiences. That's not just going through the motions - that's showing up for yourself in a meaningful way. As we wrap up today, what feels most important from what we've talked about?",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I guess it helped to say out loud how lost I feel without the kids around. And maybe it's something that I admitted I don't really believe things will get better. I don't know if acknowledging that changes anything, but at least I was honest about it. Though honestly, I still feel pretty much the same as when I walked in here.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "At least I was honest, even if nothing really changed"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Your honesty has been remarkable today, Carmen. You've shared some very painful and personal experiences, and you've been genuine about your skepticism too. I'd like to meet with you again next week if you're willing. There's no pressure to feel differently or to have breakthroughs - just to continue being honest about your experience.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Yeah, I suppose I can come back next week. I mean, what else am I going to do with my time now? And maybe if I keep talking about it, something might eventually click, though I'm not holding my breath. But I'll be here. That's about all I can promise right now.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 4
+      },
+      "internal_thought": "I'll keep showing up, but I won't pretend to expect miracles"
+    }
+  ],
+  "persona_id": "P026",
+  "severity": "mild",
+  "therapist_orientation": "person_centered",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0249",
+  "method": "claude_generated"
+}

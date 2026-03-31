@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Sofia. I'm glad you decided to come in today. How are you feeling about being here?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know why I'm here, honestly. My sister made the appointment and keeps nagging me about it. I guess I'm just wasting your time like I do with everyone else.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "Here I am again, disappointing another person who's supposed to help me"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like there's a part of you that feels like a burden to others, including your sister and perhaps even me right now. Tell me more about this feeling of wasting people's time.",
+      "therapist_move": "exploring defense mechanisms"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Well, it's true, isn't it? I mean, look at me - 54 years old, single, can barely manage my own life. My ex-boyfriend figured that out three months ago when he left. Smart man, really.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "At least he was honest about not wanting to deal with my mess"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "You describe your ex-boyfriend leaving as him being 'smart' for leaving you. I'm curious about this pattern - do you often find yourself anticipating or even validating rejection from people close to you?",
+      "therapist_move": "identifying patterns across relationships"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I don't anticipate it, it just happens. People get tired of dealing with me eventually. My daughter calls less and less, my friends have their own lives. It's not like I blame them.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Why is she trying to make this about me when it's just reality?"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You say 'it just happens' as if you have no agency in these relationships. Yet there seems to be a part of you that's already prepared for people to leave. Can you think back to earlier relationships - perhaps in childhood - where this expectation might have first developed?",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "My parents were... complicated. Dad left when I was twelve, and Mom was always overwhelmed after that. I learned pretty early not to ask for much because she'd just get more stressed.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I shouldn't be talking about this, it just makes me feel worse"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "So at twelve, you learned that your needs could be 'too much' for the people you depended on. That must have been terrifying for a child - to feel like asking for care might drive away the people you needed most.",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I survived, didn't I? I learned to take care of myself. Maybe I wasn't great at it, but I managed. Until recently anyway. Now I can't even do that right.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "I'm falling apart and I can't even pretend to be strong anymore"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I notice how you minimize that childhood experience - 'I survived' - but then you're quite harsh with yourself about struggling now. It's as if that twelve-year-old learned she had to be completely self-sufficient, and now when you need support, there's a voice saying you're failing.",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "What's the alternative? Falling apart completely? At least when I kept everything together, people could stand to be around me. Now I'm just... this.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "She's trying to make me think differently but it won't change anything"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You speak about yourself as 'this' with such contempt. I wonder if you're experiencing with me right now what you learned as a child - that showing vulnerability or pain makes you unacceptable to others. Are you waiting for me to get tired of you too?",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Aren't you? I mean, you're being paid to sit here, but even therapists must have limits. How many sessions before you start checking the clock more often?",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 9,
+        "engagement": 5
+      },
+      "internal_thought": "She's just doing her job, she doesn't actually care about me"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "Right now you're testing whether I'll abandon you, just like you've learned to expect. This expectation feels so real to you that you're almost trying to make it happen. What would it mean if I didn't get tired of you? If someone could witness your pain without leaving?",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I don't know. I can't even imagine that, honestly. Every time I've let someone see the real me, they've left. My ex said he couldn't handle my 'negativity' anymore.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Even if she stays, it's just because it's her job, not because I'm worth staying for"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "So your ex-boyfriend's departure confirmed what you learned at twelve - that your authentic self, including your pain, is too much for others. Yet here you are, still trying, still coming to therapy. Part of you must still hope for something different.",
+      "therapist_move": "exploring unconscious motivations"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Maybe. I don't know. My daughter needs me to be okay, but I'm so tired of pretending. I feel like I'm letting her down too, just like I let everyone down.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I want to believe things could be different but I'm scared to hope"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "You've spent so many years protecting others from your needs and pain, believing that was the only way to keep them close. The exhaustion you feel makes sense - you've been carrying this burden alone since you were a child. We have more work to do in understanding how these patterns developed and what they're costing you now.",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess... I mean, I don't know if talking about it will change anything. But maybe I'm just tired of running away from it all the time.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "I'm still not convinced this will help, but I don't have any other options left"
+    }
+  ],
+  "persona_id": "P040",
+  "severity": "moderate",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0309",
+  "method": "claude_generated"
+}

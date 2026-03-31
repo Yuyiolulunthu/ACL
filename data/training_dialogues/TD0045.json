@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Amara, thank you for coming in today. I know it can take courage to start therapy. How are you feeling right now, being here?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm... I don't know. Nervous, I guess. Part of me wants to be here, but honestly, I'm not sure this is going to help. I've tried things before and they never really work out for me. I keep thinking I probably shouldn't have come today.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 4,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "I want help but nothing ever works for me anyway"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear that you're feeling conflicted - part of you wants to be here, but you're also doubting whether it will help. That's completely understandable. Can you tell me a bit about what's been going on that brought you to therapy now?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "It's been really hard lately. My siblings both left for college this fall, and I'm still living at home with my parents at 28. I feel like such a failure compared to them. They're out there starting their lives, and here I am, stuck in the same place I've always been. I can barely keep my freelance work together, and I just feel so worthless most days.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I'm such a disappointment compared to everyone else"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like your siblings leaving for college has been a significant trigger for you, and you're making some pretty harsh comparisons between yourself and them. When you say you feel 'worthless,' what specific thoughts go through your mind?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I think about how I'm 28 and still living with my parents while they're 18 and 19 and already more independent than me. I think about how I can't even maintain steady clients or build a real career. Every time I get a project, I'm convinced I'm going to mess it up somehow, and usually I do. It's like I'm fundamentally broken or something.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "See, even explaining it proves how pathetic I am"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I notice you're using some very absolute language - 'usually I do mess up,' 'fundamentally broken.' Let's examine that thought about messing up projects. Can you think of any recent projects where things actually went well, or where clients were satisfied with your work?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Well, I mean, I guess there was that logo design last month that the client seemed happy with. But that was probably just luck, or they were just being polite. And even if they liked it, it doesn't change the fact that I'm constantly anxious about every project and waiting for the other shoe to drop. One good project doesn't erase all my failures.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "They're trying to make me feel better but it won't last"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I hear you dismissing that success pretty quickly. What would it mean if that client genuinely was happy with your work, not just being polite? And what evidence do you have that they were just being polite rather than genuinely satisfied?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I... I don't know. They did refer me to another potential client afterward, so maybe they weren't just being nice. But it still feels like a fluke. I keep thinking that eventually everyone will figure out that I don't really know what I'm doing. It's like I'm just waiting for people to realize I'm not as good as they think I am.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 4,
+        "defensiveness": 5,
+        "engagement": 7
+      },
+      "internal_thought": "Maybe they have a point but I can't shake this feeling of being a fraud"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "That sounds like what we call 'imposter syndrome' - feeling like you're fooling people and they'll eventually discover you're not competent. Let's look at the evidence more systematically. How many projects have you completed in the past six months, and what was the actual outcome of each?",
+      "therapist_move": "psychoeducation about depression"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I've done maybe eight or nine projects. Most clients seemed okay with the final product, I think. But I spent so much time worrying and revising everything that I barely made any money. I kept second-guessing myself and asking for way too much feedback. I just can't seem to trust my own judgment about anything.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "Even when things work out, I make it harder on myself"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "So you've completed eight or nine projects with clients who seemed satisfied, yet you're focusing on the anxiety and self-doubt you experienced during the process. What do you think might happen if you trusted your judgment a bit more on the next project?",
+      "therapist_move": "behavioral activation suggestions"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Honestly? I think I'd probably deliver something terrible and the client would hate it. Or I'd miss something important and embarrass myself. I know you're trying to help me see the positive, but trusting myself feels dangerous. Every time I've trusted myself in the past, something has gone wrong eventually.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 6
+      },
+      "internal_thought": "They don't understand how risky it is for me to trust myself"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I understand that trusting yourself feels risky right now. You mentioned that 'every time' you've trusted yourself, something went wrong. Can you help me understand what you mean by 'something went wrong'? What specifically happened in those situations?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Well, there was this big project two years ago where I thought I understood what the client wanted, but I completely misread their brief. They were polite about it, but I could tell they were disappointed. And in college, I failed this important design course because I was overconfident about my final project. It seems like whenever I think I've got something figured out, that's when everything falls apart.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "See, I always mess things up when I get confident"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Those experiences sound really difficult and discouraging. I'm wondering though - in those two examples, one from two years ago and one from college, were there any lessons learned that might actually help you now? And how do they compare to the more recent successes you've had?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I guess I do ask more questions now about what clients want. But I still feel like I'm just waiting for the next big failure. It's exhausting being this anxious all the time, but I can't seem to shake the feeling that something bad is always around the corner. Even if I've had some successes lately, they just feel temporary.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I'm tired of feeling this way but I can't see it changing"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "It makes sense that you'd feel exhausted carrying that constant anxiety and expectation of failure. For our next session, would you be willing to keep track of your automatic thoughts when you're working on projects? Just notice what goes through your mind, without trying to change anything yet.",
+      "therapist_move": "homework assignments"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I can try, I guess. Though I'm not sure it'll make much difference. I already know my thoughts are negative - I just can't seem to stop them. But yeah, I'll write them down if you think it might help. I just don't want to get my hopes up that anything will really change.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I'll do what they ask but I don't expect it to work"
+    }
+  ],
+  "persona_id": "P050",
+  "severity": "mild",
+  "therapist_orientation": "cbt",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0045",
+  "method": "claude_generated"
+}

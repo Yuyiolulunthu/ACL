@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Leo. Thank you for coming in today. How have you been feeling since our last session?",
+      "therapist_move": "check-in and assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I've been... okay, I guess. Same as usual really. The nights are still rough, and work feels like I'm just going through the motions.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Another week of pretending everything's fine"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear that you're still struggling with sleep and feeling disconnected at work. Can you tell me more about what 'going through the motions' looks like for you?",
+      "therapist_move": "clarifying and exploring"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "It's like I'm on autopilot. I clean teeth, make small talk with patients, but it all feels hollow. I used to actually care about helping people maintain their oral health, but now it's just... mechanical. I probably shouldn't even be working with people when I'm this messed up.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "My patients deserve better than someone who's falling apart"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "I notice you're being quite hard on yourself, saying you're 'messed up' and shouldn't be working with people. What evidence do you have that you're not doing good work or helping your patients?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Well, I haven't gotten any complaints, and my supervisor hasn't said anything negative. But that doesn't really prove anything - people are just being polite. They probably sense something's off about me but are too nice to say it directly.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "They're all just being polite because they have to be"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "So you're interpreting the lack of complaints and neutral feedback as evidence that people are just being polite rather than genuine. How has this year been for you emotionally, especially since losing your father?",
+      "therapist_move": "exploring core issues"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "It's been... devastating, honestly. I keep thinking about all the things I should have done differently with him, all the conversations we never had. And now Sarah's trying to plan our wedding, and I can barely function. She deserves someone who can actually be present for important life events.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "I'm ruining everything that should be happy"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "Losing a parent is one of life's most difficult experiences, and grief can make it hard to engage with even positive events like wedding planning. What thoughts go through your mind when Sarah brings up wedding details?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I think things like 'she's going to realize she's making a mistake' or 'I'm going to disappoint her on what should be the happiest day of her life.' Sometimes I wonder if she'd be better off finding someone who isn't carrying all this baggage around.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "She could do so much better than me"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "Those are some pretty powerful thoughts about disappointing Sarah and her being better off without you. Has Sarah given you any indication that she feels this way, or that she's having second thoughts about the engagement?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "No, not really. She keeps saying she loves me and wants to support me through this difficult time. But I think she's just being loyal - that's the kind of person she is. She probably feels trapped now that we're engaged.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "She's too good a person to abandon me, even if she wants to"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I'm hearing a pattern where you're taking Sarah's loving actions and reinterpreting them as obligation or pity. What would it mean if we considered the possibility that she genuinely wants to be with you and support you?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I... I don't know. That's a nice thought, but it feels too good to be true. I mean, look at me - I can barely sleep, I'm depressed, I have panic attacks. Why would someone choose to deal with all of that? It just doesn't make logical sense.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 5
+      },
+      "internal_thought": "This therapist doesn't understand how broken I really am"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You're describing yourself as a collection of problems rather than as a whole person. What qualities do you think Sarah saw in you when she fell in love with you, before your father's death?",
+      "therapist_move": "behavioral activation and reframing"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Well, she used to say I was kind and funny, that I cared about people. I guess I was more reliable back then, more... stable. But that person feels like someone else now. I don't think I can get back to who I was before dad died.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe I used to be worth something, but not anymore"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Grief can make us feel like we've lost parts of ourselves, but those qualities you mentioned - kindness, humor, caring - those are core parts of who you are. They don't disappear because you're struggling. How might Sarah see you now, even in your grief?",
+      "therapist_move": "perspective-taking exercise"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I suppose she might see someone who's hurting but still trying. But that feels like giving myself too much credit. I'm not trying very hard at anything lately - I can't even plan my own wedding without falling apart.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Even when I try to see it differently, I come back to how inadequate I am"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I'd like to suggest something for this week. Could you try keeping track of moments when you do show care or effort, even small ones? And maybe check in with Sarah about how she's actually feeling about the wedding planning?",
+      "therapist_move": "homework assignment"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess I could try, though I'm not sure I'll find much to write down. And talking to Sarah about this... what if she admits she's overwhelmed by my problems? What if I open a door I can't close?",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "Some truths are too dangerous to uncover"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "Those fears are understandable, but avoiding the conversation keeps you stuck in assumptions. What's the worst that could realistically happen if you had an honest conversation with Sarah about how you're both handling things?",
+      "therapist_move": "catastrophic thinking examination"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "The worst case? She could realize she doesn't want to marry someone with all these mental health issues. But maybe that would be better for her in the long run, even if it destroys me. At least then she'd be free to find someone better.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Maybe losing her would be the wake-up call that proves how worthless I really am"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "I hear how much pain you're in, believing that Sarah would be better off without you. Let's continue exploring these thoughts next week, and see what information you gather from the homework. You don't have to carry all of this alone.",
+      "therapist_move": "validation and session closing"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "Yeah, okay. I'll try to do the homework, though I'm not optimistic about what I'll discover. I guess I'll see you next week, assuming I don't mess everything up before then.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Another week of pretending this might actually help"
+    }
+  ],
+  "persona_id": "P017",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0305",
+  "method": "claude_generated"
+}

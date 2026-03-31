@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hi Ahmed, thank you for coming in today. I know it can be difficult to make it to these sessions. How are you feeling right now?",
+      "therapist_move": "empathic opening"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here. Same as always, I guess.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 1
+      },
+      "internal_thought": "Another hour of talking about nothing changing"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I appreciate you being here. When you say 'same as always,' what does that look like for you day to day?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Just... empty. Go to work, come home, sleep. It's pointless.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "Why am I even explaining this, nothing will change"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds incredibly draining. You mentioned feeling like it's pointless - can you tell me more about what makes it feel that way?",
+      "therapist_move": "empathic reflection with exploration"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Because nothing I do matters. Dad's still gone, and I'm still... this.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "Here I go talking about dad again, like it will bring him back"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "Losing your father was a profound loss. I'm wondering about this thought that nothing you do matters - when did you first start thinking that way?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I don't know. Maybe always? But definitely after... you know. What's the point of trying when everything just ends anyway.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "She's going to try to convince me I'm wrong but I know how this works"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "That's a really heavy way to view the world. I'm curious - are there any moments, even small ones, where you feel differently about your actions mattering?",
+      "therapist_move": "examining evidence against beliefs"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Not really. People just pretend to care because they have to.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "Even Sarah probably just feels obligated to stay with me"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "That must feel very isolating, believing that people's care isn't genuine. What about Sarah - you mentioned she's your fianc\u00e9e. How do you understand her presence in your life?",
+      "therapist_move": "Socratic questioning about relationships"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "She's... she's good to me. But I don't deserve it. She'll figure that out eventually.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "I'm just waiting for her to leave like everyone does"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "Ahmed, I notice you're saying you don't deserve Sarah's love. What evidence do you have that this belief is true?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I just... I can't give her what she needs. I'm broken.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "She wants me to argue but it's just facts"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "When you say you're 'broken,' that sounds like depression talking. What would Sarah say if she heard you describe yourself that way?",
+      "therapist_move": "perspective taking exercise"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "She'd disagree, but that doesn't make it less true. She just doesn't see it yet.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "The therapist is doing the same thing Sarah does - trying to convince me I'm wrong"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I can see this is a deeply held belief for you. What if we tried a small experiment this week - just noticing when you do something, however small, that has a positive impact on someone else?",
+      "therapist_move": "behavioral experiment suggestion"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I guess I could try, but it won't change anything.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "I'll go along with it but we both know nothing will change"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I appreciate your willingness to try, even with your doubts. That actually takes courage. How has it felt to talk about some of these difficult thoughts today?",
+      "therapist_move": "process reflection"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Tiring. Same as always. I talk, you listen, nothing changes.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "Another session where I just complained and wasted time"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I hear your frustration with the process. Healing isn't linear, and grief especially can make everything feel stuck. Are you willing to continue working together?",
+      "therapist_move": "therapeutic relationship maintenance"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I'll keep coming. Sarah wants me to.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "At least it makes Sarah feel like I'm trying"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "Okay. Let's plan to continue next week. Remember that small experiment we discussed - just noticing positive impacts. There's no pressure to feel differently about them yet.",
+      "therapist_move": "homework assignment with low pressure"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "Yeah, okay. I'll try to remember.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 2
+      },
+      "internal_thought": "Same time next week for more of the same"
+    }
+  ],
+  "persona_id": "P042",
+  "severity": "severe",
+  "therapist_orientation": "cbt",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0151",
+  "method": "claude_generated"
+}

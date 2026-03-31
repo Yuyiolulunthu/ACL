@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Yuki, thank you for coming in today. I know it took some courage to be here. How are you feeling right now, in this moment?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know... tired, I guess. Everything feels so pointless.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "Why did I even come here? This won't change anything."
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "That sense of pointlessness sounds really heavy to carry. You mentioned on the phone that you've been struggling since retiring. Can you tell me a bit about what that transition has been like for you?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Well, I was a janitor for thirty years, and now... now I just sit at home. My husband left me right after I retired, said he couldn't stand being around me all the time. I guess he was right.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "Even my own husband couldn't tolerate me when he had to see me every day."
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds like an incredibly difficult time - losing both your work identity and your marriage so close together. When you say your husband was 'right,' what thoughts go through your mind about yourself?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "That I'm just... unbearable. Useless. Without my job, there's nothing good about me left.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "At least when I was working, I served some purpose. Now I'm just taking up space."
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I can hear how much pain you're in. You mentioned that without your job, there's 'nothing good' about you left. That's a very absolute way of thinking about yourself. Can we explore that a bit - what made your work feel so central to who you are?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I kept things clean. People needed that, even if they didn't notice. But now I can't even keep my own house clean, so what was the point of any of it?",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "I keep going over and over this - what was I even doing all those years if I can't manage my own life now?"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It sounds like your work gave you a sense of purpose and contribution. The fact that you can't keep your house clean right now - could that be related to how you're feeling emotionally rather than being evidence that your past work was meaningless?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Maybe... but it doesn't matter. Even if I try to clean now, it just gets messy again. Nothing I do sticks.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "Even if there's some logic to what they're saying, it doesn't change that I'm failing at everything now."
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "When you say 'nothing I do sticks,' that sounds like you're expecting permanent results from single efforts. In your work as a janitor, did you clean something once and expect it to stay clean forever?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "No, of course not. But that was different. That mattered.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "They're trying to make connections that don't really apply to my situation."
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "Help me understand why maintaining your workplace mattered but maintaining your living space doesn't matter. What makes one more valuable than the other?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Because... because other people needed it clean. My house, it's just me now, and I'm not worth the effort.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "At least I'm being honest about how worthless I am."
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "That's a powerful belief - that you're not worth the effort. If a friend of yours said they weren't worth having a clean, comfortable living space, what would you think about that?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I'd probably think that was sad. But it's different when it's me. I know what I am.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "They're trying to trick me into thinking better of myself, but I know the truth about who I am."
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "What evidence do you have that you 'know what you are' in a way that's more accurate than how you'd view a friend in the same situation? What makes your self-perception more reliable?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Because I've lived with me for sixty-six years. I've seen all my failures. My husband saw them too, that's why he left.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "I keep coming back to this - if I was worth staying with, he would have stayed."
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I notice you keep returning to your husband leaving as proof of your worth. That must be incredibly painful. For our next session, would you be willing to keep track of these thoughts when they come up? Just notice them, not judge them.",
+      "therapist_move": "homework assignment"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess I could try, but I don't think it'll help. These thoughts are there because they're true.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Maybe I should try what they're asking, even though it feels pointless."
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I hear your skepticism, and that's completely understandable given how much pain you're in. Just noticing the thoughts is a first step - we're not asking you to believe they're untrue yet. How does it feel to consider coming back next week?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Scary, I guess. But I don't have anywhere else to go, so... I'll come back.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "At least coming here gives me something to do, even if it won't really change anything."
+    }
+  ],
+  "persona_id": "P033",
+  "severity": "severe",
+  "therapist_orientation": "cbt",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0056",
+  "method": "claude_generated"
+}

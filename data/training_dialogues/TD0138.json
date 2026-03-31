@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Robert. Thank you for coming in today. I know it took some effort to get here. How are you feeling right now, in this moment?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here. That's about all I can say.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 1
+      },
+      "internal_thought": "Why am I even here? This won't change anything."
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I can hear that just being here feels like a significant step for you right now. Can you tell me what's been going on that brought you to seek therapy at this point in your life?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My wife made me come. Said I needed to talk to someone before she... before things get worse.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "Even she's probably going to leave me eventually."
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like your wife is concerned about you, which suggests she cares. What does 'things getting worse' look like from your perspective? What changes has she noticed?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I don't sleep. Haven't slept properly in months. She says I'm... different. Angry all the time.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "She's right to be concerned. I'm becoming impossible to live with."
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "The insomnia sounds exhausting, and I imagine that affects everything else. You mentioned feeling angry - when did you first notice this change in yourself? Was there a particular time or event when things shifted?",
+      "therapist_move": "identifying triggers"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "When the kids left for college last fall. The house got so quiet. I keep thinking about how I failed them as a father.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "I probably damaged them without even knowing it."
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It sounds like the transition to an empty nest has been really difficult. When you say you 'failed them as a father,' what specific thoughts come up? What evidence do you have for that belief?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "They barely call. When they do, it's just to ask for money or tell us about their problems. I must have been a terrible father if that's all I am to them now.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "They probably can't wait to be completely free of me."
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I hear how much pain you're in about this relationship with your children. Let's examine this thought more closely - is it possible there are other explanations for why college students might not call home frequently?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "You're trying to make me feel better, but it won't work. I know what I know.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "They don't understand. No one does."
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I'm not trying to make you feel better artificially, Robert. I'm interested in helping you examine whether your thoughts about this situation are completely accurate or if there might be other perspectives. What would you tell a friend who was going through this same situation?",
+      "therapist_move": "perspective taking"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I don't have friends anymore. Haven't for years. People get tired of being around someone like me.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Even my colleagues avoid me now."
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You're describing a pattern of isolation that seems to reinforce these negative beliefs about yourself. When you say 'someone like me,' what exactly do you mean? What makes you believe people find you difficult to be around?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I'm angry, bitter, exhausted all the time. Who wants to be around that? My wife barely tolerates me.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "She's probably planning her exit strategy."
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I notice you're predicting how others see you, but I'm wondering if you've actually asked your wife how she feels, or if you're assuming based on your current emotional state. Depression can act like a filter that makes us interpret everything negatively.",
+      "therapist_move": "psychoeducation about depression"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I don't need to ask. I can see it in her face when she looks at me. Or when she doesn't look at me.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "She used to smile when I came home. Now she just looks tired."
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Robert, we're approaching the end of our session today. I can see this is incredibly painful for you. Before we finish, I'd like to suggest we schedule another appointment to continue exploring these patterns. Would you be willing to come back next week?",
+      "therapist_move": "treatment planning"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I suppose. Though I don't see how talking about it changes anything.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "Another hour of my life wasted, but my wife will ask if I'm going back."
+    }
+  ],
+  "persona_id": "P032",
+  "severity": "severe",
+  "therapist_orientation": "cbt",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0138",
+  "method": "claude_generated"
+}

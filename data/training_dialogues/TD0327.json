@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hi Maria, thank you for coming in today. I'm glad you're here. How are you feeling right now, in this moment?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I guess that's something. Though I'm not really sure why I bothered coming. It's not like talking is going to magically fix my life or get me a job back. I feel like I'm just going through the motions at this point.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "Another therapist who's going to tell me to think positive while my world falls apart"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're feeling pretty discouraged right now, and questioning whether this process can really help. That makes complete sense given what you've been going through. Even showing up when you're feeling that way takes strength.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Strength? I lost my job because I couldn't handle the pressure anymore. I'm a single mom who can barely keep it together for my kid. I don't see strength - I see someone who's failing at everything that matters. My daughter deserves better than a mother who can't even hold down a basic office job.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "She's trying to be nice but she doesn't know how badly I've screwed up"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "You're carrying so much pain right now, Maria. I can hear how much you love your daughter and how much you want to be the mother she deserves. Losing a job is incredibly difficult, especially when you're the sole provider. What was it like for you in those final weeks at work?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "It was a nightmare. Every day I felt like I was drowning, making mistakes left and right. My supervisor kept pointing out errors and I could see the disappointment in her eyes. I knew I was letting everyone down, just like I always do. When they finally let me go, part of me was almost relieved because at least the waiting was over.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I'm such a failure, even talking about it makes me feel sick"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "That sounds incredibly overwhelming - feeling like you were drowning, seeing disappointment, waiting for the other shoe to drop. It makes sense that part of you felt relieved when the uncertainty ended, even though the outcome was painful. You mentioned feeling like you let everyone down 'just like I always do.' Can you tell me more about that feeling?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "It's like there's this pattern in my life where I start something and people have hope for me, but then I inevitably mess it up. My ex-husband used to say I was too sensitive, that I took everything too personally. Maybe he was right. I can't seem to handle normal life stress without falling apart, and everyone eventually sees that I'm just... broken.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Even my own husband couldn't stand being around me - why would anyone else?"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You're describing such deep pain about feeling broken and disappointing others. It sounds like these experiences have really shaped how you see yourself. When you say everyone eventually sees you're broken, I'm wondering - is that how you're feeling about me being here with you right now?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I mean, you're being paid to sit here and listen to me complain, so it's different. But yeah, eventually you'll probably see what everyone else sees - that I'm just someone who can't get her act together. I appreciate you trying to help, but I've been down this road before. Therapy, self-help books, positive thinking - nothing really changes the fundamental fact that I mess up everything important.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "She seems nice but she'll figure out soon enough that I'm a lost cause"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I hear you saying that you've tried different approaches before and you're feeling skeptical about whether this will be any different. That's completely understandable. Right now, I'm not seeing someone who messes everything up - I'm seeing someone who's been through tremendous pain and is still showing up, still caring deeply about her daughter, still trying. That matters.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "You say that now, but you don't really know me yet. My daughter is the only good thing I've ever done, and even then, I worry I'm screwing her up too. She's been asking why Mommy is so sad all the time, and I don't know what to tell her. How do I explain that her mother is just fundamentally flawed? She's only eight - she shouldn't have to deal with my problems.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "My poor baby doesn't deserve this mess of a mother"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "The love you have for your daughter comes through so clearly in everything you say. You're worried about her, protecting her, thinking about her wellbeing even in your own pain. An eight-year-old asking why mommy is sad - that's a child who cares about you and notices you. What do you think she sees when she looks at you?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "She probably sees someone who's supposed to take care of her but can barely take care of herself. I try to put on a brave face, but kids aren't stupid. She knows something's wrong, and that's not fair to her. Sometimes I catch her trying to cheer me up with her drawings or jokes, and it breaks my heart because that's not her job. I'm supposed to be the strong one.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "She's trying to take care of me when I should be taking care of her"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "What a tender moment you're describing - your daughter reaching out to comfort you with drawings and jokes. It sounds like she sees a mom worth caring about, worth trying to help feel better. The fact that it breaks your heart shows how much you love her. You're carrying this burden of feeling like you need to be strong all the time.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I guess I never thought about it that way, but it doesn't change the facts. I'm unemployed, struggling to pay bills, and my eight-year-old is worried about me. That's not the childhood I wanted to give her. I keep thinking about how different things would be if I was just... normal. If I could handle stress like other people do instead of falling apart every time life gets challenging.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe she has a point about my daughter, but I'm still failing her in so many ways"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You're holding yourself to this standard of being 'normal' and handling stress perfectly, and measuring yourself against this idea of the childhood you wanted to give your daughter. I'm wondering what 'normal' means to you, and whether the people you think of as normal might also struggle in ways you don't see.",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I don't know, maybe you're right that everyone struggles sometimes. But it feels like other people bounce back faster, or they don't let things completely derail them like I do. When I lost my job, it wasn't just about the money - it felt like proof that I really am as incompetent as I've always feared. Other people lose jobs and move on. I lose a job and it confirms every negative thing I've ever thought about myself.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Even if others struggle, they don't completely fall apart like I do"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That job loss became so much more than just losing employment - it felt like evidence of deeper fears about yourself, confirmation of things you've worried about for a long time. That's an enormous weight to carry on top of the practical stresses of unemployment. As we wrap up today, I want you to know that I see your strength in being here, in caring so deeply about your daughter, in continuing to show up despite this pain.",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Thank you for saying that, even though I'm not sure I believe it yet. I guess I can try to come back next week, though I can't promise I'll feel any different. It's hard to imagine that talking about all this darkness is going to lead anywhere good, but my daughter deserves a mother who at least tries. Maybe that's something, even if it doesn't feel like much.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "I don't feel hopeful but I can't give up completely when my daughter needs me"
+    }
+  ],
+  "persona_id": "P041",
+  "severity": "mild",
+  "therapist_orientation": "person_centered",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0327",
+  "method": "claude_generated"
+}

@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Ian, I'm glad you decided to come in today. I know it's been a few weeks since you moved here. How have you been settling in?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "It's fine, I guess. Just trying to get used to everything being different. The job's the same, driving's driving, but everything else... I don't know why I'm even here, honestly.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "This feels like a waste of time, but my kid thinks I should be here"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "You say you don't know why you're here, yet something brought you to my office. Sometimes the parts of us that seek help are in conflict with the parts that resist it. What do you think that might be about?",
+      "therapist_move": "exploring resistance"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My daughter said I should talk to someone. She thinks I'm... I don't know, depressed or something. But everyone goes through rough patches, right? I mean, logically speaking, moving is stressful for anyone.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 4,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "I keep thinking about how this move was supposed to be a fresh start but nothing feels different inside"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're trying to understand your experience through logic, which makes sense given your analytical nature. But I'm curious about what your daughter might be seeing that prompted her suggestion. What changes has she noticed in you?",
+      "therapist_move": "exploring patterns"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "She says I'm more... distant. Not talking as much. But that's just me adjusting, isn't it? I've always been pretty self-sufficient.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I don't want to burden her with my problems, she has her own life"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "Self-sufficiency can be both a strength and sometimes a defense. I wonder if there's a pattern here - when life gets difficult, do you tend to pull inward rather than reach out? What was it like for you growing up when you needed support?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "My dad wasn't around much, mom worked two jobs. You learned to handle things yourself or they didn't get handled. I suppose that's just how I operate. But now I'm wondering if I'm doing the same thing to my daughter that was done to me, you know?",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "This hurts to think about - am I failing her the same way I was failed?"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "That's a painful realization, Ian. It takes courage to see those patterns. You learned early that you couldn't depend on others being there for you. But I'm hearing some fear about repeating that cycle with your daughter. What would it mean to you if you were?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "It would mean I'm exactly what I've always feared I am - someone who can't give what people need. She deserves better than someone who shuts down when things get hard. I keep analyzing it, trying to figure out the right approach, but nothing changes.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I'm just confirming what I already know - I'm not good enough for the people who matter"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You're being quite hard on yourself, calling yourself someone who 'can't give what people need.' But your daughter cared enough about you to suggest you get help - that suggests she sees something worth fighting for. What do you make of that contradiction?",
+      "therapist_move": "challenging negative self-perception"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Maybe she just feels obligated. Kids are supposed to care about their parents, right? But deep down, if she really knew how empty I feel most days, how I just go through the motions... I don't think anyone could really love that version of me.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "She'd abandon me too if she knew how broken I really am inside"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "There's something profound happening here, Ian. You're describing a core fear - that if people truly saw you, they would leave. Yet you're also protecting yourself from that possibility by keeping them at a distance. It's both a defense and a prison. Does this pattern show up in other relationships too?",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Yeah, probably. I mean, I've never really had close relationships. Even my ex-wife... we never really talked about the deep stuff. Maybe that's part of why it didn't work out. But then again, maybe some people just aren't meant for that kind of connection.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I keep circling back to the same conclusion - I'm just not built for real intimacy"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You say 'maybe some people just aren't meant for that kind of connection,' but I wonder if that's really what you believe, or if it's easier to think of it as fate rather than something that developed from your early experiences. What would it be like to consider that this might not be fixed?",
+      "therapist_move": "exploring unconscious motivations"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I... I guess that would be terrifying, actually. Because then it would mean I've been choosing this loneliness all these years. And if I could change but haven't, what does that say about me? Maybe it's easier to believe I'm just fundamentally flawed.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 4,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "This is getting too close to something I don't want to face"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That's incredibly honest, Ian. You're touching on something many people struggle with - the fear that if change is possible, then we bear some responsibility for our suffering. But what if we thought about it differently? What if those early patterns were survival strategies that served you then but might be limiting you now?",
+      "therapist_move": "reframing perspective"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I can see the logic in that, I really can. But knowing something intellectually and feeling it are different things, aren't they? I sit here and think about all this, but then I go home and I'm still the same guy who can't figure out how to connect with his own daughter.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "This all sounds nice in theory but nothing really changes when I'm alone"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "You're absolutely right that insight alone doesn't create change. But I'm struck by something - you keep coming back to your relationship with your daughter. Despite feeling disconnected, she remains central to your concerns. That tells me something important about your capacity for love, even if you can't feel it right now.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Maybe you're right about that. I do worry about her constantly. But worrying isn't the same as being able to show up for someone, is it? I just... I don't want to mess her up the way I feel messed up.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I love her so much but I'm terrified I'm already damaging her just by being who I am"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "Your love for your daughter is clear, Ian, even through your fear of hurting her. As we wrap up today, I want you to know that recognizing these patterns is the first step, not the last. This work takes time. How are you feeling about continuing to explore this together?",
+      "therapist_move": "summarizing and planning"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I'm not sure, honestly. Part of me thinks maybe there's something here worth looking at, but part of me still thinks I'm just wasting your time. I guess I'll keep coming for now, see what happens. No promises though.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I'm scared to hope this might actually help - it would hurt too much if it doesn't work"
+    }
+  ],
+  "persona_id": "P004",
+  "severity": "moderate",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0066",
+  "method": "claude_generated"
+}

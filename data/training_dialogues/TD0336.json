@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Keiko. I'm glad you could make it in today. How are you feeling right now, in this moment?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I guess that's something. Though honestly, I'm not sure why I keep coming to these sessions. My back is killing me today, and I barely slept last night. I feel like I'm just going through the motions at this point.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Another hour of talking about problems that won't get solved"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're dealing with physical pain on top of everything else, and that sleep deprivation must make everything feel so much harder. Even though you're questioning why you're here, part of you still showed up today.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Yeah, I showed up, but what good does that really do? I sit here week after week talking about the same problems, and nothing changes. My back still hurts, I'm still unemployed, still living with my parents like some kind of failure. Sometimes I think showing up is just another way of proving how pathetic I am.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Even trying to get help makes me feel more broken"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "I hear such pain in your voice when you talk about feeling like a failure. It sounds like you're carrying a heavy burden of self-judgment right now. What does it feel like to be living with your parents again?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "It's humiliating. I'm 29 years old and I had to move back in with my parents because I can't even take care of myself anymore. They try to be supportive, but I can see the disappointment in their eyes. They raised me to be independent and successful, and look what I've become. I can't even hold down a job because of this stupid back problem.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 6,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "I'm such a burden on everyone"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "That sense of humiliation sounds so painful, Keiko. You mention seeing disappointment in your parents' eyes - I'm wondering what you imagine they're thinking when they look at you?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "They're probably thinking about how I used to be this capable office manager, handling everything, being responsible. Now I can't even get through a day without pain medication and I spend most of my time in bed. They invested so much in my education and my future, and this is what they get in return - a broken daughter who can't contribute anything to the household.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "I've let everyone down, especially them"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You're describing such a stark contrast between who you were and who you feel you are now. It sounds like this chronic pain diagnosis really shifted how you see yourself. Can you tell me more about what that transition has been like for you?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "It's like I died and someone else took over my life. Before the diagnosis, I had control, I had purpose, I had a future mapped out. Now every day is just about managing pain and trying not to be a complete burden. The worst part is knowing that this is probably it for me - this is my life now. No career, no relationships, no independence. Just... existing.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 7
+      },
+      "internal_thought": "This emptiness is all I have left"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "That image of feeling like you died and someone else took over - that's such a powerful way to describe the profound loss you've experienced. It sounds like you're not just grieving your physical health, but also the future you had envisioned for yourself.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Exactly, but what's the point of grieving something that's never coming back? People keep telling me to 'adjust my expectations' or 'find new meaning,' but they don't understand. I don't want a consolation prize life. I want my real life back, and since that's impossible, I'm stuck in this limbo where nothing matters anymore.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 6
+      },
+      "internal_thought": "They just don't get it - there is no moving forward from this"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I can feel how frustrated you are with people's suggestions to adjust or find new meaning. It sounds like those feel dismissive of the magnitude of what you've lost. Right now, in this limbo you're describing, what does each day feel like?",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Each day feels pointless. I wake up hoping maybe today will be different, maybe the pain won't be as bad, but it always is. I try to do basic things like shower or make breakfast, but even that exhausts me. Then I feel guilty for being exhausted by such simple tasks. It's like I'm trapped in this cycle where I can't win no matter what I do.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Every day confirms how useless I've become"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "That cycle sounds exhausting - waking up with hope, meeting the reality of pain, trying to function, then feeling guilty for struggling. It's like you're fighting on multiple fronts at once. What happens to that part of you that still wakes up hoping?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "That hopeful part gets smaller every day. Sometimes I wonder if it would be better if I just stopped hoping altogether - at least then I wouldn't be disappointed every single morning. But even thinking that makes me feel like I'm giving up completely, which just adds another layer of self-hatred. I can't even fail properly.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Even my despair is inadequate somehow"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "There's something so poignant about that shrinking hopeful part of you, and how even the thought of protecting yourself from disappointment becomes another source of self-criticism. It sounds like you're in such pain, not just physically but emotionally.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "The emotional pain is almost worse than the physical pain, if that makes sense. At least with my back, I know what's causing it and I can take medication. But this emptiness, this feeling of being completely worthless - there's no pill for that. And everyone around me is trying so hard to help, but I just keep pushing them away because I know I'll disappoint them eventually.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "I'm poison to everyone who tries to care about me"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That makes complete sense - emotional pain can be so much harder to locate and treat. You mention pushing people away because you expect to disappoint them. I'm wondering what it's like for you to be here with me, sharing these deeply painful experiences.",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Honestly? Part of me is waiting for you to get frustrated with me too. I keep coming here, saying the same things, not getting better, not following through on suggestions. I wouldn't blame you if you started dreading our sessions. I already know I'm wasting your time, just like I waste everyone else's time.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "She's probably already tired of hearing me complain"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I notice you're expecting me to get frustrated or to see you as a waste of time. I want you to know that's not my experience of you at all. You're not wasting my time, Keiko. Your pain is real, and your struggle matters to me.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "You have to say that though, don't you? It's your job to be patient and understanding. But I appreciate the sentiment, even if I can't really believe it. Sometimes I think the only reason I keep coming is because for one hour a week, someone pretends to care about what happens to me, even if it's just professional obligation.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe this is the closest I'll get to human connection anymore"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "I hear you questioning whether my care is genuine, and I understand why that would be hard to trust given everything you're going through. Even if you can't fully believe it right now, you keep showing up here, and that says something important about you.",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "Maybe it says I'm desperate. Or maybe it says I'm stubborn. I don't know what it says about me that's positive anymore. But I guess I'll see you next week, assuming I can drag myself out of bed again. Thank you for listening, even if I don't think it changes anything.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Another week, another hour of going in circles"
+    }
+  ],
+  "persona_id": "P013",
+  "severity": "mild",
+  "therapist_orientation": "person_centered",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0336",
+  "method": "claude_generated"
+}

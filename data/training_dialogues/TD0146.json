@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hi Maria, thank you for coming in today. I know it can be difficult to make that first step. How are you feeling right now, being here?",
+      "therapist_move": "empathic opening"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here. Don't really know what else to say.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "This feels pointless already"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "That's completely understandable. Sometimes just showing up is the hardest part. Can you tell me a little about what brought you here today? What's been going on in your life recently?",
+      "therapist_move": "gentle exploration"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My kids left for college. House is empty. That's it.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "Why do I need to explain the obvious"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That's a major life transition. Many parents find it challenging when their children leave home. How has this change been affecting you day to day?",
+      "therapist_move": "normalizing and exploring impact"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I just... I don't know what I'm supposed to do now. I was never good at anything else anyway.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "I'm just a failed mother with nothing left to offer"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I hear you saying you don't feel good at other things. That sounds like a painful thought to carry. Can you help me understand what makes you feel that way about yourself?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Look at my life. Husband died, kids couldn't wait to leave. I must be doing something wrong.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "The evidence is right there - I drive everyone away"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I notice you're connecting your husband's death and your children going to college as evidence that you're doing something wrong. These are both very natural life events, though painful. What thoughts go through your mind when you make that connection?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "That if I was worth staying for, they would have found a way. People always leave me.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I don't deserve to have people stay"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "That's a very painful belief to hold - that people leave because you're not worth staying for. Let's look at this more closely. Your husband passed away - was that his choice to leave you?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "No, but... I don't know. Maybe I didn't fight hard enough for him.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "I should have done more, been better"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're carrying a tremendous burden of guilt and self-blame. When someone we love dies, it's natural to search for what we could have done differently, but that doesn't mean we're actually responsible. What kind of illness did your husband have?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Cancer. But I should have caught it sooner, made him go to the doctor earlier.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "It's my fault he's gone"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You're taking responsibility for something that was ultimately beyond your control. Cancer is a disease, not something caused by not catching it early enough. If a friend told you they blamed themselves for their spouse's cancer, what would you say to them?",
+      "therapist_move": "perspective-taking technique"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I'd probably tell them it wasn't their fault. But that's different.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "They don't understand - my situation is different"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Help me understand how it's different. What makes your situation unique in a way that would make you more responsible than your hypothetical friend would be?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I just... I don't know. It just is. Can we talk about something else?",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "This is getting too uncomfortable"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Of course. I can see this is painful to explore. Let's shift focus. You mentioned feeling lost now that your children are at college. What does a typical day look like for you now?",
+      "therapist_move": "behavioral assessment"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Work, come home, watch TV, sleep. Same thing every day. There's nothing else.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "My life is empty and meaningless"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "That sounds quite isolating. Before your children left, what kinds of activities brought you some enjoyment or sense of accomplishment? Even small things?",
+      "therapist_move": "behavioral activation exploration"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I used to cook for them. But what's the point now? Everything I used to do was for them.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "I have no purpose without them"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "I can hear how much your identity was wrapped up in being a mother, and how lost you feel without that daily role. As we wrap up today, I'm wondering if we might explore some small ways to add meaning back into your days. Would you be willing to try one small thing this week?",
+      "therapist_move": "behavioral activation suggestion"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I guess. But I don't think it will help. Nothing really does.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "This is just another thing I'll fail at"
+    }
+  ],
+  "persona_id": "P045",
+  "severity": "severe",
+  "therapist_orientation": "cbt",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0146",
+  "method": "claude_generated"
+}

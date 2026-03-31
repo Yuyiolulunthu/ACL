@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Sofia, thank you for coming in today. I know it can be difficult to take that first step. How are you feeling right now, being here?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, aren't I? I guess that's something, though I'm not sure why I bothered. This probably won't work anyway.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "Why am I even trying? This is just going to be another disappointment"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear some skepticism in your voice, and that's completely understandable. Many people feel uncertain about therapy at first. Can you tell me what brought you here today, despite those doubts?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My ex-boyfriend left three months ago, and I've been a complete mess since then. I can barely function at work, and my daughter keeps asking if I'm okay. I'm failing at everything.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "I'm such a failure as a mother and a partner"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds incredibly overwhelming - dealing with a breakup while trying to be there for your daughter and maintain your work responsibilities. It takes courage to recognize when you're struggling. What does 'failing at everything' look like for you day to day?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I drag myself to work, put on this fake smile for the customers, then come home exhausted and order takeout again because I can't even cook a decent meal. My daughter deserves better than this.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "She must think I'm pathetic, just like everyone else does"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're being very hard on yourself. You're working full-time and caring for your daughter while going through a difficult time. I'm curious - when you think 'my daughter deserves better,' what evidence do you have that you're not being a good mother to her?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Evidence? Look at me - I'm a wreck. She has to see me crying, she has to eat takeout because I'm too tired to cook. Before the breakup, at least I tried to keep it together.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "They're trying to make me feel better but the facts are the facts"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You mention that before the breakup you 'tried to keep it together.' That tells me you have the capacity to manage these responsibilities. What specifically was different about how you handled things before?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I don't know, I just... I had someone. Even if it didn't work out, I wasn't alone. Now it's just me again, and I can't handle it. I've always been terrible at being on my own.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "I'm admitting too much weakness to a stranger"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "So having your partner provided you with support and perhaps confidence in managing daily life. Now without that support, you're telling yourself you 'can't handle it' and you're 'terrible at being on my own.' How long were you single before this relationship?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "About two years, but that was different. My daughter was younger then, needed less from me. And I was just going through the motions anyway, not really living.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "I don't want to talk about how lonely I was before either"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You managed for two years as a single parent, working and caring for your daughter. That doesn't sound like someone who's 'terrible at being alone.' What small things were you able to do during those two years that you're not doing now?",
+      "therapist_move": "behavioral activation suggestions"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I suppose I cooked more back then, maybe watched movies with my daughter on weekends. But what's the point of thinking about that? That version of me is gone. I keep thinking about how he said I was 'too needy' when he left.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Those words keep playing in my head over and over"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "It sounds like his words - 'too needy' - have become a soundtrack playing in your mind. When you find yourself thinking about what he said, what other thoughts follow? What do you tell yourself about yourself?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I tell myself he was right. I am too needy, too much work. That's why I'm alone now, and that's why I'll always be alone. Who wants to deal with someone like me?",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "At least I'm being honest about what I really am"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Those are very painful thoughts to carry around. I'd like to explore this idea of being 'too needy' - what does that mean to you? And is it possible that someone going through a breakup might have different needs than usual?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Maybe other people can handle breakups better, but I fall apart. I become this clingy, desperate person. I guess that's just who I am - someone people get tired of and leave.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I'm just confirming what I already know about myself"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Sofia, I want to acknowledge how much pain you're in right now. As we wrap up today, I'm wondering if you'd be willing to notice one small thing this week - perhaps one moment when you do something caring for yourself or your daughter, however small. Would you be open to that?",
+      "therapist_move": "homework assignments"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I can try, I guess. Though I'm not sure I'll notice anything worth mentioning. But I'll come back next week. Maybe that's something.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I don't believe this will help, but I have nothing else left to try"
+    }
+  ],
+  "persona_id": "P040",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0204",
+  "method": "claude_generated"
+}

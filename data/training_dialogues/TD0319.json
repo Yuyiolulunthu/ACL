@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Kevin. Thank you for coming in today. I know it's been a couple of weeks since we last met. How have you been feeling since our last session?",
+      "therapist_move": "check-in and assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Not great, honestly. I've been thinking a lot about that exam I failed, and it just keeps confirming what I already knew about myself. I mean, here I am at 49, and I can't even pass a simple certification test that people half my age breeze through. It's just another reminder that I'm not cut out for anything meaningful.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I shouldn't even be here wasting her time with my failures"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I can hear the pain in your voice when you talk about the exam. You're using some pretty harsh language about yourself - calling it 'simple' and saying you're 'not cut out for anything meaningful.' Can you tell me more about what thoughts went through your mind when you got those results?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "The first thing I thought was 'of course I failed.' Like, why would I expect anything different? Sarah always believed in me, but she's gone now, and maybe she was just being kind because that's who she was. Without her, it's becoming clear that I really am just mediocre at everything. The thoughts just kept spiraling - how I'm too old to be starting over, how I've wasted so many opportunities.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "Sarah was the only one who saw anything good in me, and now I'm seeing the truth"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like losing Sarah has left you questioning not just your abilities, but also whether anyone truly believed in you or if she was just being kind. That must feel incredibly isolating. When you say 'of course I failed,' it seems like you expected this outcome. Had you been preparing differently than you normally would for important things?",
+      "therapist_move": "empathic reflection and Socratic questioning"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I studied, but honestly, part of me didn't want to try too hard because I figured I'd fail anyway. It's like this protection mechanism - if I don't really try, then the failure doesn't sting as much. But then when I did fail, it just proved that I was right all along. I keep thinking that even if I had studied more, it wouldn't have mattered because I just don't have what it takes.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Why am I telling her this? She'll just think I'm making excuses"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "So you found yourself in a difficult position - not wanting to invest fully because you anticipated failure, but then when you didn't pass, it felt like confirmation of your fears. This sounds like what we call a self-fulfilling prophecy. Can you think of other times in your life when you've approached important situations with this same mindset?",
+      "therapist_move": "psychoeducation and pattern identification"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Yeah, it happens a lot actually. When I was trying to get that promotion last year, I barely put myself forward because I assumed they'd pick someone else anyway. And dating - I've been so convinced that no woman could really love me after getting to know me that I've sabotaged every potential relationship since Sarah died. It's like I'm proving to myself over and over that I'm not worth investing in.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "She's going to tell me I need to think positively, but she doesn't understand how deep this goes"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "Kevin, I'm noticing a pattern here where you seem to be operating from the belief that you're 'not worth investing in,' as you put it. This belief appears to be influencing how you approach opportunities and relationships. Let's examine this belief more closely. What evidence do you have that supports the idea that you're not worth investing in?",
+      "therapist_move": "examining evidence for beliefs"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Well, there's the exam failure, obviously. And I never got that promotion. My marriage to Sarah was good, but she was special - she saw good in everyone. Since she died, I haven't been able to maintain any meaningful connections. I keep thinking that maybe she was just too kind to see my flaws clearly, or maybe grief is making me romanticize what we had.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "Even my one good relationship was probably not as real as I thought"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I hear you listing these recent disappointments, and I also notice you're questioning the one relationship that you described as good - your marriage to Sarah. What evidence might there be that contradicts this belief that you're not worth investing in? For instance, what led to Sarah choosing to build a life with you?",
+      "therapist_move": "examining evidence against beliefs"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I mean, Sarah and I were together for fifteen years, and she chose me every day during that time. She used to say I was thoughtful and that I made her feel safe. But I keep wondering if she would have stayed if she had lived longer and seen more of my failures. It's hard to trust those good memories when everything since then has been such a mess.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe there was something good there, but it doesn't change who I am now"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "So Sarah saw you as thoughtful and someone who made her feel safe - those are significant qualities that she valued over fifteen years. You're questioning whether she would have stayed, but that's something we can't know. What we do know is that she chose you consistently for a decade and a half. How might your grief be affecting how you interpret your current struggles?",
+      "therapist_move": "cognitive restructuring and grief exploration"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I suppose the grief makes everything feel heavier and more permanent. When I fail at something now, it feels like proof that Sarah was wrong about me, or that I was only good when I had her support. But even acknowledging that doesn't change how hopeless everything feels. I still wake up every morning expecting disappointment, and I'm usually right.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "She's trying to help but the pain is still there no matter how I look at it"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "The grief has created this lens through which you're viewing everything, and it makes sense that without Sarah's presence, you're questioning your worth. You mentioned waking up expecting disappointment and usually being right. I wonder - might you be unconsciously setting up situations where disappointment is more likely, like not studying as much for the exam?",
+      "therapist_move": "exploring self-fulfilling prophecy"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Maybe I am setting myself up for failure, but it feels more like I'm just being realistic about my limitations. When I try to be optimistic, it feels fake and forced. I'd rather expect the worst and be right than hope for something good and get crushed again. At least this way I'm prepared for the disappointment.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "She's trying to get me to see it differently but this is just how the world works for me"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I understand that expecting disappointment feels like emotional protection right now. It makes sense after experiencing such a profound loss. For our remaining time today, I'd like to suggest a small experiment - not about being optimistic, but about observing. What if you simply noticed one small thing each day that goes differently than you expect, whether good, bad, or neutral?",
+      "therapist_move": "behavioral experiment suggestion"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I guess I could try that, but I don't expect it to change anything fundamental about my situation. Most days feel pretty predictable in their disappointments. But if it helps you understand what I'm dealing with, I can pay attention to it. I just don't want to get my hopes up that this will somehow make me feel better about everything.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I'll try it but it's not going to change the basic reality of who I am"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That's fair, Kevin. This isn't about changing how you feel overnight or raising false hopes. It's simply about gathering information. Think of it as data collection rather than an attempt to feel better. We'll discuss what you notice when we meet next week. Is there anything else from today's session that feels important to address?",
+      "therapist_move": "clarifying expectations and session wrap-up"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I appreciate that you're not trying to convince me that everything will be fine. I guess what stays with me is this feeling that I'm just going through the motions here, like I'm supposed to get better but I don't really believe I will. Sometimes I wonder if I'm just wasting your time and mine by coming here.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "At least she's not pushing toxic positivity on me, but I still don't see the point"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "Kevin, I want you to know that your time here isn't wasted. The fact that you're showing up and sharing honestly about your struggles - that takes courage, even when you don't feel hopeful about the outcome. These feelings of going through the motions are worth exploring further. For now, just focus on that small observation exercise we discussed.",
+      "therapist_move": "validation and homework reinforcement"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Okay, I'll try the observation thing. Thank you for listening today, even though I know I'm not the most optimistic client. I'll see you next week, same time. I'm not expecting any major breakthroughs, but I suppose showing up is something, even if it doesn't feel like much.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "At least she doesn't seem to judge me for being stuck in this darkness"
+    }
+  ],
+  "persona_id": "P024",
+  "severity": "mild",
+  "therapist_orientation": "cbt",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0319",
+  "method": "claude_generated"
+}

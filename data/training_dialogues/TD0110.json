@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Jennifer. Thank you for coming in today. How are you feeling right now, in this moment?",
+      "therapist_move": "opening check-in"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here. That's about all I can say.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 2
+      },
+      "internal_thought": "I shouldn't have come here today"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I can hear that just being here took effort. That's actually significant. Can you tell me what's been happening for you these past few days?",
+      "therapist_move": "validation and gentle exploration"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Same as always. Work, sleep, work, sleep. Nothing changes.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "Why would she think anything would be different"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're feeling stuck in a routine that isn't bringing you any satisfaction. When you say 'nothing changes,' what thoughts go through your mind about that?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "That this is just how it is now. Everyone else handles their problems fine, but me... I'm just broken, I guess.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 0,
+        "defensiveness": 3,
+        "engagement": 4
+      },
+      "internal_thought": "Everyone else handles this fine, what's wrong with me"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You mentioned feeling 'broken.' That's a really strong word. Can you help me understand what makes you feel that way about yourself?",
+      "therapist_move": "exploring core beliefs"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Look at my track record. Divorced. Kids barely call. Even my ex moved on and found someone better in three months.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Here we go again, I'm going to mess this up"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're interpreting these events as evidence that there's something fundamentally wrong with you. Let's examine that together. When you say your ex found 'someone better' - is that what actually happened, or is that your interpretation?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Does it matter? The result's the same either way.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "I already know this won't help"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I understand it feels like the outcome is what matters most. But the way we interpret events actually shapes how we feel and what we do next. Can you think of any other possible reasons why your relationship ended that aren't about you being 'broken'?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I don't know... maybe we just weren't compatible. But that's what I always tell myself and look how it ends up.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I drive everyone away eventually"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You acknowledged that incompatibility might have played a role, but then you dismissed that thought. What evidence do you have that you 'drive everyone away'? Let's look at the actual facts.",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "The facts? I'm sitting here alone, aren't I? My kids live with their dad. My friends stopped calling.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "I'm too tired to even think about this"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "Those are painful realities, Jennifer. But let's separate the facts from the conclusions. The fact is you're here alone today. The conclusion you're drawing is that you drive people away. What if there are other explanations for why people aren't reaching out?",
+      "therapist_move": "distinguishing facts from interpretations"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Maybe they're busy with their own lives. But that's just it - I'm not worth the effort when things get tough.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "I am a burden to everyone around me"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You're making a jump there - from 'people are busy' to 'I'm not worth the effort.' Have any of your friends or family actually told you that you're not worth their time?",
+      "therapist_move": "challenging thought distortions"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "They don't have to say it. Actions speak louder than words, right?",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "If I trust someone, they will inevitably let me down"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I notice you're interpreting their actions in a very specific way. For our next session, would you be willing to try something? Maybe reach out to one person and see what happens, just as an experiment?",
+      "therapist_move": "behavioral activation suggestion"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I... I don't think I can handle another rejection right now.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "If I show weakness, people will abandon me"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "That's understandable - you're protecting yourself from potential hurt. What if we started smaller? Maybe just notice when these thoughts about being unworthy come up this week, without trying to change anything yet?",
+      "therapist_move": "scaling back intervention"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I suppose I could try that. Though I already know what I'll find.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "I shouldn't have come here today"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "Even that prediction - 'I already know what I'll find' - that's worth noticing too. We'll explore what you discover next week. You've shared some really difficult feelings today, Jennifer. That took courage.",
+      "therapist_move": "summarizing and validation"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "Courage... I guess. See you next week.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 2
+      },
+      "internal_thought": "I can't handle life on my own"
+    }
+  ],
+  "persona_id": "P019",
+  "severity": "severe",
+  "therapist_orientation": "cbt",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0110",
+  "method": "claude_generated"
+}

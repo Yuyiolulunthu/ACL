@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hi James, thank you for coming in today. I know it takes courage to be here. How are you feeling right now, in this moment?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I guess I'm okay. I mean, I'm here, right? My ex-wife said I should try this, so here I am.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "I don't really know what to say. This feels weird."
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like coming here wasn't entirely your idea, but you still chose to show up. That says something about you, even if it doesn't feel like much right now. What's been going on that led to this conversation with your ex-wife?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "She says I've been different lately, more withdrawn. I retired a few months ago and I guess I haven't been handling it well. Everything just feels... empty now. Like there's no point to anything anymore.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Why am I telling him this? He probably hears this sob story all day."
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds incredibly difficult, James. Retirement can be a huge life transition, and it makes sense that you'd be struggling with feelings of emptiness. When you say there's no point to anything anymore, what does that feel like for you?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "It's like I spent 30 years getting up every morning, going to work, building things. Now I wake up and there's just... nothing. My kids are with me every other weekend, but even that feels like I'm just going through the motions.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Even my own kids probably see how pathetic I've become."
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You've lost something really significant - not just a job, but a sense of purpose and identity that came with building things, creating something tangible. And it sounds like even the joy you used to find with your children feels distant now.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Yeah, exactly. I used to love having them over, but now I just feel like I'm failing them too. They deserve better than a dad who can barely get off the couch. Everything I touch just falls apart eventually.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I'm such a disappointment. They probably wish they had a different father."
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I hear you saying that you feel like you're failing your children, that everything you touch falls apart. That must be an incredibly heavy burden to carry. Can you tell me more about this feeling that everything falls apart?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I don't know, it's just... look at my marriage. I thought I was doing everything right, working hard, providing for my family. But it still ended in divorce. Now I can't even figure out how to be happy in retirement like everyone else seems to be.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Everyone else my age is enjoying retirement, traveling, relaxing. What's wrong with me that I can't do this?"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're measuring yourself against some ideal of what retirement should look like, and finding yourself coming up short. The pain of your divorce is still very present for you too. What was it like when your marriage ended?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "It was devastating. I kept thinking if I just worked harder, made more money, was a better husband... but nothing I did was ever enough. She said I was emotionally distant, but I was just trying to be strong for everyone.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "I tried so hard to be what she needed, but I failed at that too."
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You were trying to be strong, trying to provide and protect your family. It sounds like showing vulnerability felt dangerous to you. What did being 'strong for everyone' look like?",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I guess I just... kept everything inside. Didn't complain, didn't show when I was stressed or worried. But maybe that just made me seem cold to her. I don't know how to do this differently though.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe he's right, but what's the point of figuring this out now? It's too late."
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You're recognizing something important here - that trying to be strong by keeping everything inside might have created distance when what was needed was connection. It takes a lot of courage to look at these patterns.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "But what good does recognizing it do now? I mean, sure, maybe I can see the pattern, but my marriage is over and I'm still the same person who doesn't know how to open up. Nothing ever really changes, does it?",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 4
+      },
+      "internal_thought": "Here we go again, another person trying to convince me things can get better when they clearly can't."
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I can hear the hopelessness in your voice, James. It feels like you're stuck in the same patterns and nothing you try makes a real difference. That must feel incredibly frustrating and lonely.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Yeah, it is lonely. I sit in my house and I just think about all the ways I've messed up. My ex-wife has moved on, my kids are growing up without me there every day, and I'm just... stuck. Replaying the same failures over and over.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I can't stop thinking about everything I did wrong. It just goes around and around in my head."
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Those thoughts keep cycling through your mind - the regrets, the self-blame. It's like being trapped in a loop of pain. What's it like to carry all of that alone?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Exhausting. I'm tired all the time but I can't really sleep. And when people ask how I'm doing, I just say 'fine' because what else am I supposed to say? Nobody really wants to hear about this mess.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "People ask but they don't really want the truth. It's easier to just say I'm fine."
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "So you're carrying this heavy burden of exhaustion and pain, but you feel like you have to hide it from others. Even when people ask, you can't imagine they truly want to know. That sounds incredibly isolating.",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "It is isolating. I mean, I appreciate that my ex-wife suggested I come here, but part of me wonders if she just wants me to be someone else's problem now. Like maybe I'm just too broken to fix.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "Am I even worth the effort? Maybe some people are just meant to be miserable."
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "James, I want you to know that sitting with you today, hearing your story, I don't see someone who is broken beyond repair. I see someone who is in tremendous pain and has been carrying it alone for a very long time. That takes strength, even if it doesn't feel like it.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I guess... I don't know. Maybe. It's hard to see it that way when everything feels so hopeless. I suppose I could try coming back next week, but I'm not sure it'll make any difference. Nothing else has.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "He seems nice enough, but I've tried things before. Why would this be any different?"
+    }
+  ],
+  "persona_id": "P014",
+  "severity": "moderate",
+  "therapist_orientation": "person_centered",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0127",
+  "method": "claude_generated"
+}

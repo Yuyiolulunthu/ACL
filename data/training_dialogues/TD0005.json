@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Jennifer. Thank you for coming in today. I know it can be difficult to take that first step. How are you feeling right now, being here?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know why I'm here. This isn't going to help anything.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "Another waste of time where someone pretends to care"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're feeling skeptical about whether therapy can be helpful for you. That's completely understandable - many people feel that way initially. Can you tell me what brought you here today, even if you're not sure it will help?",
+      "therapist_move": "validation and Socratic questioning"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My doctor said I had to come. After the diagnosis... everything's falling apart.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "Why am I even talking about this"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like you received some difficult medical news, and that's been really overwhelming for you. When you say everything's falling apart, what does that look like in your day-to-day life right now?",
+      "therapist_move": "empathic reflection and exploration"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I can't do anything right anymore. Can't work, can't sleep... I'm useless.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "They're going to see how pathetic I really am"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "Jennifer, I hear you saying that you feel useless, that you can't do anything right. That must be incredibly painful to carry. When you have the thought 'I'm useless,' what evidence comes to mind that makes that feel true to you?",
+      "therapist_move": "identifying automatic thoughts and examining evidence"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Look at me. I can't even handle a simple conversation without wanting to leave.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "See, I'm proving their point - I can't even do therapy right"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I notice you're interpreting your discomfort in this conversation as evidence that you can't handle things. But you are here, you are talking, you are trying despite feeling terrible. What might be another way to look at that?",
+      "therapist_move": "cognitive restructuring and alternative perspective"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I don't want to talk about different ways to look at it. Nothing changes the facts.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "They're trying to make me feel better with empty words"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I can see this feels really concrete and unchangeable to you right now. Let's focus on just one specific thing - you mentioned you can't work. Can you tell me more about what's happening there?",
+      "therapist_move": "behavioral activation and specific exploration"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I make mistakes all the time now. My boss probably wants to fire me but feels sorry for me.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Even pity jobs aren't safe for someone like me"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You're telling yourself that your boss wants to fire you but feels sorry for you. Has your boss actually said anything to indicate they want to let you go, or given you any formal warnings about your performance?",
+      "therapist_move": "examining evidence and reality testing"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "No, but I can tell. I know what people think of me.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "They think I'm paranoid now too"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "It sounds like you feel very certain about what others are thinking, even without direct evidence. This kind of mind-reading is something depression often tells us is true. What if we tried a small experiment this week - just noticing when you think you know what someone else is thinking?",
+      "therapist_move": "psychoeducation and behavioral experiment suggestion"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I already know what I'll find. People think I'm a burden.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "Why would I waste time proving what I already know"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Jennifer, I hear how convinced you are that people see you as a burden. That belief seems to be causing you a lot of pain. Even if you're certain of the outcome, would you be willing to just notice these thoughts when they happen, without trying to change them yet?",
+      "therapist_move": "validation and minimal commitment request"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I guess... but it won't matter.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Maybe I can pretend to go along with this"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Thank you for being willing to try that, even though you don't expect it to help. That actually takes a lot of courage when you're feeling this low. Let's plan to meet again next week and see what you notice. Is there anything else you need before we end today?",
+      "therapist_move": "reinforcement and session wrap-up"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "No. I'll see you next week, I suppose.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Another week of pretending this might work"
+    }
+  ],
+  "persona_id": "P002",
+  "severity": "severe",
+  "therapist_orientation": "cbt",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0005",
+  "method": "claude_generated"
+}

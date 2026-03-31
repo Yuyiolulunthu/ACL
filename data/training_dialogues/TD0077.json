@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Leo, I'm glad you could make it today. How are you feeling right now, being here?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I guess. Sarah keeps saying I should talk to someone, so here I am. I don't really know what I'm supposed to feel about it.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I'm only here because I have to be, not because it'll actually help"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like coming here wasn't entirely your idea, but you showed up anyway. That takes something, even if you're not sure about it yet. What's it been like for you lately?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Everything feels like I'm going through the motions. Work, home, sleep when I can manage it. Since Dad died, it's like I'm just... existing. Sarah tries to help, but I can tell she's getting tired of dealing with my mess.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "She's probably already planning how to leave me like everyone else will"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "Losing your father has clearly been profound for you. When you say you're 'going through the motions,' it sounds like you're carrying something very heavy. And you mentioned Sarah - it seems like you're worried about how this is affecting her too.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I should be handling this better. It's been almost a year now. Everyone else seems to move on from these things, but I just keep screwing everything up. At work, at home... I can't even sleep properly anymore.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Normal people don't fall apart like this - what's wrong with me"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You're being really hard on yourself, Leo. Grief doesn't follow a timeline, and there's no 'right' way to process losing someone so important. It sounds like you're expecting yourself to be somewhere you're not, and that's adding to your pain.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "But that's just it - I am broken. The panic attacks started right after the funeral, and now I can barely get through a day without feeling like I'm drowning. Sarah deserves someone who isn't constantly falling apart.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "If I keep being honest like this, they'll see how damaged I really am"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "That feeling of drowning, of panic - those are your mind and body responding to tremendous loss. And yet you keep showing up, for work, for Sarah, for yourself by being here today. That doesn't sound broken to me, Leo.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "You don't know me very well yet. I mean, theoretically I understand what you're saying, but in practice? I mess up constantly. Even simple things feel impossible now. Sarah says she loves me, but how long can someone love a project?",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "They're trying to be nice but they don't see the real picture"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "It sounds like you see yourself as a burden, as something that needs fixing rather than someone who's going through an incredibly difficult time. What would it be like to consider that Sarah might love you not despite your struggles, but as the complete person you are?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I keep thinking about how Dad used to handle everything so well. He never fell apart like this when his parents died. Maybe some people just aren't built to handle loss properly, and I'm one of them.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Dad would be disappointed seeing me like this"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You're comparing your inside experience to what you observed from the outside with your father. But you may never have known the full extent of what he was feeling, or how he processed his grief privately. Each person's relationship with loss is unique.",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Maybe you're right about that. I never really thought about what he might have been going through inside. But still, look at me - I can't even talk about work stuff anymore without my heart racing. How is that normal for a 47-year-old man?",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "They make a point but I'm still clearly not handling this right"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "Your heart racing, the panic - these are real symptoms that many people experience after significant loss and trauma. There's nothing abnormal about your nervous system responding this way to what you've been through.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I suppose that makes sense intellectually. But when I'm in the middle of cleaning someone's teeth and suddenly I can't breathe, it doesn't feel very normal. I worry my patients can tell I'm losing it.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "They probably think I'm incompetent and request other hygienists"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "It sounds frightening to have those panic symptoms come up during work, especially when you're trying to care for others. That must feel very vulnerable and exposing. How has it been to share this with me today?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Honestly? It's weird talking about this stuff out loud. Part of me thinks maybe it helps to say it, but another part just feels like I'm confirming how messed up I really am. I don't know if this is actually going to change anything.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I should probably change the subject before I reveal too much"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That ambivalence makes complete sense - part of you reaching out and part of you protecting yourself. Both parts seem to be trying to take care of you in their own way. We don't have to figure everything out today.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Yeah, I guess we'll see. I mean, I'll probably keep coming since Sarah will ask how it went. Maybe something will click eventually, but right now it still feels like I'm just talking into the void about problems that don't have solutions.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "At least I showed up, even if nothing really changed"
+    }
+  ],
+  "persona_id": "P017",
+  "severity": "moderate",
+  "therapist_orientation": "person_centered",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0077",
+  "method": "claude_generated"
+}

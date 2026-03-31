@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Ian. I'm glad you decided to come in today. How are you feeling about being here, and what brought you to seek therapy at this time?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Well, I moved here about three months ago for work, and I guess things have been... harder than I expected. My daughter suggested I talk to someone, so here I am.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 4,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "This feels awkward. I don't even know where to start."
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like this move has been more challenging than anticipated. Can you tell me more about what specifically has been difficult about this transition?",
+      "therapist_move": "clarifying question"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "I don't know, everything just feels off. I mean, logically I know moves are supposed to be stressful, but I feel like I should be handling this better. Other people don't fall apart when they relocate, right? Maybe I'm just making a big deal out of nothing.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I sound pathetic complaining about something so normal."
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "I hear you minimizing your experience, but major life transitions like moving can be genuinely difficult for many people. What does 'falling apart' look like for you day to day?",
+      "therapist_move": "normalizing and exploring symptoms"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I keep going over the same thoughts - wondering if I made the wrong choice moving here, if I'm letting my daughter down by being so far away now. I analyze every conversation I have, looking for signs that people think I don't belong here.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "At least I can describe it somewhat clearly, maybe that's something."
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "It sounds like your mind is working overtime, replaying these concerns repeatedly. When you're analyzing those conversations, what kinds of signs are you looking for that suggest people think you don't belong?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "You know, when I really think about it, I'm not sure I could point to anything specific. But that's probably because I'm not very good at reading social cues anyway. I mean, if I was better at connecting with people, maybe I wouldn't be sitting here alone in a new city.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "Even when I try to be logical, I just find more evidence that I'm the problem."
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I notice you're quick to blame yourself and assume the worst about your social abilities. What evidence do you have that you're bad at reading social cues? Have there been specific instances where this has been problematic?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Well, I can't think of major disasters or anything. But that doesn't really prove anything, does it? Maybe people are just being polite. Look, I appreciate what you're trying to do here, but I've been thinking about this stuff for months. I know how my brain works.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "They're trying to make me feel better, but they don't really understand how deep this goes."
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You're right that you know your own mind better than anyone. I'm curious though - when you say you've been thinking about this for months, has all that thinking helped you feel better or find solutions?",
+      "therapist_move": "challenging effectiveness of rumination"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "No, obviously not, or I wouldn't be here. But what else am I supposed to do? Just pretend everything's fine? I can't just turn off caring about whether I'm screwing up my life and my relationship with my daughter.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 7
+      },
+      "internal_thought": "At least I'm being honest about how scared I am about my daughter."
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I can hear how much you care about your daughter and how worried you are about the impact of this move on your relationship. That caring shows your love for her. What has your daughter actually said about the move and your relationship?",
+      "therapist_move": "empathic reflection and reality testing"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "She says she's proud of me for taking the job opportunity, and we talk every few days. But I keep thinking she's just saying that to make me feel better. Maybe she's actually relieved to have some distance from her mess of a father.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Even the good things she says, I find ways to twist them into something bad."
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "So you have evidence that she's proud of you and maintains regular contact, but you're interpreting this as her just being polite or even relieved. What would need to happen for you to believe her positive words are genuine?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I... I'm not sure anything could convince me. That probably sounds crazy, but if someone really knew all my flaws and failures, how could they genuinely care about me? Maybe it's better that there's distance now so she doesn't have to deal with my problems up close.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "This is the real truth - I'm just not worth loving when people really know me."
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Ian, I'm hearing a very painful belief that you're somehow unworthy of love when people really know you. This sounds like it goes deeper than just the stress of moving. How long have you carried this feeling about yourself?",
+      "therapist_move": "identifying core belief"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Probably always, if I'm being honest. But can we not go down that road today? I came here to figure out how to adjust to the move, not to dig into my whole life story.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "This is getting too deep, too fast. I don't want to open that can of worms."
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That's completely fair - you get to decide what we focus on. I wonder though if these deeper feelings about yourself might be making the adjustment to your new city more difficult than it needs to be. What do you think?",
+      "therapist_move": "connecting symptoms to core issues"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Maybe you have a point there. I suppose if I already think I don't belong anywhere, then trying to belong somewhere new feels pretty hopeless. But knowing that doesn't really change anything, does it?",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "They might be right, but I still don't see how this helps me feel better."
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "Understanding the connection is actually an important first step. For now, would you be willing to try keeping track of when you notice yourself analyzing conversations or assuming the worst? Just noticing, without trying to change anything yet?",
+      "therapist_move": "behavioral assignment"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I guess I could try that. Though honestly, I'll probably just end up analyzing my analyzing, knowing me. But sure, I can give it a shot. This is probably going to take a while to figure out, isn't it?",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "At least they're not promising quick fixes, which makes it feel more realistic."
+    }
+  ],
+  "persona_id": "P004",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0310",
+  "method": "claude_generated"
+}

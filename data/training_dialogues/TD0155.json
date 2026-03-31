@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Wei. I'm glad you made it in today. How are you feeling right now, in this moment?",
+      "therapist_move": "opening rapport building"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Tired. Same as always.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 9,
+        "engagement": 3
+      },
+      "internal_thought": "They're going to want me to talk about feelings I don't even understand"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear that you're feeling tired. That exhaustion can be really overwhelming. Can you tell me what's been going on since we last spoke?",
+      "therapist_move": "empathic reflection and assessment"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Nothing much. Still can't find work. Still struggling with my kid.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 4
+      },
+      "internal_thought": "What's the point of explaining when nothing changes anyway"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like the job search and parenting continue to be sources of stress. When you think about these challenges, what thoughts typically go through your mind?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "That I'm failing at everything. That I can't even take care of my own kid properly.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "At least I'm being honest about how worthless I am"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "Those are really harsh thoughts about yourself. When you say you're 'failing at everything,' what evidence comes to mind that supports that belief?",
+      "therapist_move": "examining evidence for beliefs"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I lost my job months ago. My friend left because... because I wasn't worth staying for. My kid asks why I'm sad all the time.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "See, even when I list it out, it just proves how much of a failure I am"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I notice you said your friend left because you weren't worth staying for. Is it possible there could be other reasons why someone might move away that have nothing to do with your worth?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I guess... but they didn't really try to stay in touch. People leave when you're too much work.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 5
+      },
+      "internal_thought": "They're trying to make me feel better but they don't know the whole story"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're interpreting your friend's behavior as evidence that you're 'too much work.' Let's examine this pattern - do you often assume that when relationships change, it's because of something defective about you?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Maybe... but it usually is. I mean, look at my track record.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "They want me to blame other things but I know it's me"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I'd like to try something different. Instead of looking at this as evidence of your defectiveness, what if we considered some small activities that might give you a sense of accomplishment? Even small things can matter.",
+      "therapist_move": "behavioral activation suggestion"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Like what? I can barely get out of bed most days.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 9,
+        "engagement": 3
+      },
+      "internal_thought": "They don't understand how hard basic things are for me"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "Getting out of bed is actually an accomplishment when you're feeling this low. What about something like taking a five-minute walk with your child, or reading one story together?",
+      "therapist_move": "behavioral activation with small steps"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I... I don't know. What if I mess that up too?",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe I could try but I'll probably just disappoint my kid again"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I hear the fear in that question. What would it mean to you if you did try something small and it didn't go perfectly? Would that confirm your belief that you're failing?",
+      "therapist_move": "examining underlying beliefs"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Yeah... probably. I can't even do simple things right anymore.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 4
+      },
+      "internal_thought": "Even when I try to hope, I just remember how broken I am"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Wei, I want to acknowledge how much pain you're carrying. Before our next session, would you be willing to just notice these harsh thoughts about yourself when they come up? You don't have to change them, just notice them.",
+      "therapist_move": "homework assignment with validation"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I can try... but I don't think it'll make a difference.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "I'll probably forget or mess this up like everything else"
+    }
+  ],
+  "persona_id": "P047",
+  "severity": "severe",
+  "therapist_orientation": "cbt",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0155",
+  "method": "claude_generated"
+}

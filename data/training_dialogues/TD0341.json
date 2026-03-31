@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Nadia. Thank you for coming in today. I know it can take courage to reach out for help. How are you feeling right now, being here?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm honestly not sure why I'm here. I mean, I know I need help, but I feel like such a failure for even needing therapy at my age. I should be able to handle my own problems by now, you know? It's embarrassing that a 57-year-old woman can't even keep her life together after a breakup.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 5,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I'm wasting their time with my pathetic problems"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear you expressing some harsh judgments about yourself for seeking help. Many people find it challenging to reach out, regardless of age. Can you tell me more about what's been happening since the breakup three months ago?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Well, I guess I'm willing to try talking about it, though I'm not sure it will help. The breakup just confirmed what I've always suspected - that I'm fundamentally flawed somehow. We were together for two years, and he said he loved me, but then he just... left. Said he needed space to figure things out, but I know the truth is he realized what everyone eventually realizes about me.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 4,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe if I explain it, they'll see how hopeless this really is"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds like a very painful conclusion you've drawn. When you say 'what everyone eventually realizes about you,' what specifically do you think that is? I'm curious about the thoughts that go through your mind about yourself.",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "That I'm cursed, basically. That there's something fundamentally wrong with me that makes people leave. My ADHD makes me scattered and difficult to be around, I'm a single mom which is baggage, and I'm getting older. I try to hide these things at first, but eventually people see through the facade and realize I'm just... too much work, I guess.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "See? Even I can't explain it without sounding pathetic"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I notice you're using some very strong language - 'cursed,' 'fundamentally wrong.' These sound like thoughts that cause you significant pain. How long have you carried these beliefs about yourself?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Honestly, probably my whole life, but it's gotten so much worse lately. I keep replaying every moment of the relationship, trying to figure out where I went wrong. Maybe I talked too much about work, or maybe I was too clingy, or maybe I wasn't affectionate enough. The thoughts just go round and round in my head, especially at night. I analyze every text message, every conversation, looking for clues about what made him realize I wasn't worth staying for.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "If I could just figure out what I did wrong, maybe I could fix it"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It sounds exhausting to have your mind constantly analyzing and replaying these scenarios. When you're caught in that cycle of reviewing everything, what emotions come up for you most strongly?",
+      "therapist_move": "psychoeducation about depression"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "It's this awful mix of sadness and panic, really. The sadness is obvious - I lost someone I cared about. But the panic comes from feeling like I'm running out of time and chances. At 57, how many more opportunities will I have for love? And if I can't figure out what's wrong with me, I'll just keep making the same mistakes. Sometimes I get so overwhelmed that I just shut down completely and can't focus on anything, which makes everything worse because then I'm behind at work too.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 2,
+        "engagement": 8
+      },
+      "internal_thought": "At least I'm being honest about how broken I feel"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "Thank you for sharing that with me - I can hear how much pain you're carrying. I'm wondering, when you have these thoughts about being 'cursed' or fundamentally flawed, do you find yourself looking for evidence that confirms these beliefs while perhaps overlooking evidence that might contradict them?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I mean, I try to be objective about it, but the evidence seems pretty clear to me. Sure, I have some good qualities - I'm smart, I'm a decent mom, I'm successful at work - but those things obviously aren't enough to make someone want to stay with me long-term. The fact that I'm sitting here alone at 57, talking to a therapist about my failed relationship, feels like proof that something is seriously wrong with how I connect with people. What's the point in looking for contradictory evidence when the end result is always the same?",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "They're trying to make me feel better, but the facts are the facts"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I hear you saying that the evidence feels overwhelming and conclusive to you. Let's examine this more closely. You mentioned you're a good mom and successful at work. Can you tell me more about those relationships - with your child and colleagues? How do people respond to you in those contexts?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Well, I suppose those relationships are different because they're not... romantic, you know? My daughter and I have a good relationship, but she's 22 now and has her own life. She calls me and visits, but sometimes I worry I'm becoming a burden to her too, especially when I get like this. And at work, people seem to respect me professionally, but I wonder if that's just because I'm competent at my job. I don't think anyone there really knows me or would choose to spend time with me outside of work requirements.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Even my successes don't really count because they're not the kind of connection I'm missing"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I'm noticing a pattern where you seem to minimize positive evidence or explain it away. When your daughter calls and visits, what does that suggest about your relationship with her? And when colleagues respect your work, might that reflect something about your character beyond just competence?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I guess... I mean, my daughter does seem to genuinely enjoy our conversations. She tells me about her life, asks for advice sometimes. And I suppose some of my colleagues do seem to actually like working with me, not just tolerate me. But here's the thing - those feel different somehow. Maybe it's because there's less vulnerability involved? In romantic relationships, people see all of you, the messy parts, the needy parts. That's when they realize you're too much trouble and leave.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "I can admit some things are okay, but the core problem is still there"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That's an important distinction you're making about vulnerability. It sounds like you believe that when people see your complete self, they'll inevitably reject you. What would it look like to test this belief in smaller, safer ways rather than assuming it's absolutely true?",
+      "therapist_move": "behavioral activation suggestions"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I don't know... that sounds terrifying, honestly. The idea of being vulnerable with someone new feels like setting myself up for more rejection. I'm already struggling to get through each day without falling apart completely. Adding more potential hurt to my life seems like a recipe for disaster. Besides, what if the test just confirms what I already believe? Then I'd feel even worse than I do now, if that's possible.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "They want me to risk more pain when I'm already drowning"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I understand your hesitation - it makes sense to want to protect yourself from more pain. What if we started even smaller than that? Perhaps we could work on recognizing when you're having these 'cursed' thoughts and just noticing them without necessarily acting on them or changing anything yet?",
+      "therapist_move": "thought records"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I suppose I could try to pay attention to when those thoughts happen, though honestly they're pretty much constant these days. It might be helpful to at least understand the pattern better, even if I'm not sure it will change anything. I'm willing to try that, but I have to be honest - I'm skeptical that just noticing my thoughts will make any real difference. The thoughts exist because they're based on reality, you know?",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I'll try because they seem to think it might help, but I doubt it will change the fundamental truth"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I appreciate your willingness to try, even with your doubts. Sometimes the first step is simply becoming more aware of our thought patterns. For this week, would you be open to keeping a brief record of when these 'cursed' thoughts occur and what triggers them?",
+      "therapist_move": "homework assignments"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Yes, I can do that. I'm pretty good at tracking things - the ADHD actually helps sometimes with hyperfocus on details. I'll write down when I have those thoughts and what's happening when they come up. Though I suspect the trigger is just... existing, really. Being awake and having to face another day of being fundamentally unlovable. But I'll try to be more specific than that, I suppose.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "At least this gives me something concrete to do, even if it won't fix the real problem"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "That sounds like a good plan, and I think your attention to detail will be helpful here. Before we end today, how are you feeling about our conversation? Is there anything else you'd like to discuss or any concerns about the week ahead?",
+      "therapist_move": "summarizing session"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I feel... I don't know, maybe slightly less alone? It was helpful to talk about this stuff, even though I still feel pretty hopeless about my situation overall. I appreciate that you listened without trying to convince me everything is fine when it clearly isn't. I guess I'll see what this thought tracking reveals, though I'm not expecting any major revelations. The fundamental problem is still that I'm 57, single, and apparently incapable of maintaining a lasting romantic relationship. But at least now I have something to focus on besides just ruminating endlessly.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "This was better than I expected, but my core problems are still unsolvable"
+    }
+  ],
+  "persona_id": "P010",
+  "severity": "mild",
+  "therapist_orientation": "cbt",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0341",
+  "method": "claude_generated"
+}

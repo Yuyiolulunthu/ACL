@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Nadia. I'm glad you're here today. How are you feeling as we start this session?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know. Same as always, I guess.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 1
+      },
+      "internal_thought": "I don't even know why I'm here. Nothing's going to change."
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like things have been pretty consistent for you lately. When you say 'same as always,' what does that feel like for you?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Empty. Like I'm just... going through the motions.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 2
+      },
+      "internal_thought": "At least they're not pushing me to be positive right away."
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That emptiness sounds really difficult to carry. Going through the motions... that must feel exhausting, even when you're not fully present in those moments.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Yeah. I'm tired all the time but I can't even sleep properly.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 2
+      },
+      "internal_thought": "Everything feels like such an effort."
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "The exhaustion and sleep troubles... those sound like they're really impacting your daily life. Can you help me understand what's been weighing on you most heavily?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I don't know if talking about it will help. It's just... everything feels pointless.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "They want me to open up but what's the point? Nothing will change."
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I hear your doubt about whether talking helps. That feeling of pointlessness sounds really overwhelming. You don't have to convince yourself it will help - just being here and sharing what you're experiencing is enough right now.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "My best friend moved across the country last month. Now I just... I don't have anyone.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "I shouldn't burden them with this but it hurts so much."
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "Losing your best friend to distance... that's a significant loss. It makes sense that you're feeling alone and that everything would feel different without that connection.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I should be able to handle this. I have a husband, kids. I should be grateful for what I have instead of falling apart.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "I'm so selfish. Other people have real problems."
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're being really hard on yourself about how you're responding to this loss. Grief and loneliness don't follow rules about what we 'should' feel. Your pain over losing this friendship is valid, regardless of what else you have in your life.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "But I can't even talk to my husband about it. He thinks I'm being dramatic.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "No one understands. They all think I'm overreacting."
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "That must feel incredibly isolating - to be grieving this loss and feel like the person closest to you doesn't understand the depth of what you're experiencing.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I just keep thinking about all the ways I probably drove her away. Maybe if I hadn't been so needy...",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "It's my fault she left. I'm too much for everyone."
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Your mind is working really hard to find reasons, to make sense of why she moved. It sounds like you're carrying a lot of blame and wondering if you could have done something differently to prevent this loss.",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Can we talk about something else? This isn't helping.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 1
+      },
+      "internal_thought": "This is too painful. I need to shut down."
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Of course. I can sense this is really painful territory right now. We can sit with whatever feels right for you in this moment. There's no pressure to go anywhere you're not ready to go.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I just feel like I'm wasting your time. I don't even know what I want from this.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "I'm just taking up space. They probably have patients who actually want help."
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "Your time and your experience here have value, Nadia. You don't need to know what you want or have it all figured out. Sometimes just showing up when everything feels pointless is actually quite brave.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I don't feel brave. I feel broken.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "At least they're not trying to fix me or tell me to be positive."
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "That brokenness you're feeling... it's real, and it's heavy. I want you to know that feeling broken doesn't mean you are broken. We'll continue to explore this together at whatever pace feels right for you.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I guess I'll see you next week. Same time?",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "Another week to get through. Nothing will be different."
+    }
+  ],
+  "persona_id": "P007",
+  "severity": "severe",
+  "therapist_orientation": "person_centered",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0217",
+  "method": "claude_generated"
+}

@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good afternoon, Daniel. I'm glad you decided to come in today. How are you feeling about being here?",
+      "therapist_move": "rapport building"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I guess. My girlfriend basically made me come. Not really sure what good it'll do.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "She's going to think I'm just another waste of time"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like it took some encouragement to get you here today. That's actually pretty common - many people feel uncertain about therapy at first. Can you tell me a bit about what's been going on for you lately?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Everything's been falling apart since we moved here six months ago. Can't sleep, work's been terrible, and I feel like I'm dragging everyone down with me.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "Here I go again, complaining about my pathetic life"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds really difficult - a move can be one of life's major stressors, and it makes sense that you'd be struggling. When you say you feel like you're dragging everyone down, what makes you think that?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "My girlfriend tries to be supportive, but I can see she's getting tired of it. I'm just this burden now, you know?",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 4
+      },
+      "internal_thought": "She probably agrees with me that I'm pathetic"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I hear you saying that you're a burden, but I'm curious - what specific evidence do you have that your girlfriend is getting tired of supporting you? Has she said something directly?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Well, no, she hasn't said anything directly. But I can tell. She's been working late more often, and when she comes home she seems... distant. It's obvious she's avoiding me.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "The therapist is trying to make me doubt what I know is true"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "So you're interpreting her working late and seeming distant as evidence that she's avoiding you because you're a burden. Are there any other possible explanations for why she might be working late or seem distant?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I mean, maybe she's stressed about work too, but that doesn't change the fact that I'm making everything worse. Every time something good happens, I find a way to mess it up.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "Here we go again, I'm going to mess this up too"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You mentioned that every time something good happens, you find a way to mess it up. Can you give me a specific example of when that happened recently?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Last week I got a decent photography gig, first one in months. But then I couldn't sleep the night before, showed up exhausted, and the photos turned out mediocre. The client was polite but I could tell they were disappointed.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "They probably think I'm pathetic for ruining even small opportunities"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "That must have been really frustrating, especially after not having work for months. But I'm wondering - when you say the photos were mediocre and the client was disappointed, what specific feedback did they give you?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "They said the photos were 'fine' and paid me without any issues. But 'fine' isn't good enough, is it? I used to be better than this.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Maybe I should try to engage, but this probably won't help anyway"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "So they said 'fine' and paid you in full. I'm hearing you interpret 'fine' as evidence of failure. What if we considered that 'fine' might actually mean acceptable or satisfactory, especially when you were working under difficult circumstances like insomnia?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Maybe, but that's just lowering the bar. I keep telling myself things like that, but it doesn't change how weak I am. I can't even handle a simple move to a new city.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "They're trying to make me feel better but it's just false hope"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Moving to a new city is actually one of the top life stressors - it's not simple at all. For our next session, would you be willing to keep track of some of these thoughts you mentioned, like 'I'm too weak' or 'I mess everything up'? We could look at them together.",
+      "therapist_move": "homework assignment"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I suppose I could try that. Though I'm not sure writing down how messed up my thinking is will actually help anything.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "This feels like busy work but maybe I should at least try"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I appreciate your willingness to try, even with your doubts. That actually shows strength, not weakness. Let's plan to meet again next week and see what patterns we notice. How does that sound?",
+      "therapist_move": "planning next steps"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Alright, I'll come back. But I'm not expecting any miracles here.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "They'll give up on me like everyone else eventually"
+    }
+  ],
+  "persona_id": "P023",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "D049",
+  "method": "claude_generated"
+}

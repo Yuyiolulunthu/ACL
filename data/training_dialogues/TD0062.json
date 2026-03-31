@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Ahmed. I appreciate you coming in today, especially knowing that this time of year can be particularly difficult for you. How are you feeling right now, being here?",
+      "therapist_move": "establishing rapport and assessing current state"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I guess. Don't really know what else to say about it. My sister made me promise I'd keep coming, so here I am.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "I shouldn't have come here today"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like part of you feels obligated to be here rather than choosing it for yourself. I'm curious about what it's like to feel torn between keeping a promise to your sister and your own feelings about therapy.",
+      "therapist_move": "exploring ambivalence and family dynamics"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "She means well, but she doesn't get it. Nobody really does. She thinks talking will magically fix everything, but some things are just broken beyond repair. I've tried this before and it always ends the same way.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 5
+      },
+      "internal_thought": "I already know this won't help"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "You mention that you've tried therapy before and it 'always ends the same way.' That sounds like you've experienced disappointment in past therapeutic relationships. What was that pattern like for you?",
+      "therapist_move": "exploring patterns in therapeutic relationships"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "They start out caring, asking questions, making you think maybe this time will be different. Then after a few sessions, you can see it in their eyes - they realize I'm a lost cause. They get frustrated or give up, just like everyone else in my life.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "They'll give up on me like everyone else"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "It sounds like you've experienced a painful pattern where people initially seem invested but then withdraw from you. I wonder if this connects to what happened in your marriage and other close relationships. What do you make of this pattern?",
+      "therapist_move": "connecting patterns across relationships"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "My marriage... yeah, that's exactly what happened. Sarah was so patient at first, but I could see her getting tired of my moods, my problems. The anniversary is coming up next week - three years since the accident. She couldn't handle watching me fall apart every year.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 7
+      },
+      "internal_thought": "Maybe if I share this, they'll understand why I'm broken"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "The anniversary of the accident is approaching, and you're remembering how Sarah struggled to be with you during those difficult times. It seems like you carry a belief that your pain becomes too much for others to bear. What was it like for you when you sensed her pulling away?",
+      "therapist_move": "exploring abandonment fears and trauma anniversary"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "It was like watching it happen in slow motion. I knew I was pushing her away with my drinking, my anger, but I couldn't stop myself. It's like I'm cursed to destroy everything good in my life. Even now, I can feel myself doing it again - pushing people away before they can leave me first.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I'm cursed to be alone forever"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You describe feeling cursed, as if you're destined to destroy relationships. This sounds like a way of protecting yourself from the pain of abandonment by taking control of it. What would it mean to you if someone could stay with you through your darkest moments?",
+      "therapist_move": "interpreting defense mechanism and exploring core fear"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "That's just fantasy thinking. People have limits, and I've learned mine are pretty low. Why would I set myself up for that kind of disappointment again? It's easier to just accept that I'm meant to be alone than keep hoping for something that won't happen.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 5
+      },
+      "internal_thought": "They're trying to give me false hope like the others did"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You're protecting yourself by rejecting hope before it can hurt you. I notice you call it 'fantasy thinking' when I suggest someone might stay. It seems like hope itself has become dangerous for you. What was it like the last time you allowed yourself to hope?",
+      "therapist_move": "interpreting defense against hope and exploring past disappointment"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "The last time I hoped? Probably when Sarah and I went to couples therapy. I actually thought we could work through it, that she'd understand why the accident still haunts me. But three sessions in, she said she couldn't do it anymore. Hope just makes the fall hurt worse.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "Hope is just another way to get hurt"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "So hope became associated with betrayal and abandonment for you. When Sarah left couples therapy, it confirmed your worst fear - that even when you try to get better, people will still leave. I wonder if you're expecting me to do the same thing.",
+      "therapist_move": "exploring transference and connecting past to present"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Aren't you? I mean, maybe not today or next week, but eventually you'll see what everyone else sees. I'm too much work, too damaged. At least if I expect it, I won't be blindsided when it happens.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "Better to prepare for the inevitable than be surprised"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You're already preparing for me to abandon you, which makes sense given your history. But I'm curious - what would it be like to not have to carry that burden of anticipating rejection? What if you didn't have to manage everyone else's capacity to stay?",
+      "therapist_move": "challenging defensive pattern while maintaining empathy"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I... I don't know. I can't even imagine that. It's been so long since I trusted someone to stick around. Maybe for a second it sounds nice, but then reality kicks in. People leave, that's just what happens to me.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "For just a moment, that sounds appealing, but I can't let myself believe it"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "You had a moment there where something shifted - you could almost imagine what it might be like to not carry that burden alone. Then you pulled back to what feels safer. That's understandable. We'll keep exploring this together, one session at a time.",
+      "therapist_move": "acknowledging movement and resistance while providing consistency"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "One session at a time... I guess that's all I can handle anyway. The anniversary is still coming, and I still don't know how I'll get through it. But I suppose I'll be back here next week, if only to keep my promise to my sister.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "I'm still stuck in the same place, but maybe that's okay for now"
+    }
+  ],
+  "persona_id": "P011",
+  "severity": "moderate",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0062",
+  "method": "claude_generated"
+}

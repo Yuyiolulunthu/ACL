@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good afternoon, Nadia. I'm glad you decided to come in today. I know taking that first step can feel overwhelming. How are you feeling right now, being here?",
+      "therapist_move": "establishing rapport"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Honestly, I feel like I'm wasting your time. I mean, I know I need help, but I can't even figure out how to explain what's wrong with me. It's like there's this fog in my head, and I keep thinking you probably have patients with real problems who deserve this time more than I do.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 5,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I shouldn't be taking up space here when I can't even articulate my problems clearly"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear you expressing doubt about whether you deserve to be here, and that sense of being lost in a fog. Those feelings themselves tell me something important about your inner world. Can you help me understand what brought you to seek therapy at this particular time?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Well, my boyfriend of two years broke up with me three months ago, and I just... I can't seem to bounce back. I keep telling myself I should be over it by now, but instead I feel like I'm getting worse. I'm a 57-year-old woman who should have her life together, but here I am falling apart over a relationship that probably wasn't even that good for me.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 4,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "Even talking about this makes me feel pathetic and weak"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "You mention that you 'should' be over it by now and that you 'should' have your life together at 57. I'm curious about these expectations you're placing on yourself. What do you think is behind this harsh internal voice that seems to be judging your healing process?",
+      "therapist_move": "exploring internal dynamics"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I don't know, maybe because I've always been the one who fixes things? At work, I solve complex problems, I raised my daughter mostly on my own, I'm supposed to be competent. But when it comes to relationships, I just keep messing up. Maybe that voice is right - maybe I am too damaged to figure this out.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I can fix code but I can't fix myself - what does that say about me?"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You've painted a picture of someone who has carried significant responsibility - both professionally and as a single parent. Yet when it comes to your emotional needs in relationships, you describe yourself as 'messing up' and 'damaged.' I'm wondering about the earliest relationships where you learned these patterns. What was it like growing up in your family?",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "My parents weren't bad people, but they were both pretty overwhelmed. Dad worked constantly, and Mom struggled with her own depression, though we didn't call it that back then. I learned early that if I was good, if I didn't make waves, maybe things would be okay. But I also learned that needing things from people usually led to disappointment.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "I can see the connection but it doesn't change how cursed I feel in relationships"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "So you developed a strategy of being 'good' and not making waves, but at the cost of learning that your needs might lead to disappointment. I'm struck by how this pattern might be showing up in your recent relationship. Can you tell me about how things were with your boyfriend, particularly around expressing your needs?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Oh god, this is embarrassing. I barely expressed any needs at all. I just kept adapting to what he wanted, trying to be the perfect girlfriend. When he said he needed space, I gave him space. When he cancelled plans, I said it was fine. I thought if I was easy enough to be with, he wouldn't leave. But he left anyway, and now I'm wondering if maybe I'm just cursed when it comes to love.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "Even when I try to be perfect, I still get abandoned - there must be something fundamentally wrong with me"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You used the word 'cursed' - that's a powerful word that suggests something beyond your control, almost magical. But what I'm hearing is actually a very understandable pattern: you learned early that expressing needs felt dangerous, so you developed a way of relating that prioritized others' needs over your own. What do you make of that understanding?",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I mean, intellectually I can see that pattern, and it makes sense. But knowing it doesn't make me feel any less broken. If anything, it makes me feel worse because now I can see how I set myself up for this. I gave him everything he wanted and got nothing back, and somehow I still managed to lose him. Maybe understanding the pattern just proves how hopeless I really am.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "Understanding my problems doesn't fix them - it just shows me how deep the damage goes"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I notice that even when we identify a pattern that makes sense, you turn that insight against yourself - 'it proves how hopeless I am.' It's as if there's a part of you that won't allow any relief from self-blame. I wonder if this harsh internal voice served a purpose once, perhaps protecting you from disappointment by expecting the worst?",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Maybe you're right about that voice protecting me, but honestly, it doesn't feel protective - it feels like torture. I wake up every morning with this weight in my chest, thinking about how I'm 57 and alone and probably always will be. My daughter is busy with her own life, which is how it should be, but I just feel so... disposable. Like I served my purpose raising her, and now I'm just taking up space.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Even my own child doesn't really need me anymore - what's my value now?"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "The pain you're describing - this feeling of being disposable now that your primary role as a mother has shifted - that sounds like a profound loss of identity and purpose. And I notice how you frame your daughter's independence as evidence of your own worthlessness, rather than as a sign of successful parenting. What would it mean to consider that you might have value beyond what you provide to others?",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I want to believe that, I really do. But when I try to think about what value I have just as myself, not as someone's mother or girlfriend or employee, I come up empty. It's like there's nothing there. Maybe that's why people leave - maybe they can sense that emptiness in me. I feel like I'm just pretending to be a whole person when really I'm just a collection of roles I play for other people.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I want to believe I have inherent worth but I can't feel it - the emptiness is too real"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "What strikes me is how you describe yourself as 'pretending to be a whole person' and yet you've managed to build a successful career, raise a daughter, maintain relationships - that takes tremendous strength and authenticity. I wonder if this sense of emptiness isn't actually emptiness, but rather the absence of a relationship with parts of yourself that you've had to keep hidden or unexpressed for so long.",
+      "therapist_move": "exploring unconscious motivations"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "That's an interesting way to think about it, but I'm not sure I buy it. I mean, what parts of myself have I been hiding? The needy parts? The angry parts? Maybe those parts are hidden because they're not worth expressing. Every time I've tried to show someone what I really need or feel, they've pulled away. So maybe the emptiness is just reality - maybe there really isn't much there worth knowing.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "They're trying to help but they don't understand - the emptiness is real, not just hidden fullness"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I hear your skepticism, and I think it's important that we don't rush past it. The belief that there's nothing there worth knowing feels very real to you right now. As we continue our work together, we'll have time to explore whether that emptiness is as absolute as it feels, or whether it might be a protective response to years of having to hide essential parts of yourself. For now, what feels most important for you as you leave today?",
+      "therapist_move": "establishing rapport"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess... I don't know, maybe just getting through another week without falling apart completely. I know you're trying to help, and I appreciate that, but right now it's hard to see beyond just surviving each day. Maybe next week I'll have more energy to dig deeper, but today I'm just tired of feeling like such a burden to everyone, including you.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I'm grateful for the help but I can't shake the feeling that I'm just another problem to be managed"
+    }
+  ],
+  "persona_id": "P010",
+  "severity": "mild",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0160",
+  "method": "claude_generated"
+}

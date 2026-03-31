@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Ahmed. I notice you seem a bit hesitant today. What's bringing you in to see me right now?",
+      "therapist_move": "exploring current state"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't really know why I'm here. My ex-wife said I should talk to someone, but I doubt it'll make any difference.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "This is just another thing I'll fail at"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like coming here wasn't entirely your own choice. I'm curious about what it means to you that your ex-wife suggested this, especially given that you're recently separated.",
+      "therapist_move": "exploring relationship dynamics"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "She probably thinks I'm broken and need fixing. Just like everyone else who eventually gives up on me.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 4
+      },
+      "internal_thought": "Even she couldn't stand being around me anymore"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds like a painful way to understand her suggestion - as evidence that you're somehow fundamentally flawed. Tell me more about this pattern of people giving up on you.",
+      "therapist_move": "identifying patterns across relationships"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "It's always the same. People get close, then they see who I really am and they leave. My marriage, friendships, even at work people keep their distance. It's like I'm cursed or something.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "There's something fundamentally wrong with me"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "This sense of being cursed, of people inevitably leaving - it feels very real to you. I'm wondering if we can explore what 'who you really are' means to you, and where these beliefs about yourself might have originated.",
+      "therapist_move": "exploring unconscious motivations"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I've always been like this. Even as a kid, I was the one who got picked on, left out. My parents were always disappointed in me too.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I was never good enough for anyone"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "So this feeling of disappointing people and being left out has very deep roots. What was it like being that child who felt picked on and disappointing to your parents?",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Lonely. Confusing. I kept trying to figure out what was wrong with me, why I couldn't be what they wanted. But it never worked.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "Nothing I did was ever enough"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "That sounds like an exhausting and heartbreaking way to grow up - constantly trying to solve the puzzle of your own worth. I notice you're sharing some very painful memories with me right now. What's that like?",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I shouldn't be talking about this stuff. You probably think I'm just making excuses for being a failure.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 4
+      },
+      "internal_thought": "I'm revealing too much and they'll judge me"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "It's interesting that you pulled back just when you were being most open with me. It seems like there might be an expectation that I, like others, will judge you or give up on you. Is that what's happening right now?",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Maybe. I mean, it's what always happens eventually. People start to see the real mess I am and they can't handle it.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "It's only a matter of time before they abandon me too"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "So even here, with me, you're anticipating that same pattern - that once I truly see you, I'll withdraw. This expectation seems to serve as a kind of protection, doesn't it? If you expect rejection, perhaps it hurts less when it comes.",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I guess that makes sense. But it doesn't change the fact that I'm still going to end up alone. That's just how it is for people like me.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "Even if I understand it, I can't change my fate"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You can see the logic in what we're discussing, but there's still this deep conviction that you're doomed to loneliness. It's as if understanding doesn't touch this core belief about your destiny. What would it mean if that weren't necessarily true?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I can't even imagine that. It would mean everything I've believed about myself is wrong, and I don't think I can handle being disappointed again.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "Hope is too dangerous"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "The prospect of hope itself feels dangerous - as if it would set you up for an even more crushing disappointment. We're nearing the end of our time today. What has this conversation stirred up for you?",
+      "therapist_move": "exploring current state"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I feel drained and kind of exposed. Like I've said too much and now I'm just waiting for you to confirm what I already know about myself.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "I've given them ammunition to reject me"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "Even in sharing your pain today, you're bracing for my rejection. This pattern we've been discussing isn't just something from your past - it's alive right here between us. Would you be willing to continue exploring this next week?",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I suppose I could come back, though I'm not sure what good it'll do. Nothing really changes anyway.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "This is probably pointless but I have nowhere else to go"
+    }
+  ],
+  "persona_id": "P011",
+  "severity": "moderate",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0288",
+  "method": "claude_generated"
+}

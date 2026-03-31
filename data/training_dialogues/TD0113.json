@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Aaliyah, thank you for coming in today. I know it can be difficult to take that first step. How are you feeling right now about being here?",
+      "therapist_move": "opening rapport building"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I guess that's something. My mom basically forced me to come after I've been... well, not doing great since Dad died. I don't really know what I'm supposed to say or if this will even help, but I figured I should at least try since everyone keeps telling me to.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "I'm only here because I have to be, but maybe I should give it a chance"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I appreciate you being here, even though it sounds like you have some doubts about whether therapy will be helpful. Those feelings are completely understandable. Can you tell me a bit about what's been going on for you since your father passed away?",
+      "therapist_move": "empathic reflection and exploration"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Everything just feels different now, like the world shifted and I can't find my footing. I used to talk to Dad about everything - work stress, dating disasters, you name it. Now I just come home to Mom crying in the kitchen and I don't know how to fix any of it. I feel like I'm failing everyone, including him somehow.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "I miss him so much and I don't know how to live without his guidance"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "Losing someone who was such an important source of support and guidance can leave us feeling lost and overwhelmed. It sounds like you're carrying a lot right now - your own grief, concern for your mother, and some feelings about not being able to 'fix' things. What has been the most challenging part for you?",
+      "therapist_move": "empathic validation and exploration"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "The worst part is how alone I feel, even when I'm around people. At work, my coworkers try to be nice, but I know they're probably tired of my mood by now. And dating? Forget it. Who wants to be with someone who can barely keep it together? I keep thinking Dad would be disappointed in how I'm handling everything.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I'm such a burden to everyone and I can't even grieve properly"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I hear you saying that you feel alone and that others might be tired of your mood. You also mentioned feeling like your father would be disappointed. Let's explore that thought a bit more - what makes you think he would be disappointed in how you're handling his death?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "He always said I was strong, that I could handle anything life threw at me. But look at me now - I'm 38, living with my mom, single, and falling apart over things I should be able to manage. He used to be so proud when I'd solve problems or help other people, but now I can't even help myself or Mom through this.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "I'm proving that his faith in me was misplaced"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're holding yourself to a very high standard - that being strong means you shouldn't struggle with grief or need support. I'm curious, if a friend of yours lost their father and was going through what you're experiencing, what would you tell them?",
+      "therapist_move": "perspective taking technique"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I'd probably tell them it's normal to grieve and that they shouldn't be so hard on themselves. But that's different - they'd actually deserve compassion. I should know better by now. I've had almost a year to figure this out, and instead I'm getting worse. My anxiety around people is worse than it's ever been, and I keep isolating myself more and more.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "I can give good advice but I don't deserve it myself"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I notice you can offer compassion to a hypothetical friend but struggle to give yourself that same kindness. You mentioned your anxiety around people has gotten worse. Can you help me understand what thoughts go through your mind when you're in social situations?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "It's like everyone can see how broken I am. I think about how I used to be more outgoing before Dad died, and now I just feel like damaged goods. I worry that if I talk about how I'm feeling, people will think I'm too much to handle. And honestly, they'd probably be right - who wants to be around someone this depressing?",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "People can probably sense that something is fundamentally wrong with me"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "These thoughts about being 'broken' or 'damaged goods' sound really painful. Let's examine this belief that people can see you're broken and don't want to be around you. What evidence do you have that supports this thought, and what evidence might contradict it?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Well, I don't really have concrete evidence that people are avoiding me, I guess. My coworkers still include me in conversations, and my mom's friends still ask about me. But I can feel the difference in myself, you know? I'm not the person I used to be, and even if people can't pinpoint it, they must sense something's off. Once they figure it out, they'll start pulling away.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe I don't have proof, but I know it's just a matter of time"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You're acknowledging that people are still reaching out and including you, which seems to contradict the idea that they see you as 'too much.' At the same time, you're predicting that they will eventually pull away. What if we tried a small experiment to test this prediction?",
+      "therapist_move": "behavioral experiment suggestion"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I don't know... what kind of experiment? I mean, I guess I could try something, but I already know how it'll go. I'll probably mess it up somehow, or it'll just confirm what I already suspect. Plus, what if pushing myself to be more social just makes things worse? At least now I know what to expect from keeping to myself.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Why set myself up for more disappointment and rejection?"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I understand your hesitation - it makes sense to want to protect yourself from potential disappointment. What if we started very small, something low-risk? Maybe just making one brief, genuine comment to a coworker this week and noticing their response?",
+      "therapist_move": "graduated exposure suggestion"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I suppose that's not asking for too much. I talk to people at work anyway, just not about anything real or meaningful. But even if someone responds well to one comment, that doesn't really prove anything, does it? People are polite. It's not like one interaction is going to change the fact that I'm fundamentally different now, more broken than I was before.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I'll try it but it won't change the bigger picture"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "You're right that one interaction won't change everything, and I appreciate that you're willing to try despite your doubts. As we wrap up today, I'm wondering what you're taking away from our conversation, and what feels most important to focus on moving forward?",
+      "therapist_move": "session summary and planning"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess it was helpful to talk about some of this stuff out loud, even though I still feel pretty hopeless about everything. Maybe I'm being a little harsh on myself, but that doesn't change the fact that my life feels completely derailed. I'll try that work thing, but I'm not expecting miracles. Nothing seems to last anyway.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "Talking helped a tiny bit but my problems are still huge"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I hear that you're still feeling hopeless, and that makes sense given how much you're dealing with. The fact that you're here and willing to try something new, even while feeling doubtful, takes courage. Would you be open to scheduling another session next week?",
+      "therapist_move": "validation and scheduling"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Yeah, I can come back next week. I mean, I told Mom I'd give this a real try, and one session isn't really giving it a chance, is it? Though I have to be honest - I'm not sure how much talking is going to change the fact that Dad's gone and I don't know how to be the person he thought I was without him here to guide me.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "I'll keep trying but I don't see how this fixes the core problem"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "Thank you for being willing to continue, and for sharing so openly today about your father and how much he meant to you. Between now and next week, along with that small experiment at work, I'd like you to pay attention to any moments when you feel connected to who your father saw in you.",
+      "therapist_move": "homework assignment"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I'll try to notice those moments, though I'm not sure there will be many. Most of the time I just feel like I'm disappointing his memory by being so weak. But I guess paying attention can't hurt, right? Maybe there's something I'm missing, though I doubt it'll be enough to matter.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "I'll do the homework but I don't expect to find much good about myself"
+    }
+  ],
+  "persona_id": "P046",
+  "severity": "mild",
+  "therapist_orientation": "cbt",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0113",
+  "method": "claude_generated"
+}

@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Keiko, thank you for coming in today. I know it can be difficult to take that first step. How are you feeling right now as we begin?",
+      "therapist_move": "establishing rapport"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I guess. My parents basically forced me to come, said I needed to do something about my situation. I don't really see how talking is going to fix anything, but here I am. I feel like I'm just going through the motions at this point.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Another person who's going to tell me to think positive and exercise more"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I can hear that you're feeling some skepticism about being here, and that's completely understandable. Many people feel that way initially. It sounds like your parents are concerned about you. Can you tell me what's been going on that brought you to this point?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Well, I lost my job about six months ago when my back problems got worse. I was an office manager, but I kept missing work because of the pain and I just couldn't keep up anymore. Now I'm 29, living with my parents like some kind of failure, and my back still hurts every day. I feel like I'm just a burden on everyone around me.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I'm just confirming what everyone already knows - I'm a mess"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds like you've been dealing with a lot of significant changes and challenges. Chronic pain can be incredibly difficult to manage, and losing your job on top of that must have been overwhelming. When you say you feel like a burden, what specific thoughts go through your mind?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I think about how I used to be independent and successful, and now I can't even take care of myself. My parents have to help me with everything - money, groceries, sometimes even basic household tasks when my back is really bad. I see the look in their eyes sometimes, like they're tired of dealing with me. I know they love me, but I'm wearing them down too.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I'm destroying my family just like I destroy everything else"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I notice you mentioned seeing 'looks' in your parents' eyes that suggest they're tired of you. Can you describe what exactly you observe that leads you to that conclusion? Sometimes our minds can interpret neutral expressions in ways that confirm how we're already feeling.",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I mean, it's subtle things. Like when I ask for help getting something from a high shelf because bending hurts, my mom sighs first. Or when my dad has to drive me to appointments, he gets this resigned look on his face. Maybe I'm reading too much into it, but I know I'm not the daughter they raised me to be. I used to be the responsible one, and now I'm just... this.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "Maybe she has a point about the looks, but it doesn't change that I'm still failing"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You mentioned that you 'used to be the responsible one' - it sounds like being independent and capable was really important to your sense of identity. When chronic illness changes our abilities, it can feel like we've lost who we are. What would the 'responsible' Keiko from before tell you about your current situation?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "The old me would probably say I'm making excuses and not trying hard enough. She'd tell me to suck it up and figure out a way to get back on my feet. But that's the problem - I can't just will away chronic pain, can I? I've tried everything the doctors suggested, and I'm still stuck. The old me had no idea what real limitations felt like.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I hate that I can't just push through this like I used to push through everything else"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "That's a really important insight - that your previous self didn't understand what living with chronic limitations would be like. It sounds like you're grieving not just your old life, but also your old identity. Have you been able to identify any strengths or positive qualities that you still possess, even with these challenges?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I honestly can't think of any right now. I used to be organized, reliable, good at problem-solving, but what good are those skills when I can't even organize my own life? I feel like chronic pain has stripped away everything that made me... me. Even when I try to do small things, like help with dinner or tidy up, I either can't finish or I make mistakes because I'm so tired from dealing with the pain.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "She's trying to make me feel better but there really isn't anything good left about me"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I can hear how much pain you're in, both physically and emotionally. Let's try something - you mentioned that you sometimes help with dinner or tidying up. Even if you can't finish everything, the fact that you're still trying despite your pain suggests you haven't lost your caring nature. What thoughts go through your mind when you do manage to complete even small tasks?",
+      "therapist_move": "behavioral activation"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "When I actually finish something small, I usually think 'well, that's the bare minimum anyone should be able to do' or 'great, I managed to do what a normal person does without even thinking about it.' I don't feel accomplished, I just feel like I'm highlighting how far I've fallen. It's like celebrating being able to tie my shoes - it just reminds me of everything else I can't do anymore.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "She's trying to make me see the positive but it just feels patronizing"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I notice a pattern in your thinking - you're comparing your current abilities to what you consider 'normal' or what you used to do, and anything less feels like failure. What if we considered that managing daily tasks while dealing with chronic pain actually requires more strength and effort than doing them without pain?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I mean, logically I can see your point. When my back is flaring up, even simple things like getting dressed can be exhausting. But knowing that doesn't change how I feel about myself. I still feel like I'm weak and incapable. Maybe I'm putting in more effort, but the results are still pathetic compared to what I used to accomplish. It doesn't matter how hard something is if you're still failing at life.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "She's making some sense but it doesn't change the fact that my life is still a disaster"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You keep using the word 'failing' to describe your situation. If a friend of yours developed chronic pain and had to move back with their parents temporarily while figuring out their next steps, would you tell them they were 'failing at life'? Or might you have a different perspective on their situation?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I'd probably be more understanding with a friend, I guess. I'd tell them it's not their fault and that they're dealing with something really difficult. But that feels different - they wouldn't deserve to be in this position like I do. I keep thinking that if I had just taken better care of myself, or pushed through the early warning signs, maybe I wouldn't be here. I brought this on myself through my own weakness.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "A friend wouldn't have made all the same mistakes I did to end up here"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're holding yourself to a much harsher standard than you would a friend. You mentioned that you 'brought this on yourself' - can you tell me more about what you think you did wrong that caused your chronic pain condition?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I ignored the early back pain for months, kept pushing myself at work instead of taking breaks or seeing a doctor sooner. I thought I was being strong and dedicated, but really I was just being stupid and stubborn. If I had listened to my body and gotten help earlier, maybe it wouldn't have gotten this bad. Every day I live with the consequences of those bad decisions.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "I replay those months over and over, thinking about all the times I should have stopped"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I can see you've been carrying a lot of guilt about those decisions. Many people, especially those with strong work ethics, push through early symptoms - it's actually quite common. As we wrap up today, I'd like to give you something to think about: keeping a simple thought record this week. When you notice harsh self-critical thoughts, just write them down. We don't need to change them yet, just notice them.",
+      "therapist_move": "homework assignment"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I can try that, I suppose. Though I have a feeling I'm going to need a lot of paper - those thoughts are pretty much constant. I'm not sure what good it will do to write them down, but I guess it can't make things worse than they already are. At least it will give me something to do with all this time I have now.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "Another homework assignment I'll probably mess up somehow"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "I appreciate your willingness to try it, even with your reservations. That takes courage. Today you've shared a lot of painful experiences and difficult emotions with me. Before we finish, how are you feeling about our conversation today? Is there anything you'd like to make sure we address in our next session?",
+      "therapist_move": "session summary"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I feel emotionally drained, honestly. It's hard talking about all this stuff out loud. I'm not sure if I feel any better, but I guess I don't feel worse either. Maybe next time we can talk about how to deal with my parents - I feel like I'm disappointing them more every day, and I don't know how to fix that relationship while I'm still such a mess.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 2,
+        "engagement": 6
+      },
+      "internal_thought": "I'm exhausted from all this talking but at least she doesn't seem to think I'm completely hopeless"
+    }
+  ],
+  "persona_id": "P013",
+  "severity": "mild",
+  "therapist_orientation": "cbt",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0168",
+  "method": "claude_generated"
+}

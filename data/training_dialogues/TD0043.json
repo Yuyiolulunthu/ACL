@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Aaliyah. Thank you for coming in today. How are you feeling about being here, and what's been on your mind lately?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I mean, I'm here because my family keeps pushing me to come, but honestly I don't really know what I'm supposed to say. Things have been pretty rough since my mom died last year, and I guess I'm just... stuck. I keep thinking this probably won't help much, but everyone says I should at least try, so here I am.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "I'm only here because everyone made me come, but I doubt this will change anything"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I can hear that you're feeling uncertain about therapy, and it sounds like you're carrying a lot of pain since losing your mother. That's such a significant loss. Can you tell me more about what 'being stuck' feels like for you day to day?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "It's like... I wake up every morning and I just don't see the point in anything. I go to work at the warehouse, come home, eat dinner with my dad, and then just sit in my room. I keep thinking about how I should be doing more with my life, but then I remember that nothing really matters anyway because good things don't last. My mom was the best thing in my life and now she's gone, so what's the point of trying to build anything else?",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "Why bother explaining this when nothing will change the fact that I'm alone now"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like your mother's death has really shaken your sense of meaning and hope. When you say 'good things don't last,' that seems like a belief that's affecting how you approach other areas of your life. How long have you been feeling this way about good things not lasting?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I guess I've always kind of thought that way, but it got so much worse after Mom died. Like, she was the one person who really understood me and didn't judge me for being awkward or quiet. Now I'm just this 38-year-old woman living with my dad, working a dead-end job, and I can't even maintain friendships properly. I push people away because I know they'll leave eventually anyway, so why set myself up for more disappointment?",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I'm just proving how pathetic I am by admitting all this"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You're sharing some really important insights about your patterns in relationships. It sounds like you've developed a protective strategy of pushing people away first, before they can leave. Can you think of a specific recent example where you felt yourself doing this with someone?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Well, there's this woman at work, Sarah, who's been trying to be friendly with me for months. She invites me to lunch, asks how I'm doing, even invited me to her birthday party last month. But I just... I make excuses and keep my distance. I tell myself she's just being polite, that she doesn't really want to be friends with someone like me. And honestly, even if she did, I'd probably just disappoint her eventually like I do with everyone else.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Sarah probably just feels sorry for me anyway"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I notice you mentioned 'someone like me' - what do you mean by that? And when you say you disappoint everyone eventually, what evidence do you have that supports this belief about yourself?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Someone like me... you know, awkward, boring, damaged. I mean, I'm almost 40 and I've never had a serious relationship that lasted more than a few months. People always seem interested at first, but then they realize I'm too much work or too depressing to be around. Even my mom used to worry about me ending up alone. The evidence is pretty clear - I drive people away because there's something fundamentally wrong with me.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "I'm just laying out the obvious facts about what a failure I am"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I hear you describing yourself in very harsh terms. Let's examine this belief that there's something fundamentally wrong with you. If a close friend came to you and said these exact same things about themselves, what would you tell them?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I... I guess I'd probably tell them they're being too hard on themselves. But that's different - they wouldn't actually be as messed up as I am. I know you're trying to get me to be nicer to myself, but the reality is that some people just aren't meant to have meaningful connections. Maybe I'm just one of those people. My social anxiety makes everything worse, and I can barely handle normal conversations without feeling like I'm going to say something stupid.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "This therapist trick isn't going to work on me because my situation really is different"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I appreciate your honesty about the social anxiety. It sounds like you're dealing with both grief from losing your mother and anxiety that makes social situations feel overwhelming. Let's focus on one specific situation - when Sarah invited you to lunch, what thoughts went through your mind in that moment?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "When she asked me to lunch, my immediate thought was 'why would she want to spend time with me?' and then 'she probably just feels obligated because we work together.' I started imagining sitting there with nothing interesting to say, making awkward small talk, and her regretting asking me. So I just said I was busy and had to eat at my desk. It felt safer to avoid the whole situation than to risk confirming that I'm as boring as I think I am.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "At least I'm being honest about how pathetic I am"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "Those are some very specific predictions you made about what would happen at lunch. Let's examine them - what evidence do you have that Sarah feels obligated, or that you would definitely be boring? Have there been times when social interactions went better than you expected?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Well, I guess I don't actually know that she feels obligated... but she's just naturally friendly to everyone, so it's probably not personal. As for social interactions going well, I mean, sometimes conversations at work are okay when they're about work stuff. But that's different - there's a structure to it. When it's just casual social time, I never know what to say, and I always feel like I'm performing badly. Even when people seem nice, I can tell they're just being polite.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I'm trying to be open but the facts are still the facts about how awkward I am"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You mentioned that work conversations go okay when there's structure. That's actually important information - it suggests you do have social skills that work in certain contexts. What if we thought about lunch with Sarah as having some structure too? What might that look like?",
+      "therapist_move": "behavioral activation suggestions"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I mean, I suppose we could talk about work stuff, or maybe find a restaurant where the focus is more on the food than deep conversation. But honestly, even thinking about it makes me anxious. What if she realizes how little I have going on in my life? What if she asks about my hobbies or relationships and I have to admit I just go home and watch TV alone every night? I already know I'll just end up feeling worse about myself afterward.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Even when I try to consider it, I can already see all the ways it will go wrong"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I notice you're already predicting the worst possible outcomes before anything has happened. This pattern of predicting negative results seems to be keeping you from taking risks that might actually go well. What would be the worst realistic thing that could happen if lunch didn't go perfectly?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "The worst realistic thing? I guess we'd have an awkward lunch, maybe some uncomfortable silences, and then we'd go back to work and things would be weird between us. She'd probably be polite but stop trying to include me in things, and I'd just be reminded again that I'm not good at this stuff. It wouldn't be the end of the world, but it would just confirm what I already know about myself - that I'm not the kind of person people actually want to be around.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Even the 'best case' bad scenario still proves I'm right about being unlovable"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "So the risk is some awkwardness and potential confirmation of your fears about yourself. But what might be the potential positive outcomes? And is it possible that even an imperfect lunch could be better than the isolation you're experiencing now?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I suppose the best case scenario is that we have an okay time and maybe I feel slightly less isolated for an hour. But that still doesn't change the bigger picture - I'm still going to be the same anxious, depressed person living with my dad and working a job that's going nowhere. One lunch isn't going to fix the fact that I've wasted most of my adult life being too scared to really connect with anyone. And even if it goes well, I'll probably find a way to mess things up later anyway.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "I'm just setting myself up for disappointment by even considering this could help"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "I hear how much pain you're carrying, and I understand why one lunch feels insignificant against all of that. But sometimes small steps can be the beginning of larger changes. For our next session, would you be willing to notice your automatic thoughts when social opportunities come up, even if you don't act on them yet?",
+      "therapist_move": "homework assignments"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I guess I could try to pay attention to my thoughts, though I'm pretty sure I already know what they'll be. I appreciate you trying to help, I really do, but I just have this feeling that nothing's really going to change. I've been this way for so long, and losing my mom just made everything feel more hopeless. But I'll try to notice the thoughts, even though I don't think it'll make much difference in how I actually feel or act.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "I'll go through the motions because she seems to care, but deep down I know this won't change who I am"
+    }
+  ],
+  "persona_id": "P046",
+  "severity": "mild",
+  "therapist_orientation": "cbt",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0043",
+  "method": "claude_generated"
+}

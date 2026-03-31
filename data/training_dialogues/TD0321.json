@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good afternoon, Thomas. I'm glad you could make it today. How are you feeling right now, in this moment?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I guess. Not really sure what I'm supposed to say.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "Another therapist who's going to ask me how I feel"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "That's perfectly okay. There's no right or wrong thing to say here. I sense maybe some uncertainty about being here today?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Yeah, uncertain is one way to put it. Moving to this new city has been... I don't know, everything feels wrong. Even sitting here feels like I'm just going through the motions.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 4
+      },
+      "internal_thought": "At least I'm being honest about something"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds really difficult - feeling like you're going through the motions, like things feel wrong. The move has been challenging for you.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Challenging is putting it mildly. I thought a fresh start would help, but it's just made everything worse. I can't even figure out where to buy groceries without having a panic attack.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Of course the move made things worse, I should have known better"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "It sounds like you had hopes that the move might bring some relief, but instead it's brought new challenges and even panic. That must feel so discouraging.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I keep thinking about my kids too. They're with their mom most of the time now because of the distance. Maybe that's for the best though - I'm such a mess right now, they probably don't need to see me like this.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "They're better off without me anyway"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I hear how much pain you're in about being separated from your children, and also how harshly you're judging yourself as a father. That sounds like a really heavy burden to carry.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I just keep replaying the same thoughts over and over. What if I never adjust to this place? What if I lose my job because I can't focus? What if my kids forget about me?",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "These thoughts won't stop spinning in my head"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "Those thoughts are cycling through your mind, creating this spiral of worry about the future - your job, your relationship with your children, your ability to settle here. That must be exhausting.",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "It is exhausting. But what's the point of talking about it? I mean, I appreciate you listening, but talking isn't going to change the fact that I'm stuck here, away from everything familiar.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "This isn't going to fix anything real"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I can sense your frustration about feeling stuck, and maybe some doubt about whether this process can help. It's understandable to feel skeptical when you're in so much pain.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I guess I'm here because my doctor said I should try therapy again. Last time didn't work out so well. The therapist kept trying to get me to think positive thoughts, but that just made me feel worse about myself.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Maybe this one will be different, but probably not"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "It sounds like your previous experience left you feeling misunderstood, like the therapist was pushing you toward something that didn't feel authentic to where you were. That makes sense that you'd approach this with caution.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Yeah, exactly. Look, can we talk about something else? All this heavy stuff... I don't know if I'm ready for it today. How's the weather been here lately?",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "I need to get away from these feelings before they overwhelm me"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Of course, we can shift our focus. It sounds like you're feeling overwhelmed right now and need some space from the heavier topics. That's completely okay.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Thanks. It's been raining a lot since I got here. Seems fitting, you know? Even the weather is depressing in this place.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "Everything about this place confirms that I made a mistake"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "The rain feels like it matches your internal experience right now. Even the environment seems to reflect the sadness and difficulty you're going through.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Pretty much. I should probably get going soon. I have to call my kids tonight, and I never know what to say to them anymore. They're probably getting tired of hearing from their depressed dad.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 3
+      },
+      "internal_thought": "They deserve better than what I can give them right now"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I hear how much you love your children and how hard it is to connect with them when you're struggling. Before you go, I want you to know that showing up here today, even with all your doubts, took courage.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I don't feel very courageous. But I guess I'll think about scheduling another appointment. No promises though.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "Maybe I'll come back, maybe I won't - nothing seems to help anyway"
+    }
+  ],
+  "persona_id": "P009",
+  "severity": "moderate",
+  "therapist_orientation": "person_centered",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0321",
+  "method": "claude_generated"
+}

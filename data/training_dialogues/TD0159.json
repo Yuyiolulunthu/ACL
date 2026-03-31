@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Leo. I'm glad you decided to come in today. How are you feeling right now, in this moment?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I guess. My sister keeps telling me I need to talk to someone, so here I am. I don't really know what I'm supposed to say. I feel like I'm just going through the motions of everything lately.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 4,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I should probably try to seem cooperative since I'm here"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like coming here took some effort, and you're feeling a bit uncertain about what to expect. That feeling of going through the motions - can you tell me more about what that's like for you?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "It's like I'm watching my life happen to someone else. I go to work, come home, eat too much, sleep, repeat. Everything feels gray and pointless. Even talking about it now, I'm thinking you probably hear this same sob story from everyone who walks through that door.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I'm probably just another typical depressed guy to them"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "Your experience is uniquely yours, Leo. What you're describing - that sense of disconnection and everything feeling gray - that sounds really difficult to live with. You mentioned eating too much. Can you share what that's been like for you?",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "The eating thing is just another way I mess up. When I get home from work, I tell myself I'll just have a normal dinner, but then I end up eating everything in the fridge. It's like I can't control myself, and afterward I feel disgusting and worthless. Just proves I can't do anything right.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "Now they know how pathetic I really am"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're being really hard on yourself about the eating. You describe feeling disgusting and worthless afterward - those are such painful feelings. What do you think might be driving that urge to eat when you get home?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I don't know, maybe it's because everything else in my life is falling apart. My girlfriend left me three months ago after... after we lost the baby. She said I wasn't there for her emotionally, which is probably true. I never know how to be there for anyone. The eating is probably just me trying to fill some kind of void, but even that I do wrong.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 2,
+        "engagement": 7
+      },
+      "internal_thought": "I shouldn't have said that much, now I sound like I'm making excuses"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "Leo, thank you for sharing something so personal and painful. Losing a pregnancy and then your relationship - those are enormous losses. It makes sense that you're struggling. When you say you weren't there for her emotionally, what does that mean to you?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I just shut down when it happened. She was crying and needed me to talk about it, but I couldn't. I felt broken inside and didn't want to make it worse by saying the wrong thing. So I said nothing at all, which was apparently worse. She needed someone strong and I gave her someone who just disappeared into himself. Typical me, really.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "She deserved better than someone like me"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "It sounds like you were both grieving in your own ways, and you were trying to protect her by not saying the wrong thing. Sometimes our way of coping can feel like shutting down to others, even when we're actually feeling deeply. What was that loss like for you?",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Honestly? It felt like proof that I'm not meant to have good things. We were actually happy for those few weeks when we knew. I started thinking maybe I could be a good father, maybe I wasn't as screwed up as I thought. But then it was gone, and I realized I was stupid to think I deserved that kind of happiness. Things like that don't happen to people like me.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I should have known better than to get my hopes up"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You talk about not deserving happiness, about being 'people like me.' I hear so much pain in that. What makes you feel like you're not worthy of good things in your life?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I've just never been good enough at anything. In school, at jobs, in relationships - I always find a way to mess things up. My ex used to say I was like a black cloud, always expecting the worst. And she was right. Whenever something good starts happening, I'm already waiting for it to fall apart. Which it always does, so maybe I'm just realistic.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "At least I'm honest about my limitations"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "It sounds like you've learned to expect disappointment as a way to protect yourself from being hurt. That makes sense given what you've experienced. But I wonder if that expectation might sometimes become its own kind of burden. What do you think?",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Maybe, but what's the alternative? Get my hopes up just to have them crushed again? At least this way I'm prepared for the disappointment. I mean, look at me - I'm 27, working a dead-end job, living alone, binge eating every night. Even sitting here talking to you feels pointless because nothing's really going to change. I'll probably leave here and go straight to the grocery store to buy ice cream.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "They're trying to get me to think differently but what's the point"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I hear your skepticism, and it makes sense given how much pain you've been carrying. You're here though, sharing these deep feelings with me, which suggests some part of you is hoping for something different, even if it feels risky to admit that.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I guess my sister would be happy that I showed up, so there's that. But honestly, I'm already thinking about how I'm going to explain to her that this was a waste of time. She means well, but she doesn't understand that some people are just meant to struggle. I don't want to disappoint her by giving up on this, but I also don't want to pretend that one session is going to fix years of being defective.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I care about my sister but I don't want her to get false hope about me"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Your love for your sister comes through clearly, Leo. It sounds like you don't want to let her down. As we wrap up today, I want you to know that being here, sharing what you have, takes courage. What feels most important for you to take away from our time together today?",
+      "therapist_move": "sitting with silence"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I don't know if I learned anything new, but I guess it felt okay to say some of this stuff out loud. I'm still not convinced talking is going to change anything fundamental about who I am, but maybe I can come back next week and disappoint my sister a little less. That's probably the best I can hope for right now.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "At least I can tell my sister I tried"
+    }
+  ],
+  "persona_id": "P012",
+  "severity": "mild",
+  "therapist_orientation": "person_centered",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0159",
+  "method": "claude_generated"
+}

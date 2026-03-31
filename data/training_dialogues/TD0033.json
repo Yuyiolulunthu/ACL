@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Diana, thank you for coming in today. I know it can take courage to be here. How are you feeling right now, in this moment?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know why I'm here honestly. My sister made this appointment and kept pushing me to come. I feel like I'm just wasting your time when you could be helping someone who actually wants to get better. I'm probably beyond help anyway.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 6,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "This therapist probably thinks I'm pathetic for being pushed here by my sister"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear that you're feeling uncertain about being here and that this wasn't entirely your choice. It sounds like there's a part of you that feels like you might not deserve this time and attention. Those feelings are completely understandable.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "It's just... everything feels so pointless lately. My best friend Sarah moved across the country last month for a job opportunity, and I should be happy for her, but instead I just feel abandoned. I know that makes me selfish, but I can't help feeling like everyone important to me just leaves eventually.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "I shouldn't be dumping all this on a stranger"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It doesn't sound selfish at all, Diana. Losing someone close to you, even when they're moving for positive reasons, can bring up deep feelings of loss and abandonment. It makes sense that Sarah's move would stir up these painful emotions about being left behind.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "But that's the problem - I get too attached and then I fall apart when people inevitably leave. My husband died three years ago, and I thought I was getting better, but Sarah leaving just brought everything crashing back. I'm 38 years old and I still can't handle life on my own like a normal adult should be able to.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 7
+      },
+      "internal_thought": "I sound so pathetic comparing losing a friend to losing my husband"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You've experienced profound loss, Diana - first your husband, and now feeling like you're losing Sarah too. It sounds like these experiences have left you questioning your ability to cope and wondering if you'll always end up alone. Can you tell me more about what 'handling life on your own' looks like to you?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I don't even know anymore. I used to love photography - it was my passion, my career. But now I look at my camera and feel nothing. I can't connect with clients the way I used to, and I'm sure they can tell I'm just going through the motions. Everything I used to be good at feels fake now, like I was just pretending to be competent all along.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Even my work is falling apart - I'm failing at the one thing I thought I was good at"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It sounds like grief has touched every part of your life, including your creative work that once brought you joy. When you say you feel like you were 'pretending to be competent,' I wonder if that's the grief talking, making you question things about yourself that were once solid and real.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Maybe, but how can I trust my own judgment anymore? I thought my marriage would last forever, I thought Sarah would always be there, I thought I was strong enough to handle whatever life threw at me. I was wrong about everything that mattered. So why should I believe I was ever actually good at anything?",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 7
+      },
+      "internal_thought": "Every foundation I built my life on has crumbled"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "When the most important relationships in our lives change or end, it can shake our faith in everything - including ourselves. You're describing a deep sense of having the ground pulled out from under you. That kind of existential questioning after loss is actually a very human response to trauma.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "But what's the point of building anything new if it's all just going to fall apart again? I used to think about maybe dating someday, or making new friends, but why set myself up for more pain? At least when I'm alone, no one can leave me. Though I guess I'm not even good at being alone since I fell apart when Sarah moved.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I can't even isolate myself properly - I'm failing at everything"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I can hear the protection in that thinking - if you don't get close to anyone, then you can't be hurt again. And yet, you're also being hard on yourself for having a natural human response to losing someone important to you. It sounds like you're caught between wanting connection and fearing the pain that might come with it.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Exactly, and that's why I think there's something fundamentally broken about me. Normal people don't fall apart like this. They grieve and move on. They don't spend three years still crying over their dead husband or having panic attacks because their friend got a job opportunity. I'm supposed to be an adult but I feel like a scared child most of the time.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 7
+      },
+      "internal_thought": "I'm proving right now how broken I am by falling apart in front of a stranger"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "Diana, there's no timeline for grief, no 'right way' to process profound loss. The idea that you should be 'over it' by now or that your pain means you're broken - those sound like messages that might be making your healing harder, not easier. What would it be like to offer yourself the same compassion you'd give to a friend going through this?",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I... I don't know. I can't imagine being compassionate to myself when I'm such a mess. If a friend was going through this, I'd probably tell them they're strong for surviving what they've been through. But that feels impossible to believe about myself. When I look in the mirror, I just see someone who can't cope, who drives people away with her neediness.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 7
+      },
+      "internal_thought": "I can say the right words but I don't believe them about myself"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "It's striking how differently you can see a friend's situation versus your own. You can recognize strength and resilience in others, but when you look at yourself, you see neediness and inability to cope. That voice that calls you needy - I wonder when you first started hearing that message about yourself.",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "God, probably always. My parents were very independent people - they taught me that asking for help was weakness, that strong people handle things on their own. When my husband got sick, I tried so hard to take care of everything myself, and I failed at that too. I couldn't save him, I couldn't even properly support him without falling apart. So yeah, maybe I've always believed I was too much for people.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 8
+      },
+      "internal_thought": "I'm proving their point right now by needing therapy"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "You carried such a heavy burden, trying to be strong for your husband while also grieving his illness, all while believing that needing support meant you were failing. That sounds incredibly lonely and overwhelming. It makes sense that Sarah's move would bring up those familiar feelings of being too much, of people leaving.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Yes, exactly. And the worst part is that I know Sarah didn't leave because of me - she got an amazing job opportunity. But my brain keeps telling me that if I had been a better friend, less depressing to be around, maybe she would have tried harder to stay. Maybe she was actually relieved to have an excuse to get away from me.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "Even when I know it's not logical, I can't stop believing I'm the problem"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "Even though you can intellectually recognize that Sarah's move was about her career, your heart is telling you a different story - one where you're somehow responsible for people leaving. That pattern of self-blame seems to run very deep and causes you so much additional pain on top of the natural sadness of missing her.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "It does run deep, and I don't know how to stop it. Every time someone doesn't text back quickly or seems distracted when we're talking, my mind immediately goes to 'they're getting tired of me.' I'm exhausting to be around because I'm always looking for signs that people are about to leave. It's probably a self-fulfilling prophecy at this point.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I'm probably doing this to the therapist right now too"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "You're describing a painful cycle - the fear of abandonment creating behaviors that might actually push people away, which then confirms your worst fears about yourself. As we start to wrap up today, I want you to know that your pain and your struggle to trust in relationships makes complete sense given what you've been through. This is hard work, and you showed up today despite your doubts.",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I appreciate you saying that, but I still feel like I'm in the same place I was when I walked in here. Nothing's really changed, and I don't see how talking about it is going to fix the fundamental problem that I'm just not someone people want to stick around for. But... I guess my sister will ask how it went, so I should probably come back next week so I don't disappoint her too.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "At least I can tell my sister I tried, even though this won't actually help"
+    }
+  ],
+  "persona_id": "P043",
+  "severity": "mild",
+  "therapist_orientation": "person_centered",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0033",
+  "method": "claude_generated"
+}

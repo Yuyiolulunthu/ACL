@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Leo. I'm glad you could make it in today. How are you feeling as we begin?",
+      "therapist_move": "opening assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I guess. Sarah said I should come, so here I am. Honestly, I don't really know what I'm supposed to say or if this will even help anything. I feel like I'm just going through the motions at this point.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 4,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "She thinks therapy will fix me, but I doubt anything can"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're here more for Sarah than for yourself right now. That feeling of going through the motions - can you tell me more about what that's like for you?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "It's like I'm just existing, you know? Ever since the miscarriage, everything feels hollow. Sarah tries to be supportive, but I can see the disappointment in her eyes. She probably thinks I'm not grieving the right way or that I'm not strong enough to handle this. Maybe she's right.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Even Sarah is probably getting tired of dealing with me"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "You mentioned the miscarriage - that's a profound loss. I'm curious about your assumption that Sarah sees disappointment when she looks at you. What makes you so certain of what she's thinking?",
+      "therapist_move": "exploring assumptions"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I mean, look at me. I can barely get out of bed some days, I've been eating myself into oblivion, and I can't even have a normal conversation without feeling like I'm failing at being human. Who wouldn't be disappointed? I'm not exactly husband material right now, am I?",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I'm proving exactly why she should leave me"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You're being quite harsh with yourself, Leo. This pattern of self-attack - is this familiar to you? Have you experienced these feelings of not being good enough before in your life?",
+      "therapist_move": "identifying patterns"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Always. Even as a kid, I remember my dad would get this look when I'd mess something up - like he was disappointed but not surprised. My mom would try to make excuses for me, but I could tell she was embarrassed too. I guess I learned early that I was the kind of person who lets people down. The miscarriage just proved it again.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "I've always been a disappointment, this is nothing new"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "That's a powerful connection - from your father's disappointed look to feeling responsible for the miscarriage. Help me understand how you see yourself as responsible for something that was entirely beyond your control?",
+      "therapist_move": "exploring unconscious connections"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I know logically it wasn't my fault, but that doesn't change how it feels. Maybe if I had been a better partner, more stable, less of a mess, things would have been different. Sarah deserved someone who could handle the stress better, someone who wouldn't fall apart and start binge eating every night while she was going through her own pain.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "There had to be something I could have done differently"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "The eating - you mentioned binge eating. It sounds like that's become your way of managing overwhelming feelings. What happens inside you right before you find yourself eating?",
+      "therapist_move": "exploring defense mechanisms"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "It's like this wave of emptiness mixed with anxiety. Everything feels too much and not enough at the same time. The food makes it stop for a while - all the noise in my head just goes quiet. But then afterward, I hate myself even more for being so weak and pathetic. It's this stupid cycle I can't break.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 2,
+        "engagement": 7
+      },
+      "internal_thought": "At least the food doesn't judge me while I'm eating it"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "The food provides comfort when everything else feels chaotic. But I notice you immediately attack yourself for seeking that comfort. Where do you think you learned that needing soothing was something to be ashamed of?",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I don't know, maybe from my family? My dad always said crying or complaining was for weak people. Even when I was little and got hurt, I was supposed to just suck it up. So now when I can't handle things, I feel like I'm proving him right - that I'm weak and can't cope with real life like everyone else can.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe talking about this stuff isn't completely pointless"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "So your father's voice lives on inside you, telling you that having human needs makes you weak. I wonder if part of you might be angry at him for teaching you that, even if it's difficult to access that anger?",
+      "therapist_move": "exploring unconscious emotions"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Angry? I mean, maybe a little, but what's the point? He did his best with what he had, and honestly, maybe he was right. Look at how I'm handling this whole situation - I'm falling apart over something that happens to lots of couples. Most people bounce back from this stuff. I'm just proving that I really am too weak for the important things in life.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "I don't want to blame my dad when the real problem is me"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You quickly moved away from any potential anger and back to attacking yourself. That's interesting - it's as if being angry at your father feels more dangerous than hating yourself. What do you imagine would happen if you let yourself feel angry at him?",
+      "therapist_move": "working with resistance"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I guess... if I'm angry at him, then I have to admit that maybe the way he treated me wasn't okay. But if I do that, then I have to face the fact that I've been living my whole life believing I was fundamentally flawed when maybe I wasn't. That feels scarier somehow than just accepting that I'm broken. At least when I'm the problem, I know what I'm dealing with.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "What if I've been wrong about myself this whole time? That's terrifying"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That's a profound insight, Leo. The familiar pain feels safer than the unknown possibility that you might not be as fundamentally flawed as you've believed. As we wrap up today, I'm curious - what's it been like to talk about these connections?",
+      "therapist_move": "processing insights"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Exhausting, honestly. And confusing. Part of me wants to believe that maybe there's more to the story than just me being defective, but another part of me thinks that's just wishful thinking. I mean, even if my dad was wrong about some things, it doesn't change the fact that I'm still struggling and Sarah's still pulling away from me.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "This might make sense in here, but reality is still reality"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "Change feels risky when you've organized your whole sense of self around being flawed. The relationship with Sarah is clearly weighing heavily on you. How do you think these patterns we've talked about might be showing up there?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I probably push her away before she can leave me. I mean, I keep waiting for her to realize she deserves better and walk out the door. Maybe I'm so busy preparing for that disappointment that I'm actually making it happen. But even knowing that doesn't make me feel any more confident that I can change it. What if this is just who I am?",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Understanding the pattern doesn't mean I can break it"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "The question 'what if this is just who I am' speaks to how deeply rooted these beliefs feel. Our work together will involve continuing to examine these patterns and where they came from. How does it feel to consider meeting again next week?",
+      "therapist_move": "planning next steps"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I suppose I'll come back. Sarah will ask how it went, and I don't want to disappoint her by giving up immediately. I can't say I feel particularly hopeful about any of this changing, but maybe there's something to be said for just showing up. Though knowing me, I'll probably find a way to mess this up too eventually.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "At least I can say I tried, even if it doesn't work"
+    }
+  ],
+  "persona_id": "P012",
+  "severity": "mild",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0300",
+  "method": "claude_generated"
+}

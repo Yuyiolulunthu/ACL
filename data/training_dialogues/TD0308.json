@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hi Lisa, thank you for coming in today. I'm wondering how you're feeling right now, in this moment.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm... I don't know. Tired, I guess. I almost didn't come today because I figured it wouldn't make much difference anyway.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "They probably think I'm wasting their time already"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're carrying a lot of exhaustion right now, and there's a part of you that doubts whether this will help. Yet you're here, which says something about you.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "I just... everything feels so overwhelming lately. Work is terrible, money is always tight, and I feel like I'm drowning all the time.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Maybe they can understand how hard this is"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That feeling of drowning... that sounds incredibly overwhelming. Can you tell me more about what that's like for you day to day?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "It's just... I work double shifts at the restaurant and still can't make ends meet. Everyone else my age seems to have it figured out.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "I'm the only one who can't handle basic adult responsibilities"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're putting in tremendous effort working those double shifts, and yet you're being really hard on yourself, comparing yourself to others. What does that comparison feel like?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "It makes me feel like a complete failure. Like there's something fundamentally wrong with me that I can't do what everyone else seems to do easily.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "They're going to see how pathetic I really am"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "That's such a painful belief to carry - that there's something fundamentally wrong with you. I'm hearing how much you're struggling and how alone you feel in that struggle.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Yeah, well... I don't want to talk about this anymore. It's not like talking about it changes anything.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "This is too much, I need to shut down before they see how broken I am"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I can sense that this feels too much right now, and that's okay. Sometimes it feels safer to pull back when things get intense. You get to control how much we explore.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I just... I keep thinking the same things over and over. About how I'm never going to get ahead, how I'm always going to be struggling like this.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "These thoughts won't stop circling in my head"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "Those thoughts seem to play on repeat for you - this idea that you'll always be struggling, that things won't change. What's it like to have those thoughts cycling through your mind?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "It's exhausting. But they feel true, you know? I mean, what evidence do I have that things will get better? Everything just keeps getting worse.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "They're going to try to tell me to think positive, but that's just fake"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "It makes sense that when you're in this much pain, it would feel like evidence that things will always be this hard. That exhaustion you're feeling is so real.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I guess... maybe I want things to be different. But I don't know how to make that happen. I feel so stuck.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe there's a tiny chance they could help, but probably not"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "There's something really important in what you just shared - that part of you that wants things to be different, even while feeling stuck. That wanting is significant.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "But wanting doesn't change anything. I've wanted things to be different for months and nothing's changed. I'm still the same worthless person.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "See, I knew this wouldn't help. Nothing ever helps."
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I hear how deeply you believe that about yourself - that you're worthless. And I also hear someone who keeps showing up, who worked double shifts, who came here today despite doubting it would help.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I don't know... maybe. But I just feel so empty most of the time. Like there's nothing good left in me.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I'm just a shell of a person going through the motions"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "That emptiness sounds so profound and painful. As we wrap up today, I want you to know that I see your courage in sharing that with me, even when it feels like there's nothing good left.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I guess we'll see if any of this matters next time. If I come back.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "I probably won't feel any different next week anyway"
+    }
+  ],
+  "persona_id": "P037",
+  "severity": "moderate",
+  "therapist_orientation": "person_centered",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0308",
+  "method": "claude_generated"
+}

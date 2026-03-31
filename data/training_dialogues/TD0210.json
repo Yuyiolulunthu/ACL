@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Leo, thank you for coming in today. I know it took some effort to get here. How are you feeling right now, in this moment?",
+      "therapist_move": "open-ended assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I guess. My sister keeps saying I should talk to someone, so here I am. I don't really know what I'm supposed to feel or say. Everything just feels... heavy, you know? Like I'm going through the motions of living but not really living.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 4,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I'm only here because my sister won't stop nagging me about it"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "That heaviness you're describing sounds really difficult to carry. It takes courage to show up, even when someone else encouraged you to come. Can you tell me a bit about what's been happening in your life recently that's contributing to this feeling?",
+      "therapist_move": "empathic reflection and exploration"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Well, my girlfriend Sarah and I... we separated about two months ago. We were trying for a baby and she had a miscarriage, and everything just fell apart after that. I couldn't handle it properly, couldn't be what she needed. I just shut down and made everything worse, like I always do.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I failed her when she needed me most, just like I fail at everything important"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "I'm so sorry for your loss, Leo. A miscarriage is a profound grief that affects both partners, and it sounds like you're being very hard on yourself about how you responded. What does 'couldn't handle it properly' mean to you?",
+      "therapist_move": "empathic validation and Socratic questioning"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I should have been stronger for her. Instead, I just... I started eating. A lot. Like, entire pizzas, bags of chips, whatever was there. And I'd just sit there watching TV, not talking to her when she was crying. She needed someone who could actually support her, and instead she got me - this broken guy who can't even handle his own emotions.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "She deserved so much better than what I could give her"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "It sounds like you used food as a way to cope with overwhelming pain, and you withdrew when you felt you couldn't help Sarah. These are actually common responses to trauma and grief. What thoughts were going through your mind during those times when you were eating or withdrawing?",
+      "therapist_move": "normalizing and identifying automatic thoughts"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I kept thinking 'here we go again, I'm going to mess this up.' Like, this was the most important thing that could happen to us, and of course I couldn't handle it. I kept thinking she was looking at me and seeing how pathetic I was, how I couldn't even comfort her properly. The eating just... numbed everything for a while.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I always find a way to prove how worthless I am"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "Those thoughts - 'here we go again, I'm going to mess this up' and assuming Sarah saw you as pathetic - do you notice these kinds of thoughts in other areas of your life too? How long have you been having thoughts like these about yourself?",
+      "therapist_move": "identifying thought patterns and exploring history"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Pretty much always, I guess. At work, I'm constantly worried my supervisor thinks I'm lazy or incompetent. Even when things are going okay, I'm just waiting for the other shoe to drop. When Sarah and I first got together, I kept thinking 'this is too good to last' and I was right, wasn't I? Good things don't stick around for people like me.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I knew I didn't deserve happiness, and I was proven right"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I'm hearing a pattern where you predict failure and interpret situations through that lens. When you say 'people like me' - what kind of person do you see yourself as being?",
+      "therapist_move": "exploring core beliefs through Socratic questioning"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Someone who's just... broken, I guess. Like there's something fundamentally wrong with me that other people can see, even if they don't say it. I'm the guy who works at a warehouse, can't finish college, can't keep a relationship together when it really matters. I'm defective in some basic way that can't be fixed.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "This is just who I am - there's no changing the fundamental brokenness"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "That belief about being 'fundamentally defective' sounds incredibly painful to carry. Let's examine this thought - if a close friend came to you and said they felt defective because they struggled during a miscarriage and separation, what would you tell them?",
+      "therapist_move": "cognitive restructuring through perspective-taking"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I'd probably tell them that they're being too hard on themselves, that grief makes people react in ways they wouldn't normally. But that's different - my friend wouldn't have a history of screwing everything up like I do. They'd just be going through a rough patch, whereas this is just more evidence of who I really am underneath.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "Nice try, but my situation is different - I really am defective"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I notice you can extend compassion to a hypothetical friend but not to yourself. You mentioned a 'history of screwing everything up' - can you think of any times in your life where you handled something well or where things went right?",
+      "therapist_move": "examining evidence against negative beliefs"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I mean, I guess I've been reliable at work for three years, never missed many days. And Sarah and I had some good times before everything fell apart. But those don't really count because they didn't last, did they? The good stuff always ends up being temporary, and the failures are what stick around and define you.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Any good things are just flukes - the real me always shows up eventually"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "So you dismiss the positives as temporary but view the difficulties as permanent and defining. That's a pattern we can work on recognizing. For now, I'm wondering what small step you might be willing to take this week - not to fix everything, but just to take care of yourself in some small way.",
+      "therapist_move": "behavioral activation and small steps"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I don't know... I guess I could try to not eat an entire pizza when I get home tonight. But honestly, what's the point? Even if I control the eating for a few days, I'll just go back to it when something else goes wrong. It's like putting a band-aid on a broken bone.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Why pretend like small changes will matter when I'm fundamentally broken?"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I hear your skepticism about change, and that makes sense given how you're feeling right now. Would you be willing to just notice, without judgment, what thoughts come up when you reach for food this week? Not to change anything, just to observe the pattern.",
+      "therapist_move": "mindfulness and psychoeducation"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I suppose I could try that. Though I already know what the thoughts are - 'I'm pathetic, I'm a failure, nothing I do matters.' I don't think noticing them more is going to change anything fundamental about who I am. But I guess it won't hurt to pay attention, since I'm already thinking those things anyway.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I'll do it to show I'm trying, but it won't change the core truth about me"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "That's a start, Leo. Just observing can be more powerful than it seems. I'd like to schedule our next session for the same time next week. We'll continue exploring these thought patterns and work on developing some tools to help you manage these difficult feelings.",
+      "therapist_move": "session closing and future planning"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Okay, I'll be here next week. I appreciate you listening, even though I don't think I'm a very hopeful case. My sister will be happy that I'm going through with this, at least. Maybe that's enough reason to keep showing up, even if I don't expect much to change about the fundamental problems.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "I'll keep coming to make my sister happy, but I know who I really am inside"
+    }
+  ],
+  "persona_id": "P012",
+  "severity": "mild",
+  "therapist_orientation": "cbt",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0210",
+  "method": "claude_generated"
+}

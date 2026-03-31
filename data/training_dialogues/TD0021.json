@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Sofia. Thank you for coming in today. How are you feeling right now as we begin our session?",
+      "therapist_move": "open-ended assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I guess. Not sure what else to say. Everything feels the same as it did three months ago.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "Why am I even bothering with this? Nothing's going to change."
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear that things feel stuck for you right now, like not much has shifted since the breakup. Can you tell me what your days have been like lately?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My days? They're a mess, just like everything else I touch. I drag myself to work, come home, try to be there for my kid, but I know I'm failing at that too. I can barely keep it together.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "I'm such a terrible mother. My kid deserves so much better than me."
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're putting a lot of pressure on yourself to be perfect while you're struggling. What would you say to a friend who was going through what you're experiencing?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "That's different though, isn't it? Other people don't mess up like I do. They'd probably handle this breakup better, be stronger for their kids. I just... I feel so tired all the time.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Everyone else seems to have their life together except me."
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I notice you're comparing yourself to others and assuming they'd handle things better. Let's explore that thought - what evidence do you have that other people don't struggle with breakups or parenting challenges?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Look, I know what you're trying to do here. You want me to see that I'm being too hard on myself, right? But you don't understand - this isn't just negative thinking. This is reality. I am failing.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "Here comes the therapist trying to convince me I'm wrong about myself."
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I can hear how strongly you believe that, and I'm not trying to dismiss your pain or experiences. Can you help me understand what 'failing' looks like in your daily life? What specific things make you feel this way?",
+      "therapist_move": "validation and exploration"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Well... I cry in the bathroom at work sometimes. My kid asked me last week if I was okay, and I couldn't even give her a straight answer. I keep thinking about him, about what I did wrong in the relationship.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe if I tell her some details, she'll understand how broken I really am."
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "Thank you for sharing those specific moments with me. It takes courage to be that honest. I'm curious about the thoughts that go through your mind when you're thinking about the relationship - what conclusions are you drawing about what went wrong?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "The same thoughts, over and over. I wasn't enough for him. I'm too needy, too damaged from my past. He probably realized I'm just a burden and found someone better. Someone who isn't a single mom with issues.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "These thoughts won't stop playing in my head like a broken record."
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "Those thoughts sound incredibly painful, Sofia. I notice several patterns in what you're telling yourself - that you're 'not enough,' 'too needy,' 'a burden.' Let's examine one of these. What evidence supports the idea that you're 'too needy'?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Maybe I don't have concrete evidence, but... I wanted to spend time with him, I asked for support when things got hard. Normal people probably don't need as much as I do. Can we talk about something else? This is just making me feel worse.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "I don't want to dig into this anymore. It's too painful."
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I understand this feels overwhelming right now. Before we shift topics, I want to point out that wanting support and connection in a relationship is actually very normal and healthy. What would it mean if that's true?",
+      "therapist_move": "psychoeducation and Socratic questioning"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I... I don't know. Maybe it would mean I'm not as terrible as I think? But it's hard to believe that when I'm sitting here alone, and he's probably happy without me weighing him down.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Part of me wants to believe her, but the evidence of my life says otherwise."
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I notice you had a moment there where you considered a different possibility, even though it feels hard to hold onto. For this week, would you be willing to try keeping track of when these 'I'm a burden' thoughts come up? Just noticing them, not trying to change them yet.",
+      "therapist_move": "homework assignment"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I suppose I could try, but honestly? I already know when they come up - pretty much all the time. I don't see how writing them down is going to make me feel any less worthless.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "Another homework assignment that probably won't help. But maybe I should at least pretend to try."
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I hear your skepticism, and that's completely understandable given how you're feeling right now. Sometimes the goal isn't to feel better immediately, but just to start noticing patterns. What matters most is that you keep showing up, like you did today.",
+      "therapist_move": "validation and encouragement"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Yeah, well, showing up is about all I can manage these days. I keep telling myself I'm doing this for my daughter, but some days I wonder if she'd be better off without me too. God, listen to me - I sound pathetic.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I can't even talk about trying to get better without spiraling into how awful I am."
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "Sofia, you don't sound pathetic - you sound like someone who is in real pain and trying to make sense of it. The fact that you're here, that you're thinking about your daughter, shows you care deeply. Let's schedule our next session and continue working on this together.",
+      "therapist_move": "empathic reflection and session closure"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Okay. Same time next week, I guess. I can't promise I'll be any different by then, but I'll try to do that thought tracking thing. Thanks for... well, for listening to me complain for an hour.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Another week of this. At least someone listened, even if nothing's really changed."
+    }
+  ],
+  "persona_id": "P040",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0021",
+  "method": "claude_generated"
+}

@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Hiroshi. I'm glad you decided to come in today. How are you feeling right now, and what brought you here today?",
+      "therapist_move": "open-ended assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know... my wife said I should come. Things have been rough since my best friend moved across the country last month. I guess I'm not handling it well.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "This feels pointless but I promised her I'd try"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like your friend's move has been really difficult for you, and it means something that you're here even though you're not sure about it. Can you tell me more about what's been rough for you since he left?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Everything just feels... empty now. We used to hang out every weekend, work on cars together. Now I come home and there's nothing. My wife and I separated two weeks ago too, but that was probably inevitable anyway.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Why am I even telling him this? He doesn't really care"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That's a lot of significant losses in a short time - your best friend moving away and your separation. It makes sense that you'd be struggling. When you say your separation was 'inevitable,' what thoughts go through your mind about that?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I mean, look at me. I can barely keep myself together, let alone be a good husband. She deserves better than someone who falls apart when his friend moves away. What kind of man can't handle that?",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "He's going to see right through me and realize how pathetic I am"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I'm hearing some very harsh judgments you're making about yourself - calling yourself someone who 'falls apart' and questioning what kind of man you are. Let's examine that thought. What evidence do you have that you're not handling this well, and what evidence might suggest otherwise?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Evidence I'm not handling it well? I've been calling in sick to work, I barely eat, I can't sleep. Evidence otherwise? I can't think of any. Everyone else I know would just move on, but here I am falling apart over a friend moving.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "He's trying to find good things but there aren't any"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You mentioned you've been calling in sick and having trouble with basic needs like eating and sleeping. Those are significant symptoms of depression, not character flaws. You also came here today despite feeling hopeless - that took strength. What do you think about that perspective?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I don't know... I guess coming here was something, but I only did it because my wife kept nagging me about it. And calling it depression doesn't change the fact that I'm weak. Other people don't fall apart like this.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "He's trying to make me feel better but it doesn't change reality"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You keep comparing yourself to 'other people' and what they would do. Can you think of specific people you know who have lost a close friendship and how they actually handled it? Let's look at real examples rather than assumptions.",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Well... I guess I don't really know how other people would handle it. I just assume they'd be fine. Maybe that's not fair, but it feels like everyone has it more together than me. Like my coworkers never seem to struggle with anything.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe he has a point, but I still feel like garbage"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "That's an important insight - that you're making assumptions about others without really knowing their experiences. This kind of comparison can be a thinking trap that makes depression worse. What would it be like to focus on your own experience without comparing it to imagined others?",
+      "therapist_move": "psychoeducation about depression"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I keep going in circles with this stuff. Even right now, I'm thinking about how my friend is probably having a great time in his new city while I'm sitting here whining about it. I can't stop thinking about all the things I should have done differently.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "My mind just won't stop going over the same things"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You're describing rumination - when our minds get stuck replaying the same thoughts over and over. It's like a broken record that keeps us trapped in depression. What do you notice happens to your mood when you get caught in these thought loops?",
+      "therapist_move": "psychoeducation about depression"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "It just gets worse and worse. I start thinking about the friend thing, then about my marriage falling apart, then about how I'm a failure at everything. But knowing that doesn't help me stop it.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "Even understanding it doesn't make it go away"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You're right that just knowing about rumination doesn't automatically stop it, but awareness is the first step. For homework this week, I'd like you to notice when you start ruminating and try writing down the thought, then asking yourself: 'Is this thought helpful right now?' What are your thoughts about trying that?",
+      "therapist_move": "homework assignments"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I guess I could try it, but honestly I doubt it'll make much difference. I've tried to stop these thoughts before and they just keep coming back. Writing them down seems like it might just make me focus on them more.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Another thing that probably won't work, but I'll pretend to try"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I hear your skepticism, and that's completely understandable given how you're feeling right now. Depression often makes everything feel hopeless. Let's start small - maybe just try noticing the rumination without writing anything down this week. We can always adjust our approach. How does that sound?",
+      "therapist_move": "collaborative adjustment"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Yeah, I can try that I suppose. Just noticing seems more manageable than writing stuff down. I still don't think anything's going to change, but maybe I'll surprise myself. Probably not though.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "At least he's not pushing me too hard, but I don't expect this to help"
+    }
+  ],
+  "persona_id": "P015",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0104",
+  "method": "claude_generated"
+}

@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Kevin. I'm glad you decided to come in today. How are you feeling right now, in this moment?",
+      "therapist_move": "opening assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm... I don't know. Tired, I guess. I shouldn't have come here today, honestly. I'm just wasting your time.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "They're going to realize I'm hopeless and give up on me"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear that you're feeling tired and questioning whether you should be here. What brought you to therapy today, despite those doubts?",
+      "therapist_move": "empathic reflection with exploration"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My wife... she's been worried about me since the diagnosis. She thinks I need help but I don't see how talking about it changes anything. The illness is still there.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "Even my wife thinks something's wrong with me"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like receiving a chronic illness diagnosis has been really difficult for you, and your wife cares about how you're coping. Can you tell me more about what's been hardest since the diagnosis?",
+      "therapist_move": "validation and exploration"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Everything feels pointless now. I used to take care of the house, but now some days I can barely get out of bed. I feel so useless.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I'm becoming a burden on everyone"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "That sounds incredibly overwhelming - dealing with physical symptoms while also managing the household responsibilities you've always handled. When you say you feel useless, what specific thoughts go through your mind?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I think about how I can't do the simple things anymore. Everyone else handles illness better than me - what's wrong with me that I can't cope? I should just keep quiet and not burden anyone with my problems.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "I'm weak compared to everyone else"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I notice you're comparing yourself to others and concluding that you're handling this poorly. What evidence do you have that everyone else handles chronic illness better than you?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Well... I mean, you see people on TV or online who stay positive and keep fighting. But maybe I don't really know how others actually feel. I just assume they're stronger.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe I don't know the whole story, but I still feel weak"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "That's a really important observation - that you might not know the full story of how others cope. What would it mean for you if struggling with a chronic illness diagnosis was actually a normal, human response?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I guess... but it doesn't change that I'm failing at everything. I can't even keep the house clean anymore, and my wife has to pick up the slack. She'll get tired of this eventually.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "She's going to leave me when she realizes I'm just dragging her down"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You're predicting that your wife will get tired of supporting you. Has she given you any indication that she feels this way, or is this something you're worried might happen?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "No, she hasn't said anything like that. Actually, she keeps telling me it's okay and that we'll figure it out together. But I keep thinking about all the ways I'm letting her down.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Even when she's supportive, I focus on my failures"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "So your wife is actually showing support and commitment, but your mind keeps pulling you back to focus on the ways you think you're failing. What do you think keeps drawing your attention to those thoughts?",
+      "therapist_move": "psychoeducation about thought patterns"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I don't know... maybe it's easier to focus on the bad stuff? Like I'm preparing for the worst so it won't hurt as much when it happens. But talking about it just makes me more aware of how broken I am.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "This therapy is just highlighting all my problems"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "It sounds like focusing on problems feels protective in some way, even though it's painful. Between now and next week, would you be willing to try noticing when your wife shows support, just as an experiment?",
+      "therapist_move": "behavioral experiment assignment"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I suppose I could try, but I don't see how that changes anything. I'll probably just mess it up or forget to do it anyway.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "I'll fail at this homework just like everything else"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I hear your skepticism about whether this will help. What we've talked about today - noticing these thought patterns - is just the beginning of understanding how depression affects your thinking. How are you feeling as we wrap up?",
+      "therapist_move": "session summary and check-in"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Drained, honestly. I came in hoping for something, but I still feel just as stuck. Maybe some people can't be helped.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "This confirmed what I already knew - I'm beyond help"
+    }
+  ],
+  "persona_id": "P029",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0242",
+  "method": "claude_generated"
+}

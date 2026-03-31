@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hi Hannah, I'm glad you decided to come in today. How are you feeling right now, being here?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know. Fine, I guess.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "This is pointless. I shouldn't have come."
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you might be feeling uncertain or maybe a bit hesitant about being here. That's completely understandable - it takes courage to walk through that door.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "I just... my mom made me come. Said I needed to talk to someone.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "Even my own mother thinks I'm broken."
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "So your mom was concerned about you and thought this might help. I wonder what that feels like for you - having someone care enough to suggest this but also maybe feeling like the decision wasn't entirely yours?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "She just sees me as another problem to fix. Everything I touch falls apart anyway.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "Here we go again, I'm going to mess this up too."
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "That sounds really painful - feeling like you're seen as a problem rather than someone who's struggling and deserves care. You mentioned that everything you touch falls apart. Can you tell me more about what's been falling apart for you recently?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Lost my job last month. My boyfriend left. Can't even take decent photos anymore... everything's blurry.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Nothing good lasts in my life. It's always the same pattern."
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "Those are some really significant losses you've experienced - your job, your relationship, and it sounds like even your photography, which I imagine has been important to you, isn't bringing you the same satisfaction. That's a lot to be carrying.",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "See? I told you everything falls apart. It's like I'm cursed or something.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "Even if I try, it won't make a difference."
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're feeling like there's this pattern in your life where good things don't last, and maybe you're wondering if there's something about you that causes these things to happen. That must feel incredibly lonely and hopeless.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I just... I can't do anything right. I'm impossible to love.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "This is a waste of their time. I can't even explain what's wrong with me."
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "Hannah, I can hear how much pain you're in right now. When you say you're impossible to love, it sounds like you're carrying this deep belief about yourself. I'm wondering... has anyone ever told you that directly, or is this something you've concluded about yourself?",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "People always leave. My dad left when I was ten. Then Jake... he said I was too much work.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Here we go again, I'm going to mess this up. The same pattern repeating."
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "Those experiences of being left - first by your dad, and then Jake saying you were too much work - those sound like really deep wounds. It makes sense that you might start to believe that there's something about you that pushes people away. That kind of pain can feel so overwhelming.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "What's the point of talking about it? It's not going to bring them back or make me different.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "If I ask for help, people will realize I'm doomed."
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You're right - talking won't bring them back or change what happened. I can understand why this might feel pointless right now. Sometimes when we're in so much pain, it's hard to imagine that anything could help or that we deserve to feel different.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I shouldn't have come here today. This isn't going to help anything.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 8,
+        "engagement": 1
+      },
+      "internal_thought": "I shouldn't have come here today. I can't even do therapy right."
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I hear that you're feeling like this was a mistake, like maybe you want to protect yourself from more disappointment. And yet, you're still here, still talking with me. That tells me something about your strength, even when everything feels impossible.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess. I don't feel strong though.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "Even if I try, it won't make a difference. Nothing good lasts."
+    }
+  ],
+  "persona_id": "P005",
+  "severity": "severe",
+  "therapist_orientation": "person_centered",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0303",
+  "method": "claude_generated"
+}

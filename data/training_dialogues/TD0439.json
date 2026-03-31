@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Maria, thank you for coming in today. I know it took some effort to be here. How are you feeling right now, in this moment?",
+      "therapist_move": "gentle opening"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Tired. Always tired.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "This is a waste of their time"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "That exhaustion sounds overwhelming. When you say 'always tired,' I'm wondering if this goes beyond physical fatigue - perhaps there's something deeper weighing on you?",
+      "therapist_move": "exploratory questioning"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Everything's just... empty now. House is empty, days are empty.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "I don't deserve this attention"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "The emptiness you're describing - it sounds like it emerged when your children left for college. I'm curious about what that transition has meant for you, beyond just the practical changes.",
+      "therapist_move": "connecting to triggering event"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I was supposed to be happy for them. Good mothers are supposed to be proud... I just feel abandoned.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "I'm a terrible mother for feeling this way"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You mention what you're 'supposed to' feel as a good mother. I notice there's a lot of judgment in how you're speaking about yourself. Where do you think these expectations about how mothers should feel come from?",
+      "therapist_move": "exploring internalized expectations"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I don't know... my own mother, I guess. She never showed weakness.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Here we go again, I'm going to mess this up"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "So you learned early that showing vulnerability or sadness wasn't acceptable. When you lost your husband, and now with your children leaving, these feelings you're having might feel particularly forbidden or shameful.",
+      "therapist_move": "connecting past to present patterns"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Maybe. But what's the point? He's still gone, they're still gone.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Nothing I do will bring them back"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I hear you saying 'what's the point' - and I wonder if that's become your way of protecting yourself from hoping for anything, because hope feels too risky right now.",
+      "therapist_move": "interpreting defense mechanism"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Hope for what? More people to leave?",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "They don't understand - everyone leaves eventually"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "That belief that people will inevitably leave - I'm wondering if that started before your husband died, perhaps even in childhood. What was it like for you as a child when people you cared about weren't available?",
+      "therapist_move": "exploring childhood origins"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I don't want to talk about that.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "Too painful to go there"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I notice how quickly you moved away from that topic. Even here with me, you're protecting yourself from going to painful places. That makes sense - you've learned to survive by not letting anyone too close.",
+      "therapist_move": "interpreting transference pattern"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Because it doesn't help. Talking about it doesn't bring anyone back.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "This is pointless, like everything else"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You're right that talking won't bring them back. But I'm wondering if always expecting loss might be keeping you from experiencing whatever connection might be available to you now, even in small ways.",
+      "therapist_move": "working with resistance"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "What connection? I'm alone.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "I'm always going to be alone"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Right here, right now, you're not alone - you're here with me. But I sense that even that feels dangerous or meaningless to you. What would it mean if you let this relationship matter, even a little?",
+      "therapist_move": "examining therapeutic relationship"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "It would mean getting hurt again when you give up on me too.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "They'll give up on me like everyone else"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "So you're already preparing for me to leave, just like you've learned to expect. We'll need to explore this pattern more, because I think it's keeping you trapped in that emptiness you described. Can you come back next week?",
+      "therapist_move": "summarizing pattern and planning"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I guess.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "I'm too tired to fight about it"
+    }
+  ],
+  "persona_id": "P045",
+  "severity": "severe",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0439",
+  "method": "claude_generated"
+}

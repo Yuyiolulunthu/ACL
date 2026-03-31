@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Sarah. Thank you for coming in today. I know it can be difficult to take that first step. How are you feeling right now, and what brought you here today?",
+      "therapist_move": "opening and assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Well, I'm here because my partner keeps saying I need help, and honestly, I don't know what else to do anymore. The financial stress has been crushing us, and I feel like I'm drowning every single day. I wake up exhausted before I even start, and it just feels like no matter what I do, we keep falling further behind. I guess I'm hoping something might change, but deep down I know it probably won't.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 6,
+        "hopefulness": 4,
+        "defensiveness": 3,
+        "engagement": 4
+      },
+      "internal_thought": "I'm saying the right things but this probably won't help either"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I can hear how overwhelmed and exhausted you're feeling, Sarah. It sounds like the financial difficulties have been weighing heavily on you, and that feeling of drowning must be incredibly difficult to carry each day. You mentioned your partner encouraged you to seek help - what does that support look like for you at home?",
+      "therapist_move": "empathic reflection and information gathering"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My partner tries, I'll give them that, but they don't really understand what it's like in my head. They see me struggling and they think talking to someone will magically fix everything, but they don't realize how broken I really am inside. When they try to be supportive, part of me just thinks they're going to get tired of dealing with me eventually - everyone always does. I mean, who wants to be around someone who's constantly negative and can't even handle basic life problems like money?",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "They're just being nice now but they'll see how hopeless I am soon enough"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're experiencing some really painful thoughts about yourself and your relationships. When you say 'everyone always does' get tired of you, can you help me understand what experiences have led you to that conclusion? I'm also curious about when these feelings of being 'broken inside' first started for you.",
+      "therapist_move": "Socratic questioning and exploring core beliefs"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Oh, where do I even start? I've had friends drift away over the years when I got too needy or depressing to be around. Even in my family growing up, I was always the problem child, the one who required too much attention or care. And now with these money problems, I keep thinking my partner is going to realize they'd be better off without someone who can't even contribute properly to our household. I've been feeling like this for as long as I can remember, really - like there's something fundamentally wrong with me that makes me too much work for people to love.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 6,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "See, I'm already overwhelming them with all my problems"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "Sarah, I'm hearing some very strong beliefs about yourself - that you're 'too much work to love' and that there's something 'fundamentally wrong' with you. These sound like beliefs you've carried for a very long time. Let's explore the financial difficulties you mentioned - can you tell me more about what's been happening and how it's affecting your daily life?",
+      "therapist_move": "identifying core beliefs and exploring triggers"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "The construction work has been really inconsistent lately - some weeks I get full hours, other weeks it's barely anything. My partner has their job but it's not enough to cover everything, and I just feel like such a failure because I can't provide the stability we need. Every bill that comes in feels like another reminder of how inadequate I am. Other people my age seem to have their finances figured out, but here I am at 66 still scrambling and worrying about money like some kind of irresponsible teenager. It just proves what I've always known - that I'm not capable of handling adult life properly.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I'm just confirming everything negative about myself by talking about this"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I notice you're making some comparisons to other people and drawing some strong conclusions about what these financial challenges mean about you as a person. When you say 'other people my age have their finances figured out,' how do you actually know that's true? And when you describe yourself as inadequate or incapable, what evidence supports that, versus what evidence might contradict it?",
+      "therapist_move": "examining evidence and challenging cognitive distortions"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Well, I guess I don't really know what's going on in other people's lives behind closed doors, but it just seems like everyone else manages better than I do. I mean, look at me - I've been working construction for decades and I still don't have enough saved up to handle a rough patch without panicking. As for evidence that contradicts it... I suppose I have managed to keep working and keep our household going somehow, but that just feels like barely scraping by rather than actually succeeding at anything. Even when things go okay, it never lasts long before the next crisis hits.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "They're trying to get me to see positives but the negatives always outweigh them"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I appreciate you considering that perspective, Sarah. You mentioned that you have managed to keep working and keep your household going - that actually sounds like significant strength and resilience, especially during uncertain times in the construction industry. When you say 'it never lasts long before the next crisis hits,' I'm wondering if this might be a pattern of thinking where we focus more on problems than on periods of stability?",
+      "therapist_move": "cognitive restructuring and identifying thought patterns"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I can see what you're trying to do, and maybe you have a point about focusing on the negative, but it's hard not to when the negative stuff feels so much more real and permanent than any good moments. When things are going okay, I'm just waiting for the other shoe to drop because that's how it always goes. The problems feel solid and lasting, while any relief or happiness feels temporary and fragile. I guess I do tend to brace myself for disappointment because expecting good things to continue just sets me up to get hurt worse when they inevitably fall apart.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "They're being patient but they don't understand that my negativity is just realistic"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "That's a very honest and insightful observation, Sarah. This idea of 'bracing for disappointment' and expecting good things to fall apart sounds like it might be a protective strategy your mind developed, but I wonder if it's also preventing you from fully experiencing or building on positive moments. Can we look at a specific recent example of when you were 'waiting for the other shoe to drop'?",
+      "therapist_move": "behavioral analysis and exploring specific examples"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Just last month, I had three really solid weeks of work - full days, good pay, everything was clicking. Instead of feeling relieved or celebrating, I spent those weeks worrying about when the work would dry up again. I couldn't sleep well because I kept thinking about how to stretch the money when the inevitable slow period came. And sure enough, the next week was light on hours. My partner kept saying I should have enjoyed those good weeks, but I just kept thinking 'see, I knew this was too good to last.' It's like I can't let myself feel good about anything because I know it's just setting myself up for a harder fall.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "This just proves that my negative expectations are usually right"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "That's a perfect example of what we call 'anticipatory anxiety' - your mind was so focused on protecting you from potential future pain that it prevented you from experiencing the present moment of stability. I'm curious - during those three good weeks, what might have been different if you had allowed yourself to feel even a little bit of relief or satisfaction, while still being reasonably prepared for changes?",
+      "therapist_move": "psychoeducation and exploring alternative responses"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Honestly, I can't even imagine what that would feel like. The idea of letting my guard down, even a little bit, just feels terrifying and naive. What if I got comfortable and then wasn't prepared when things went bad? What if I spent money I shouldn't have because I was feeling optimistic? I know you're suggesting there's some middle ground, but it just feels like if I'm not constantly worried and prepared for the worst, then I'm being irresponsible and setting myself up for disaster. Maybe some people can find that balance, but I don't think I'm wired that way.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "They want me to be someone I'm not - someone who can handle being vulnerable"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I can hear how scary the idea of letting your guard down feels, and that makes complete sense given your experiences. You've developed this vigilant approach as a way to protect yourself. I wonder if we might start very small - not asking you to let your guard down completely, but perhaps noticing when you're in those moments of stability, even while maintaining your preparedness. What would it be like to simply acknowledge 'right now, in this moment, things are okay' without having to feel good about it?",
+      "therapist_move": "validating defenses and suggesting gradual change"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I suppose that might be... possible, maybe. Just acknowledging the moment without having to feel anything particular about it. But even that feels risky somehow, like I'm tempting fate or something. It's weird how even the idea of saying 'things are okay right now' makes me nervous, like I'm going to jinx it or like I'm lying to myself. I keep thinking that if I acknowledge anything positive, even neutrally, then I'm not being realistic about how precarious everything always is. But maybe... maybe I could try to at least notice those moments without immediately jumping to what could go wrong.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "This feels like such a small thing but somehow still overwhelming"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That willingness to even consider trying something different, despite how scary it feels, shows real courage, Sarah. The fact that you can recognize this pattern and think about possibly shifting it, even slightly, is significant. As we wrap up today, I'm wondering what feels most important for you to focus on between now and when we meet again?",
+      "therapist_move": "acknowledging progress and planning next steps"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess I could try to pay attention to those moments when things are stable, even if I can't feel good about them yet. But honestly, I'm not sure how much it will help in the long run. I've been thinking this way for so long, and my life circumstances haven't really changed - the money problems are still there, the work is still unpredictable. Part of me worries that I'll try this and it won't make any real difference, and then I'll just feel even more hopeless than I do now. But maybe it's worth trying, even if I don't expect much to come of it.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I'm agreeing to try but I already know it probably won't work"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I hear both your willingness to try and your skepticism, and both of those responses make complete sense. Change often feels uncertain and risky. Rather than expecting dramatic shifts, what if we think of this as simply gathering information - noticing what happens when you pay attention to stable moments, without any pressure for it to 'work' or change how you feel?",
+      "therapist_move": "normalizing ambivalence and reframing expectations"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "That does take some of the pressure off, thinking about it as just gathering information rather than trying to fix myself. I can probably manage to notice things without having to feel different about them. Though I have to admit, even with lower expectations, part of me is already preparing for this to be another thing that doesn't help, just like everything else I've tried over the years. I keep thinking about all the other times I've hoped something might make a difference, and how disappointed I felt when nothing really changed. But I suppose noticing things can't hurt, right?",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Here I go again, getting my hopes up just to be let down"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "You're right that noticing can't hurt, and I appreciate you being so honest about your past experiences with disappointment. That history of trying things and not seeing the changes you hoped for is important information too. Let's plan to meet again next week and simply see what you notice, without any expectations. Is there anything else you'd like to address before we finish today?",
+      "therapist_move": "scheduling and final check-in"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "No, I think that's probably enough for today. I'm feeling pretty drained from talking about all of this, to be honest. It's exhausting to think about my problems this deeply, even though I know that's probably the point of therapy. I'll try to pay attention to those stable moments, but I'm not going to hold my breath for any miracles. I guess we'll see what happens, though I suspect next week I'll just be reporting that nothing much has changed and I still feel just as stuck as I do right now.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 4
+      },
+      "internal_thought": "At least I tried today, even if it doesn't lead anywhere"
+    }
+  ],
+  "persona_id": "P001",
+  "severity": "mild",
+  "therapist_orientation": "cbt",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0003",
+  "method": "claude_generated"
+}

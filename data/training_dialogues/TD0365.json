@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Leo. I'm glad you decided to come in today. How are you feeling right now, being here?",
+      "therapist_move": "opening assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I guess I'm okay. I mean, I'm here, right? My sister kept pushing me to come, said it might help. I don't really know what I'm supposed to say or do. I probably should have prepared something but I didn't really think about it.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 4,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I'm already failing at this and we just started"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "There's no need to prepare anything specific. You're doing exactly what you need to do by simply being here. I'm curious about what brought you to this point - what made your sister feel concerned enough to encourage you to seek therapy?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Well, my wife and I separated a few months ago. It's been... difficult. She says I've been different, more withdrawn. I guess she's right, but it's not like I can just snap out of it. Everything feels harder now, even simple things at work feel overwhelming.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I'm already dumping my problems on this stranger"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like the separation has been a significant loss for you. When you mention feeling withdrawn and everything feeling harder, I wonder what that experience is like for you internally. Can you tell me more about what 'different' means to you?",
+      "therapist_move": "exploring internal experience"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Different... I don't know, I used to at least try to keep up appearances, you know? Now I can barely get through the day without feeling like I'm pretending to be a functioning person. At work, my supervisor has been giving me easier tasks, which probably means he thinks I'm incompetent. I can see it in people's faces - they're probably wondering what's wrong with me.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Everyone can see I'm falling apart"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You mentioned feeling like you're pretending to be a functioning person. That suggests there might be a split between how you present yourself to the world and how you feel inside. I'm wondering if this pattern of feeling like you're not quite measuring up is something you've experienced before, perhaps earlier in your life?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Yeah, I guess that sounds familiar. Growing up, my parents had really high expectations. My dad especially - nothing was ever quite good enough. I remember bringing home a B+ and he'd ask why it wasn't an A. So maybe I learned to just... put on a show. But now I can't even do that properly. Even my fake functioning is failing.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "Great, now I'm blaming my parents like a clich\u00e9"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It's striking how you describe even your coping mechanisms as failing. The child who learned to perform for approval is still very much alive in you. I'm curious about your relationship with your wife - did you find yourself performing in that relationship too, trying to be the person you thought she needed?",
+      "therapist_move": "exploring relationship patterns"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "God, yes. I was always trying to anticipate what she needed, what would make her happy. But then when she got pregnant last year and we... we lost the baby, I just couldn't pretend anymore. I couldn't be the supportive husband she needed. I just shut down completely. She tried to help me, but I was useless to her when she needed me most.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 2,
+        "engagement": 8
+      },
+      "internal_thought": "I failed her when it mattered most"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "The loss of your child was a profound trauma for both of you. It sounds like in that moment of deepest pain, you felt you couldn't maintain the performance anymore - the caring, supportive role you'd been playing. What do you think it meant to you to 'shut down' rather than let her see your raw grief?",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I don't know... maybe I thought if she saw how broken I really was, she'd realize she made a mistake choosing me. Like, if I couldn't handle this, what good was I? I started eating a lot more during that time too, just... numbing out. She'd come home and find me on the couch with empty containers everywhere. Pretty pathetic picture of a grieving father, right?",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "I'm just proving what a mess I am"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "Your grief took the form it needed to take. But I notice how quickly you move to judging yourself as 'pathetic' rather than seeing a man in tremendous pain trying to survive. This harsh inner voice - it sounds very much like your father's voice. How do you think carrying that critical voice affects your ability to be present with your own suffering?",
+      "therapist_move": "working with internal critic"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I never really thought about it that way, but you're probably right about my dad's voice. I mean, I can see the logic in what you're saying, but it doesn't feel true, you know? Like, even if I tried to be gentler with myself, it would just be another performance. The truth is I did fail her. I did shut down when she needed me. Those are just facts.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "They're trying to make me feel better but it won't change what happened"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You're holding onto those 'facts' quite tightly. I wonder if maintaining this harsh judgment serves some purpose for you - perhaps it feels safer to condemn yourself than to risk hoping things could be different? What would it mean if you weren't completely to blame for how your grief unfolded?",
+      "therapist_move": "exploring unconscious motivations"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I guess... if I wasn't to blame, then maybe it was just bad luck or something out of my control. But that feels scarier somehow. At least if it's my fault, there's some logic to it. If it's just random, then good things can disappear just as randomly. My wife could leave me for reasons I can't predict or prevent. Actually, she already did leave me, so maybe that proves my point.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 7
+      },
+      "internal_thought": "See, I was right to expect the worst"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "So the self-blame, painful as it is, gives you a sense of control - if you're the problem, then theoretically you could fix it. But if loss and pain are just part of life's uncertainty, then you're vulnerable in ways you can't manage. This need for control makes sense given how unpredictable your father's approval was.",
+      "therapist_move": "connecting defense to early experience"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "That... actually makes some sense. But even understanding it doesn't make it feel less true. I still wake up every morning knowing I'm the guy who couldn't handle his wife's miscarriage, who ate himself into a stupor instead of being there for her. Even if I understand why I think that way, it doesn't change what actually happened. I'm still separated, still alone, still the same person who fails when it matters.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Understanding doesn't fix anything"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "You're right that understanding alone doesn't erase the pain or change what happened. But I'm struck by how you keep returning to this identity of being 'the person who fails when it matters.' It's as if you've made a decision about who you are based on your most vulnerable moment. What would it be like to hold both truths - that you struggled deeply with loss AND that you're more than your worst moment?",
+      "therapist_move": "challenging rigid self-concept"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I mean, logically I know people are more complex than their worst moments, but when I try to think of evidence that I'm more than that, I come up empty. What are my best moments? Working at a warehouse, going through the motions of a marriage, failing to be there when my wife needed me most? Even sitting here, I'm probably just going through the motions of therapy because my sister pressured me into it.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "There's no real evidence I'm anything more than mediocre"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "Even now, you're dismissing your presence here as 'going through the motions,' but you've been genuinely present with me for this entire hour. You've shared painful truths, made connections, and shown real insight. The part of you that can see patterns and reflect on your experience - that's not going through motions. That's engagement, even if it doesn't feel transformative yet.",
+      "therapist_move": "reflecting strengths and engagement"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I suppose I have been talking more than I expected to. It's strange, I came in thinking I'd just sit here quietly and wait for the session to end. But you're right, I have been... present, I guess. Though I don't know if talking about it changes anything. I'll still go home to my empty apartment and order too much food and feel just as stuck as when I walked in here.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 2,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe I am more engaged than I thought, but it won't last"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "The fact that you can anticipate returning to those familiar patterns shows how well you know yourself. Our work together won't be about immediately changing those patterns, but about understanding what they mean and what they're protecting you from. I'd like to continue exploring these themes with you. How do you feel about scheduling another session?",
+      "therapist_move": "treatment planning and containment"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "Yeah, I think I'd like to come back. I mean, I'm not expecting any miracles or anything. I'll probably leave here and fall right back into the same rut. But there's something about having someone actually listen to this mess without immediately trying to fix me or tell me to cheer up. Maybe that's worth an hour a week, even if nothing really changes.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 2,
+        "engagement": 7
+      },
+      "internal_thought": "At least someone listened, even if I'm still broken"
+    }
+  ],
+  "persona_id": "P012",
+  "severity": "mild",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0365",
+  "method": "claude_generated"
+}

@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Victor. I'm glad you could make it today. How are you feeling about being here?",
+      "therapist_move": "opening rapport building"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Honestly? I'm not sure this is going to help anything. I've tried talking before and nothing really changes. My ex-wife suggested it after our last argument about the kids, so here I am. I guess I'm just going through the motions at this point.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "This is probably just another waste of time and money"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're feeling quite skeptical about therapy, and that makes sense given your past experiences. You mentioned your ex-wife suggested this after an argument about the kids - can you tell me more about what's been happening with your family situation?",
+      "therapist_move": "empathic reflection and exploration"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "The divorce was finalized six months ago, and we're supposed to share custody, but I feel like I'm failing the kids constantly. Last weekend my daughter asked why I seem so sad all the time, and I didn't know what to say. I just feel like I'm letting everyone down, including them. Even when I try to do fun activities, I can't shake this feeling that I'm just going through the motions.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I'm already oversharing - they probably think I'm weak"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds incredibly painful, Victor. Your daughter's question seems to have really affected you. I'm curious about this feeling of 'going through the motions' - when did you first start noticing that pattern in your life?",
+      "therapist_move": "empathic validation and pattern exploration"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I think it started when I took early retirement last year. I thought I'd finally have time to enjoy life, but instead I just feel empty. Thirty years of being an accountant, following the same routines, and now what? I don't know who I am without that structure. The divorce just made it worse - now I don't have work or a marriage to define me.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I sound like such a cliche - the divorced guy having a midlife crisis"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "It sounds like both retirement and divorce happened close together, creating a double loss of identity and structure. You mentioned needing work and marriage to 'define' you - I wonder what that tells us about how you learned to see yourself in relation to others. Can you think back to earlier times in your life when you felt this way?",
+      "therapist_move": "connecting past to present patterns"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "My father was always working, always busy with something important. I remember trying to get his attention as a kid, but he'd say 'not now, I'm busy with real work.' I guess I learned that your worth comes from being productive and useful. But even when I was successful at work, it never felt like enough. There was always this voice saying I could do better, be more.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 7
+      },
+      "internal_thought": "I'm giving them what they want to hear, but it won't change anything"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "That's a powerful connection, Victor. It sounds like your father's unavailability taught you that love and approval had to be earned through achievement. And yet, even when you achieved, that inner voice kept moving the goalpost. How do you think this pattern might have affected your marriage?",
+      "therapist_move": "interpreting defense mechanisms and exploring relationship patterns"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Sarah used to say I was never really present, even when I was home. I'd be thinking about work or some project, always trying to prove I was worth something. She said it felt like living with a ghost. But whenever I tried to relax or just be, this anxiety would creep in - like I was wasting time or being lazy. I convinced myself that working harder would make me a better husband and father, but it just pushed everyone away.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "Even in therapy I'm just proving what a failure I am"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You describe a painful cycle - the harder you worked to be worthy of love, the more distant you became from the people you love. It sounds like that anxious voice wouldn't let you simply exist as you are. What comes up for you when I suggest that your worth isn't something you have to earn?",
+      "therapist_move": "challenging core beliefs through interpretation"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Honestly? It sounds nice in theory, but it doesn't feel real. If I'm not achieving something or being useful, then what's the point of me? I look at my life now - unemployed, divorced, my kids probably see me as this sad, broken man. What exactly am I supposed to value about myself? I can't just magically decide I'm worthy when all the evidence points to the opposite.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 6
+      },
+      "internal_thought": "They're trying to feed me some feel-good nonsense that doesn't match reality"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I can hear how foreign that concept feels to you, and I respect that resistance. It makes sense that you'd question it - this belief about earning worth has been with you for decades. I'm curious though - when your daughter asked why you seem sad, what do you think she was really asking for?",
+      "therapist_move": "working with resistance and reframing"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "She probably just wants her dad back, not this hollow version of me. But that's exactly my point - I can't give her what she needs because I don't have anything left to give. I used to at least be able to provide financially, be the responsible one. Now I can't even do that properly. She deserves better than having a father who's just... empty.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I'm just confirming what everyone already knows - I'm not enough"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "Victor, I notice how quickly you move from your daughter wanting connection with you to deciding you're not enough for her. What if her question wasn't about your adequacy as a provider, but simply about wanting to understand and be close to you? Children often just want to know their parent is okay.",
+      "therapist_move": "challenging automatic thoughts and reframing"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Maybe, but how do I explain to a ten-year-old that daddy doesn't know how to be happy? That everything I thought mattered turned out to be meaningless? I don't want to burden her with my problems, but I also can't fake being okay anymore. It feels like either way, I'm failing her. She's better off with her mother, who actually has her life together.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "No matter how I look at it, I'm the problem in everyone's life"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I hear you caught in what feels like an impossible bind - either burden her or fake it, both of which feel like failing her. But I wonder if there might be a third option - simply being authentic about struggling while still being her father. What would it mean to let her love you as you are right now?",
+      "therapist_move": "exploring alternative perspectives and examining defenses"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "That's terrifying, honestly. What if she sees how broken I really am and decides she doesn't want to spend time with me anymore? What if I become just another disappointment in her life? At least now she still has some hope that I might get better. If she really knew how lost I feel, she might give up on me completely.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "If she really knew me, she'd leave too, just like everyone else"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That fear of abandonment runs so deep, Victor. It sounds like showing your real self feels like a guarantee of rejection - perhaps an echo of that little boy who couldn't get his father's attention. But I'm struck by something - you've been 'broken' as you put it, yet your daughter is still asking about you, still wanting connection. What does that tell you about her love?",
+      "therapist_move": "interpreting transference and examining evidence against core beliefs"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I... I hadn't thought about it that way. She does still want to spend time with me, even when I'm like this. But I keep waiting for the other shoe to drop, you know? For her to realize what everyone else has - that I'm not worth the effort. It's probably just a matter of time before she stops trying too. That's what always happens.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 7
+      },
+      "internal_thought": "Maybe there's something there, but I can't let myself believe it - it'll just hurt more when it ends"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "Even when you acknowledge her continued love and presence, you immediately move to anticipating its end. This pattern of expecting abandonment - it's been a companion of yours for a long time, hasn't it? As we wrap up today, I'm wondering what it might be like to simply notice when that voice predicts the worst, without necessarily believing it.",
+      "therapist_move": "summarizing patterns and offering mindful awareness"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I can try to notice it, I suppose. Though I'm not sure it'll change anything - these thoughts feel pretty automatic at this point. But maybe... maybe I can at least pay attention to when I'm doing it. I don't know if that'll help, but I guess it's something. Same time next week?",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I'm going through the motions of agreeing, but nothing fundamental will change"
+    }
+  ],
+  "persona_id": "P035",
+  "severity": "mild",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0383",
+  "method": "claude_generated"
+}

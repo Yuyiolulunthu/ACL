@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Victor. Thank you for coming in today. How have you been feeling since we last spoke about your move to the new city?",
+      "therapist_move": "check-in and assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I've been trying to keep busy at work, you know, just doing what I'm supposed to do. But honestly, I don't think it's helping much. The new city still feels foreign, and I keep thinking that maybe we made a mistake moving here. My wife seems to be adjusting better than me, which just makes me feel like more of a failure.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 4,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Even when I try to do the right things, it doesn't matter - I'm still the weak one"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're putting in effort at work and noticing the differences in how you and your wife are adjusting. When you say you feel like 'more of a failure,' what specific thoughts go through your mind in those moments?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "I guess I think things like 'I should be stronger' or 'a real man would handle this better.' I see her making friends with the neighbors, finding her way around, and I'm just... struggling with everything. Even simple things like finding a new grocery store feel overwhelming. I tell myself I should just suck it up and deal with it, but that doesn't seem to work either.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "I'm admitting how pathetic I am - they must think I'm such a waste of time"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "Those are some pretty harsh judgments you're making about yourself. It's actually quite common for people to adjust to major changes at different paces. Can you help me understand what makes you believe that struggling with a big life change means you're not a 'real man'?",
+      "therapist_move": "challenging cognitive distortions"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I suppose when you put it that way, it sounds a bit extreme. But I can't shake the feeling that I'm just making excuses for being weak. My father never seemed to struggle with anything - he just did what needed to be done. And here I am, a grown man who gets anxious about finding a parking spot in a new neighborhood. It feels pathetic, even if you're telling me it's normal.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "They're trying to help but they don't really understand - I am weak compared to others"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You mentioned your father as a comparison point. Sometimes we create these idealized versions of how others handled things, especially from our childhood perspective. What evidence do you actually have that your father never struggled with major life changes?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Well, I never saw him struggle, I guess. But thinking about it now, maybe he just didn't show it to us kids. He was pretty stoic, kept things to himself. I remember when we moved when I was twelve, he just seemed to handle everything efficiently. Though I suppose I wouldn't have known if he was having a hard time internally. But still, I feel like I should be able to just push through this like he seemed to.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 4,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe they have a point, but it doesn't change that I'm still failing at this"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "That's a really insightful observation about not knowing your father's internal experience. Let's explore this 'pushing through' expectation you have for yourself. What do you think would happen if you allowed yourself to acknowledge that this transition is genuinely difficult?",
+      "therapist_move": "exploring beliefs and consequences"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I'm afraid that if I admit it's hard, I'll just get more stuck in it. Like I'll become one of those people who complains all the time and never actually does anything about their problems. My wife is already doing so much to help us settle in, and I don't want to burden her with my issues on top of everything else. She deserves better than having to deal with a husband who can't even handle a simple move.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 7
+      },
+      "internal_thought": "If I admit how much I'm struggling, I'll just prove I'm the burden I think I am"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I hear you expressing concern about being a burden to your wife. Has she actually indicated that your struggles are too much for her, or is this something you're assuming based on your own thoughts about yourself?",
+      "therapist_move": "distinguishing thoughts from facts"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "She hasn't said anything directly, but I can see it in her face sometimes. When I take longer to make decisions or when I seem hesitant about going to new places, I catch her looking at me with this expression that seems like disappointment or frustration. Maybe she's not saying it to spare my feelings, but I think she's getting tired of having to be the strong one all the time.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "I'm reading the signs correctly - she's losing patience with me just like everyone eventually does"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You're describing reading facial expressions and interpreting them as disappointment. That's quite a leap from observation to conclusion. What are some other possible explanations for the expressions you're seeing? Could there be other reasons she might look concerned or thoughtful?",
+      "therapist_move": "generating alternative explanations"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I suppose she could be worried about me rather than frustrated with me. Or maybe she's just thinking about her own adjustments and it has nothing to do with me at all. But it's hard to believe that when I feel like such a burden. Even if she's not frustrated yet, she will be eventually. That's what always happens - people start out patient and understanding, but then they get tired of dealing with someone who can't get their act together.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "I can see their point but it doesn't change the inevitable outcome - everyone gets tired of me"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You keep coming back to this prediction that people will eventually get tired of you. This sounds like a core belief that's influencing how you interpret situations. Can you think of any relationships where someone didn't eventually abandon or reject you?",
+      "therapist_move": "examining core beliefs"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Well, my wife is still here, I guess. We've been married for eight years now. And there are a few friends from our old city who still keep in touch, even though we moved away. But I keep waiting for the other shoe to drop, you know? I feel like I'm always on borrowed time in relationships. Maybe they just haven't reached their limit with me yet, but they will.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "Even the evidence against my belief doesn't feel convincing - it just feels like I haven't been exposed yet"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Eight years of marriage and maintaining friendships despite a move are significant pieces of evidence. Yet you're still waiting for rejection. What would it mean for your sense of self if you considered that maybe these people genuinely care about you and aren't just 'tolerating' you temporarily?",
+      "therapist_move": "challenging core beliefs"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "It would be nice to believe that, but it feels risky somehow. Like if I let myself think that people actually want me around, I'll get complacent and stop trying as hard to be worthy of their attention. Or worse, I'll be blindsided when they do eventually leave because I wasn't prepared for it. It's safer to assume the worst and be pleasantly surprised than to hope for the best and get crushed.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 5
+      },
+      "internal_thought": "They want me to let my guard down, but that's how I get hurt - I need to stay realistic about my worth"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That sounds like a protective strategy you've developed - expect rejection to avoid disappointment. But what's the cost of living with that constant expectation? How does it affect your ability to connect with your wife and others in your new city?",
+      "therapist_move": "exploring costs of beliefs"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess it makes me hold back a lot. I don't really open up to people because I assume they won't stick around anyway, so what's the point? With my wife, I try to be helpful and not complain too much, but I don't really share when I'm struggling because I don't want to push her away faster. It's probably making me pretty isolated, but at least I'm not setting myself up for bigger disappointments.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 7
+      },
+      "internal_thought": "I'm being more honest than I usually am, but it just confirms how alone I really am"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "Thank you for sharing that insight about holding back to protect yourself. It sounds like this strategy is keeping you safe from potential hurt, but also keeping you isolated from potential support. As we wrap up today, I'd like you to consider keeping a simple thought record this week - just noting when you have thoughts about being a burden and what evidence supports or challenges those thoughts. Would you be willing to try that?",
+      "therapist_move": "homework assignment"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I can try the thought record, though I'm not sure it'll change much. I appreciate you listening and trying to help me see things differently, but these feelings are pretty deep-rooted. I'll do the homework because I said I would, but I don't want you to get your hopes up that I'll suddenly start seeing myself as worthy or anything like that. That just doesn't feel realistic for someone like me.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "I'll go through the motions because they're trying to help, but I know this won't really change who I am"
+    }
+  ],
+  "persona_id": "P044",
+  "severity": "mild",
+  "therapist_orientation": "cbt",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0315",
+  "method": "claude_generated"
+}

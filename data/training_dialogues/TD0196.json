@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Hiroshi. I'm glad you decided to come in today. How are you feeling about being here?",
+      "therapist_move": "opening inquiry"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know. My wife said I should come, so here I am. I'm not really sure what I'm supposed to say.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 4,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "This feels pointless but I promised I'd try"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like coming here wasn't entirely your idea. That can make it feel uncertain, not knowing what to expect. Can you tell me a bit about what's been going on that led to this suggestion?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Everything's falling apart, that's what. My best friend Ken moved across the country last month, and now my marriage is basically over. I can't seem to get anything right anymore.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "Maybe if I just lay it all out they'll see how hopeless this is"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds like a lot of significant losses happening close together. Losing your closest friend and facing problems in your marriage - these are major life changes. What has it been like for you, dealing with Ken's departure?",
+      "therapist_move": "exploring loss and attachment"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Ken was the only person who really got me, you know? We worked on cars together for fifteen years. Now he's gone and I just... I keep thinking about how everyone leaves eventually. Why should anyone stick around for someone like me?",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "See? Even Ken couldn't stand being around me forever"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You mention that everyone leaves eventually, and I'm hearing a lot of pain in how you describe yourself - 'someone like me.' This pattern of people leaving seems to carry deep meaning for you. Can you help me understand what you believe about yourself when relationships end?",
+      "therapist_move": "exploring core beliefs about self"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Look, I'm not stupid. People figure out pretty quick that I'm not worth the effort. I'm just a mechanic who can't even keep his own life running properly. Ken probably got tired of dealing with my problems.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "They're going to see right through me too"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I notice how quickly you dismiss your worth - 'just a mechanic' - as if that defines your value as a person. It sounds like when Ken left, it confirmed something you already believed about yourself. What was your relationship with him like before he moved?",
+      "therapist_move": "challenging self-perception and exploring relationship dynamics"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "We spent almost every weekend together working on projects. He never judged me when I got frustrated or when things went wrong at home. But that's exactly my point - if I was actually worth knowing, why didn't he try harder to stay? People don't move across the country unless they want to get away from something.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Even when I had someone good, I drove them away"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "So Ken's move becomes evidence that you're not worth staying for, rather than perhaps evidence of his own needs or opportunities. This reminds me of how children sometimes blame themselves when parents divorce or leave. Were there early experiences of people leaving that might be connected to how you're interpreting Ken's departure?",
+      "therapist_move": "connecting present to past patterns"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "My dad left when I was twelve. Mom always said it was because he couldn't handle responsibility, but I knew it was because I wasn't good enough. If I'd been a better kid, maybe he would have stayed. Now I'm doing the same thing to everyone else.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Here we go, dragging up the same old stuff that never changes anything"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "That twelve-year-old boy made sense of an incomprehensible loss by taking responsibility for it. Children often do this because it feels less frightening than accepting that adults can leave for reasons beyond their control. But now you're applying that same logic to Ken's move - and to your marriage. How might that childhood conclusion be affecting your adult relationships?",
+      "therapist_move": "interpreting defense mechanisms and childhood adaptation"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "You're trying to make this about my childhood, but the facts are the facts. People leave me. Ken left, my dad left, and now my wife wants out too. Maybe the problem isn't my childhood - maybe the problem is just me.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "They're trying to make excuses for me but I know the truth"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I can hear how important it is for you to see this clearly, without what might feel like excuses. And you're right that people have left. But I'm curious about something - when you say 'the problem is just me,' what does that actually mean? What specifically about you do you believe drives people away?",
+      "therapist_move": "working with resistance and exploring self-concept"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I get moody, I shut down when things get hard, and I can't talk about feelings the way other people can. Like right now - I can barely explain what's wrong with me. Who wants to be around someone who can't even communicate properly?",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "At least I'm being honest about my failures"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Yet here you are, finding words to describe your internal experience quite clearly. You're communicating your pain, your fears about relationships, your sense of responsibility for others leaving. I wonder if the belief that you 'can't communicate properly' might be another way of protecting yourself from the risk of being truly known.",
+      "therapist_move": "challenging self-perception and exploring defensive patterns"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Maybe I can talk about it here because it doesn't matter. You're paid to listen to me. But with people who actually matter, I freeze up. I couldn't even tell Ken how much his friendship meant to me before he left.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "This isn't real connection - it's just their job"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "So there's a difference between relationships that 'matter' and this one. That distinction itself tells us something important about how you protect yourself from disappointment. What do you imagine might have happened if you had told Ken how much he meant to you?",
+      "therapist_move": "exploring fear of vulnerability and attachment"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "He probably would have felt uncomfortable and pulled away even sooner. People don't want that kind of pressure. It's better to keep things light, but then when they leave, I'm left wondering if they ever really knew me at all.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I'm trapped either way - get close and scare them off, or stay distant and lose them anyway"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "You've described a painful bind - risk vulnerability and face rejection, or stay safe but remain unknown. This pattern seems to have deep roots in that twelve-year-old's conclusion about his father's departure. Our time is almost up today. What feels most important to you as we think about continuing this work together?",
+      "therapist_move": "summarizing and planning continuation"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I don't know if talking about this stuff actually changes anything. I mean, understanding why I am the way I am doesn't make Ken come back or fix my marriage. But I guess I'm tired of feeling like this all the time.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Maybe I'll keep coming but I doubt anything will really change"
+    }
+  ],
+  "persona_id": "P015",
+  "severity": "moderate",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0196",
+  "method": "claude_generated"
+}

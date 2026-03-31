@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Diana, thank you for coming in today. I know it's been a few weeks since your last session. How have you been managing since Sarah moved away?",
+      "therapist_move": "open-ended assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I've been terrible, honestly. Every day feels like a reminder that I'm completely alone now. I keep thinking about how pathetic it is that losing one friend has completely derailed my life. Sarah was probably relieved to get away from me anyway.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "Why am I even bothering to talk about this? They're going to think I'm pathetic too."
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I can hear how much pain you're in right now, and I notice you're making some assumptions about Sarah's feelings. What evidence do you have that she was relieved to move away from you specifically?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Well, maybe not relieved exactly, but she didn't fight very hard to stay in touch. She got that job offer and just took it without even considering how it would affect our friendship. When people really care about you, they find ways to make things work, don't they? The fact that she didn't means I wasn't that important to her.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 6,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I'm just proving how needy and clingy I am by even talking about this."
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're interpreting her decision to take the job as a reflection of your worth to her. Can you think of any other possible reasons why someone might accept a significant career opportunity?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I suppose there could be other reasons, but that doesn't change how I feel. I'm still sitting here alone in this city with barely any other connections. My husband is gone, Sarah is gone, and I'm just... existing. Taking photos of other people's happy moments while my own life falls apart. What's the point of examining her motivations when the result is the same?",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "They're trying to make me see things differently but it doesn't change the reality of my situation."
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I hear you expressing that regardless of Sarah's reasons, you're left feeling isolated and struggling. You mentioned having 'barely any other connections' - can you tell me more about your social network beyond Sarah?",
+      "therapist_move": "exploring social support"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "There isn't much to tell. I have some acquaintances from work, but they're all so much younger and have their own lives. I don't really fit in with them. There are a few other photographers I know, but those relationships are more professional than personal. Since Mark died, I realized how much our social life revolved around him and his connections. I feel like I'm starting from scratch, and at 38, that feels impossible.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 2,
+        "engagement": 6
+      },
+      "internal_thought": "I'm too old to start making new friends. Who would want to deal with someone as damaged as me?"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You're describing feeling like you need to rebuild your entire social world, which understandably feels overwhelming. When you think about those work acquaintances and professional contacts, what stops you from deepening those relationships?",
+      "therapist_move": "identifying behavioral patterns"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "What's the point? They can probably sense that I'm not good company anymore. I don't have anything interesting to say, and I'm always fighting this urge to just disappear from conversations. Plus, if I try to get closer to people, they'll eventually see how broken I am. It's better to keep things surface-level than to risk them rejecting me once they know the real me.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "They're going to suggest I put myself out there, but they don't understand how terrifying that is."
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "It sounds like you have a strong belief that if people really knew you, they would reject you. This seems to be creating a cycle where you protect yourself by staying distant, but then feel more isolated. Have you ever tested this belief - has anyone actually rejected you after getting to know you better?",
+      "therapist_move": "examining evidence for beliefs"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Well, no one has explicitly rejected me, but that's because I don't give them the chance. I can see it in their eyes though - the way people look at me when I mention being a widow, or when they notice how quiet I get. They don't know what to do with my sadness. Even Sarah seemed uncomfortable sometimes when I was having particularly bad days. People want to be around positive, uplifting people, not someone who brings the mood down.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 6
+      },
+      "internal_thought": "They're trying to prove me wrong, but I know what I see in people's reactions."
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I'm noticing that you're very attuned to reading other people's reactions, and you're interpreting things like brief discomfort or uncertainty as evidence that you're burdensome. What if we tried an experiment - what would it look like to share something small and personal with one of those work acquaintances?",
+      "therapist_move": "behavioral experiment suggestion"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "An experiment? That sounds terrifying, honestly. What if I try to open up and they just give me that awkward smile and change the subject? Or worse, what if they start avoiding me afterward? I've worked hard to maintain at least some professional relationships, and I don't want to ruin them by being too much. Besides, what would I even share? My grief? My loneliness? How appealing does that sound?",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 6,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 5
+      },
+      "internal_thought": "This therapist doesn't understand how fragile my remaining connections are."
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I can see this feels very risky to you. Let's step back from specific actions for now. When you imagine people seeing 'the real you,' what exactly do you think they would see that would be so off-putting?",
+      "therapist_move": "exploring core beliefs"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "They would see someone who can barely keep it together, who cries at random moments, who feels utterly lost most days. They'd see someone who used to have a partner and a best friend and now has neither - clearly there's something wrong with me if I can't maintain important relationships. They'd see someone who's supposed to be an independent adult but feels completely helpless without others to lean on. Who wants to befriend someone that needy and unstable?",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "I'm laying out all my flaws and they're going to agree that I'm too much for most people."
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Diana, I'm hearing you describe yourself as fundamentally flawed because you're grieving and feeling lost after major life changes. If a friend came to you with these same struggles - losing a spouse and their closest friend moving away - how would you view them?",
+      "therapist_move": "perspective-taking exercise"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I'd probably feel sorry for them, I suppose. But that's different - when it's someone else, you can have compassion. When it's yourself, you should be stronger. I should have built a more stable life that didn't depend so heavily on just two people. I should be more resilient. Other people manage to bounce back from loss without falling apart like this. The fact that I can't just proves how weak I really am.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "They're trying to make me be easier on myself, but that doesn't change the facts about my failures."
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I notice you hold yourself to a much harsher standard than you would others. You mentioned that you 'should be stronger' - where did you learn this rule that you're not allowed to struggle after profound losses?",
+      "therapist_move": "exploring origin of beliefs"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I don't know, maybe from watching other people who seem to handle things better than I do. Or maybe from all the self-help advice that suggests if you just think positively enough, you can overcome anything. I keep seeing people on social media who've been through similar losses and they're out there rebuilding their lives, finding new love, making new friends. Meanwhile, I'm stuck in the same place I was months ago, still struggling with the basics of getting through each day.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Everyone else seems to figure out how to move on except me."
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "Social media often shows us highlight reels rather than the full picture of people's struggles. As we wrap up today, I'm wondering what would be one small step you might consider taking this week - not necessarily reaching out to others, but perhaps just noticing your thoughts when you interact with people?",
+      "therapist_move": "homework assignment"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I suppose I could try to notice my thoughts, though I'm not sure what good it will do. I already know I think negatively about everything - pointing it out to myself will probably just make me feel worse about being so pessimistic. But fine, I'll try to pay attention to what goes through my head when I talk to people at work. Though I doubt it will change anything about how isolated I feel.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I'll agree to this small thing but it's not going to magically fix my problems."
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "Thank you for being willing to try that. Even just observing your thoughts without trying to change them yet can be valuable information. Before we schedule your next session, how are you feeling about continuing this work together?",
+      "therapist_move": "treatment planning"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I'm not sure if this is helping, to be honest. I appreciate that you're trying, but talking about my problems doesn't seem to make them go away. I still feel just as alone and hopeless as when I walked in here. Maybe some people are just meant to struggle more than others. But I guess I'll keep coming since I don't have anything better to do with my time.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "This is probably a waste of time and money, but what else am I going to do?"
+    }
+  ],
+  "persona_id": "P043",
+  "severity": "mild",
+  "therapist_orientation": "cbt",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0293",
+  "method": "claude_generated"
+}

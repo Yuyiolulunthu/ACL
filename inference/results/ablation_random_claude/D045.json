@@ -1,0 +1,152 @@
+{
+  "method": "ablation_random",
+  "generator": "claude",
+  "dialogue_id": "D045",
+  "persona_id": "P020",
+  "severity": "severe",
+  "turns": [
+    {
+      "turn_id": 1,
+      "therapist_utterance": "Hello Nadia, thank you for coming in today. I can see this might feel difficult right now. How are you doing in this moment?",
+      "patient_response": "*shrugs and looks down at hands*\n\nFine. I'm here, aren't I?\n\n*shifts uncomfortably in chair*\n\nLook, can we just... I don't really want to get into the whole \"how are you feeling\" thing right now. Maybe we could talk about something else? Like... I don't know. The weather's been weird lately.\n\n*glances briefly at therapist then away*",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 3,
+      "therapist_utterance": "It sounds like just being here took effort today. I appreciate you making that choice to come. What's been weighing on you lately?",
+      "patient_response": "*lets out a small, bitter laugh*\n\nWhat's been weighing on me? Everything. Nothing. Does it matter?\n\n*fidgets with sleeve*\n\nI mean... work's the same. My sister keeps texting asking if I'm \"okay\" which is annoying. Sleep's been awful. The usual.\n\n*pauses, voice getting quieter*\n\nBut talking about it doesn't change anything, does it? I've done this before. Different therapists, same questions, same... nothing happens.\n\n*looks up briefly with tired eyes*\n\nSo what's weighing on me is that I'm sitting here again pretending like this time will be different.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 5,
+      "therapist_utterance": "That sounds overwhelming - having multiple significant losses happening at once. It makes sense you'd question whether talking helps when everything feels like it's crumbling.",
+      "patient_response": "*eyes well up slightly, voice becomes quieter and more strained*\n\nYou don't... you don't understand. It's not just that things are crumbling. It's like... \n\n*pauses, struggling*\n\nIt's like there's this huge, empty space inside me where... where something used to be. And I can't even remember what it was anymore. Hope, maybe? The ability to feel anything that isn't just... gray?\n\n*wipes at eyes quickly, looking embarrassed*\n\nI wake up every morning and it's like... why? What's the point? I go through the motions at work, I smile when people expect it, but inside it's just... nothing. Complete emptiness.\n\n*voice breaks slightly*\n\nAnd the worst part is that I can't even cry properly anymore. Even my sadness feels broken. Like I'm too tired to even be sad the right way.\n\n*looks down*\n\nSo yeah, everything's crumbling, but it's more like... watching it happen from inside a glass box where I can't reach anything or change anything or...\n\n*trails off, shaking head*\n\nSorry. I don't usually... this is stupid.",
+      "strategy_selected": "emotional_expression",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 7,
+      "therapist_utterance": "When you think about the exam and your separation, what feels most painful right now? I'm here to listen to whatever you're experiencing.",
+      "patient_response": "*looks up with confusion and slight irritation*\n\nWhat exam? What separation? I... I don't know what you're talking about.\n\n*shifts uncomfortably*\n\nAre you mixing me up with someone else? I didn't mention any exam or separation. I work in marketing, I'm not in school, and I'm not... I mean, I'm single but I haven't been separated from anyone recently.\n\n*voice becomes flatter, more withdrawn*\n\nThis is exactly what I mean. You're not even listening to what I'm actually saying. You're just waiting for me to fit into whatever box or story you think I should have.\n\n*crosses arms*\n\nI told you about feeling empty and broken inside, about not being able to sleep, about going through the motions... but apparently that's not dramatic enough so you have to invent some exam and separation for me to be upset about?\n\n*looks away*\n\nSee? This is why talking doesn't help. Even therapists don't actually hear me.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 9,
+      "therapist_utterance": "I hear you carrying a lot of blame and pain right now. It sounds like you're seeing yourself as the cause of these losses. That must feel incredibly heavy.",
+      "patient_response": "*stiffens and looks away*\n\nI'm not... I don't want to talk about blame right now.\n\n*voice becomes more clipped*\n\nCan we just... maybe focus on something practical? Like sleep strategies or whatever. I told you I'm not sleeping well. That's concrete. That's fixable, maybe.\n\n*fidgets with hands*\n\nAll this deep emotional stuff... it just makes me feel worse. Like I'm under a microscope or something.\n\n*glances toward the window*\n\nDid I mention my boss is being weird about deadlines? That's actually stressing me out more than... other things. Work stuff is easier to deal with than... \n\n*trails off and shakes head*\n\nYeah. Let's talk about work stress instead.",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 11,
+      "therapist_utterance": "Thank you for sharing that with me. It takes courage to put words to that kind of pain. You mentioned barely being able to function - what does that look like for you day to day?",
+      "patient_response": "*shifts uncomfortably, looks down*\n\nI... I guess I did say that, didn't I.\n\n*voice barely above a whisper*\n\nDay to day... it's like... I set my alarm for 7 but I don't actually get up until 9. Sometimes later. I just lie there staring at the ceiling thinking about how I have to pretend to be a person again.\n\n*picks at fingernails*\n\nShowering feels like this massive task. Sometimes I skip it. Breakfast is usually just coffee, if that. I sit at my desk and stare at spreadsheets and it's like the numbers don't even make sense anymore.\n\n*voice gets quieter*\n\nI used to be good at my job. People would come to me for insights, you know? Now I just... copy and paste from last month's reports and hope no one notices.\n\n*long pause*\n\nBy evening I'm so exhausted from pretending all day that I just... collapse on the couch. Order takeout I barely eat. Fall asleep watching Netflix at like 8pm, then wake up at 2am and can't get back to sleep.\n\n*looks up briefly with hollow eyes*\n\nThat's functioning, I guess. But it doesn't feel like living. It feels like... existing in slow motion while everyone else moves at normal speed.\n\n*immediately looks away again*",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 13,
+      "therapist_utterance": "I can hear the doubt in your voice about whether I care. Right now it might be hard to believe that someone could genuinely want to understand your experience. The sleep and concentration issues sound like your body and mind are trying to cope with this pain.",
+      "patient_response": "*lets out a short, bitter laugh*\n\nYeah, I've heard that before. \"Your body is trying to cope.\" \"This is a normal response to depression.\" \n\n*looks up with tired, skeptical eyes*\n\nDo you know how many times I've sat in chairs like this one, listening to therapists tell me what my symptoms mean? Like there's some manual you all read from.\n\n*voice becomes flatter*\n\nAnd the caring thing... look, I'm sure you care in whatever way therapists care. It's your job. But that doesn't... it doesn't change anything, does it?\n\n*shrugs*\n\nI still wake up tomorrow feeling the same way. I still can't focus at work. I still feel like I'm watching my life through glass.\n\n*looks down again*\n\nYou can understand my experience all you want. You can validate it and normalize it and give it clinical names. But I'm still going to go home to my empty apartment and feel like there's this... this void where a person should be.\n\n*voice drops to almost a whisper*\n\nSo what's the point of understanding it, really?",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 15,
+      "therapist_utterance": "It sounds like you're recognizing that your body is responding to tremendous stress and loss. That's actually your system trying to protect you, even if it doesn't feel helpful right now.",
+      "patient_response": "*rubs temples with a heavy sigh*\n\nThere you go again with the \"your body is protecting you\" thing. That's... that's exactly what my last therapist said. And the one before that.\n\n*voice becomes more agitated*\n\nYou know what I keep thinking about? Three months ago, I had this presentation at work. Big client. I'd been preparing for weeks and then... I just froze. Completely blanked. Just stood there like an idiot while twelve people stared at me.\n\n*starts speaking faster, more intensely*\n\nI should have prepared more. I should have practiced out loud, not just in my head. I should have brought backup notes. I should have... God, if I had just gotten more sleep the night before, if I hadn't been so anxious, if I had just...\n\n*stops, then immediately continues*\n\nAnd then afterwards, my colleague Sarah had to jump in and save the presentation. She was so graceful about it, didn't make me look stupid, but I could see it in everyone's eyes. They were all thinking the same thing - what's wrong with Nadia?\n\n*looks up with hollow eyes*\n\nI replay that moment every single day. Every morning when I wake up, it's the first thing I think about. What I should have done differently. How I failed. How I always fail when it matters.\n\n*voice drops",
+      "strategy_selected": "rumination",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 17,
+      "therapist_utterance": "I hear you rejecting that idea - it doesn't match how broken you feel inside. You know your experience better than anyone. What does 'broken' mean to you?",
+      "patient_response": "*goes very still, stares at hands*\n\nNo. I... \n\n*shakes head quickly*\n\nI don't want to go there. That word is... it's too much.\n\n*voice becomes tense*\n\nLook, can we just... maybe talk about something else? You asked about my day-to-day stuff, we covered that. The work thing I mentioned...\n\n*fidgets with sleeve*\n\nActually, you know what? I'm getting tired. These sessions always make me feel drained and I still have to go back to work after this.\n\n*glances at clock*\n\nHow much time do we have left? Because I'm not really... I can't do the deep stuff today. My head feels fuzzy and I just want to get through the rest of my day without falling apart.\n\n*crosses arms defensively*\n\nMaybe next time we can talk about... I don't know, coping strategies or something. Practical things. Not the... not whatever you're trying to get at with that question.\n\n*looks toward the door*\n\nI should probably start thinking about wrapping up soon anyway.",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 19,
+      "therapist_utterance": "That sounds like such a lonely and hopeless place to be - feeling like you're beyond help or healing. I can sit with you in that feeling, Nadia. You don't have to be anywhere else right now.",
+      "patient_response": "*sits in silence for a long moment, then lets out a shaky breath*\n\nYou... you can't just say things like that.\n\n*voice becomes strained*\n\n\"Sit with me in that feeling.\" Do you have any idea how many times I've heard some version of that? Like it's supposed to be comforting or something.\n\n*looks up with pained eyes*\n\nYou know what happens when people \"sit with me\" in this feeling? Nothing. Absolutely nothing changes. I still go home feeling like there's this... this huge empty space inside me that nothing can fill.\n\n*voice cracks slightly*\n\nAnd the hopeless thing... yeah, okay, maybe I am beyond help. Maybe some people just are. Maybe I've tried therapy and medication and self-help books and meditation apps and all the things you're supposed to try, and maybe none of it works because some people are just...\n\n*stops abruptly, looks away*\n\nI can't do this. I can't sit here and pretend that your sitting with me means anything. Because tomorrow I'll still wake up feeling like I'm drowning, and you'll go home to your life, and this... this moment of understanding or whatever... it doesn't change anything.\n\n*wraps arms around herself*\n\nIt just makes it worse somehow. Because for a second I almost believed...\n\n*trails off, shakes head*",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 21,
+      "therapist_utterance": "I notice you wanting to leave when we touched on that really painful place. That makes complete sense. If you do choose to stay, we can take this at whatever pace feels manageable for you.",
+      "patient_response": "*freezes, then slowly looks back*\n\nYou noticed that, huh?\n\n*voice becomes very quiet, almost defeated*\n\nOf course I want to leave. Do you know what it feels like to... to carry this around every day? This weight that just... it never goes away. Never gets lighter.\n\n*stares at the floor*\n\nI wake up every morning and for maybe two seconds I forget. And then it all comes rushing back - the emptiness, the... the complete certainty that this is just who I am now. That this hollow, broken thing is all that's left of me.\n\n*voice starts to break*\n\nI used to have... I used to laugh at things. Real laughs, not the fake ones I do at work now. I used to care about... about movies and books and what I was going to have for dinner. Stupid little things that felt... that felt like something.\n\n*wipes eyes quickly*\n\nAnd now I look at other people and they seem so far away. Like they're living in color and I'm stuck behind this gray glass, just... watching. Always watching, never actually living.\n\n*looks up with raw pain in her eyes*\n\nSo yeah, I want to leave. Because sitting here talking about it makes it real. Makes me feel how deep this goes. And I don't... I don't know if I can handle knowing that.\n\n*voice drops",
+      "strategy_selected": "emotional_expression",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 1
+      }
+    }
+  ]
+}

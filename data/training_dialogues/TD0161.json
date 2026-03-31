@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hi Leo, good to see you today. How are you feeling coming in? I know these past few weeks have been really difficult for you.",
+      "therapist_move": "empathic opening"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I guess. Sarah said I should keep coming, so here I am. I don't know if it's really helping though. I mean, talking about things just makes me think about them more, and that doesn't seem like progress to me.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Going through the motions again, but what's the point really"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear that you're questioning whether therapy is helpful right now. That's actually pretty common, especially when we're dealing with painful experiences. Can you tell me what's been on your mind most this week?",
+      "therapist_move": "normalizing and exploring"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "The usual stuff, really. Work feels pointless - just moving boxes around so other people can make money. And I keep thinking about what happened with the baby, wondering if it was something I did or didn't do. Sarah's been distant since we separated, which I totally get because who wants to deal with someone like me right now?",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "Of course she's distant - I'm a mess and probably made everything worse"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "Leo, I'm hearing a lot of self-blame in what you're saying. You mentioned wondering if the miscarriage was something you did or didn't do. What thoughts go through your mind about that?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I know logically it's not supposed to be anyone's fault, but I can't shake the feeling that if I had been better somehow - more supportive, less stressed about work, eating better instead of binging on junk food - maybe things would have been different. I was supposed to protect them both and I failed at the most basic thing.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 2,
+        "engagement": 7
+      },
+      "internal_thought": "I really am defective if I can't even do this right"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "Those are really painful thoughts, Leo. Let's examine this idea that you failed at protecting them. What evidence do you have that your stress levels or eating habits could have caused the miscarriage?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Well, when you put it like that, I guess there's no real evidence. The doctor said these things just happen sometimes. But that almost makes it worse in a way - like it was completely random and meaningless. At least if it was my fault, there would be something I could have done differently. Now it just feels like proof that good things don't stick around for people like me.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "Even when there's no logical reason to blame myself, I still end up feeling hopeless"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You said 'good things don't stick around for people like me.' That sounds like a belief you hold about yourself. Can you tell me more about what you mean by 'people like me'?",
+      "therapist_move": "exploring core beliefs"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I don't know, just... damaged people, I guess. People who can't get their act together. I mean, look at my life - I'm 27, working a dead-end job, my relationship fell apart, I can't even control my eating. When Sarah and I found out about the pregnancy, part of me was terrified because I thought 'here's another thing I'm going to mess up.' Maybe the universe was just saving everyone the trouble.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 2,
+        "engagement": 7
+      },
+      "internal_thought": "I really am impossible to love when you look at all the evidence"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "Leo, I'm hearing you describe yourself as fundamentally damaged or flawed. These sound like some pretty harsh judgments. Let's look at this more carefully - is it possible that you're focusing only on perceived negatives while discounting any positives about yourself?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I mean, I try to be a decent person, I guess. I show up to work even when I don't want to, and I was trying to be there for Sarah during everything. But those feel like bare minimum things that anyone should do. It's not like I'm particularly good at anything or special in any way. When I look around at other people my age, they seem to have their lives figured out while I'm just surviving day to day.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Even my 'positives' are just basic human decency - nothing worth celebrating"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You mentioned showing up for work and being there for Sarah as 'bare minimum' things. But consider this - during one of the most difficult periods of your life, you've continued to meet your responsibilities. That actually takes considerable strength. What would you tell a friend who was going through what you're experiencing?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I'd probably tell them to be easier on themselves, that they're doing the best they can. But that's different - they wouldn't have made the same mistakes I have. I've been binge eating again, which just proves I can't handle stress properly. And I probably pushed Sarah away when she needed me most. A better person would have handled all this without falling apart.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Nice try, but the therapist doesn't know all the ways I've actually screwed up"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I notice you're applying different standards to yourself than you would to a friend. You mentioned the binge eating - can you help me understand what that's been like for you lately? When do you find yourself binging most?",
+      "therapist_move": "exploring behavioral patterns"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "It's usually at night after work, especially if I've been thinking about everything that's happened. I'll start with just wanting something to eat, but then it's like I can't stop. I'll go through a whole bag of chips, ice cream, whatever's there. Afterwards I feel disgusted with myself, but in the moment it's like the only thing that quiets my brain for a while. Then I hate myself even more for not having any self-control.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "At least I'm being honest about how pathetic I am"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Thank you for sharing that with me, Leo. It sounds like the binge eating serves as a way to cope with overwhelming emotions, even though it leads to more distress afterwards. As we wrap up today, I'm wondering what one small thing you might try this week when those difficult thoughts start spiraling.",
+      "therapist_move": "behavioral activation planning"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I don't know, maybe I could try calling someone or going for a walk instead of heading straight to the kitchen. But honestly, when I'm in that headspace, it feels impossible to do anything else. The thoughts just get so loud and the food is right there. I'll probably try, but I'm not optimistic it'll work. I've tried things like this before and always end up back in the same patterns.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I'll say I'll try, but we both know I'll probably fail at this too"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I hear your skepticism, and that's understandable given your past experiences. What if we thought of it not as success or failure, but just as information gathering? Even noticing the urge and the thoughts that come up could be valuable data for us to work with.",
+      "therapist_move": "reframing expectations"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess that makes sense in theory. Maybe I can at least pay attention to what's going on in my head when it happens. Though knowing me, I'll probably forget to even do that much. It's hard to think clearly when everything feels so heavy all the time. But I suppose it's something to try, even if it doesn't lead anywhere meaningful.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "Another homework assignment I'll probably mess up, but at least I'm trying to cooperate"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "That willingness to try, even when you're feeling heavy and doubtful, is important Leo. Before we finish, how are you feeling about coming back next week? Is there anything specific you'd like to focus on in our next session?",
+      "therapist_move": "session closure and planning"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I'll be here next week - Sarah's right that I should keep coming even if I don't see the point yet. Maybe we could talk more about the eating stuff, since that seems to be getting worse lately. I don't expect any major breakthroughs or anything, but I guess it's better than sitting at home dwelling on everything alone. At least here someone listens, even if nothing really changes.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "Another week, same problems, but I'll go through the motions"
+    }
+  ],
+  "persona_id": "P012",
+  "severity": "mild",
+  "therapist_orientation": "cbt",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0161",
+  "method": "claude_generated"
+}

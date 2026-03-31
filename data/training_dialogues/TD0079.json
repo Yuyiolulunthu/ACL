@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hi Lisa, thank you for coming in today. I know it can be difficult to take that first step. How are you feeling right now, being here?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm okay, I guess. Just tired, mostly. I don't really know what I'm supposed to say.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "This feels awkward and I probably shouldn't even be here"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "That's completely understandable - there's no script for this. Many people feel unsure at first. Can you tell me a bit about what brought you here today?",
+      "therapist_move": "normalizing and gentle exploration"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Money's been really tight lately, and I just... I can't seem to handle anything anymore. Everyone else my age seems to have their life together, but I'm falling apart over something as basic as paying bills.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "I sound so pathetic compared to other people"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "Financial stress can be incredibly overwhelming, especially at your age when you're still figuring things out. It sounds like you're being pretty hard on yourself about this. What makes you think others your age have it all figured out?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I don't know, they just do. My friends seem fine, they go out and buy things without worrying. Meanwhile I'm working at this restaurant and can barely make rent. It's probably just me being dramatic about normal stuff.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 4
+      },
+      "internal_thought": "I'm probably just weak and making a big deal out of nothing"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I'm hearing you minimize your experience as 'being dramatic,' but financial stress is very real and can impact every area of life. When did you first notice these feelings of being overwhelmed?",
+      "therapist_move": "challenging cognitive distortion"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Maybe a few months ago when my hours got cut at work. I started feeling like I was drowning, and then I just... shut down. I stopped talking to my boyfriend about it because I didn't want to seem needy.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "If I tell him how bad things are, he'll realize I'm not worth staying with"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It sounds like you've been carrying this burden alone to protect your relationship. What do you think would happen if you shared these struggles with your boyfriend?",
+      "therapist_move": "examining evidence for beliefs"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "He'd probably try to help at first, but then he'd get tired of it. Who wants to be with someone who can't even handle basic adult responsibilities? He deserves better than someone who's always stressed and broke.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "I'm just a burden to everyone around me"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I notice you're making some assumptions about how he'd react and what he deserves. Has he given you any indication that he sees you as a burden when you've faced difficulties before?",
+      "therapist_move": "examining evidence for beliefs"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Well, no, not really. But I haven't really told him how bad things are. I just... I don't want to find out that I'm right, you know? It's easier to keep it to myself than risk him confirming that I'm too much to deal with.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "If I don't test it, I can still pretend he might actually care"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "So you're protecting yourself from potential rejection by avoiding the conversation entirely. I can understand that fear. What's it like to carry these worries alone versus the risk of sharing them?",
+      "therapist_move": "exploring pros and cons"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "It's exhausting, honestly. I'm tired all the time, and I feel like I'm pretending to be okay when I'm not. But at least this way I know where I stand. If I tell him and he leaves, then I'll have nothing left.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 6
+      },
+      "internal_thought": "Being alone with my problems is better than being completely alone"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "That exhaustion from pretending sounds incredibly draining. Let's look at this thought that if he knew the real you, he'd leave. What evidence do you have that supports this belief?",
+      "therapist_move": "thought record technique"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I mean, I don't have actual evidence, I guess. But that's how it usually goes, right? People stick around when things are good, but when you become a problem... I just know I'm not the kind of person someone would want to fight for.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 4
+      },
+      "internal_thought": "Deep down I know I'm not worth the effort"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You say 'that's how it usually goes' - can you think of specific examples in your life where people have left when you needed support? And what makes someone 'worth fighting for' in your view?",
+      "therapist_move": "examining evidence and core beliefs"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I can't think of specific examples, but that doesn't mean I'm wrong. People who are worth fighting for don't fall apart over money problems. They figure things out instead of just... existing and hoping it gets better somehow.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 5
+      },
+      "internal_thought": "Just because I can't prove it doesn't mean my feelings aren't valid"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I hear you holding onto that belief pretty strongly, even without concrete evidence. It sounds like you have very high standards for what makes someone worthy of love and support. What would you tell a friend who was in your exact situation?",
+      "therapist_move": "perspective-taking technique"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I'd probably tell them it's not their fault and that they deserve support. But that's different - they're not me. I should be able to handle this stuff better than I am. I'm an adult, I should have my life together by now.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "I can see it for others but somehow I'm the exception to basic human compassion"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "That's interesting - you can extend compassion to others in the same situation but not to yourself. What makes you the exception to deserving that same understanding and support?",
+      "therapist_move": "highlighting double standard"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I don't know, I just... I keep thinking about all the ways I've messed up or could do better. Like, if I was just more organized or worked harder or something, maybe I wouldn't be in this situation. It just keeps going around in my head.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "There has to be something fundamentally wrong with me to end up here"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "Those thoughts seem to be on repeat, keeping you stuck in self-blame. For our next session, I'd like you to notice when those 'what if I had done better' thoughts come up and write them down. We'll look at them together and see if we can find a more balanced perspective.",
+      "therapist_move": "homework assignment"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I can try, I suppose. Though I'm not sure it'll change anything. These thoughts feel pretty accurate to me, even if you think they're not.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "They mean well but they don't really understand how things actually are"
+    }
+  ],
+  "persona_id": "P037",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0079",
+  "method": "claude_generated"
+}

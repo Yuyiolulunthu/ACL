@@ -1,0 +1,165 @@
+{
+  "method": "strategy_rl",
+  "generator": "claude",
+  "dialogue_id": "D011",
+  "persona_id": "P036",
+  "severity": "severe",
+  "turns": [
+    {
+      "turn_id": 1,
+      "therapist_utterance": "Good morning, David. I'm glad you decided to come in today. How are you feeling right now?",
+      "patient_response": "*stares at the floor, fidgets with hands*\n\nSame as always, I guess. Shouldn't have come. Just wasting your time.\n\n*long pause*\n\nKeep thinking about last week... when my daughter called. She wanted help moving and I... I just couldn't. Told her I was sick. But I wasn't sick, not really. Just couldn't get off the couch. \n\n*shakes head*\n\nShould've helped her. Should've been there. That's what dads do, right? But I just... I couldn't. And now she probably thinks I don't care. \n\n*rubs temples*\n\nKeep going over it. What I should've said. Should've just forced myself up. Should've been better. But I wasn't. I'm never... \n\n*trails off, staring at hands again*\n\nShe'll figure it out eventually. That I'm just... that I can't be counted on.",
+      "strategy_selected": "rumination",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 3,
+      "therapist_utterance": "It sounds like you have some doubts about being here. That's completely understandable - starting therapy can feel uncertain. Can you tell me what prompted you to schedule this appointment?",
+      "patient_response": "*shifts uncomfortably, still not making eye contact*\n\nMy... my ex-wife. Sarah. She kept saying I needed to \"get help\" or whatever. Said if I didn't, she'd... she'd stop letting me see Emma on weekends.\n\n*voice gets quieter*\n\nNot that it matters much. Kid's probably better off without me anyway. But Sarah threatened it, so... here I am.\n\n*finally glances up briefly, then back down*\n\nDon't know what you're supposed to do about it though. Can't fix what's broken, right? Been this way for... hell, feels like forever now. Since the divorce got finalized, maybe longer.\n\n*pause*\n\nSarah thinks talking to someone will magically make me... I don't know, normal again. But some things just... some people just don't get better. \n\n*rubs face tiredly*\n\nMaybe if I show up a few times, she'll get off my back. Let me keep seeing Emma a little longer before she realizes I'm just... that I'm no good for anyone.\n\n*long silence*\n\nDoubt this does anything anyway.",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 5,
+      "therapist_utterance": "So your girlfriend is concerned about you. What do you think she's noticing that made her suggest therapy?",
+      "patient_response": "*looks up sharply, corrects with irritation*\n\nEx-wife. Not girlfriend. We've been divorced for two years.\n\n*slumps back in chair*\n\nAnd I don't know... she says I'm different. That I used to be... I don't know, more involved or whatever. Says Emma asks why daddy's always tired.\n\n*voice gets defensive*\n\nBut look, I work construction. Twelve hour days busting my ass. Course I'm tired. Sarah never got that when we were married either.\n\n*fidgets with sleeve*\n\nShe thinks I don't talk to Emma enough when she's over. Says I just sit there. But what am I supposed to say? Kid's eight years old, talks about school and friends and... I got nothing to add to that.\n\n*quickly changes subject*\n\nAnyway, how long do these sessions usually take? Got some errands I need to run later. Need to pick up some groceries, maybe stop by the hardware store...\n\n*trails off, clearly deflecting*\n\nPoint is, Sarah sees problems where there aren't any. I show up to work, I pay my bills. That should be enough.",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 7,
+      "therapist_utterance": "When you say you can't function properly, what specific things have been difficult for you lately?",
+      "patient_response": "*looks confused, slightly defensive*\n\nI didn't say I can't function properly. I said I'm tired from work.\n\n*shifts in chair uncomfortably*\n\nLook, I get up, I go to work, I come home. Same as always. Maybe I don't... chat as much or whatever, but I'm handling my business.\n\n*pause, voice getting quieter*\n\nI mean, sure, some days are... harder. But everyone has bad days, right?\n\n*fidgets with hands again*\n\nSpeaking of work though, got this new project starting Monday. Big commercial build downtown. Gonna be long hours, probably six days a week for the next few months.\n\n*glances at clock on wall*\n\nActually, should probably get going soon. Need to swing by the site, check on some measurements before the weekend. Boss wants everything ready to go first thing Monday morning.\n\n*voice gets slightly agitated*\n\nPoint is, I'm working. I'm paying child support. I show up when I'm supposed to. Don't know what else people want from me.\n\n*crosses arms*\n\nMaybe Sarah just expects too much. Always did.",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 9,
+      "therapist_utterance": "That sounds overwhelming. Has there been anything specific that happened recently that might have triggered these feelings getting worse?",
+      "patient_response": "*stiffens, looks away*\n\nNothing happened. Just... life, you know? Same old stuff.\n\n*long pause, clearly uncomfortable*\n\nLook, I don't really want to get into all that. What's the point? Talking about it doesn't change anything.\n\n*starts picking at a loose thread on his shirt*\n\nBesides, you said we only have like forty minutes or whatever, right? Probably better to focus on... I don't know, whatever Sarah thinks needs fixing.\n\n*voice gets slightly sharper*\n\nAnd I told you, the feelings aren't \"worse.\" They're just... there. Same as they've been.\n\n*glances toward the door*\n\nActually, you know what? Maybe this was a mistake. I should probably just tell Sarah I tried and... \n\n*trails off, then redirects again*\n\nHow many of these sessions am I supposed to do anyway? She didn't really say. Just said I needed to \"get help.\" Real specific, right?\n\n*rubs back of neck*\n\nLook, I appreciate what you're trying to do here, but digging around in the past isn't gonna help anything. What's done is done.",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 11,
+      "therapist_utterance": "Losing a close friend like that must be really painful. Twenty years is a significant relationship. What has that loss meant to you?",
+      "patient_response": "*looks up confused and slightly irritated*\n\nWhat? I didn't say anything about losing a friend. Where'd you get that from?\n\n*shifts uncomfortably*\n\nLook, I don't know what you think I said, but... I haven't talked about any friends dying or whatever.\n\n*voice gets defensive*\n\nAnd even if... I mean, people die. That's life. You deal with it and move on. Can't sit around crying about stuff you can't change.\n\n*crosses arms tighter*\n\nMaybe you're thinking of someone else? Got a lot of patients, probably easy to mix things up.\n\n*glances at the door again*\n\nThis is exactly why I didn't want to come here. People putting words in my mouth, trying to dig up... whatever.\n\n*voice gets quieter, more withdrawn*\n\nI came because Sarah said to. That's it. Not looking to rehash every bad thing that's ever happened.\n\n*pause*\n\nCan we just... stick to whatever it is you're supposed to do here? So I can tell her I showed up?",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 13,
+      "therapist_utterance": "I'm hearing you say that everyone leaves eventually. Can we examine that thought? Are there people in your life who haven't left?",
+      "patient_response": "*looks annoyed*\n\nI didn't say that either. You keep putting words in my mouth.\n\n*shifts uncomfortably, voice getting quieter*\n\nBut I mean... look around. Sarah left. Took Emma with her. My old man took off when I was twelve. Mom died when I was twenty-six.\n\n*pause, staring at hands*\n\nThe guys at work... they're work guys. Clock out, go home to their families. Not like we're... it's not the same.\n\n*voice becomes more bitter*\n\nAnd even if people stick around for a while, it's just... temporary. Until they figure out I'm not worth the hassle.\n\n*immediately defensive again*\n\nBut that's just how it is. People move on. Get tired of dealing with... whatever. I'm not complaining about it.\n\n*rubs face tiredly*\n\nSarah used to say I \"push people away\" or some crap like that. But maybe people just... leave when they realize there's nothing here worth staying for.\n\n*quickly tries to deflect*\n\nAnyway, this is getting pretty heavy for someone who's supposed to help me \"communicate better\" or whatever Sarah thinks the problem is.\n\n*glances at clock*\n\nHow much longer we got here?",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 15,
+      "therapist_utterance": "What evidence do you have that she thinks you're not worth it? Has she said or done anything specific that suggests she's planning to leave?",
+      "patient_response": "*looks confused and irritated*\n\nShe? Who are you talking about? Sarah already left. Two years ago. That's done.\n\n*voice gets sharper*\n\nAre you even listening to what I'm saying? Or are you just... I don't know, reading from some script?\n\n*shifts in chair, clearly agitated*\n\nThere's no \"she\" who's planning anything. It's just me now. Work, empty house, write the support check every month. That's it.\n\n*pause, voice getting quieter and more bitter*\n\nAnd Sarah didn't need to say I wasn't worth it. Actions speak louder, right? Packed up Emma's stuff while I was at work. Left a note on the kitchen counter.\n\n*stares at floor*\n\n\"We both know this isn't working, David. I can't do this anymore.\"\n\n*voice becomes almost a whisper*\n\nGuess fifteen years was enough time to figure out what kind of person I really am.\n\n*quickly defensive again*\n\nBut like I said, people leave. That's what they do. Don't need evidence when it's just... how things go.\n\n*crosses arms*\n\nMaybe we should talk about something else. This isn't helping anything.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 17,
+      "therapist_utterance": "It sounds like you're making an assumption about how she feels without direct evidence. What if we tried a small experiment - maybe checking in with her about how she actually feels about your relationship?",
+      "patient_response": "*looks at the therapist like they're completely out of touch*\n\nWhat relationship? There is no relationship. She's my ex-wife. We don't \"check in\" about feelings.\n\n*voice gets harder*\n\nAnd what do you mean \"assumption\"? She filed for divorce. Took my daughter. That's not an assumption, that's what happened.\n\n*leans back, clearly frustrated*\n\nYou think I should just call her up and ask... what? \"Hey Sarah, do you think I'm worthless?\" Real great idea. I'm sure she'd love to hear from me about that.\n\n*shakes head*\n\nBesides, I already know what she'd say. Same stuff she said before she left. That I don't talk, that I'm \"emotionally unavailable,\" that living with me is like living with a ghost.\n\n*voice gets bitter*\n\nShe made it pretty clear how she felt. Don't need to \"experiment\" to figure that out.\n\n*crosses arms tighter*\n\nAnd even if... I mean, what's the point? We're divorced. She's got her life, I've got mine. Calling her up to ask about feelings isn't gonna change anything.\n\n*glances toward door again*\n\nThis is exactly the kind of thing that doesn't help. You therapist types always want to \"communicate\" and \"work things out.\" Some things are just over.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 19,
+      "therapist_utterance": "I notice you seem certain about the outcome before trying. What makes you so sure she would lie rather than tell you the truth?",
+      "patient_response": "*stares at the therapist with a mix of confusion and irritation*\n\nLie? Who said anything about lying?\n\n*voice gets defensive*\n\nLook, I don't think Sarah would lie. She's... she's a good person. Better than me, that's for damn sure.\n\n*shifts uncomfortably*\n\nBut you're missing the point. She doesn't need to lie because she already told me the truth. For years. Every fight, every conversation that went nowhere... she told me exactly what was wrong.\n\n*voice gets quieter, more defeated*\n\n\"You don't let me in, David.\" \"It's like talking to a wall.\" \"I feel like I'm married to a stranger.\"\n\n*looks up, more agitated*\n\nSo what am I supposed to call her and ask? \"Hey, remember all those times you said I was impossible to live with? Did you mean that?\" \n\n*shakes head*\n\nShe meant it. And she was right. That's why she left.\n\n*voice becomes flat*\n\nYou keep acting like there's some mystery here that needs solving. There isn't. Some people are just... broken. And eventually everyone figures that out and moves on.\n\n*crosses arms*\n\nSarah figured it out. Took her fifteen years, but she got there.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 21,
+      "therapist_utterance": "As we wrap up today, I'm wondering if you'd be willing to keep track of some of these thoughts we've discussed - when you notice yourself predicting that people will leave or let you down. Just observing them for now.",
+      "patient_response": "*lets out a short, humorless laugh*\n\nKeep track of my thoughts? What am I, twelve?\n\n*rubs face tiredly*\n\nLook, I've tried that stuff before. Sarah dragged me to some other therapist a few years back. Had me writing in journals, tracking \"negative thought patterns,\" all that crap.\n\n*voice gets flat*\n\nDidn't change anything. Still ended up divorced. Still wake up alone every morning.\n\n*stands up, clearly ready to leave*\n\nYou can assign me homework if it makes you feel better, but tracking thoughts isn't gonna make people stick around. It's just... more busy work.\n\n*pauses at the door, voice becoming more bitter*\n\nBesides, they're not predictions if they keep coming true. That's just... pattern recognition.\n\n*looks back briefly*\n\nSarah's paying for these sessions, so I'll keep showing up. But don't expect me to pretend like writing stuff down is gonna fix fifteen years of being the kind of person people leave.\n\n*opens door*\n\nSame time next week?",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 23,
+      "therapist_utterance": "I appreciate your willingness to try, even with your doubts. That takes courage. Let's schedule another session for next week to see how things go.",
+      "patient_response": "*pauses in the doorway, hand on the handle*\n\nCourage? \n\n*lets out a bitter snort*\n\nIt's not courage. It's just... showing up because I said I would. That's about all I'm good for anymore.\n\n*doesn't turn around, voice getting quieter*\n\nAnd I'm not trying anything. I'm just... here. There's a difference.\n\n*finally glances back, looking tired*\n\nBut yeah. Same time next week. I'll be here.\n\n*hesitates for a second, then adds flatly*\n\nDon't get your hopes up though. People don't change. Not really.\n\n*walks out without waiting for a response*",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      }
+    }
+  ]
+}

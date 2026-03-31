@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Sarah. I'm glad you decided to come in today. How are you feeling as we begin our session?",
+      "therapist_move": "opening and assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Well, I'm here, aren't I? Though I have to admit, I'm not really sure why I keep doing this to myself. The financial stress is eating me alive, and I keep thinking about how I've managed to mess up yet again at my age. I mean, what 66-year-old construction worker can't manage their money? It's like I'm proving to everyone, including myself, that I'm just fundamentally broken.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 6,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "Here I go again, spilling my problems to someone who probably thinks I'm pathetic"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear you expressing a lot of self-criticism about your financial situation. When you say you've 'messed up yet again,' it sounds like there's a familiar pattern you're recognizing. Can you tell me more about what this pattern feels like for you?",
+      "therapist_move": "exploring patterns"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "It's like I'm destined to fail at everything important. Every time I think I've got things figured out, something happens and I'm right back where I started. This financial mess isn't just bad luck - it's proof that I can't handle adult responsibilities. My partner tries to be supportive, but I can see the disappointment in their eyes. They deserve someone who has their life together, not someone who's still struggling with basic things at my age.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "They're going to see right through me and realize I'm not worth helping"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "You mention seeing disappointment in your partner's eyes. I'm curious about how you've experienced disappointment from important people throughout your life. What comes up for you when you think about those early experiences of letting people down?",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Oh God, where do I even start? My parents were always so critical, nothing I did was ever good enough. I remember bringing home a B+ in math when I was maybe eight, and my father just looked at it and said 'What happened to the A?' I spent my whole childhood feeling like I was constantly disappointing them, and now here I am, 66 years old, still disappointing people. It's like I learned early that love comes with conditions, and I keep failing to meet those conditions.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 6,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "Why am I opening up about this? It just makes me feel worse"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "That sounds like a very painful way to grow up, always feeling like love was conditional on your performance. I'm wondering if you notice any connection between that eight-year-old who couldn't satisfy her father and the 66-year-old who sees disappointment in her partner's eyes.",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I suppose there's a connection, but knowing that doesn't really change anything, does it? I mean, I can intellectually understand that maybe I'm projecting my father's disappointment onto my partner, but I still feel like a failure. The bills are still unpaid, I'm still struggling, and understanding the psychology behind it doesn't magically make me more lovable or competent. It just gives me another reason to feel broken - now I'm not just bad with money, I'm also psychologically damaged.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Great, now I'm not just a financial failure, I'm also mentally messed up"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I notice how quickly you moved from making a connection to dismissing it as unhelpful. It's interesting how you seem to protect yourself from any possibility that understanding might lead to change. What do you think might happen if you allowed yourself to sit with that connection for a moment longer?",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "You want me to sit with it? Fine. When I sit with it, I just feel this overwhelming sadness about how much time I've wasted believing I wasn't good enough. I think about all the relationships I've sabotaged because I was so convinced they'd leave anyway. But then what? I feel the sadness, I acknowledge the pattern, and I'm still sitting here at 66 with financial problems and a partner who deserves better. The sadness doesn't pay the bills or make me into someone worthy of unconditional love.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I'm just going in circles, feeling pain without any real change"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You're allowing yourself to feel that sadness, and that takes courage. I'm struck by how you describe yourself as someone who 'deserves better' when talking about your partner, but you don't seem to consider that you might deserve better too. What happens inside you when I suggest that you might be worthy of unconditional love just as you are?",
+      "therapist_move": "examining unconscious motivations"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "When you say that, I want to believe it, I really do. But there's this voice in my head that immediately starts listing all the evidence to the contrary. Like, how can I be worthy of unconditional love when I've made such a mess of things? I look at other people my age who have their finances sorted, who didn't spend decades in construction work that's worn down my body, who seem to have figured out how to be functional adults. I try to tell myself I'm worthy, but it feels like I'm lying to myself when the evidence clearly shows otherwise.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I want to believe them, but how can I ignore all the proof that I'm not enough?"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "That critical voice sounds very familiar - like an internalized version of your father's voice that demanded perfection. I wonder if part of you has become the harsh critic, constantly measuring yourself against impossible standards. What do you think that eight-year-old inside you needs to hear right now?",
+      "therapist_move": "identifying defense mechanisms"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "That little girl... she just wanted someone to say 'You're enough just as you are.' But even as I say that, I can feel myself getting angry because it feels so naive and simplistic. That eight-year-old didn't know what real life was like, didn't know about bills and responsibilities and all the ways you can actually fail. Maybe some people are enough just as they are, but I've got decades of evidence showing I'm not one of those people. I can't just pretend the failures away with positive self-talk.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "This therapeutic stuff is just feel-good nonsense that doesn't address real problems"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I hear both the longing for that acceptance and your fierce protection against what feels like false hope. It seems like allowing yourself to believe you might be worthy feels dangerous - like it might lead to more disappointment. What do you imagine would happen if you let your guard down and accepted love without having to earn it first?",
+      "therapist_move": "exploring defense mechanisms"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "If I let my guard down? I guess I'm terrified that I'd just get hurt worse than ever before. It's like, if I expect the worst, at least I'm prepared for it. But if I actually started believing I was lovable, and then reality came crashing down again, I don't think I could survive that kind of disappointment. At least this way, when people leave or when I mess up, I can say 'I knew this would happen.' It's protection, even if it's miserable protection.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "Better to be safely miserable than hopefully devastated"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That makes so much sense - you've created a way to protect yourself from the unbearable pain of unexpected rejection. The depression and self-criticism, as painful as they are, serve as armor against even deeper wounds. As we wrap up today, I'm wondering what it's been like to share these feelings with me.",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Honestly? Part of me keeps waiting for you to get frustrated with me or give up. I keep thinking 'Here I am, taking up their time with the same old problems, never really getting better.' I appreciate that you listen, but I also worry that eventually you'll realize I'm not worth the effort. It's like I'm testing you to see how long it takes before you confirm what I already suspect about myself - that I'm too much work and not worth the investment.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I'm probably exhausting them just like I exhaust everyone else"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Thank you for being so honest about those fears. What you've shared today - about the patterns, the protection, the testing - these are all very human responses to deep wounds. I want you to know that showing up here, even with all these doubts, takes tremendous courage. Before our next session, I'd like you to simply notice when that critical voice appears, without trying to change it.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I'll try to notice it, but I'm not optimistic that it'll make much difference. That voice has been with me for so long, it feels more like truth than criticism at this point. I suppose I'll keep coming back though, even if I can't quite figure out why. Maybe it's just nice to have someone listen without immediately trying to fix me or give up on me entirely. Though I still think you might change your mind about me eventually.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "At least they haven't given up on me yet, but it's probably just a matter of time"
+    }
+  ],
+  "persona_id": "P001",
+  "severity": "mild",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0345",
+  "method": "claude_generated"
+}

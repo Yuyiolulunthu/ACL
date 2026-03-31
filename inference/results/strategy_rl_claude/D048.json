@@ -1,0 +1,139 @@
+{
+  "method": "strategy_rl",
+  "generator": "claude",
+  "dialogue_id": "D048",
+  "persona_id": "P032",
+  "severity": "severe",
+  "turns": [
+    {
+      "turn_id": 1,
+      "therapist_utterance": "Good afternoon, Robert. I'm glad you decided to come in today. How are you feeling right now as we start our session?",
+      "patient_response": "*shifts uncomfortably in chair, avoiding eye contact*\n\nHow am I feeling? Well, that's... that's a loaded question, isn't it? \n\n*runs hand through hair, sighs heavily*\n\nLook, I'm here because... because I said I would be. My sister keeps harping on me about getting help, and frankly, I'm just... I'm tired of fighting about it. So here I am.\n\n*glances up briefly, then back down*\n\nI feel like garbage, if you want the honest answer. Haven't slept more than three hours at a stretch in weeks. Everything feels... heavy. Even sitting here talking to you feels like I'm dragging myself through mud.\n\n*pauses, fidgets with hands*\n\nI don't really know what I'm supposed to say or... or how this is supposed to help anything. But I guess... I guess I'm willing to try, even though I doubt it'll make any difference. Nothing else has worked, so why should this?\n\n*looks directly at therapist for a moment*\n\nSo there you have it. That's how I'm feeling. Skeptical and exhausted, but... here.",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 3,
+      "therapist_utterance": "I can hear that you're feeling reluctant about being here, and that's completely understandable. Many people feel that way initially. Can you tell me what's been going on that led your wife to encourage you to seek support?",
+      "patient_response": "*looks up sharply, expression hardening*\n\nMy wife? No, no... my sister. My wife left me eight months ago. Packed up and walked out while I was at school one day. Came home to half-empty closets and a note on the kitchen counter.\n\n*voice becomes bitter*\n\nApparently living with me had become \"unbearable.\" Her word, not mine. Though I can't say I blame her, really. Who'd want to stick around with someone like me?\n\n*slumps back in chair*\n\nMy sister Sarah... she's been on my case ever since. Keeps saying I need \"professional help\" before I completely fall apart. She thinks I'm going to do something stupid, I guess. Maybe she's right, maybe she's not.\n\n*voice drops*\n\nThe thing is, I teach high school kids every day - or try to. Some days I can barely drag myself out of bed, let alone stand in front of thirty teenagers pretending I have my life together. They can probably smell the failure on me.\n\n*meets therapist's eyes briefly*\n\nSarah thinks talking to someone might help me figure out how to... I don't know, function again? Though honestly, I'm not even sure what that would look like anymore. But she won't let it go, so... here I am. Willing to go through the motions, even if it's probably",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 5,
+      "therapist_utterance": "That sounds like a significant transition - having your children leave home. What has been different for you since then? What changes has your wife noticed?",
+      "patient_response": "*looks confused and irritated*\n\nWait, what? I think you're getting your wires crossed here. I don't have children. Never did. My wife left me, yes, but it wasn't about empty nest syndrome or anything like that.\n\n*shifts uncomfortably, voice becoming more guarded*\n\nLook, I already told you - she said living with me was unbearable. That's really all there is to it. I don't need to rehash every detail of why my marriage fell apart.\n\n*waves hand dismissively*\n\nCan we... can we talk about something else? Like what exactly this therapy thing is supposed to accomplish? Because I'm sitting here spilling my guts and I still don't understand how any of this is going to change anything.\n\n*leans forward slightly, deflecting*\n\nI mean, you've got degrees on your wall, right? So tell me - what's the success rate for fixing someone like me? Because from where I'm sitting, it feels like trying to put toothpaste back in the tube.\n\n*crosses arms*\n\nMaybe we should focus on practical stuff. Like how I'm supposed to keep showing up to work when I can barely keep my eyes open. That seems more useful than digging around in... whatever this is.",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 7,
+      "therapist_utterance": "The insomnia and withdrawal from your wife sound really difficult. When you're lying awake at night, what specific thoughts tend to go through your mind about the empty house?",
+      "patient_response": "*tenses up visibly, jaw clenching*\n\nI... look, I don't really want to go down that road right now. The nights are just... they're hard, okay? That's all you need to know.\n\n*stands up abruptly, paces to the window*\n\nYou know what? This is exactly what I was afraid of. We're five minutes in and you're already trying to dig into the deep, dark corners. I'm not ready for that.\n\n*turns back, voice becoming sharper*\n\nCan we talk about something else? Like maybe practical strategies for dealing with insomnia? Sleep hygiene or whatever it's called? I came here for help functioning, not to... not to dissect every miserable thought that keeps me up at night.\n\n*sits back down heavily*\n\nBesides, what's the point of talking about empty houses and racing thoughts? It's not like talking about it is going to bring her back or make the silence any less deafening. Some things just are what they are.\n\n*fidgets with sleeve*\n\nMaybe we could discuss how I'm supposed to keep teaching when I feel like this? That's a real problem that needs a real solution. The other stuff... that's just wallowing, isn't it?",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 9,
+      "therapist_utterance": "Those are some really painful thoughts, Robert. Let's examine that belief that you failed as a father. What evidence do you have that supports this thought, and what evidence might contradict it?",
+      "patient_response": "*stops mid-fidget, stares at therapist with growing irritation*\n\nWhat are you talking about? I just told you - I don't have kids. I never had children. Are you even listening to me?\n\n*voice rises slightly*\n\nThis is exactly the kind of thing that makes me think this whole therapy business is a waste of time. You're not even paying attention to what I'm saying. I told you my wife left me, I told you we didn't have kids, and now you're asking me about being a father?\n\n*shakes head in frustration*\n\nLook, I've got plenty of real failures to examine without you making up new ones. I failed as a husband - that's obvious since she walked out. I'm failing as a teacher because I can barely function. I can't even take care of myself properly.\n\n*leans back, crosses arms defensively*\n\nBut being a bad father isn't on that list because I never was one. So maybe we should stick to the actual problems instead of... whatever this is.\n\n*mutters under breath*\n\nGreat. My sister sends me to someone who can't even keep track of basic facts about my life.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 11,
+      "therapist_utterance": "I hear you interpreting their independence as evidence of failure. But let me ask you this - isn't it actually a sign of successful parenting when children feel confident enough to pursue their own lives? What does it mean that they were ready for college?",
+      "patient_response": "*stares at therapist with a mix of confusion and growing anger*\n\nAre you having some kind of medical episode? I've told you THREE TIMES now - I don't have children! I never had kids! There's no college, no independence, no parenting of any kind!\n\n*voice becomes louder and more agitated*\n\nWhat is wrong with you? Are you thinking of some other patient? Because this is seriously messed up. I'm sitting here trying to figure out if therapy might actually help, and you can't even remember basic facts about the person in front of you.\n\n*stands up abruptly*\n\nYou know what? This is exactly why I didn't want to come here in the first place. My sister kept pushing and pushing, saying I needed \"professional help,\" and this is what professional help looks like? Someone who literally can't follow a conversation?\n\n*moves toward the door*\n\nI've got enough real problems without sitting here while you invent fake ones. My wife left me because I'm impossible to live with. I can barely drag myself to work. I haven't slept properly in months. Those are actual issues.\n\n*hand on doorknob*\n\nBut discussing my non-existent parenting skills? That's where I draw the line. Maybe you should check your notes before your next appointment.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 13,
+      "therapist_utterance": "You mentioned feeling useless. That's a very harsh judgment about yourself. What activities or roles in your life - perhaps your teaching - might provide evidence that contradicts this self-assessment?",
+      "patient_response": "*pauses with hand still on doorknob, turns back slowly*\n\nUseless? Yeah, well... *lets hand drop, slumps against the door frame*\n\nLook, you finally asked about something real. Teaching. You want to know about my teaching?\n\n*voice becomes flat and bitter*\n\nI've been phoning it in for months. The kids can tell - they're not stupid. I used to care about lesson plans, about reaching the ones who were struggling. Now I just... show up. Barely.\n\n*walks back toward chair but doesn't sit*\n\nLast week I forgot to grade a stack of essays for three days. Just left them sitting on my desk. These kids worked on them, and I couldn't even be bothered to look at them because getting out of bed felt like climbing Mount Everest.\n\n*runs hand through hair*\n\nYou want evidence that I'm not useless? I can't give you any. I used to think I was decent at this job - maybe even good at it. But now? I'm just taking up space until they figure out they'd be better off with someone who actually gives a damn.\n\n*finally sits, voice getting quieter*\n\nThe kids deserve better than what I'm giving them. Hell, everyone deserves better than what I'm giving them. That's probably why my wife left - she figured that out before I did.\n\n*looks at",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 15,
+      "therapist_utterance": "It sounds like you're assuming the worst about how others see you. Have you received any feedback from students or colleagues that would actually support this belief that you're just going through the motions?",
+      "patient_response": "*shifts uncomfortably, looks away*\n\nYou therapists... you all use the same playbook, don't you? \"What's the evidence? What feedback have you gotten?\" \n\n*scoffs quietly*\n\nLook, I've heard this approach before. My sister dragged me to someone else a few months ago who asked the exact same questions. And yeah, fine - technically the principal hasn't called me into his office. The kids aren't filing complaints.\n\n*voice becomes more tired than angry*\n\nBut that doesn't mean anything. People are polite. They don't tell you to your face that you're failing. The principal's got bigger problems than one burned-out teacher who still shows up and keeps the kids relatively quiet.\n\n*fidgets with hands*\n\nAnd the students? They're just relieved when a teacher isn't actively making their lives miserable. The bar is pretty low these days. Not being terrible isn't the same as being good.\n\n*looks up briefly, then back down*\n\nBesides, even if someone did say something positive, it wouldn't change how I feel. It wouldn't change the fact that I used to care about these kids and now I'm just... existing in that classroom. Going through the motions until I can go home and stare at the ceiling some more.\n\n*shakes head*\n\nNice try though. Really.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 17,
+      "therapist_utterance": "I notice a pattern here, Robert - you seem to dismiss positive possibilities and assume negative interpretations even without evidence. This week, would you be willing to keep track of your automatic thoughts when you notice yourself feeling particularly low?",
+      "patient_response": "*lets out a long, tired sigh*\n\nOh great. Homework. Let me guess - I'm supposed to write down all my \"negative thoughts\" in some little journal and then we'll analyze them next week? \n\n*looks at therapist with weary skepticism*\n\nYou know, the last therapist I saw had me do something similar. Thought monitoring, cognitive this-and-that. I filled out the stupid worksheets for a few weeks, brought them back, and you know what happened? I still felt like garbage. Maybe even worse, because now I was hyper-aware of every depressing thought going through my head.\n\n*rubs forehead*\n\nLook, I don't need to track my thoughts to know what they are. I think I'm a failure. I think everyone would be better off without me. I think nothing's going to change. There - saved us both some time.\n\n*voice becomes more resigned*\n\nBut sure, fine. I'll try your little exercise. Not because I think it'll work - because it won't. But because my sister will ask how therapy went, and I can tell her I'm \"doing the work\" or whatever.\n\n*looks directly at therapist*\n\nJust don't expect miracles, okay? I've been thinking this way for months. A notebook isn't going to suddenly make me see sunshine and rainbows where there aren't any.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 19,
+      "therapist_utterance": "I understand your skepticism. You've been carrying these heavy feelings for a long time. Even if you're not ready for homework, I hope you'll consider returning next week so we can continue exploring these patterns together. What do you think about scheduling our next session?",
+      "patient_response": "*stares at the floor for a long moment, then lets out a heavy breath*\n\nYeah... yeah, I'll come back next week. \n\n*looks up with a mix of exhaustion and resignation*\n\nNot because I think it's going to magically fix anything. And not because I suddenly believe in this process. But because... *trails off, shrugs*\n\nBecause my sister will never get off my case if I quit after one session. And because sitting here for an hour is still better than sitting alone in my apartment thinking the same thoughts over and over.\n\n*stands up slowly*\n\nBut I'm telling you right now - don't expect me to show up here in seven days talking about some breakthrough or feeling hopeful. That's not who I am anymore. Maybe it never was.\n\n*pauses at the door*\n\nWhat time works for you? And... *hesitates* ...try to remember next week that I don't have kids, okay? It's hard enough being here without having to correct basic facts about my life.\n\n*voice gets quieter*\n\nSame time next week is fine, I guess. If nothing else, it'll give me somewhere to go besides work and home.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 1
+      }
+    }
+  ]
+}

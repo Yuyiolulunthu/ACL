@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Raj, thank you for coming in today. I understand you've been going through a difficult time recently. How are you feeling right now, being here?",
+      "therapist_move": "opening rapport building"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here. That's about it.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "I don't want to be here but everyone keeps pushing me"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I can sense this might not be easy for you. Can you tell me what's been happening that brought you to seek help?",
+      "therapist_move": "gentle exploration"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "The exam. Failed it. Everyone thinks I should talk to someone.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "They probably think I'm pathetic for failing something so basic"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds like it was really important to you. Failing an exam that matters can be incredibly disappointing. What was this exam for?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "CPA certification. Studied for months. Doesn't matter now.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "All that work for nothing, just like everything else I try"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "Months of studying is a significant investment of time and effort. When you say it doesn't matter now, what thoughts are going through your mind about what this means?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Means I wasted my time. Like always. Nothing I do ever works out.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "This is just more proof that I'm cursed"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I'm hearing you say 'nothing I do ever works out.' That's a pretty broad statement. Can you think of any examples from your life where your efforts did lead to positive outcomes?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Maybe some things... but they don't last. Good things always fall apart for me.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "They're trying to make me see things differently but they don't understand"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "So you're saying that even when good things happen, you expect them not to last. That must make it very difficult to feel hopeful about anything. How long have you felt this way?",
+      "therapist_move": "exploring core beliefs"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Always been this way. Nothing good lasts in my life.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "This is just how things are for me, no point pretending otherwise"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "That belief - 'nothing good lasts in my life' - sounds like it's been with you for a long time. Let's examine this together. What evidence do you have that supports this belief?",
+      "therapist_move": "examining evidence for beliefs"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "The exam. My last job didn't work out. Relationships... they end. Everything falls apart eventually.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "See, there's plenty of evidence that I'm right about this"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "Those are certainly difficult experiences. Now let's consider the other side - is there any evidence that might contradict this belief? You mentioned you're engaged - that's a relationship that's continuing.",
+      "therapist_move": "examining contradictory evidence"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "For now. But she'll probably leave too when she sees what I'm really like.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "Once she realizes I'm cursed and nothing works for me, she'll be gone"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're predicting she'll leave based on this belief about yourself. Has she given you any actual signs that she's planning to leave? What does she say about your relationship?",
+      "therapist_move": "reality testing"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "She says she loves me. But people say things...",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "Words don't mean anything when reality always proves me right"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "So she tells you she loves you, but you're having difficulty trusting that. I'd like to give you something to think about between now and next week - paying attention to evidence that contradicts your belief that nothing good lasts.",
+      "therapist_move": "homework assignment"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I don't know if that'll help. But I guess I could try.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Probably pointless but maybe I should make some effort"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "That's all I'm asking - just to try. We can also work on scheduling some activities that might give you a sense of accomplishment. How does that sound for our work together?",
+      "therapist_move": "behavioral activation planning"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I suppose. Nothing else has worked though.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "Another thing that probably won't change anything, but everyone expects me to try"
+    }
+  ],
+  "persona_id": "P048",
+  "severity": "severe",
+  "therapist_orientation": "cbt",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0323",
+  "method": "claude_generated"
+}

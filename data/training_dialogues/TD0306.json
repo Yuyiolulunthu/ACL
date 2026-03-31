@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hi Lisa, thank you for coming in today. I know it can be difficult to take that first step. How are you feeling right now, being here?",
+      "therapist_move": "rapport building"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I guess I'm okay. I mean, I don't really know if this is going to help anything. I'm just here because my boyfriend keeps saying I should talk to someone.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "I don't want to be here wasting their time"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like your boyfriend cares about you and wants to support you. At the same time, I can hear some uncertainty about whether therapy will be helpful. What's been going on that brought you both to think this might be a good idea?",
+      "therapist_move": "exploring presenting concerns"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Everything's just been really hard lately. Work is stressful, money is tight, and I feel like I'm drowning. I can barely get through my shifts without wanting to cry.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I probably sound pathetic right now"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds really overwhelming, Lisa. Financial stress can be incredibly draining, especially when you're already working hard. Can you tell me more about what's happening at work that makes it feel so difficult?",
+      "therapist_move": "empathic reflection and exploration"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "The restaurant is always understaffed, so we're constantly running around. The customers are rude, my manager criticizes everything I do, and I still can't make enough to pay all my bills.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Of course I can't even handle a simple serving job"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're dealing with multiple stressors at once - difficult working conditions, financial pressure, and criticism from your manager. When your manager criticizes your work, what goes through your mind?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I just think about how right he probably is. Like, everyone else seems to handle the job fine, but I'm always messing something up or moving too slow. Maybe I really am just not cut out for this.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I'm proving his point by even saying this"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I notice you're making some pretty harsh judgments about yourself there. You mentioned that everyone else handles the job fine - do you have evidence for that? Have you actually observed that other servers never make mistakes or struggle?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Well, I mean... I guess I don't really pay that much attention to other people's mistakes. But they seem more confident than me, like they belong there and I don't.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe she has a point but I still feel terrible"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "That's a really important observation - that you might not be noticing other people's struggles or mistakes as much as your own. This is actually very common. What do you think might be different about how you view your own performance versus how you view others?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I don't know, maybe I'm just harder on myself? But that doesn't change the fact that I'm struggling and they're not. I still can't pay my rent this month, and that's nobody's fault but mine.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "She's trying to make me feel better but the problems are still real"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You're absolutely right that financial struggles are real and serious. I'm not trying to minimize that. But I'm curious about this idea that it's 'nobody's fault but yours.' What factors contributed to your current financial situation?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Well, my hours got cut because business is slow, and then my car needed repairs that I couldn't afford to put off. But I should have been better at saving money before all this happened.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I always find a way to blame myself"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "So you had your hours reduced due to circumstances beyond your control, and faced an unexpected car repair expense. Those are external factors that would challenge anyone's budget. What would you tell a friend who was in the same situation?",
+      "therapist_move": "perspective-taking exercise"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I'd probably tell them it's not their fault and that these things happen. But it feels different when it's me, you know? Like I should have been smarter or more prepared somehow.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Why can I be kind to others but not myself?"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That's such an insightful observation, Lisa. You can show compassion to a friend in the same situation, but you hold yourself to a different, harsher standard. What do you think makes it feel so different when it's you?",
+      "therapist_move": "exploring self-compassion deficits"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I guess I just expect more from myself. Like, other people deserve understanding when bad things happen, but I should be able to handle everything perfectly. It doesn't make sense when I say it out loud.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "This is confusing and I still feel awful about everything"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "It's really powerful that you can recognize that double standard. Between now and our next session, I wonder if you might try noticing when you have those harsh self-judgments and asking yourself: 'What would I tell a good friend in this situation?'",
+      "therapist_move": "behavioral experiment assignment"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I can try, but I don't know if it'll actually change how I feel. The bills will still be there, and I'll still be the same person who can't handle basic adult responsibilities.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Nothing's really going to change"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I hear your skepticism, and that's completely understandable. Change often feels impossible when we're in the middle of struggling. You don't have to believe it will work - just try to notice those moments when they happen. What feels most important to focus on as we wrap up today?",
+      "therapist_move": "validating resistance and summarizing"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I guess just getting through each day without falling apart completely. Some days I can barely drag myself to work, and I keep thinking about how disappointed everyone must be in me.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I keep going in circles with these same thoughts"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "Just getting through each day is actually an accomplishment, especially when you're dealing with depression and financial stress. I'd like to schedule our next session and continue exploring these patterns we've started to identify. How does that sound?",
+      "therapist_move": "normalizing and planning next steps"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I guess that's fine. I mean, I'm here now, so I might as well keep coming. I just don't want to get my hopes up that anything will actually get better.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "At least I showed up today, but I still feel empty"
+    }
+  ],
+  "persona_id": "P037",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0306",
+  "method": "claude_generated"
+}

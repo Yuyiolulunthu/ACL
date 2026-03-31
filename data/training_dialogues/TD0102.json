@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Rachel, thank you for coming in today. I'm glad you're here. How are you feeling right now, in this moment?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I guess. Not sure how I'm supposed to feel about that. My friend basically forced me to make this appointment, said I needed to 'get help' or whatever. I don't really know if this is going to do anything, but here I am.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "They probably think I'm another hopeless case"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like it took some courage to come here today, even if you're feeling uncertain about it. Your friend cares about you enough to encourage you to seek support. What's been happening in your life that brought you to this point?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "I moved here six months ago for this teaching job, and everything just fell apart. I thought a fresh start would be good for me, but it's like I brought all my problems with me. I can't seem to connect with anyone - not my coworkers, not neighbors, nobody. It's probably because there's something fundamentally wrong with me that people pick up on.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "See, even saying it out loud proves how pathetic I am"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "Moving to a new place can be incredibly challenging, especially when you're hoping for a fresh start. It sounds like you're feeling really isolated and you're wondering if there's something about you that's making it hard to connect. That must feel really painful.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "It is painful, but maybe it's just reality. I mean, this isn't the first time I've struggled to make friends or maintain relationships. Back home, I had a few people I was close to, but even those relationships felt... fragile. Like I was always one mistake away from them realizing I wasn't worth their time.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Why am I telling them this? They'll just confirm what I already know"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You're describing relationships as feeling fragile, like you're walking on eggshells. It sounds like you carry a lot of worry about disappointing people or not being enough for them. Can you tell me more about what those fears feel like for you?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "It's like there's this constant anxiety that people are just tolerating me until they find someone better. In my last relationship, I was always waiting for him to leave, and guess what? He did. He said I was 'too much' and 'exhausting to be around.' And honestly, he wasn't wrong. I probably am exhausting.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Even the therapist will get tired of me eventually"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "That breakup sounds like it was really hurtful, and those words he used - 'too much' and 'exhausting' - those sound incredibly painful to hear from someone you cared about. I'm wondering how you've been carrying those words with you since then?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Those words replay in my head constantly. When I'm talking to my coworkers and they seem distracted, I think 'I'm being too much.' When I don't get invited to after-work drinks, I think 'they find me exhausting.' It's like he gave me the truth about myself that everyone else was too polite to say. Maybe coming here is just another example of me being too much.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "I'm probably overwhelming this therapist too"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "Those words have become like a lens through which you're viewing every interaction, every relationship. It's understandable that they would have such a powerful impact. I'm sitting here with you right now, and I don't experience you as too much or exhausting. I'm curious what it's like for you to hear that?",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I appreciate you saying that, but you're paid to sit here and listen to me. It's different when someone chooses to be around you versus when it's their job. Plus, this is just one session - give it time and you'll probably start to feel the same way everyone else does. I don't want to get my hopes up about what you think of me.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 5
+      },
+      "internal_thought": "They're just being professional, this isn't real acceptance"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I hear you protecting yourself from disappointment, and that makes sense given what you've experienced. You're right that this is a professional relationship, but that doesn't make my experience of you less genuine. What would it mean for you if someone could genuinely appreciate who you are?",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I honestly can't imagine that anymore. It feels like a fantasy, like asking what it would be like to fly or breathe underwater. The few times I've thought someone might actually like me, it's ended badly. My brain just can't process the idea that someone would choose to stick around once they really know me. It's safer to assume they won't.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "Admitting this feels dangerous but maybe they need to understand how hopeless this is"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "That sounds like such a lonely place to be - feeling like genuine connection is as impossible as flying. You've learned to protect yourself by expecting rejection, but that protection comes at the cost of hope and connection. That must feel incredibly isolating.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "It is isolating, but at least it's predictable. When you don't expect anything good, you can't be disappointed. The problem is I moved here thinking maybe things would be different, maybe I could be different, but I'm just the same broken person in a new place. I can't even blame the environment anymore - it's clearly just me.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Every new situation just proves the same thing about me"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You came here hoping for change, and when that change didn't happen immediately, you turned that disappointment inward. It sounds like you're carrying so much pain and you're trying to make sense of it by deciding you're broken. What was it like to have that hope, even briefly?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "The hope was terrifying, actually. For like two weeks before I moved, I let myself imagine having friends here, maybe even dating someone who would actually want to be with me. But hope just makes the crash harder when reality hits. I should have known better than to think geography would change who I am fundamentally.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Hope is just setting myself up for more pain"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Hope felt dangerous because you've been hurt so deeply before. Yet you still had it, even briefly - that says something important about you. As we start to wrap up today, I'm wondering what it's been like to share these feelings with me?",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Honestly? It feels weird talking about this stuff out loud. Part of me feels like I'm just complaining and wasting your time with problems that don't have solutions. But another part of me is relieved that someone listened, even if nothing's actually going to change. I still feel pretty hopeless about everything.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "At least they listened, but that doesn't fix anything"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "You took a risk today by sharing something so personal and painful. That took courage, even if it doesn't feel that way to you right now. You're not wasting anyone's time - your pain matters and deserves attention. How are you feeling about the possibility of continuing to meet?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I guess I could try coming back, though I'm not sure what good it'll do. My friend will probably ask how it went, and I don't want to deal with her disappointment if I say I'm quitting after one session. But I don't want you to expect some big breakthrough or transformation, because I don't think that's realistic for someone like me.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "I'll come back but I need them to know not to expect miracles"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "I hear you wanting to manage expectations, and that's okay. There's no pressure for breakthroughs or transformations. Sometimes just having a space to be heard and understood can be valuable in itself. We can take this one session at a time, at whatever pace feels right for you.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "Okay, I can probably handle that. One session at a time sounds less overwhelming than trying to 'fix' myself. I still don't really believe things can get better for me, but maybe having somewhere to talk about how bad things are isn't the worst thing. I'll try to schedule something for next week, I guess.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "At least I survived this without falling apart completely"
+    }
+  ],
+  "persona_id": "P016",
+  "severity": "mild",
+  "therapist_orientation": "person_centered",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0102",
+  "method": "claude_generated"
+}

@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Ahmed. I appreciate you coming in today. How are you feeling right now, in this moment?",
+      "therapist_move": "opening assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I guess. Not sure why I bothered though. This probably won't change anything.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "Another person who's going to pretend they can fix me"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear that you're questioning whether this will be helpful. That's actually pretty common - many people feel uncertain about therapy at first. Can you tell me what brought you here today?",
+      "therapist_move": "normalizing and exploring"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My wife... ex-wife now, I guess. She said I needed help. The anniversary of something bad happened last week and I've been... different.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "I don't want to talk about this but I'm here now"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like this anniversary was particularly difficult for you, and that your separation is also weighing on you. When you say you've been 'different,' what does that look like for you?",
+      "therapist_move": "empathic reflection and exploration"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I can't sleep, can't focus at work. Keep thinking the same thoughts over and over. She probably left because she finally saw what everyone else sees - that I'm cursed or something.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "There it is - I said it out loud, now she knows too"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I notice you used the word 'cursed' - that's a pretty strong word. What makes you feel that way about yourself? And these repeating thoughts - can you tell me more about what goes through your mind?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "It's like... everyone I care about eventually realizes I'm not worth it. My ex-wife, friends, even customers at the coffee shop look at me like I'm pathetic. The thoughts just keep cycling - 'you're a failure, you'll always be alone, this is just who you are.'",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Why am I telling her this? She's going to see it too"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "Those are incredibly painful thoughts to carry around. I'm wondering though - when you say everyone sees you as pathetic, is that something they've actually said, or is that your interpretation of their behavior?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Well... no, they don't say it directly. But you can tell, you know? The way they look at you, how they interact. People don't stick around me long - that has to mean something.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "She's trying to trick me into thinking I'm wrong, but I know what I see"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "So you're reading their facial expressions and behaviors and concluding they find you pathetic. Let's examine that - are there other possible explanations for why people might seem distant or why relationships end?",
+      "therapist_move": "examining evidence and cognitive restructuring"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I suppose there could be other reasons, but in my experience, it always comes back to the same thing. I'm just fundamentally flawed somehow. Even if there are other explanations, the pattern is still there.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "She's trying to get me to see it differently but the facts don't lie"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I understand you see a pattern, and that feels very real to you. Let's look at this pattern more closely. Can you think of a specific recent situation where you felt someone was rejecting you or seeing you as pathetic?",
+      "therapist_move": "behavioral analysis and specific example exploration"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Last week at work, this regular customer seemed annoyed when I made her usual order. She barely looked at me and left quickly. I kept thinking about it all day - she must have finally realized how incompetent I am at everything.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "Even simple interactions prove how worthless I am"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "So her seeming annoyed and leaving quickly led you to conclude she thinks you're incompetent. What else might have been going on with her that day that had nothing to do with you or your service?",
+      "therapist_move": "challenging cognitive distortions"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I mean... maybe she was having a bad day or was in a hurry. But that doesn't change the fact that I always assume the worst about these situations. It's like my brain is wired wrong or something.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Even when I try to see it differently, I still come back to being broken"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You're showing some real insight there - recognizing that your brain tends to jump to negative conclusions. That's actually not being 'wired wrong' - it's a thinking pattern that can be worked with. What would it be like to practice catching those assumptions?",
+      "therapist_move": "psychoeducation and behavioral activation suggestion"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I don't know... I've been thinking this way for so long. What if I try to change and it doesn't work? Then I'll just have more proof that I'm beyond help.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "Why set myself up for more disappointment?"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That fear makes complete sense - you're protecting yourself from potential disappointment. What if we started really small, just noticing when these thoughts happen, without trying to change them yet?",
+      "therapist_move": "homework assignment and graduated exposure"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess I could try that. But honestly, I'm not sure I'll remember to do it, and even if I do notice the thoughts, they'll probably just keep coming anyway.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Maybe I should try but I already know how this will go"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I appreciate your willingness to consider it, even with your doubts. Those thoughts probably will keep coming - that's normal. The goal isn't to stop them immediately, but to start building awareness. Should we schedule another session to see how this goes?",
+      "therapist_move": "planning next steps and managing expectations"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Yeah, I suppose. Though I'm already wondering if I'll actually follow through with any of this. But I'll make another appointment - maybe I owe it to myself to at least try, even though I doubt it'll make much difference.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Here I go again, setting myself up for another disappointment"
+    }
+  ],
+  "persona_id": "P011",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0382",
+  "method": "claude_generated"
+}

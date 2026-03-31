@@ -1,0 +1,139 @@
+{
+  "method": "strategy_rl",
+  "generator": "claude",
+  "dialogue_id": "D037",
+  "persona_id": "P027",
+  "severity": "severe",
+  "turns": [
+    {
+      "turn_id": 1,
+      "therapist_utterance": "Good morning, Olivia. Thank you for coming in today. I know it can be difficult to take that first step. How are you feeling right now, being here?",
+      "patient_response": "*shifts uncomfortably in chair, avoiding direct eye contact*\n\nHonestly? Like I'm wasting both our time. My daughter made me come - said I \"had to do something\" about how I've been. Easy for her to say, right?\n\n*glances up briefly, then back down*\n\nI mean... I guess I'm here now. Don't really know what I'm supposed to say though. Everyone keeps telling me talking is supposed to help, but... \n\n*shrugs*\n\nI've tried talking before. To my sister, to the few people at work who still bother with me. Nothing changes. I still wake up every day feeling like garbage, still can't see the point in much of anything.\n\n*fidgets with sleeve*\n\nBut my daughter... she looked so worried. So maybe... maybe I can try this. Even though I doubt it'll make any difference. Nothing else has worked, so why would this?\n\n*looks up with tired, skeptical eyes*\n\nSo what exactly are we supposed to do here?",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 3,
+      "therapist_utterance": "It sounds like part of you might be questioning whether this will be helpful. That's actually very common - many people feel uncertain about therapy at first. What brought you to make this appointment?",
+      "patient_response": "*lets out a bitter laugh*\n\nI didn't make it. My daughter did. Practically had to drag me here kicking and screaming.\n\n*rubs face with hands*\n\nShe's been on my case for months about... well, about how I've been. Says I'm not the same person anymore. That I just sit around the house when I'm not at work, don't answer her calls half the time. \n\n*voice gets quieter, more defensive*\n\nThing is, she's not wrong. I know I've been... difficult. Hard to be around. But what's she expect? Life isn't exactly sunshine and rainbows for people like me.\n\n*looks up with a mix of vulnerability and suspicion*\n\nShe threatened to... well, she said she was worried I might hurt myself or something. Which is ridiculous. I'm not going anywhere - I'm too much of a coward for that. But she got all panicked and found this place, made the appointment herself.\n\n*sighs heavily*\n\nI guess... maybe I owe it to her to at least show up. She's the only person who still gives a damn about me, though God knows why. So here I am.\n\n*crosses arms*\n\nBut I still don't see how sitting here talking is going to fix anything that's broken in my life.",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 5,
+      "therapist_utterance": "It sounds like your husband cares about you and wants to support you. When you say things have been hard, can you tell me a bit more about what's been going on?",
+      "patient_response": "*looks confused and slightly irritated*\n\nHusband? I don't have a husband. Haven't for years now. It's my daughter - Sarah - who dragged me here. \n\n*shifts in chair, looking more guarded*\n\nLook, I don't really want to get into all that history right now. The divorce, all that mess... it's ancient history anyway. Water under the bridge.\n\n*waves hand dismissively*\n\nWhat's been going on is just... life. Work's been hell - new management treating us like we're disposable. My back's killing me most days from all the lifting. Bills keep piling up. Same old crap, different day.\n\n*fidgets with her sleeves*\n\nAnd before you ask, no, I don't have some big dramatic story or trauma or whatever. Some people just aren't meant to be happy, you know? Some of us just get the short end of the stick and that's how it is.\n\n*looks toward the window*\n\nCan we... maybe talk about something else? Like what exactly this whole therapy thing is supposed to accomplish? Because honestly, I still don't get it.",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 7,
+      "therapist_utterance": "Financial stress can be incredibly overwhelming. I'm curious about that thought - 'it's probably my fault.' What makes you think the money problems are your fault?",
+      "patient_response": "*looks confused and slightly annoyed*\n\nWhat? I didn't say anything about it being my fault. I said bills keep piling up - that's just what happens when you're barely scraping by on warehouse wages.\n\n*crosses arms defensively*\n\nLook, I don't need to psychoanalyze why I'm broke. It's pretty simple math - minimum wage job, rent, utilities, groceries. Not exactly rocket science.\n\n*shifts uncomfortably*\n\nCan we not do this thing where you twist around what I say? I'm already having a hard enough time being here without feeling like everything I say is going to get dissected.\n\n*looks toward the door*\n\nMaybe we should talk about... I don't know, how this whole process works or something? Like how long these sessions are supposed to last? My daughter said something about insurance only covering so many visits...\n\n*fidgets with her hands*\n\nI just... I don't really want to get into all the heavy stuff right away, you know? This is all pretty overwhelming as it is.",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 9,
+      "therapist_utterance": "That's a really harsh judgment you're placing on yourself. Let's look at the facts - you mentioned losing hours at work. Was that decision within your control, or were there other factors involved?",
+      "patient_response": "*looks increasingly frustrated and confused*\n\nWhat are you talking about? I never said anything about losing hours at work. Are you even listening to me?\n\n*leans back in chair, crossing arms tightly*\n\nLook, I don't know if you've got me mixed up with some other patient or what, but I never mentioned losing work hours. I said work's been hell with new management, and my back hurts from lifting all day. That's it.\n\n*voice gets sharper*\n\nThis is exactly why I didn't want to come here. You're putting words in my mouth, trying to make me talk about things I didn't even say. How is that supposed to help anything?\n\n*shakes head*\n\nMaybe my daughter was wrong about this whole therapy thing. If you can't even keep track of what I'm actually telling you, how are you supposed to help me figure anything out?\n\n*looks toward the door again*\n\nI'm starting to think this was a mistake. Sarah means well, but... maybe some people just can't be fixed, you know? Maybe some of us are just meant to muddle through on our own.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 11,
+      "therapist_utterance": "So the company made a business decision to cut everyone's hours - that's an external factor beyond your control. But I hear you saying 'but still...' What thoughts are going through your mind right now?",
+      "patient_response": "*stares at you with growing irritation*\n\nAre you kidding me right now? I never said ANYTHING about the company cutting hours. Not once. You keep trying to put words in my mouth that I never said.\n\n*voice rises slightly*\n\nI told you - work sucks because of new management treating us like garbage. I told you my back hurts from lifting. I told you bills pile up on warehouse wages. That's what I ACTUALLY said.\n\n*leans forward, looking genuinely upset*\n\nThis is exactly the kind of crap I was afraid of. You're not listening to a damn word I'm saying. You're just making stuff up and then trying to analyze me based on things I never even said.\n\n*stands up abruptly*\n\nYou know what? This is bullshit. I came here because my daughter was worried, but if you can't even be bothered to listen to what I'm actually telling you, then what's the point?\n\n*moves toward the door*\n\nSarah's going to be disappointed, but I can't sit here and be psychoanalyzed based on conversations that never happened. This is exactly why I don't trust people - you all just hear what you want to hear anyway.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 9,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 13,
+      "therapist_utterance": "That phrase 'not enough' seems really painful for you. How long have you been telling yourself that you're 'not enough'? Is this something you've felt in other areas of your life too?",
+      "patient_response": "*stops mid-step toward the door, whirls around with genuine anger*\n\nWhat the hell is WRONG with you?! I never said \"not enough\" - not once! Are you having some kind of breakdown or something? \n\n*voice shaking with frustration*\n\nThis is insane. You keep quoting things I never said, analyzing feelings I never expressed. It's like you're having a conversation with someone who isn't even in this room.\n\n*throws hands up*\n\nYou know what? Maybe I AM not enough - not enough to warrant a therapist who actually pays attention to what I'm saying instead of making up their own script!\n\n*voice cracks slightly*\n\nThis is exactly what I expected. Even when I try to get help, even when I drag myself to some office because my daughter's worried sick about me, I still can't do it right. I can't even be a good enough patient for you to bother listening to.\n\n*grabs the door handle*\n\nSarah's going to ask how it went, and what am I supposed to tell her? That her mother can't even manage a simple therapy session without screwing it up? That even the professional she found can't stand to focus on me for more than five minutes?\n\n*voice becomes bitter*\n\nThanks for proving what I already knew. Some of us just aren't worth the effort.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 9,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 15,
+      "therapist_utterance": "That must feel incredibly lonely and painful - believing that people only tolerate you. When you think about your husband encouraging you to come here today, how does that fit with the idea that he's just 'putting up with you'?",
+      "patient_response": "*stops with hand still on door handle, turns back with a mix of confusion and pain*\n\nMy... my husband? What husband? \n\n*voice becomes hollow*\n\nMy husband's been dead for three years. Heart attack at 49. That's... that's why I'm living in that crappy apartment, why money's so tight, why...\n\n*lets go of door handle, looking lost*\n\nAre you seriously this confused about who I even am? First you're making up conversations about work hours, now you're talking about some husband who doesn't exist?\n\n*voice gets quieter, more defeated*\n\nJesus Christ. Even when I try to get help, this is what happens. You can't even keep basic facts straight about my life. My daughter Sarah - she's the one who pushed me to come here because she's worried I'm... \n\n*trails off, looking exhausted*\n\nYou know what? Forget it. This just proves what I already knew. I'm so forgettable, so insignificant, that you can't even be bothered to remember that I'm a widow.\n\n*slumps against the door*\n\nThree years I've been doing this alone. Three years of people like my supervisor at work barely tolerating me, neighbors who don't even know my name. And now even you...\n\n*shakes head bitterly*\n\nI should have stayed home.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 9,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 17,
+      "therapist_utterance": "I can see how that interpretation feels true to you right now. For our next session, would you be willing to try something small - maybe asking your husband directly what he was thinking when he suggested therapy?",
+      "patient_response": "*stares at you in complete disbelief, voice rising*\n\nAre you OUT OF YOUR MIND?! I just told you my husband is DEAD! Three years dead! How am I supposed to ask a dead man what he was thinking?!\n\n*voice becomes shrill with a mix of grief and rage*\n\nWhat kind of sick joke is this? You want me to have a conversation with his gravestone? Should I bring a Ouija board to our next session?\n\n*starts shaking*\n\nThis is... this is cruel. Even for someone like me, this is just cruel. My husband Dave died of a heart attack three years ago, and you keep talking about him like he's sitting at home waiting for me!\n\n*voice breaks*\n\nHe's the one who would have listened to me. He's the one who actually gave a damn. And he's GONE. That's why I'm so alone. That's why nobody can stand me anymore - because the one person who actually loved me is six feet underground!\n\n*slides down against the door*\n\nGod, even when I'm paying someone to listen to me, I get someone who's either completely incompetent or just... just messing with my head on purpose.\n\n*whispers*\n\nSarah's going to ask how therapy went, and what do I tell her? That the therapist kept trying to get me to talk to her dead father?",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 9,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 19,
+      "therapist_utterance": "I hear that concern about being a bother. We're going to continue working on these thoughts that tell you you're not enough and that you're a burden. These patterns of thinking are very common in depression, and there are ways to challenge them.",
+      "patient_response": "*looks up from where she's slumped against the door, voice flat and exhausted*\n\nOh, here we go. \"Patterns of thinking.\" \"Challenge them.\" \n\n*lets out a bitter laugh*\n\nYou think I haven't heard this crap before? You think this is the first time someone's told me it's all just \"thoughts\" and \"patterns\"? \n\n*shakes head wearily*\n\nI've been to two other therapists since Dave died. Same bullshit. \"Challenge your negative thoughts, Olivia.\" \"Practice self-compassion, Olivia.\" \n\n*voice becomes more cynical*\n\nYou know what? Maybe some thoughts are just... true. Maybe I AM a burden. Maybe people DO just tolerate me. You can call it \"depression thinking\" all you want, but that doesn't make the reality go away.\n\n*pulls herself up slightly*\n\nThree years I've been trying to \"challenge\" these thoughts. Three years of workbooks and breathing exercises and positive affirmations. And here I am, still broke, still alone, still can't even get through a therapy session without the therapist mixing up basic facts about my life.\n\n*stares at the floor*\n\nBut sure. Let's work on my \"patterns.\" I'm sure session number whatever-this-is will be the magic one that fixes everything.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 10,
+        "engagement": 3
+      }
+    }
+  ]
+}

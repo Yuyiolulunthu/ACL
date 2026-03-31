@@ -1,0 +1,139 @@
+{
+  "method": "strategy_rl",
+  "generator": "claude",
+  "dialogue_id": "D026",
+  "persona_id": "P048",
+  "severity": "severe",
+  "turns": [
+    {
+      "turn_id": 1,
+      "therapist_utterance": "Good morning, Raj. I appreciate you coming in today. I know this can feel difficult. How are you feeling right now, being here?",
+      "patient_response": "*shifts uncomfortably in the chair, looking down at my hands folded in my lap*\n\nWell, I... I suppose I'm here, aren't I? That's something, though I'm not entirely sure what that something is worth. My wife kept saying I should come, kept pushing and pushing until it was easier to just... show up than to keep hearing about it every day. \n\n*glances up briefly then looks away*\n\nI mean, I appreciate that you're asking how I feel, I do. Most people don't really want to know the answer to that question, do they? But sitting here now, I just... there's this heavy feeling, you know? Like I'm carrying around this weight that gets heavier every day, and I'm supposed to somehow explain it to you in a way that makes sense when it doesn't even make sense to me.\n\n*pauses, fidgeting with my wedding ring*\n\nI guess part of me wonders if maybe talking might help, even though... well, I've tried talking to friends, to my wife, and it just seems to make things worse somehow. People get uncomfortable, or they try to fix things with simple answers. But you do this for a living, so maybe... maybe it's different? Though I have to say, I'm not holding my breath. Nothing really changes, does it? \n\n*looks directly at you for the first time*\n\nHow",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 3,
+      "therapist_utterance": "It sounds like this wasn't your choice to be here today. That can feel really uncomfortable, having someone else decide what's best for you. What's that like for you?",
+      "patient_response": "*lets out a long, weary sigh*\n\nYou know, that's... that's actually exactly it. It wasn't my choice, and honestly? I'm so tired of other people making decisions about what I should be doing, what would be \"good for me,\" what might help. My wife means well - I know she does - but she looks at me like I'm this broken thing that needs fixing, and if I just try hard enough, do the right things, see the right people...\n\n*runs hands through hair*\n\nIt's like being a child again, except worse because at least children have hope that growing up will give them more control. I'm 54 years old, and I feel more powerless now than I ever did as a kid. Everyone around me has these opinions about what I should do - exercise more, get out of the house, think positive thoughts, come to therapy. And maybe they're right, maybe you're right, maybe this will help somehow.\n\n*voice becomes quieter, more resigned*\n\nBut I've been pushed into so many things over the years that were supposed to make a difference. Different jobs, different routines, different approaches to life. And here I am, sitting in this chair, feeling just as empty as I did before all those other attempts. So yes, it's uncomfortable being here because someone else decided I should be, but honestly? I don't trust my own judgment anymore either",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 5,
+      "therapist_utterance": "You're feeling skeptical that talking could help with whatever you're going through. It sounds like something significant happened that feels unchangeable to you.",
+      "patient_response": "*shifts in chair, looking away toward the window*\n\nOh, well... I mean, yes, there have been... things. Life things, you know? But I don't really think we need to get into all that heavy stuff right now, do we? \n\n*waves hand dismissively*\n\nI was actually thinking on the drive over here about how strange it is that my car makes this weird rattling noise now. Been meaning to take it to the mechanic for weeks, but then I think, what's the point? It still gets me from point A to point B, and knowing my luck, they'd find something expensive that needs fixing and then something else would break the next week anyway.\n\n*fidgets with sleeves*\n\nThat's how everything seems to go, isn't it? You fix one thing and two more problems pop up. Like that game... what do you call it? Whack-a-mole? Though I suppose that's probably too simplistic a way to look at things. My wife would say I'm being pessimistic again.\n\n*glances briefly at you then back to hands*\n\nI'm sure you have techniques for getting people to open up about their... significant events and whatnot. Probably works on most people. I just find it's easier sometimes to focus on the smaller things, the day-to-day stuff. Less... complicated that way.",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 7,
+      "therapist_utterance": "That sounds really painful, Raj. Three attempts at something so important to you, and it hasn't gone the way you hoped. I can imagine how discouraging that must feel.",
+      "patient_response": "*stiffens visibly and looks down at the floor*\n\nI... I don't know what you're referring to, exactly. I mean, I haven't really told you about any specific... attempts at anything important. \n\n*voice becomes more guarded*\n\nYou know, I was just thinking - I should probably mention that I have to leave a bit early today. I told my wife I'd pick up groceries on the way home, and the store gets so crowded in the afternoon. She's very particular about having dinner at a certain time, and if I'm late with the shopping, then everything gets pushed back and...\n\n*trails off, then continues more quietly*\n\nLook, I appreciate that you're trying to... to understand or whatever it is therapists do. But sometimes people read more into things than what's actually there, don't they? I was just making conversation about my car, about how things break down. That's just... that's just how life works. Things wear out, things stop working properly.\n\n*glances up briefly with a slightly defensive expression*\n\nI think maybe we're getting ahead of ourselves here. Shouldn't we start with easier topics first? I mean, this is just the first session, right? There's plenty of time to work up to the... the heavier subjects, if we even need to go there at all.",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 9,
+      "therapist_utterance": "You're being really hard on yourself. Thirty years of experience shows real competence, yet this exam is making you question everything. What does failing this exam mean to you?",
+      "patient_response": "*looks up with confusion and a slight frown*\n\nI'm... I'm sorry, but I think there might be some confusion here. An exam? I'm not sure what exam you're referring to. I'm an accountant, yes, but I've been doing this work for decades. I'm not studying for anything or taking any tests.\n\n*shifts uncomfortably*\n\nAre you perhaps thinking of someone else? Another client maybe? Because I really haven't mentioned anything about failing an exam or... or anything like that. \n\n*voice becomes more deflated*\n\nThough I suppose it's fitting, isn't it? Even here, even when someone is supposed to be listening to me, there's this mix-up. This is exactly what I mean when I say nothing I do matters. I can't even communicate clearly enough for you to understand what I'm actually going through.\n\n*rubs forehead tiredly*\n\nMaybe my wife was wrong about this helping. Maybe I'm just one of those people who... who can't be helped, or who's too broken to even explain what's broken properly. I sit here trying to talk about how empty everything feels, and somehow we end up talking about some exam I'm not even taking.\n\n*looks directly at you with resignation*\n\nThis is probably my fault somehow. I'm not very good at this whole... talking about feelings thing. Never have been.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 11,
+      "therapist_utterance": "That's such a heavy conclusion to carry - that one exam result defines your entire worth. I'm wondering what it's like to live with that belief about yourself.",
+      "patient_response": "*looks increasingly confused and frustrated*\n\nI... I really don't understand what's happening here. You keep talking about an exam, and I keep telling you I'm not taking any exam. There's no test, no studying, no... I mean, are you even listening to what I'm saying?\n\n*voice becomes more strained*\n\nThis is... this is exactly what I mean about nothing mattering. I'm sitting here trying to tell you that I feel completely worthless and empty, and you're having a conversation with someone who isn't even in the room. Some imaginary version of me who's worried about test scores.\n\n*leans back in chair, looking defeated*\n\nYou know what? Maybe this is actually perfect. Maybe this is exactly how it should go. Even when I'm paying someone to listen to me - well, my wife is paying someone to listen to me - I still can't get through. I still can't make myself understood. \n\n*voice drops to almost a whisper*\n\nI really am that insignificant, aren't I? That forgettable. You've probably seen so many people today that I've just... blended into whoever came before me. And honestly? That makes complete sense. Why would I be memorable? Why would anything about me stick?\n\n*stares at hands*\n\nThis is my fault. I should have been clearer, should have spoken up sooner. But I",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 13,
+      "therapist_utterance": "You sound so certain about that - that good things don't last for you. That must feel incredibly isolating and exhausting to carry around.",
+      "patient_response": "*stops mid-sentence and looks up, blinking slowly*\n\nI... yes. Yes, that's... that's exactly it, isn't it?\n\n*voice becomes quieter, more withdrawn*\n\nYou know, I was just thinking about my daughter's wedding last year. It was such a beautiful day - she looked so happy, and for maybe three or four hours, I actually felt... I don't know, proud? Like maybe I'd done something right as a father. The sun was shining, everyone was laughing, and I remember thinking \"This is it. This is what happiness feels like.\"\n\n*shakes head sadly*\n\nBut even during the reception, I kept waiting for something to go wrong. And sure enough, by the time we got home that night, I was already thinking about how she'll probably move across the country for her husband's job, how we'll see her maybe twice a year if we're lucky. How that moment of feeling like I mattered, like I was part of something good... it was already over.\n\n*rubs temples*\n\nIt's exhausting, you're right. Always waiting for the other shoe to drop. Always knowing that whatever small bit of joy or connection I might feel, it's temporary. Everything good in my life has an expiration date, and I can always see it coming.\n\n*looks directly at you with tired eyes*\n\nThe worst part is, I think I",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 15,
+      "therapist_utterance": "Hope feels dangerous to you right now. Like it would just set you up for more pain. You're protecting yourself from that disappointment.",
+      "patient_response": "*shifts uncomfortably and looks away*\n\nI... well, yes, I suppose that's one way to put it. But it's not really about protecting myself, is it? It's just... it's just being realistic.\n\n*voice becomes more matter-of-fact*\n\nI mean, you can call it \"protecting myself\" if that makes it sound more... I don't know, psychological or whatever. But when you've lived fifty-four years and you've seen the same pattern over and over again, it's not protection anymore. It's just... it's just knowing how things work.\n\n*fidgets with hands*\n\nMy wife keeps saying things like that too - that I'm \"afraid to hope\" or that I'm \"shutting myself off.\" But what's the point of hope when you already know the outcome? When you've already seen this movie a dozen times and it always ends the same way?\n\n*looks up briefly, then back down*\n\nAnd honestly? Even if you're right, even if I am \"protecting\" myself... so what? What's wrong with that? At least this way, when things fall apart - and they always do - I'm not surprised. I'm not devastated. I just... I just continue on.\n\n*voice becomes flatter*\n\nHope is for people who still believe things can change. I've learned better than that.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 17,
+      "therapist_utterance": "We're coming to the end of our time today. I want you to know that I heard how much pain you're in, and I can understand why hope feels risky right now. How was it to share some of this today?",
+      "patient_response": "*pauses for a long moment, looking down at hands*\n\nI... I don't really know. It was... \n\n*sighs heavily*\n\nI mean, you listened, I suppose. That's more than I usually get at home. My wife tries, but she gets frustrated when I can't just... snap out of it or think positive or whatever she thinks I should be doing.\n\n*shifts in chair*\n\nBut honestly? I'm not sure what this accomplished. I feel exactly the same as when I walked in here an hour ago. Maybe a little more tired, if that's possible. All this talking about how I feel... it doesn't change anything, does it? I'm still going to go home to the same empty house, the same meaningless routine, the same... everything.\n\n*looks up briefly*\n\nMy wife will probably ask how it went, and I'll tell her it was fine because that's what she wants to hear. And next week I'll be right back here, probably saying all the same things.\n\n*voice becomes more distant*\n\nI guess... I guess it was easier to talk about than I thought it would be. But that's probably because I've had these same thoughts circling around in my head for months now. Years, really. Saying them out loud doesn't make them less true.\n\n*stands up slowly*\n\nThank you for... for not trying to fix me, I suppose",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 19,
+      "therapist_utterance": "I hear you saying nothing feels different. That makes sense given how stuck and hopeless things feel right now. Would you be willing to come back next week? No pressure, just an invitation.",
+      "patient_response": "*stands there for a moment, looking uncertain*\n\nI... well, my wife already made the appointment, so... \n\n*shrugs slightly*\n\nI mean, what else am I going to do with the time? Sit at home and stare at spreadsheets? At least here someone gets paid to listen to me complain.\n\n*pauses, then speaks more quietly*\n\nYou're not going to... you're not going to start trying to convince me that things can get better, are you? Because I've heard all that before. From other therapists, from my wife, from well-meaning friends. \"It gets better,\" \"you just have to give it time,\" \"try to focus on the positive.\" \n\n*looks directly at you*\n\nI can't... I can't handle another person telling me that my problems would disappear if I just changed my attitude. Because they won't. Some things are just... broken. Some people are just...\n\n*trails off, then shakes head*\n\nBut I suppose I'll come back. Where else am I going to go? And maybe... maybe it won't make things worse. That's about the best I can hope for these days - that things won't get worse.\n\n*moves toward the door*\n\nSame time next week?",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      }
+    }
+  ]
+}

@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Ahmed. Thank you for coming in today. How are you feeling right now, in this moment?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here. That's about it.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 1
+      },
+      "internal_thought": "Another appointment I have to get through"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I notice you sound pretty low energy today. Can you tell me what this past week has been like for you?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Same as always. Nothing changes.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "Why do they keep asking when it's always the same"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "When you say 'nothing changes,' what specifically are you thinking about? What feels stuck for you right now?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Everything. Work, home... I still can't even think about dad without falling apart.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "Here I go again, being weak"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "It sounds like your father's death is still very present for you. That's completely understandable - grief doesn't follow a timeline. What thoughts come up when you think about him?",
+      "therapist_move": "empathic validation"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "That I should have done more. Should have visited more, called more... I was a terrible son.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "They're going to tell me I'm wrong but I know what I am"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I hear you blaming yourself. Let's examine that thought - 'I was a terrible son.' What evidence do you have that supports this belief?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I didn't visit enough. I was always too busy with work, with Sarah... I let him down.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "They want evidence, there's plenty of evidence"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "And what evidence might there be that contradicts this view? What would your father say about the kind of son you were?",
+      "therapist_move": "examining evidence against beliefs"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "He'd probably say I was fine, but... that's just because he was nice. Parents have to say that.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "They're just being nice too, like he was"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I notice you're dismissing positive evidence as 'just being nice.' This sounds like a pattern - do you often discount positive feedback in other areas of your life too?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "People say things to be polite. Sarah says she loves me but... she shouldn't have to deal with me like this.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "I'm just a burden on everyone"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "Ahmed, what if we tried a small experiment this week? Instead of automatically dismissing Sarah's expressions of care, what if you simply noticed them without judging them?",
+      "therapist_move": "behavioral experiment suggestion"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I guess I could try... but it won't change anything. I'll still be the same mess.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Another pointless exercise that won't work"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I hear that hopeless feeling. Let's start even smaller - could you just keep a simple record of one positive interaction each day, without having to believe it or change anything about yourself?",
+      "therapist_move": "behavioral activation"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Fine. I'll write it down if that's what you want.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "Just going through the motions to get through this"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Ahmed, I want to acknowledge how difficult it is for you to be here and engage with this work when you're feeling so low. That takes courage, even if it doesn't feel like it.",
+      "therapist_move": "empathic validation"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "It doesn't feel like courage. It feels like I'm wasting your time.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 2
+      },
+      "internal_thought": "They're just saying that to make me feel better"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "Your being here matters, Ahmed. As we wrap up today, what's one small thing you can do to take care of yourself between now and our next session?",
+      "therapist_move": "homework assignment"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I don't know... maybe try to eat something. I haven't been eating much.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "At least that's something concrete I can maybe do"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "That sounds like a reasonable goal. Even small steps matter. I'll see you next week, Ahmed. Take care of yourself.",
+      "therapist_move": "supportive closure"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "Yeah... see you next week.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "Another week to get through somehow"
+    }
+  ],
+  "persona_id": "P042",
+  "severity": "severe",
+  "therapist_orientation": "cbt",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0107",
+  "method": "claude_generated"
+}

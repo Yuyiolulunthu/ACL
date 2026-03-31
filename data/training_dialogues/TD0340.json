@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Olivia. I appreciate you coming in today. How are you feeling as we start this session?",
+      "therapist_move": "opening engagement"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Fine. Same as always.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "Why does she always ask that? Nothing's changed"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I notice that response - 'fine, same as always' - and I wonder what feelings might be underneath that. Sometimes when we say we're fine, there's more going on beneath the surface.",
+      "therapist_move": "exploring defense mechanisms"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "There's nothing underneath. I'm just tired.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "She's pushing already. I don't want to dig into anything"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That tiredness sounds significant. When you think about being tired, what comes up for you? Is it physical tiredness, or something else?",
+      "therapist_move": "exploring emotional states"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "It's everything. Work, bills, my husband... I just don't have energy for any of it anymore.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Maybe I can say a little bit without getting too deep"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You mentioned work, bills, and your husband - it sounds like you're carrying a heavy load. I'm curious about how this pattern of exhaustion might connect to earlier experiences in your life. What was it like for you growing up when things felt overwhelming?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I don't see how that matters. That was a long time ago.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "She's trying to dig into my childhood now. I'm not going there"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I notice you're pulling back when I ask about the past. That reaction itself tells me something important. Sometimes our mind protects us from looking at painful memories, but those same protective patterns can keep us stuck in the present.",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I'm not stuck. I just don't want to waste time talking about things that can't be changed.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 9,
+        "engagement": 3
+      },
+      "internal_thought": "She thinks she knows me but she doesn't understand anything"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "That phrase 'things that can't be changed' feels important. It sounds like you might have learned early on that trying to change things was futile or perhaps even dangerous. What was it like to express needs or ask for help when you were younger?",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Nobody had time for that. We just dealt with things.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "I shouldn't have said anything at all"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "So you learned to 'just deal with things' - to handle everything on your own. I imagine that little girl who learned she couldn't ask for help is still very much present in how you approach your current struggles. The exhaustion you feel now might be connected to carrying that same burden alone.",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Everyone deals with their own problems. That's just how it is.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "She's trying to make me feel sorry for myself but that's just life"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I hear how deeply you believe that - that everyone should handle their own problems. But I'm wondering if that belief, while it may have protected you once, might now be contributing to your isolation and exhaustion. What would it mean if you didn't have to carry everything alone?",
+      "therapist_move": "examining unconscious beliefs"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "It would mean I'm weak. I can't afford to be weak.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "She's getting too close to something I don't want to look at"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "There's something powerful happening here, Olivia. You've just revealed a core belief - that needing support equals weakness, and that weakness isn't safe for you. I wonder if you can feel how that belief might be imprisoning you, even as it once protected you.",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "It's not imprisoning me. It's kept me alive this long.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 9,
+        "engagement": 3
+      },
+      "internal_thought": "She doesn't understand that I can't just change how I am"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "You're absolutely right that it's kept you alive - and I want to honor that survival. At the same time, I notice how fiercely you're defending this way of being, even as you sit here exhausted and depleted. That fierce protection tells me how much that little girl inside still fears what might happen if she lets her guard down.",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I don't know what you want me to say. This is just who I am.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "I feel trapped between her pushing and my need to stay safe"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I don't need you to say anything different, Olivia. What strikes me is how you've just said 'this is just who I am' - as if there's no possibility for change or growth. That feels like both a declaration and perhaps a kind of prison sentence you've given yourself. We'll continue exploring this together.",
+      "therapist_move": "identifying patterns across relationships"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "If you say so.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "Nothing's going to change anyway. This is just how things are."
+    }
+  ],
+  "persona_id": "P027",
+  "severity": "severe",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0340",
+  "method": "claude_generated"
+}

@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hi Rachel, it's good to see you today. How have you been feeling since we last spoke?",
+      "therapist_move": "opening assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I guess I'm here, so that's something. It's been pretty much the same - just going through the motions at work, coming home to an empty apartment. I keep telling myself I should be grateful for the job, but honestly, I feel like I'm just pretending to be a functioning adult. The kids probably see right through me.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Why am I even here? She's just going to tell me to think positive thoughts again."
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're being really hard on yourself right now. You mentioned feeling like you're pretending - can you tell me more about what that experience is like for you?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "It's exhausting, honestly. I put on this teacher persona every day, trying to be encouraging and positive for my students, but inside I feel hollow. I look around at my colleagues who seem to have their lives together, and I wonder what's wrong with me. Maybe I'm just not cut out for this, or for anything really. Moving here was supposed to be a fresh start, but I'm the same mess I was before.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "She's probably thinking I'm pathetic for complaining about a job most people would be grateful for."
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds incredibly draining - maintaining that facade while struggling internally. When you say you're 'the same mess,' what specific thoughts go through your mind about yourself?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "The usual suspects, I suppose. That I'm fundamentally broken somehow. That normal people don't have to work this hard just to get through a day. I tell myself that everyone I meet will eventually figure out that I'm not worth their time. It's like I have this internal countdown timer - how long before they realize I'm too much work and just... disappear? It happened with friends back home, and it'll happen here too.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "She's going to say this is 'catastrophic thinking' or something clinical like that."
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I notice you're predicting that the pattern from your previous relationships will repeat here. Can you walk me through what happened with those friendships back home?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Well, I guess they didn't all abandon me dramatically or anything. But you know how it is - people get busy, they stop texting as much, plans get canceled. I probably read too much into things, but it felt like I was always the one reaching out first. Eventually I just stopped trying because I figured if they wanted me around, they'd make an effort too. Spoiler alert: they didn't. So maybe I was right about being too needy or whatever.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "Great, now I sound like I'm making excuses. She probably thinks I'm just being dramatic."
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It sounds like you interpreted their decreased contact as evidence that you were 'too needy.' What other explanations might there be for why friendships sometimes naturally fade, especially when someone moves away?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I mean, logically I know people get caught up in their own lives. Work, relationships, family stuff. But it's hard not to take it personally when you're already feeling like you don't matter much. I suppose some of them might have just assumed I was busy settling in here, but honestly, if they cared they could have checked in. The silence just confirmed what I already suspected about myself - that I'm easily replaceable.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "She's trying to get me to see other perspectives, but it doesn't change how it felt."
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I can hear how painful that interpretation feels for you. When you think 'I'm easily replaceable,' what evidence do you have that supports this belief, and what evidence might contradict it?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Evidence that supports it? Well, here I am in a new city with no real connections, spending my evenings alone. At work, I'm friendly enough but no one's inviting me to happy hour or weekend plans. As for evidence against it... I don't know, my students seem to like me okay, but that's different - they're stuck with me regardless. I guess my mom calls me regularly, but she's my mom, she has to care about me. It's not exactly compelling proof that I'm worth keeping around.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Even when I try to find positive evidence, it all feels hollow and conditional."
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I notice you're discounting the positive evidence - your students liking you, your mother's care. What would it mean if we took those things at face value rather than explaining them away?",
+      "therapist_move": "challenging cognitive distortions"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I suppose if I really believed my students genuinely liked me and not just my teaching, it might mean I'm not completely insufferable. And maybe my mom calls because she actually enjoys talking to me, not just out of obligation. But it's scary to think that way, you know? Because if I start believing I'm worth caring about and then people leave anyway, it hurts more than if I just assume I'm disposable from the start. At least then I'm prepared for it.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 4,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "This feels dangerous, like I'm setting myself up for disappointment."
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "That makes sense - it feels safer to expect rejection than to hope and potentially be hurt. But I'm curious about the cost of this protective strategy. How does assuming you're disposable affect your behavior in new relationships?",
+      "therapist_move": "exploring behavioral consequences"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Well, when you put it like that... I guess I don't really put myself out there much. I'm polite at work but I don't share much personal stuff or suggest hanging out. If someone seems friendly, I assume they're just being nice and don't follow up. It's like I'm proving my own point by not giving people a chance to get to know me. But what if I tried and they still weren't interested? Then I'd know for sure that the problem is me.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "She's going to say I'm creating a self-fulfilling prophecy, but I'd rather be lonely than rejected."
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're caught in a difficult cycle - protecting yourself from rejection by avoiding connection, but then feeling lonely and using that as evidence that you're unworthy. What would be a small, low-risk way you could test out a different approach?",
+      "therapist_move": "behavioral activation suggestions"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I don't know, maybe I could try making small talk with that teacher whose classroom is next to mine? She always says good morning and seems nice enough. But honestly, the thought of it makes me anxious. What if I say something stupid or she realizes I'm awkward? I've gotten pretty comfortable in my little bubble of low expectations. At least when I'm alone, I can't disappoint anyone or make things weird.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "She's going to push me to try it, but I already know how this ends."
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I can hear the anxiety in that - and also the protective reasoning behind staying in your bubble. What would you say to a student who was afraid to try something new because they might fail?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I'd probably tell them that making mistakes is how we learn, and that it's better to try and fail than never try at all. That everyone feels awkward sometimes and it doesn't make them a bad person. But it's different when it's me, you know? My students have their whole lives ahead of them - they can afford to make mistakes and bounce back. I'm 28 and still figuring out basic social skills. It feels pathetic.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I can give good advice but I can't follow it myself. What does that say about me?"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I notice you're applying different standards to yourself than you would to your students. Before our next session, would you be willing to keep track of these moments when you're harder on yourself than you'd be on others?",
+      "therapist_move": "homework assignments"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I suppose I could try writing some of that down. Though I have a feeling it's going to be a pretty long list - I'm probably doing it constantly without even realizing it. It might be depressing to see how mean I am to myself in black and white. But maybe that's the point? I don't know if noticing it will actually change anything though. These thought patterns feel pretty ingrained at this point.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Another homework assignment that will probably just confirm how messed up I am."
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "It's understandable to feel skeptical about change - these patterns have been with you for a while. As we wrap up today, what's one thing you're taking away from our conversation, even if it's small?",
+      "therapist_move": "session summary"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I guess I'm starting to see how I might be creating some of my own problems by assuming the worst about people's intentions. That doesn't make it feel less real or scary, but maybe there's something to the idea that I'm not giving others - or myself - much of a chance. I'm still not convinced anything will change, but I can try to pay attention to when I'm being my own worst critic. Small steps, right? Even if they don't lead anywhere.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I said the right things, but I still don't really believe it will make a difference."
+    }
+  ],
+  "persona_id": "P016",
+  "severity": "mild",
+  "therapist_orientation": "cbt",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0219",
+  "method": "claude_generated"
+}

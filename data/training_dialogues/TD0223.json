@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Ahmed. Thank you for coming in today. How are you feeling right now?",
+      "therapist_move": "open-ended assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here. That's about all I can say.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 1
+      },
+      "internal_thought": "I don't know why I bothered coming here"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I can hear that it took effort just to be here today. Can you tell me what's been going on for you this past week?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Same as always. Nothing changes. Work, home, sleep... if I'm lucky.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "Every day is just the same emptiness"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're feeling stuck in a cycle. When you say nothing changes, what specifically are you thinking about?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Everything. My mood, my energy... I'm still the same useless person I was a year ago.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "I'm just wasting everyone's time being here"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I notice you used the word 'useless' to describe yourself. That sounds like a very harsh judgment. What evidence do you have that supports this belief about yourself?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I can't even help the people who come to the library properly anymore. My fianc\u00e9e has to do everything around the house.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "See, there's proof right there"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "Those sound like areas where you're struggling right now. But let me ask you this - when you help patrons at the library, even if it doesn't feel perfect to you, do they still get what they need?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I guess... but they're just being polite when they say thank you.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "They don't really mean it"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "That's an interesting thought - that people are just being polite. Have you always believed that, or is this something that's become stronger since your father passed away?",
+      "therapist_move": "connecting to triggering event"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Since dad died, everything feels... fake. Like people are just going through the motions.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "Nothing feels real anymore"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "Grief can definitely change how we see the world and other people's intentions. When you think about your fianc\u00e9e doing more around the house, is it possible she's trying to support you rather than doing it because you're useless?",
+      "therapist_move": "alternative perspective"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Maybe... but I should be able to handle my own responsibilities. She shouldn't have to take care of me.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "I'm just a burden on everyone"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "That word 'should' came up again. Where does this rule come from that you must handle everything perfectly, especially while grieving?",
+      "therapist_move": "identifying cognitive distortion"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I don't know. That's just... how things are supposed to work.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "I don't want to think about where this comes from"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I'd like to suggest a small experiment for this week. Instead of judging whether you're doing things perfectly, could you just notice when you complete any task, no matter how small?",
+      "therapist_move": "behavioral activation suggestion"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I suppose I could try... but I don't see how that would change anything.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "This seems pointless but I'll go along with it"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That's completely understandable that you feel skeptical. We're not expecting big changes right away. This is just about gathering information about your daily experiences.",
+      "therapist_move": "normalizing resistance"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Fine. I'll write things down or whatever. But nothing's going to be different next week.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "I'm just going through the motions again"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I hear your doubt about this helping, and that's okay. Let's plan to meet again next week at the same time and see what you notice, without any pressure for things to be different.",
+      "therapist_move": "scheduling and reducing pressure"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Alright. Same time next week.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "Another week of pretending this matters"
+    }
+  ],
+  "persona_id": "P042",
+  "severity": "severe",
+  "therapist_orientation": "cbt",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0223",
+  "method": "claude_generated"
+}

@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Jerome. I'm glad you decided to come in today. How are you feeling right now, and what brought you here today?",
+      "therapist_move": "opening engagement"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Honestly, I'm not sure why I'm here. My ex-wife said I should talk to someone about... everything that's been happening. But I don't really see how talking is going to fix anything. The doctors already told me what's wrong with my body, and there's not much I can do about it.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "This is just going to be another person telling me things I already know"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're dealing with some significant health challenges, and that your ex-wife is concerned about you. It makes sense that you might feel skeptical about therapy right now. Can you tell me a bit more about what's been going on with your health?",
+      "therapist_move": "empathic reflection and gentle exploration"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "I was diagnosed with multiple sclerosis about six months ago. The fatigue is... it's overwhelming most days. I used to be able to work full days at the library, help with my kids' homework, maintain my apartment. Now I can barely get through a morning shift without feeling like I need to sleep for hours. It's pathetic really, how quickly I've fallen apart.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "I'm just complaining now, this is exactly why people get tired of being around me"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "Jerome, receiving an MS diagnosis is a major life change that would be challenging for anyone. The fatigue you're describing is a very real symptom of the condition, not a personal failing. How has this diagnosis affected your relationship with your children and your work?",
+      "therapist_move": "psychoeducation and normalization"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "My kids... they're 8 and 11, and they don't really understand why daddy is always tired now. My ex-wife has been having to pick up more of the slack, which just proves what she always said about me not being reliable. And at work, my colleagues are being 'understanding' but I can see it in their eyes - they think I'm making excuses. Maybe I am.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 5
+      },
+      "internal_thought": "Everyone's just tolerating me out of pity now"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I'm hearing you interpret your colleagues' and ex-wife's responses in a particular way. When you say you can 'see it in their eyes' that they think you're making excuses, what specific behaviors or words are you noticing that lead you to that conclusion?",
+      "therapist_move": "Socratic questioning to examine evidence"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Well, they... they don't explicitly say anything negative. But it's the way they quickly reassure me when I have to leave early, or how they don't ask me to take on the bigger projects anymore. They're being careful around me, walking on eggshells. That's not how you treat someone you respect as an equal. That's how you treat someone you pity because they can't handle what they used to handle.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 6
+      },
+      "internal_thought": "See, even when I explain it, it sounds like I'm just looking for problems"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "So you're interpreting their careful behavior as pity rather than consideration or accommodation. Could there be other explanations for why they might be adjusting their expectations - perhaps trying to support you during a difficult transition?",
+      "therapist_move": "cognitive restructuring through alternative explanations"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I suppose they could be trying to be supportive, but it doesn't feel that way. It feels like I'm being managed, like I'm a problem that needs to be worked around. And maybe that's accurate - maybe I am just a problem now. Before the diagnosis, I was someone people could count on. Now I'm someone who needs accommodations and special treatment.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "I'm trying to consider what they're saying but it still comes back to the same thing"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You mention that before your diagnosis, you were someone people could count on, and now you feel like you need special treatment. How do you think this change in your self-perception is affecting your mood and daily functioning?",
+      "therapist_move": "connecting thoughts to emotions and behaviors"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "It's affecting everything. I wake up every morning dreading what I won't be able to accomplish that day. I used to feel proud of my work, of being a good father, of managing my life well. Now I just feel like I'm constantly disappointing everyone, including myself. Some days I wonder if my kids and everyone else would be better off if I just... stepped back from everything completely.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 7
+      },
+      "internal_thought": "I shouldn't have said that last part, now they'll think I'm really falling apart"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "Jerome, it sounds like you're experiencing a lot of pain right now, and I want you to know that what you're feeling makes sense given what you're going through. When you say you wonder about stepping back completely, are you having thoughts about harming yourself?",
+      "therapist_move": "empathic validation with safety assessment"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "No, not... not like that. I mean more like just withdrawing from everything, not being such a burden on people. But then I think about my kids and I know that would hurt them too, so I'm stuck. I can't be the father I used to be, but I can't just disappear either. It's like being trapped in this smaller, weaker version of myself.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "At least I clarified that I'm not suicidal, but now I sound even more pathetic"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I can hear how trapped you feel between wanting to protect your children from what you see as your limitations, while also feeling like you're not the father you want to be. What would it look like to be a 'good enough' father with MS, rather than the father you were before your diagnosis?",
+      "therapist_move": "reframing and behavioral exploration"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I... I don't know. I've been so focused on what I can't do anymore that I haven't really thought about what I still can do. But even when I try to think that way, it feels like I'm just making excuses or lowering my standards. My kids deserve better than a father who needs to rest after helping with homework, you know?",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "I'm trying to be open to this idea but it still feels like settling for less"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "It seems like there's a part of you that's curious about what's still possible, and another part that's very critical of any adjustments you might make. For our next session, would you be willing to keep track of moments when you do connect meaningfully with your children, regardless of your energy level?",
+      "therapist_move": "homework assignment and behavioral activation"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I guess I could try that, though I'm not sure there will be much to write down. Most of our interactions lately feel forced or insufficient on my part. But maybe... maybe it would be good to actually pay attention instead of just assuming I'm failing all the time. Though knowing me, I'll probably just find more evidence of how I'm not measuring up.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I'm agreeing to try but I already know what I'm going to find"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I notice you're already predicting that the exercise will confirm your negative beliefs about yourself. That's understandable given how you're feeling right now. Let's plan to meet again next week to see what you discover, and we can work together on examining whatever patterns you notice.",
+      "therapist_move": "pointing out cognitive pattern and scheduling follow-up"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Alright, I'll do the assignment. I still don't really believe this is going to help much, but I suppose it can't make things worse. At least my ex-wife will be satisfied that I'm 'getting help' even if nothing really changes. I'll see you next week, I guess.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "I'm going through the motions but I don't expect this to actually change anything"
+    }
+  ],
+  "persona_id": "P030",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0142",
+  "method": "claude_generated"
+}

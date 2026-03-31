@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good afternoon, Jerome. Thank you for coming in today. I know it can be difficult to take that first step. How are you feeling about being here?",
+      "therapist_move": "opening rapport building"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm not really sure why I'm here, to be honest. My ex-wife thinks I need help, but I don't know if talking about things will actually change anything. I mean, what's done is done, right?",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 8,
+        "engagement": 4
+      },
+      "internal_thought": "She probably thinks I'm just another broken person wasting her time"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like there's some uncertainty about whether therapy can be helpful, and that makes sense - it's natural to have questions about the process. Can you tell me what's been going on recently that led your ex-wife to suggest you seek support?",
+      "therapist_move": "validation and gentle exploration"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Well, I got diagnosed with multiple sclerosis about six months ago. Since then, everything just feels... harder. I'm more tired, I can't keep up with things the way I used to, and I guess Sarah noticed I've been different with the kids when they visit.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "Great, now she knows I'm defective and can't even handle my own children properly"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That's a significant diagnosis to process, and it makes complete sense that it would impact many areas of your life. MS can bring physical challenges, but also emotional ones. What has this experience been like for you emotionally?",
+      "therapist_move": "empathic reflection and emotion exploration"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Honestly? It feels like confirmation of what I always suspected - that I'm just not built to handle life like everyone else. Other people get sick and they fight it, they stay positive. Me? I just feel like I'm already giving up, and that makes me even more pathetic.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "See? Even admitting this proves how weak I really am"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I'm hearing some really harsh self-criticism in what you're saying - words like 'pathetic' and comparing yourself to how you think others would handle this. When you have these thoughts about not being built to handle life, what goes through your mind?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I keep thinking about all the ways I'm already failing. At work, I used to be the one who could organize everything, help patrons find what they needed quickly. Now I forget things, I move slower, and I can see people getting impatient. My kids probably wonder why daddy is always tired now. It's like I'm becoming less of the person I was supposed to be.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "I'm just listing all my failures - this is exactly the kind of self-pity that proves I'm weak"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're carrying a lot of expectations about who you 'should' be, and the MS has created a gap between that and what feels possible right now. When you notice people getting impatient or think about your children's reactions, what evidence do you have that supports these thoughts?",
+      "therapist_move": "Socratic questioning about evidence"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Well, I mean, it's obvious isn't it? When someone has to wait longer for help at the library, they check their phone or look annoyed. My daughter asked me last week why I couldn't play catch like I used to. These aren't just thoughts - they're reality. I can't pretend everything is fine when it clearly isn't.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 6
+      },
+      "internal_thought": "She's trying to make me think I'm imagining things, but I know what I see"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You're absolutely right that MS creates real changes and limitations - I'm not suggesting we ignore those. What I'm curious about is how we interpret these situations. For instance, when your daughter asked about playing catch, what did you think that meant about you as a father?",
+      "therapist_move": "cognitive restructuring exploration"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "It means I'm letting her down. She's seven years old and she shouldn't have to deal with a father who can't keep up with basic activities. I should be the one teaching her to throw, to ride a bike, all those things. Instead, she's probably going to remember me as the dad who was always making excuses.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "This is exactly what I was afraid of - disappointing the people who matter most"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I can hear how much you love your daughter and how important being a good father is to you. Let me ask you this - if you had a friend who was diagnosed with MS and was struggling with similar limitations, would you tell them they were 'making excuses' and 'letting their children down'?",
+      "therapist_move": "perspective-taking exercise"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "That's different though. If it were someone else, I'd probably tell them they're being too hard on themselves, that they're doing their best under difficult circumstances. But that's just... that's what you're supposed to say to people. It doesn't change the fact that when it's me, the standards are different. I should be stronger than this.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 5
+      },
+      "internal_thought": "She's using typical therapy tricks, but she doesn't understand that I really am different - I really am weaker"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "So there seems to be a double standard here - compassion and understanding for others, but harsh judgment for yourself. What makes you believe that the standards should be different for you? Where did this belief about needing to be stronger come from?",
+      "therapist_move": "exploring core beliefs origins"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I don't know, maybe it's just how I was raised. My father worked three jobs to support us and never complained. When I was growing up, showing weakness meant you weren't pulling your weight. But honestly, even thinking about this feels pointless. Talking about my childhood isn't going to cure MS or make me a better father.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Why are we talking about the past when the present is falling apart?"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You're right that we can't change the MS diagnosis, and that's not what we're trying to do. What we can work on is how these beliefs about weakness and strength might be making an already difficult situation even harder for you. Would you be willing to try a small experiment this week?",
+      "therapist_move": "behavioral experiment suggestion"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I suppose it depends on what kind of experiment. I'm already barely keeping up with work and the kids' schedule. If this is about trying to think positive thoughts or keeping a gratitude journal, I've tried that stuff before and it just feels fake. Like I'm lying to myself when I know the truth.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Maybe I should at least listen, though I doubt it will help"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Nothing fake or forced. I was thinking more about simply noticing and writing down the specific thoughts you have when you're feeling most critical of yourself - just observing them without trying to change them yet. Sometimes awareness is the first step. What do you think about that?",
+      "therapist_move": "homework assignment - thought monitoring"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess I could try that. Though honestly, I have a feeling I already know what those thoughts are - they're probably running through my head constantly anyway. I'm just not sure writing them down will make them any less true. But I suppose it won't hurt to try, even if it doesn't help.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "At least it's something concrete, even though I doubt it will change anything about my situation"
+    }
+  ],
+  "persona_id": "P030",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0087",
+  "method": "claude_generated"
+}

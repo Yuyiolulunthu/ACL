@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Rachel, thank you for coming in today. I know making this first appointment took some courage, especially after your recent move to the city. How are you feeling about being here right now?",
+      "therapist_move": "opening assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I guess I'm here, aren't I? Though I'm not really sure what I'm supposed to say. Everyone keeps telling me I should talk to someone, but honestly, I don't see how this is going to help anything. I've tried talking before and it never changes anything.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Here we go again, another person who thinks they can fix me"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you've had experiences with therapy before that left you feeling disappointed or perhaps even more discouraged. That skepticism you're expressing - it makes sense given what you've been through. Can you tell me a bit about what brought you to this point of moving cities?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "I got a teaching position here, which should be good news, right? But really, I just needed to get away from my old life. Everything there was falling apart - my relationship ended, I was having problems with my friends, even my family was getting tired of dealing with me. So I figured maybe a fresh start would help, but surprise, I'm still the same mess, just in a different place.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Even when I try to explain, it just sounds pathetic"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "You describe yourself as a 'mess' and suggest that everyone in your old life grew tired of you. That's a very harsh way to view yourself. I'm curious about this pattern you're describing - relationships ending, problems with friends and family. What do you think was happening in those relationships?",
+      "therapist_move": "exploring patterns"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "What was happening? I was being myself, and that's apparently too much for people to handle. I mean, I try to be supportive and caring, but I guess I come across as needy or clingy or whatever. My ex said I was 'emotionally exhausting' and my friends started making excuses not to hang out. It's like there's something fundamentally wrong with me that pushes people away.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "They're going to figure out I'm unlovable too"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You use the phrase 'emotionally exhausting' - those were your ex's words, but you've seemed to internalize them as truth about who you are. I wonder, when you were growing up, did you receive messages about your emotional needs being too much for others to handle?",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "My parents always said I was 'too sensitive' and that I needed to toughen up. My mom would get frustrated when I cried and tell me to stop being so dramatic. I learned pretty early that having feelings was inconvenient for everyone else. But knowing that doesn't make it easier - I still feel everything so intensely, and I still end up pushing people away because of it.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "I shouldn't be sharing this much, they'll think I'm being dramatic too"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "So you learned very young that your emotional world was something to hide or suppress, that it was burdensome to others. Now as an adult, when you do express your feelings in relationships, part of you expects that same rejection. It's almost like you're waiting for people to prove what you learned as a child - that you're too much.",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I mean, maybe, but that doesn't change anything, does it? Understanding why I'm messed up doesn't make me any less messed up. I still don't know how to be in relationships without being needy. I still drive people away. And now I'm in this new city where I don't know anyone, teaching kids who probably think I'm weird, living alone in an apartment that feels like a prison.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "This insight thing is pointless - I'm still going to end up alone"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You're describing this profound sense of isolation and predicting that even your students see you as weird. I notice that when I offered a perspective about your patterns making sense given your history, you immediately dismissed it as not changing anything. That feels protective - like hope might be dangerous.",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Hope is dangerous. Hope is what gets you hurt when you realize that maybe this time will be different, maybe this person will stick around, maybe I'm actually worthy of love. And then reality hits and you remember that you're not. I'd rather just accept that I'm meant to be alone than keep setting myself up for disappointment.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "At least if I expect nothing, I can't be let down"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "That's such a painful place to live - convinced that isolation is safer than risking connection. But I'm noticing something interesting. Even as you tell me hope is dangerous and that you're meant to be alone, you're here talking to me about it. Part of you must still be reaching for something, even if another part is trying to protect you from that risk.",
+      "therapist_move": "examining unconscious motivations"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I'm here because other people nagged me to come, not because I believe anything will change. And honestly, I keep waiting for you to get tired of my negativity and give me that look that says I'm being too much. It always happens. People start out trying to help and then they realize I'm a lost cause.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "I'm already being too negative - they're going to give up on me"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "So you're watching for signs that I'll abandon you, just like you believe everyone else has. It's almost like you're testing whether I'll prove your belief that you're unlovable. What would it mean if I didn't give you that look, if I didn't get tired of you?",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "It would mean you're either really good at your job or you haven't figured out the real me yet. But you will. Everyone does eventually. My ex lasted two years before he couldn't take it anymore. My best friend from college stopped returning my calls. Even my own parents seem relieved when I don't visit too often. So yeah, maybe you won't give me that look today, but you will.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I'm giving them all the evidence they need to reject me"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Rachel, you're so convinced of this inevitable rejection that you're almost trying to make it happen here with me. You've given me a catalog of evidence for why I should give up on you. But what if your certainty about being unlovable is actually a protection against the terror of hoping someone might stay?",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Maybe it is, but so what? Being protected feels better than being devastated. At least when I expect nothing, I'm prepared for it. I know how to be alone. I don't know how to trust that someone won't leave, because in my experience, they always do. And before you say it - yes, maybe I make it happen, but that doesn't make the leaving hurt any less.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "They're getting too close to something I don't want to feel"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "You're right - understanding your patterns doesn't take away the pain of all those losses. The hurt is real, whether you contributed to it or not. As we start to wrap up today, I'm wondering what it's been like to talk about these things with someone who hasn't given you that look yet.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Honestly? It's confusing. Part of me keeps waiting for the other shoe to drop, for you to tell me that my time is up or that I need to be more positive or something. But mostly it just feels temporary. Like this is just one session and then I'll go back to my empty apartment and my job where I pretend to be functional, and nothing will really be different.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "This felt safer than I expected, but that probably means I'm fooling myself"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "That sense of nothing being different - that's familiar territory for you. Safer than imagining change might be possible. I'd like to see you again next week, if you're willing. Not because I think everything will suddenly be different, but because some of what we talked about today seems worth exploring further.",
+      "therapist_move": "planning next steps"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I suppose I can come back. I mean, it's not like I have anything better to do, and people will ask how therapy went. But don't expect me to be any different next week. This is who I am - the person who pushes people away and ends up alone. One session isn't going to magically fix that, no matter how nice you're being about it.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I'll come back but I won't let myself believe this will actually help"
+    }
+  ],
+  "persona_id": "P016",
+  "severity": "mild",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0280",
+  "method": "claude_generated"
+}

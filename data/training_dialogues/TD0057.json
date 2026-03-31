@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Sarah, please come in and have a seat wherever you feel comfortable. I understand you've been going through some financial difficulties lately. How are you feeling about being here today?",
+      "therapist_move": "establishing rapport"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Well, I'm here aren't I? Though honestly, I'm not sure what good it's going to do. I've tried talking about things before and nothing really changes. My partner thinks this might help, but I have my doubts. I guess I'm just tired of feeling like this all the time.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Another therapist who's going to tell me the same things I've heard before"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I can hear both your willingness to be here and your skepticism about whether this will help. That feeling of being tired of feeling this way - can you tell me more about what that's like for you day to day?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "It's like carrying this heavy weight everywhere I go. At work, I watch my coworkers joke around and seem so carefree, and I wonder what's wrong with me that I can't just be normal like them. The financial stress just makes everything worse - every bill that comes in feels like proof that I'm failing at life. I keep thinking that if I was a better person, a more worthy person, maybe things wouldn't be falling apart like this.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Maybe if I explain it well enough, they'll understand why I'm so hopeless"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "You're connecting your financial struggles to something deeper about your sense of worth as a person. That idea that if you were 'better' or 'more worthy,' things would be different - where do you think that belief comes from?",
+      "therapist_move": "exploring patterns"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I don't know, it just feels true. Like, look at my life - I'm 66 and still working construction because I never planned well enough for retirement. My partner deserves someone who has their act together, not someone who's constantly worried about money. When good things happen, they never last anyway, so why get my hopes up? I've learned that the hard way over the years.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "They're going to realize I'm just a mess and there's no fixing this"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You mention learning 'the hard way' that good things don't last. I'm curious about what experiences taught you that lesson. Can you think of a specific time when something good ended and it confirmed that belief for you?",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "There have been so many times. When I was younger, I thought I'd found someone who really loved me, but they left when things got tough. Same pattern over and over - people get close, they see who I really am, and then they find reasons to leave. Even with my current partner, I'm always waiting for the other shoe to drop. They say they love me, but if they really knew how broken I am inside, how much of a burden I am... they'd leave too.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I shouldn't be telling them this - they'll see how pathetic I really am"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It sounds like you've developed a protective strategy - expecting people to leave before they actually do. You mentioned that people leave when they 'see who you really are.' What is it about the real you that you believe is so unacceptable?",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I guess I've always been too much work, you know? Too needy, too emotional, too complicated. I see other people who seem so easy to love - they're stable, successful, they don't come with all this baggage. Me? I'm like a project that nobody wants to take on. And now with these money problems, I'm just proving that I can't even handle basic adult responsibilities. Who wants to be with someone like that?",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 2,
+        "engagement": 6
+      },
+      "internal_thought": "I'm laying it all out there and they're probably thinking I'm right about being too much"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You describe yourself as 'too much work' and compare yourself to others who seem 'easy to love.' I notice you're speaking about yourself with such harsh judgment. What do you think might happen if someone truly accepted all parts of you, including the parts you see as flawed?",
+      "therapist_move": "examining unconscious motivations"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "That's just not realistic though, is it? I mean, I appreciate the sentiment, but in the real world, people have limits. Everyone says they want honesty and authenticity until they actually get it. I've tried being more open before and it just pushes people away. Even my current partner - they're patient now, but I can see them getting tired of my constant worry about money, my pessimism. It's just a matter of time.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "They're trying to give me false hope like everyone else does"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You seem quite convinced that your partner will eventually leave, even though they're still here with you. I'm wondering if this expectation of abandonment might actually influence how you interact with them. Do you find yourself pulling away or testing their commitment?",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Maybe... I don't know, sometimes I think it would be easier if they just left now instead of dragging it out. At least then I wouldn't have to keep wondering when it's going to happen. I suppose I do get defensive when they try to help with the financial stuff - like I don't want them to see just how bad I've let things get. But that's just being realistic about protecting myself, right? I can't keep setting myself up for disappointment.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe they have a point, but it still feels safer to expect the worst"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You say it's about protecting yourself, and I can understand that impulse. But I'm curious about the cost of that protection. When you pull away or expect the worst, what do you think that does to the connection you have with your partner?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I know it probably makes things harder for them. They've told me they feel shut out sometimes, and I can see the hurt in their eyes when I get all closed off. But what's the alternative? Let myself believe that someone could actually love me completely and then have that ripped away again? I've been down that road before and it nearly destroyed me. At least this way I have some control over the pain.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "They're making me think about things I'd rather not face"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You're describing a painful dilemma - the choice between risking deep hurt by being vulnerable, or accepting a kind of chronic loneliness by keeping walls up. It sounds like past experiences of being 'nearly destroyed' by loss have taught you that the walls feel safer, even if they're costly.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Exactly. And everyone always talks about taking risks and being vulnerable like it's this brave, noble thing. But when you've been burned as many times as I have, it just feels stupid. The financial problems are just another example - I worked so hard to build something stable, and now it's all falling apart anyway. Nothing I do seems to matter in the long run. Why should relationships be any different?",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "They're probably getting tired of my negativity like everyone else does"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I hear how exhausted you are by trying and having things fall apart anyway. That pattern of building something up only to watch it crumble must feel devastating each time. As we start to wrap up today, I'm wondering what it's been like to talk about these feelings here with me.",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Honestly? It's been both relieving and terrifying. Part of me feels heard, like maybe someone understands why I feel so stuck. But another part of me is just waiting for you to get frustrated with me too, or to suggest some simple solution that proves you don't really get it. I keep expecting you to tell me to just think positive or count my blessings or something equally useless.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I want to trust this process but I can't let my guard down completely"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "It makes sense that you'd be watching for signs that I might disappoint you like others have. That wariness seems like an important part of how you protect yourself. What would it mean for you to continue exploring these patterns in our future sessions?",
+      "therapist_move": "exploring patterns"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I suppose it might help to understand why I keep ending up in the same place over and over. But I don't want to get my hopes up that anything will actually change. I've been this way for so long, and with everything falling apart financially right now, it feels like the worst possible time to be examining all my flaws. What if we just uncover more proof that I'm as broken as I think I am?",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "What if therapy just confirms that I really am unfixable?"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "That fear of discovering you're 'broken beyond repair' seems central to your experience. I think that fear itself - and the protective strategies you've developed around it - might be important territory for us to explore together. Shall we schedule our next session for the same time next week?",
+      "therapist_move": "establishing ongoing therapeutic frame"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "Yeah, okay. Same time next week. I mean, I'm here now, might as well see where this goes, even if I'm not convinced it'll make any real difference. Maybe I'm just too set in my ways at this point. But I guess there's nothing left to lose at this point anyway - my life is already falling apart, so what's a little more emotional excavation going to hurt?",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I'll keep coming but I won't let myself expect anything good to come of it"
+    }
+  ],
+  "persona_id": "P001",
+  "severity": "mild",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0057",
+  "method": "claude_generated"
+}

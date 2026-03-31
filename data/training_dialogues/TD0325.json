@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Carmen, thank you for coming in today. I know it took some courage to reach out. How are you feeling as we begin our session together?",
+      "therapist_move": "rapport building"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I guess that's something. Though honestly, I'm not sure this is going to help. I've tried talking to people before and it never really changes anything. But my sister insisted I give it a shot, so here I am.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "Another person who thinks they can fix me when nothing ever really gets better"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like part of you is skeptical about whether therapy can be helpful, which makes sense given your past experiences. At the same time, you're here, which suggests another part of you is at least curious about the possibility. Can you tell me what's been weighing on you lately?",
+      "therapist_move": "exploring ambivalence"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My kids just left for college last month. Maya's at State and Josh is clear across the country. The house feels so empty now, and I keep thinking about how I failed them as a mother. They probably couldn't wait to get away from me and my mess of a life. I should be proud of them, but instead I just feel like I've lost the only good things I had.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I really am a terrible mother if my own kids needed to escape from me"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "This transition sounds incredibly painful for you. You mention feeling like you failed them and that they wanted to escape - I'm curious about where those thoughts come from. What makes you so certain that's how they feel about you?",
+      "therapist_move": "exploring cognitive patterns"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I mean, look at my track record. My marriage fell apart when they were teenagers, I work construction which isn't exactly the stable career other moms have, and I've been struggling with feeling down for years. They had to grow up too fast because I couldn't keep it together. Even when good things happen, like them getting into college, it just reminds me of everything I couldn't give them.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "The evidence is right there - I've been a burden on everyone"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You're painting a picture of yourself as someone who has let others down repeatedly. I notice you mention your divorce and your struggles, but you also raised two children who are now succeeding in college. I'm wondering if there might be a pattern here - where you focus on what went wrong rather than acknowledging what you accomplished. Does this remind you of other relationships or experiences in your life?",
+      "therapist_move": "identifying patterns across relationships"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I suppose I've always been like that. My parents were pretty critical - nothing was ever good enough. My dad would say things like 'don't get too comfortable' whenever something good happened. Maybe I learned not to trust good things because they don't last anyway. But honestly, in my experience, they're usually right. The divorce proved that, losing friends proved that. Even if my kids did okay, they still left.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I can see the connection but it doesn't change the fact that good things always end badly for me"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It sounds like you learned early on that good things are temporary and that perhaps it's safer to expect disappointment than to be caught off guard by it. This voice that says 'don't get too comfortable' seems to have become internalized. I'm curious - when you think about your children leaving for college, are you experiencing this as them leaving you, or as a natural part of their development?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Logically, I know it's normal for kids to leave home. But it feels like abandonment. Everyone always leaves eventually - my ex-husband, my parents were emotionally absent, friends drift away. I guess I was just waiting for my kids to leave too, and now they have. It's like I'm not worth sticking around for, you know?",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "I'm finally saying what I really feel but it just confirms how unlovable I am"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "That feeling of not being worth sticking around for sounds deeply painful. You've described a pattern where important people in your life have left or been emotionally unavailable - your parents, your ex-husband, and now in a different way, your children. I wonder if expecting people to leave might sometimes create a self-fulfilling prophecy. Do you find yourself pulling back or protecting yourself in relationships?",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Maybe I do pull back. I mean, what's the point of getting too attached when people are just going to disappoint you anyway? At work, I keep to myself mostly. I don't date because why set myself up for another failure? I probably did that with my kids too without realizing it. But even when I try to connect, it never works out the way I hope. It's like I'm cursed or something.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Even when I recognize what I'm doing, I still can't seem to change it"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You mention feeling 'cursed' - that's a powerful word that suggests something beyond your control is determining your fate in relationships. But I'm also hearing you recognize that you might pull back as a way of protecting yourself. What do you think would happen if you allowed yourself to be more vulnerable or open in a relationship?",
+      "therapist_move": "exploring unconscious motivations"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I'd probably get hurt again. I mean, I tried being open and trusting in my marriage, and look how that ended. He said I was too needy, too much work. So I learned to need less, expect less. But then he said I was distant and cold. You can't win, you know? If I'm vulnerable, I get rejected for being too much. If I protect myself, I get rejected for not being enough.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "No matter what I do, I end up alone anyway"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "It sounds like you've found yourself in an impossible bind - damned if you do, damned if you don't. Your ex-husband's contradictory messages about you being 'too much' and then 'not enough' must have been incredibly confusing and hurtful. I'm wondering if this dynamic might be playing out here with me as well - part of you wanting to engage and another part expecting that I too will eventually find you 'too much' or 'not enough.'",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "You might be right about that. I mean, I am sitting here telling you all this stuff, but part of me is thinking you're probably already planning how to refer me to someone else or thinking I'm just another hopeless case. It's easier to assume you'll give up on me than to hope you won't and be disappointed later. At least that way I'm prepared for it.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 7
+      },
+      "internal_thought": "I can see what I'm doing but knowing doesn't make the fear go away"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Thank you for being so honest about what's happening between us right now. That takes courage. You're right that part of you is preparing for me to give up on you, just like you've experienced before. But I'm still here, and I'm still listening. As we wrap up today, I'm wondering what it would be like to sit with the uncertainty of not knowing how this relationship will unfold, rather than assuming the worst outcome?",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "That sounds terrifying, honestly. The uncertainty is almost worse than just expecting things to go badly. At least when I assume the worst, I feel like I have some control. But sitting with not knowing? That feels like setting myself up to be blindsided again. I don't know if I'm strong enough for that kind of hope. What if I let myself believe this could be different and then it isn't?",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "Hope feels more dangerous than despair because at least despair is familiar"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That fear of hope makes complete sense given your history. Hope has often led to disappointment for you, so why would you risk it again? But I'm curious - what if the goal wasn't to hope for a specific outcome, but simply to remain open to possibilities you can't predict? We don't have to figure this all out today. This is just the beginning of our work together.",
+      "therapist_move": "exploring ambivalence"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess I could try to stay open, though it goes against every instinct I have. It's like you're asking me to walk without armor in a battlefield. But maybe that's what I've been doing wrong all along - protecting myself so much that I can't actually live. I don't know if I can change this pattern though. It's been with me for so long, it feels like part of who I am.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Even if I wanted to change, I'm probably too set in my ways to actually do it"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "These patterns have been with you for a long time, and they developed for good reasons - they helped you survive difficult relationships. Change doesn't happen overnight, and it doesn't mean abandoning all your defenses at once. Perhaps we can explore together what it might look like to slowly, carefully, experiment with being a little more open while still honoring your need for protection.",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I suppose I can think about that. Small steps, maybe. Though I still don't really believe things will be different. I've been disappointed too many times to get my hopes up. But I guess I'm here, so maybe some tiny part of me still thinks there's a chance. Even if that part feels pretty foolish right now. I just don't want to end up more hurt than I already am.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe I'll keep coming back but I won't let myself expect too much"
+    }
+  ],
+  "persona_id": "P026",
+  "severity": "mild",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0325",
+  "method": "claude_generated"
+}

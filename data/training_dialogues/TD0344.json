@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Grace. Thank you for coming in today. I'm wondering how you're feeling right now, being here in this moment with me.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I guess. My sister kept pushing me to come, said it might help. I don't really know what to expect, and honestly, I'm not sure this is going to change anything. I've been feeling pretty low for a while now, and nothing seems to make much difference.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 6,
+        "hopefulness": 4,
+        "defensiveness": 3,
+        "engagement": 4
+      },
+      "internal_thought": "I'm here because everyone says I should be, but I doubt this will help"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like coming here today took some courage, even with your sister's encouragement. I can hear that you're feeling uncertain about whether this will help, and that you've been carrying some heavy feelings for a while now. That must feel overwhelming.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Overwhelming is a good word for it. Some days I feel like I'm drowning, and other days I'm just... numb. I keep thinking that maybe if I just wait it out, things will get better on their own, but then weeks go by and nothing changes. Actually, things seem to get worse, not better.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "At least she's listening, but I still don't think she can fix this"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That feeling of drowning, and then the numbness - those sound like such difficult experiences to live with day after day. When you say things seem to get worse rather than better, I'm curious what that looks like for you in your daily life.",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Well, work feels pointless most days. I go through the motions at the bank, but I feel like I'm just pretending to be functional. My kids notice I'm different when they're with me - they ask if I'm okay, and I have to lie and say I'm fine. Even simple things like grocery shopping feel exhausting, like everything requires so much more energy than it used to.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "She's asking about details, but knowing the details won't change how hopeless everything feels"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're working so hard to keep functioning, to show up for your children and your job, even when everything feels heavy and exhausting. That takes tremendous strength, even if it doesn't feel that way to you right now.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I don't feel strong at all. I feel like I'm failing everyone, especially my kids. They deserve a mom who actually wants to do things with them, not someone who has to force herself to smile. Sometimes I wonder if they'd be better off spending more time with their dad. At least he seems genuinely happy to see them.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "She thinks I'm strong, but she doesn't understand - I'm barely holding it together"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I can hear how much you love your children, and how much it hurts to feel like you're not giving them the best of yourself. That pain you're describing - it sounds like it comes from such a deep place of caring about them.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I do love them more than anything, which is why this is so hard. I had so many plans when they were born, so many things I wanted to do with them and teach them. But after everything that happened... after losing the baby last year, it's like all those dreams just crumbled. I keep thinking that maybe this is just who I am now - someone who can't handle what life throws at her.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 2,
+        "engagement": 7
+      },
+      "internal_thought": "I shouldn't have brought up the miscarriage, but it's always there anyway"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "Grace, losing a baby... that's such a profound loss. I can only imagine how that has affected every part of your life, including how you see yourself and your future. Would you feel comfortable sharing more about what that experience has been like for you?",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "It was supposed to be different this time. I thought maybe having another baby would bring some joy back into my life after the divorce. But when I lost her at four months, it felt like the universe was telling me that I don't deserve good things. Every time something positive happens, something terrible follows. It's like I'm cursed or something.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "Even talking about it confirms that nothing good ever lasts for me"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "That loss must have felt devastating, especially when you had hopes that this pregnancy might bring some light back into your life. The way you describe feeling cursed - it sounds like you're carrying not just grief, but also a sense that you're somehow responsible or that you don't deserve happiness.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Maybe I don't deserve happiness. I mean, look at the pattern - my marriage fell apart, I lost the baby, and now I can barely function as a mother to the kids I do have. It's like everything I touch turns to dust. Sometimes I think maybe I should just accept that this is my life now and stop hoping for anything better.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "She's being kind, but the evidence is clear - I ruin everything"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "Grace, I hear how much pain you're in, and how these losses have led you to believe some very harsh things about yourself. When you say everything you touch turns to dust, that sounds like such a heavy burden to carry. I'm wondering if there's a part of you that grieves not just these losses, but also grieves for yourself.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I guess I do grieve for who I used to be. I used to be more optimistic, more... alive, I suppose. I used to believe that if I worked hard and was a good person, good things would happen. But now I feel like I'm just waiting for the next bad thing to happen. Even when my kids laugh or we have a nice moment, I find myself thinking 'enjoy this while it lasts' because I know it won't.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "She's trying to understand, but even talking about this confirms how broken I am"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're living in a state of anticipating loss, which must make it so difficult to fully experience any moments of joy or connection. That protective part of you that expects things to end - I imagine it developed to try to shield you from more pain, even though it's also keeping you from fully experiencing the love that's still there.",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "That makes sense, I suppose. But I don't know how to turn that off. It feels safer to expect the worst and be prepared for it than to hope and get crushed again. Maybe if I'd been more realistic about my marriage or the pregnancy, I wouldn't have fallen so hard when everything fell apart. At least this way, I'm not setting myself up for more disappointment.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "What she's saying sounds logical, but changing feels too risky"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I can understand how protecting yourself this way might feel necessary right now. You've experienced such significant losses, and that protective stance makes complete sense. I'm grateful that you've shared so much with me today - it takes courage to open up about such painful experiences.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I don't know if it was courage or just desperation. My sister will ask how this went, and I needed to have something to tell her. But honestly, talking about it just makes me feel more tired. I know you're trying to help, and I appreciate that, but I'm not sure anything can really change how I feel about everything that's happened.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "She's nice enough, but this just confirms that my problems are too big to fix"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I hear that you're feeling tired after sharing so much, and I want you to know that whatever you're feeling right now is completely valid. There's no pressure to feel differently or to change anything today. Sometimes just being heard and understood is enough for now. How are you feeling about ending our time together today?",
+      "therapist_move": "sitting with silence"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I'm okay with ending for today. It wasn't as awful as I expected, but I'm also not feeling like anything's really different. I guess I'll think about what we talked about, though I'm not sure it'll change anything. Maybe I'll come back next week - my sister will probably make sure of that anyway. But thank you for listening, I suppose.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "At least I survived this session, but I still feel just as hopeless as when I walked in"
+    }
+  ],
+  "persona_id": "P006",
+  "severity": "mild",
+  "therapist_orientation": "person_centered",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0344",
+  "method": "claude_generated"
+}

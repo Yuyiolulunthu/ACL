@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Daniel, thank you for coming in today. I know this is our first session together, and I'm wondering how you're feeling right now about being here.",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here I guess. My girlfriend said I should talk to someone. I don't really know what to expect.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "This feels pointless but I said I'd try"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like your girlfriend cares about you and suggested this. I can hear some uncertainty in your voice about what this might be like. That's completely understandable - starting therapy can feel unclear or even overwhelming.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Yeah, she's been worried about me since we moved here six months ago. I haven't been sleeping well and I've been pretty withdrawn. She probably thinks I'm just being dramatic about the whole thing.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "She's probably getting tired of dealing with me"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "Moving to a new city is a significant life change, and it makes sense that it would affect your sleep and how you're feeling. I'm curious about what it's been like for you, this transition to a new place.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "It's been harder than I expected. I left behind my photography studio, my regular clients, everything familiar. I thought I'd adapt quickly but I just feel lost here. I can't even get motivated to set up a proper workspace.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "I should be stronger than this"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "That sense of feeling lost really comes through in what you're sharing. Leaving behind your studio and clients - that's losing not just a physical space but a whole identity and community you'd built. What has that loss felt like for you?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "It feels like I gave up everything for nothing. I keep thinking about how established I was back home and now I'm starting from zero. What if I can't build that again? What if I'm not good enough to make it work here?",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I'm probably just proving I'm weak by dwelling on this"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You're carrying a lot of doubt about your abilities and worth as a photographer. I hear you questioning whether you're good enough, and that must be incredibly painful to live with day after day.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "My girlfriend keeps saying I just need to put myself out there, network, be more positive. But every time I try to reach out to potential clients or other photographers, I just freeze up. I tell myself they probably won't be interested anyway.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "She doesn't understand how hard this is for me"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "It sounds like there's a part of you that wants to reach out and connect, but another part that's protecting you from potential rejection or disappointment. That freezing up you describe - what does that feel like in your body when it happens?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "It's like my chest gets tight and my mind just goes blank. I start thinking about all the ways it could go wrong, how they might judge my work or think I'm not professional enough. So I just don't do anything instead.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "This is exactly the kind of weakness I was talking about"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "That physical response you're describing - the tight chest, the mind going blank - that sounds like your body and mind are trying to protect you from what feels like a real threat. You're not weak for having that response; you're human.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I appreciate you saying that, but it doesn't change the fact that I'm not functioning the way I used to. I used to be confident about my work, now I second-guess every shot I take. Maybe I'm just not cut out for this anymore.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "They're being nice but they don't really get it"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I hear you saying that my words, while appreciated, don't match your lived experience right now. That makes complete sense. You're comparing who you are now to who you were before the move, and there's this painful gap between them.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Exactly. And the worst part is, this move was supposed to be good for us. Better opportunities, fresh start. Instead I feel like I'm dragging her down with me. She's thriving in her new job and I'm just... stuck.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I'm probably ruining the best thing in my life"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You're carrying so much responsibility for how this move has affected both of you. It sounds like seeing her thrive while you're struggling adds another layer of pain - not just your own disappointment, but worry about being a burden to someone you care about.",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "She says she's not worried about me being a burden, but how can she not be? I barely contribute to conversations anymore, I've stopped doing the things I used to enjoy. Sometimes I wonder if she'd be happier without having to deal with all this.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I'm probably pushing her away without realizing it"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Daniel, what you're experiencing - this struggle to adjust, the self-doubt, the worry about your relationship - these are real and valid responses to a major life change. You're not broken, and you're not dragging anyone down by being human.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I want to believe that, I really do. But it's hard when I feel like I'm failing at everything. I can't even get a decent night's sleep anymore. Maybe talking helps a little, but I'm not sure anything will really change.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "This feels slightly better but probably won't last"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I hear both things you're expressing - this deep doubt about whether change is possible, and also this small acknowledgment that talking might help a little. Both of those feelings can exist together, and both are important.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I guess so. It's just frustrating because I feel like I should be handling this better. Everyone else seems to manage big changes without falling apart. What's wrong with me that I can't just adapt?",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I'm probably just making excuses for being weak"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "Daniel, we're nearing the end of our time today. I want to acknowledge how much you've shared with me, and how difficult this period has been for you. Would you be willing to continue exploring these feelings in our next session?",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "Yeah, I think I can do that. I mean, I'm here now, might as well keep trying. Though I'm not expecting any miracles or anything. But maybe it's worth seeing where this goes.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "At least I'm not getting worse, I suppose"
+    }
+  ],
+  "persona_id": "P023",
+  "severity": "moderate",
+  "therapist_orientation": "person_centered",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0105",
+  "method": "claude_generated"
+}

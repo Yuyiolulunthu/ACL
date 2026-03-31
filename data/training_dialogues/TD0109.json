@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Michael. Thank you for coming in today. I know it took some effort to be here. How are you feeling right now, in this moment?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm... fine, I guess. Just tired. My back's been acting up again, and honestly, I'm not sure why I'm here. This probably isn't going to help much.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 4,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "They're just going to think I'm weak for needing therapy"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I notice you mentioned being tired and your back pain, and also some doubt about whether this will be helpful. It sounds like you're carrying quite a bit right now. What brought you to make the appointment in the first place?",
+      "therapist_move": "exploring motivations"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My wife basically forced me to come. She thinks I've been different since I failed that nursing board exam last month. But honestly, everyone fails things sometimes, right? It's not like it's the end of the world or anything.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "I don't want to admit how much that failure really destroyed me"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like your wife has noticed some changes in you. Sometimes the people closest to us can see things we might not see ourselves. I'm curious about what that failure meant to you, beyond just being something that 'everyone goes through.'",
+      "therapist_move": "exploring deeper meaning"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I don't know... I studied for months, sacrificed time with my kids, worked extra shifts to afford the exam fee. When I saw that I failed, it just confirmed what I already knew - I'm not cut out for this. My colleagues probably think I'm incompetent now.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "They must see right through me to how pathetic I really am"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You mentioned that failing 'confirmed what you already knew' - that you're not cut out for this. That suggests these feelings about yourself existed before the exam. When did you first start feeling this way about your capabilities?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I've always been the type to mess things up when they really matter. In school, I'd study hard but freeze during tests. My dad used to say I had potential but never followed through. Maybe he was right - I get people's hopes up and then disappoint them.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Even my own father saw I was a disappointment"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "Your father's voice seems very present in how you see yourself - this idea of having potential but not following through. What was your relationship with him like? How did he typically respond when you struggled with something?",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "He wasn't mean or anything, just... practical. When I'd come home upset about something, he'd say things like 'well, what did you expect?' or 'life's tough, figure it out.' I think he was trying to prepare me for the real world, but sometimes I wonder if he actually believed in me at all.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe I'm being too vulnerable here, they probably think I'm just making excuses"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "It sounds like you learned early on that when you struggled, you were meant to handle it alone - that showing vulnerability or needing support wasn't acceptable. I wonder if that pattern shows up in other relationships now, perhaps with your wife or colleagues.",
+      "therapist_move": "identifying patterns across relationships"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Yeah, probably. I mean, I don't like burdening people with my problems. My wife has enough to deal with, taking care of the kids and working part-time. And at work, everyone's stressed - the last thing they need is me complaining about my issues. It's better to just handle things myself.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "See, I am just a burden to everyone"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "This pattern of protecting others from your struggles - it seems like it might also protect you from potential rejection or disappointment. But I'm wondering what the cost is. What happens to those feelings when you keep them to yourself?",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "They just... stay there, I guess. Sometimes they get worse. I'll be lying in bed thinking about all the ways I've screwed up, or how I'm not measuring up to other people. But at least no one else has to deal with it. That's what adults do, right? Handle their own problems?",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "They're probably thinking I should just grow up and stop being so weak"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You keep coming back to this idea of what adults 'should' do, what's expected. I'm struck by how hard you are on yourself - much harder than you'd probably be on your own children if they came to you struggling. What do you think would happen if you allowed yourself to be human and imperfect?",
+      "therapist_move": "challenging core beliefs"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I... I don't know. Maybe people would see that I'm not as capable as they thought. My wife married someone she thought could provide for the family, and my patients trust me to take care of them. If they knew how much I doubt myself, how often I feel like I'm just pretending to know what I'm doing... they'd probably lose faith in me.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe they're starting to see how messed up I really am"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "There's something powerful in what you just shared - this fear that if people really knew you, they'd lose faith in you. It's almost like you're living with an assumption that your worth depends on being perfect. Have you ever tested this assumption? Has anyone actually abandoned you when they've seen your struggles?",
+      "therapist_move": "examining unconscious motivations"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Well, no, not exactly. But that's probably because I've been careful not to let them see too much. My wife stays with me, but sometimes I wonder if it's just out of obligation. And my colleagues seem to respect me, but they don't really know me. Maybe it's better that way - at least no one gets disappointed.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 4
+      },
+      "internal_thought": "They're trying to make me believe people would accept me, but they don't understand how fundamentally flawed I am"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I notice something interesting - you say it's 'better' to keep people at a distance so they don't get disappointed, but you also came in today feeling isolated and doubting your worth. There seems to be a real cost to this protection. What would it be like to consider that this strategy isn't serving you anymore?",
+      "therapist_move": "working with resistance"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I mean, theoretically that makes sense, but... I've been doing this for so long. What if I try to be more open and it just confirms that I really am not worth caring about? At least now I can tell myself that maybe they'd accept me if they really knew me. If I test it and they don't... then what?",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "They're asking me to risk everything and I already know how it will end"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "That fear makes complete sense - the unknown can feel more terrifying than the familiar pain. You've found a way to survive, even if it's lonely. But I'm curious about something - you mentioned your children earlier. What do you hope for them when they struggle? How do you want them to handle their own imperfections?",
+      "therapist_move": "connecting to values"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I want them to know they can come to me with anything. I want them to feel loved even when they mess up. But that's different - they're kids, they're supposed to make mistakes and learn. Adults don't get that luxury. People expect us to have it figured out already.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "They're trying to trick me into thinking I deserve the same compassion I'd give my kids"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "I hear how naturally compassion flows from you toward your children, and how impossible it feels to extend that same kindness to yourself. As we wrap up today, I'm wondering what it's been like to sit with these thoughts and feelings. What are you taking away from our conversation?",
+      "therapist_move": "summarizing session"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "It's been... heavy, I guess. I can see what you're getting at, about how I treat myself versus how I treat others. But knowing something intellectually and actually changing it are two different things. I still feel like I'm just broken in some fundamental way that can't really be fixed. Maybe understanding it helps a little, but I doubt anything will really change.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "They mean well, but they don't understand that some people are just meant to struggle more than others"
+    }
+  ],
+  "persona_id": "P039",
+  "severity": "moderate",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0109",
+  "method": "claude_generated"
+}

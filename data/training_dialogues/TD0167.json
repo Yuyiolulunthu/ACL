@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Leo. I'm glad you're here today. How have you been feeling since our last session?",
+      "therapist_move": "opening check-in"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I've been better, I suppose. The nights are still difficult - the insomnia isn't improving much. I keep thinking I should be handling things better by now, but apparently I'm not as resilient as I thought.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I should be stronger than this by now"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "You mention thinking you should be handling things better. That sounds like you're placing certain expectations on yourself about your grief process. Can you tell me more about what 'handling things better' would look like to you?",
+      "therapist_move": "exploring expectations and self-criticism"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Well, logically I know grief takes time, but I see other people who've lost parents and they seem to function normally. Meanwhile, I can barely get through a workday without feeling overwhelmed. My patients probably think their hygienist is falling apart.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Everyone else is stronger than me"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're comparing your internal experience to what you perceive as others' external functioning. I'm curious about this concern that your patients might see you as 'falling apart' - what would it mean to you if they did notice you were struggling?",
+      "therapist_move": "exploring fear of being seen as vulnerable"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I guess it would confirm what I already suspect - that I'm not really cut out for taking care of people when I can't even take care of myself. They trust me with their health, but how can I be reliable when I'm this much of a mess?",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I'm failing everyone who depends on me"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "This idea that you're 'a mess' and unreliable seems to have deep roots for you. I wonder if this connects to earlier experiences in your life - perhaps times when you felt responsible for taking care of others, or when you worried about letting people down?",
+      "therapist_move": "connecting present to past patterns"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "My dad was always... he needed a lot from me growing up. When he'd get overwhelmed with work or money stress, I'd try to help however I could. But it never seemed like enough, and now that he's gone, I keep thinking about all the times I should have done more.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I failed him when he needed me most"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It sounds like you took on the role of caretaker very early, trying to manage your father's emotional needs. And now, even after his death, you're still carrying that burden of feeling like you didn't do enough. What was it like for you as a child to feel responsible for his well-being?",
+      "therapist_move": "exploring childhood role and impact"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Exhausting, honestly. But I told myself that's just what families do - you help each other. Though looking back, I'm not sure how much he was actually able to help me when I needed it. I learned pretty quickly not to ask for things.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "Maybe I was just convenient for him"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "That's a profound realization - that you learned not to ask for things you needed. It sounds like your needs became secondary to managing his emotional state. How do you think this pattern might be showing up in your current relationships, perhaps with your fianc\u00e9?",
+      "therapist_move": "connecting past patterns to current relationships"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Sarah's been incredibly patient, but I can see her getting frustrated sometimes. She keeps asking what she can do to help, but honestly, I don't think there's anything she can do. This is just who I am - someone who breaks down when things get difficult.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "She'll eventually realize I'm too damaged"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I notice you describe yourself as 'someone who breaks down' - as if this is a fixed identity rather than a response to grief and stress. It also sounds like you might be protecting Sarah by not letting her help, perhaps the same way you protected yourself as a child by not asking for what you needed.",
+      "therapist_move": "interpreting defense mechanism and identity"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Maybe, but what if I do let her help and it's still not enough? What if she realizes that this level of need is just... too much? It feels safer to handle it alone, even if I'm not handling it well.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "It's better to push her away than wait for her to leave"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "So there's a familiar pattern here - anticipating rejection and managing it by pulling away first. It's as if you're saying, 'I'll reject myself before you can reject me.' This makes sense given what you experienced with your father, but I wonder what it costs you to live this way.",
+      "therapist_move": "interpreting defensive pattern and its costs"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "The cost is... loneliness, I guess. But at least it's predictable loneliness. I know how to handle being alone with my problems. I'm not sure I know how to handle someone actually sticking around when things get messy.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe they're onto something, but it still feels too risky"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That's a very honest insight - that predictable loneliness feels safer than risking genuine connection. It sounds like part of you might be curious about what it would be like if Sarah really could handle your 'messy' parts, but another part is terrified to find out.",
+      "therapist_move": "acknowledging ambivalence about connection"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Exactly. And the terrified part usually wins because... well, what if I'm right? What if I really am too much to handle? Then I've just confirmed what I've always suspected about myself, and I've hurt someone I care about in the process.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "The evidence keeps pointing to me being fundamentally flawed"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're caught in a painful bind - staying isolated to protect both yourself and Sarah from what you believe is your fundamental 'too muchness.' But I'm wondering if this belief about being 'too much' might actually be an old conclusion you drew as a child about why you couldn't ask for help.",
+      "therapist_move": "reframing childhood conclusions"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I mean, maybe you're right in theory, but it doesn't change how I feel day to day. Even sitting here talking about it, I feel like I'm burdening you with all this negativity. That's probably not what you signed up for when you became a therapist.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "Even my therapist probably finds me draining"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "And there it is again - this assumption that your pain and needs are burdensome, even here in therapy where the explicit purpose is to explore these feelings. I'm curious about your experience of me right now - do I seem burdened or overwhelmed by what you're sharing?",
+      "therapist_move": "examining transference in the moment"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "No, you seem fine, but... that's your job, isn't it? To seem fine regardless of what patients throw at you. I don't think I can really trust that as evidence of anything meaningful about my impact on people.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "They're just professionally obligated to tolerate me"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "That's an understandable way to protect yourself - by dismissing any evidence that contradicts your belief about being too much. As we wrap up today, I want to acknowledge that this work of questioning these deep beliefs about yourself is incredibly difficult, and you've stayed engaged despite your skepticism.",
+      "therapist_move": "validating resistance while summarizing"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I suppose I'm here, which is something. Though I'm still not convinced talking about all this is going to change anything fundamental about who I am. Some people are just built to handle life better than others.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "This feels pointless but I guess I'll keep coming"
+    }
+  ],
+  "persona_id": "P017",
+  "severity": "moderate",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0167",
+  "method": "claude_generated"
+}

@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Jennifer. I'm glad you're here today. How are you feeling right now, coming into this session?",
+      "therapist_move": "opening rapport building"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here because my doctor said I had to be. I don't really see the point.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "Another person trying to fix me when nothing can be fixed"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I can hear that you're feeling skeptical about being here, and that makes sense. It's completely normal to feel uncertain about therapy, especially when it wasn't your choice to start. Can you tell me a bit about what's been going on for you lately?",
+      "therapist_move": "empathic validation"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Everything's falling apart. Got diagnosed with lupus last month... my husband died two years ago. I can barely function.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Why am I even bothering to explain this"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds incredibly overwhelming - losing your husband and now facing a chronic illness diagnosis. Those are both major life changes that would be difficult for anyone to handle. When you say you can barely function, what does that look like day to day?",
+      "therapist_move": "empathic reflection and exploration"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I don't sleep. Don't eat much. Work is... I make mistakes constantly now. I'm probably going to get fired.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I'm just confirming what a failure I am"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're really struggling with basic daily activities and you're worried about your job performance. When you think about making mistakes at work, what thoughts go through your mind?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "That I'm useless. That I can't handle anything anymore. Everyone can see I'm falling apart.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "At least I'm being honest about how pathetic I am"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "Those thoughts sound very painful and harsh. When you tell yourself you're useless and can't handle anything, how does that affect how you feel and what you do throughout the day?",
+      "therapist_move": "exploring thought-feeling-behavior connection"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I just... give up. Why try when I know I'll mess it up anyway?",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 3,
+        "engagement": 4
+      },
+      "internal_thought": "They're going to tell me I'm wrong but I know I'm not"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "So these thoughts about being useless lead to giving up, which then might actually make things harder. I'm wondering - before your husband passed away and before your diagnosis, were there times when you felt capable or handled challenges successfully?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Maybe... but that was different. I had help then. Now I'm completely alone and broken.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "They don't understand that everything has changed"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I can see how losing that support feels devastating. Let's look at this thought 'I'm completely alone and broken' - what evidence do you have that supports this idea, and what evidence might challenge it?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "What evidence? I can't even get out of bed most days. I'm here because a doctor forced me. That's pretty broken.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "They're trying to make me see things differently but the facts are the facts"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You mentioned that you're still going to work, even though it's difficult. You also made it here today. Those might be small things, but they suggest you're still trying despite how hard everything feels. What do you think about that?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I go to work because I need money. I'm here because I had to come. That's not strength, that's just... survival.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "They're trying to make nothing into something"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Survival can actually require tremendous strength, especially when you're grieving and dealing with illness. I wonder if we could try a small behavioral experiment - maybe identifying one small activity that used to give you any sense of accomplishment or connection?",
+      "therapist_move": "behavioral activation suggestion"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Nothing gives me that anymore. I used to... we used to cook together. But I can't even look at the kitchen now.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "Even talking about this hurts too much"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That sounds like a very meaningful activity you shared, and it makes complete sense that the kitchen would feel too painful right now. What about something much smaller - maybe just making a cup of tea or organizing one small drawer?",
+      "therapist_move": "behavioral activation modification"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess... but what's the point? It won't change anything.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe they mean well but this feels pointless"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "You're right that one small action won't change everything. But sometimes when we're in deep pain, we need to start with tiny steps. Could we talk about what you'd be willing to try this week, even if it feels pointless?",
+      "therapist_move": "collaborative goal setting"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I already know I'll forget or just not do it. I always let people down.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Why are they even bothering when I'm just going to disappoint them too"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "I hear that you're predicting you'll fail before you even try. That's a very common pattern when someone is depressed. For now, let's just say we'll check in next week about how things went, with no pressure or judgment. Does that seem manageable?",
+      "therapist_move": "normalizing and planning follow-up"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I suppose. But don't expect much.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "At least they're not expecting miracles"
+    }
+  ],
+  "persona_id": "P002",
+  "severity": "severe",
+  "therapist_orientation": "cbt",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0285",
+  "method": "claude_generated"
+}

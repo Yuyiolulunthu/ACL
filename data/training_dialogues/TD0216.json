@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Maria. Thank you for coming in today. I know it can be difficult to make that first step. How are you feeling right now, being here?",
+      "therapist_move": "rapport building"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here. That's about all I can say.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "I don't even know why I bothered coming"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I can hear that even being here took effort. That's actually quite significant. Can you tell me what brought you to seek therapy at this time?",
+      "therapist_move": "validation and assessment"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My daughter made me. Said I needed help. I don't know if this will do any good.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "She's probably right that I'm hopeless"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like your daughter cares about you and is concerned. What's been happening in your life that led her to suggest therapy?",
+      "therapist_move": "exploring precipitating factors"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "The kids are gone. Both at college now. House is empty. I'm... empty.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "There's nothing left of me without them"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "That's a major life transition - when children leave home, it can feel like losing a central part of your identity. You mentioned feeling empty. What thoughts go through your mind during those quiet moments at home?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "That I failed them. That I wasn't a good enough mother or they wouldn't have been so eager to leave.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "I drove them away just like everyone else"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "Those are some very painful thoughts. Let's examine that idea - that children going to college means their parents failed them. What evidence do you have that supports this belief?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "They couldn't wait to get out of here. They barely call.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "See, even the therapist will realize I'm right about this"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I hear you interpreting their behavior as rejection. But let's consider - is it possible there are other explanations for why college students might not call home frequently? What was your experience when you first left home?",
+      "therapist_move": "examining evidence and alternative perspectives"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I don't remember. That was different anyway.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "I don't want to think about the past"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I notice you shifted away from that topic. That's okay. Let's focus on the present. When you're alone in the house and these thoughts come up about being a failure, what do you typically do?",
+      "therapist_move": "behavioral assessment"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I just sit there. Sometimes I go to bed even when it's still light out. There's no point in staying up.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "Why would I want to be awake for this emptiness"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're withdrawing and isolating when you feel worst. This is actually very common in depression, but it often makes the feelings stronger. What if we tried one small activity this week - maybe a 10-minute walk outside?",
+      "therapist_move": "behavioral activation suggestion"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I don't see the point. What's a walk going to do? Fix everything? I doubt it.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "Another useless suggestion that won't change anything"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You're right that a walk won't fix everything - depression is much more complex than that. But sometimes small changes in our behavior can create small shifts in how we feel. Would you be willing to try it as an experiment, not to cure anything, but just to see what happens?",
+      "therapist_move": "reframing and collaborative approach"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I guess I could try. But I already know it won't help. Nothing really helps.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I'll go through the motions but it's pointless"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I hear your skepticism, and that's completely understandable given how you've been feeling. Let's plan to meet again next week and you can tell me how the experiment went. Even if nothing changes, we'll have learned something useful about your experience.",
+      "therapist_move": "planning and normalization"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Okay. Same time next week I guess.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "Another week of this emptiness to get through"
+    }
+  ],
+  "persona_id": "P045",
+  "severity": "severe",
+  "therapist_orientation": "cbt",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0216",
+  "method": "claude_generated"
+}

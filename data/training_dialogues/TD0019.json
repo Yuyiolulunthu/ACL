@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Aaliyah. I'm glad you decided to come in today. How are you feeling about being here?",
+      "therapist_move": "establishing rapport"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I guess I'm okay with it, though I'm not really sure what I'm supposed to say. My mom keeps telling me I need to talk to someone, and I suppose she's probably right, but I've never done this before. I mean, I don't even know if I'm the kind of person who can be helped by therapy.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "I'm already failing at this and we just started"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like there's a part of you that's curious about therapy, even though another part feels uncertain about whether it will work for you. That ambivalence makes sense - starting something new can feel vulnerable. What's been happening in your life that led your mother to suggest this?",
+      "therapist_move": "exploring motivations"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Well, my dad passed away last year, and I guess I haven't been handling it very well. I mean, I thought I was doing fine at first, but then everything just started falling apart. I can't sleep, I don't want to go out anywhere, and I've been calling in sick to work more than I should. My mom says I'm not the same person I used to be, but honestly, I don't think I was ever that great to begin with.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "She's going to realize I'm just broken and can't be fixed"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "Losing a parent is one of the most profound losses we can experience. It sounds like the grief has been affecting many areas of your life. When you say you don't think you were ever 'that great to begin with,' I'm curious about what that means to you. How did you see yourself before your father's death?",
+      "therapist_move": "exploring self-concept"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I don't know, I guess I always felt like I was just getting by. I've never been particularly successful or special - I'm 38 and still living with my parents, working at a warehouse job that doesn't mean anything. Even before dad died, I felt like I was disappointing everyone. Now it's just more obvious how useless I am because I can't even handle basic things anymore.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "I'm proving her point about how pathetic I am"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I notice how harshly you speak about yourself - 'useless,' 'disappointing,' 'pathetic.' These are very strong words. I'm wondering if this critical voice inside you might have developed earlier in your life. What was it like growing up in your family? How did your parents relate to you?",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "My parents were... they tried their best, I suppose. Dad was always working, and mom was stressed about money and everything else. I was a shy kid, always getting anxious about school and social situations. I remember feeling like I was always in the way or causing problems. When I struggled with things, they'd get frustrated, and I learned pretty quickly that it was better to just keep my problems to myself rather than burden them with more stress.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "I shouldn't be talking about them like this - they had their own problems"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "So you learned very early that your feelings and struggles were burdens to others. That's a heavy lesson for a child to carry. I can see how that might have shaped the way you see yourself now - always questioning your worth, always assuming you're too much for people. How do you think that pattern has played out in your relationships as an adult?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I guess I've never really had many close relationships. I mean, I've dated a few people over the years, but it never lasts long. I always assume they're going to get tired of me eventually, so I kind of pull back before they can reject me. It's like I'm protecting myself, but then I end up alone anyway. After dad died, I realized I don't really have anyone I can talk to about important things - I've spent so much time keeping people at arm's length.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "This just proves that I'm destined to be alone"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "It sounds like you've developed a protective strategy - pulling away before others can leave you - but it's also creating the very isolation you're trying to avoid. This pattern of expecting abandonment and then acting in ways that bring it about is something we call a self-fulfilling prophecy. What do you think about that observation?",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I mean, that makes sense logically, but I don't think I really have a choice in the matter. It's not like I can just decide to trust people and suddenly everything will be different. People have disappointed me before, and I know they will again. Maybe I am creating some of my own problems, but at least when I push people away, I know what to expect. The alternative feels too risky, and honestly, I don't think I'm worth the effort anyway.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "She's trying to make this my fault, but she doesn't understand how dangerous it is to hope"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I hear you saying that pushing people away feels safer, even though it's painful. There's a part of you that would rather control the disappointment than risk being surprised by it. But I'm also hearing something else - this deep belief that you're 'not worth the effort.' I wonder if that belief is so strong that it makes it almost impossible to imagine someone choosing to stay with you through difficulties.",
+      "therapist_move": "exploring core beliefs"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Yeah, I guess that's exactly it. I can't imagine why anyone would want to stick around when things get hard. I look at myself and I see someone who's anxious, depressed, living with her parents at almost 40, working a dead-end job. What's appealing about that? Even my dad, who loved me, he's gone now. Nothing good stays in my life, so why would I expect people to be any different?",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Even saying this out loud just confirms how hopeless I am"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You've connected your father's death to this belief that nothing good lasts. His death wasn't a choice - it wasn't him leaving you because you weren't worth staying for. But I can see how losing him might have reinforced this painful belief that you're destined to end up alone. What was your relationship with your father like?",
+      "therapist_move": "exploring past relationships"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Dad was... he was the one person who seemed to really get me. He was quiet like me, and he never made me feel bad for being anxious or shy. When I had panic attacks as a teenager, he would just sit with me until they passed. He never tried to fix me or tell me to get over it. But now he's gone, and I keep thinking that maybe if I had been a better daughter, spent more time with him, he would have taken better care of his health and still be here.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "I failed the one person who actually cared about me"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "It sounds like your father was a source of unconditional acceptance for you - someone who could be with you in your anxiety without trying to change you. Losing that kind of relationship is devastating. But I'm struck by how you're taking responsibility for his death, as if your love could have somehow prevented it. That's an enormous burden to carry.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I know logically that his heart attack wasn't my fault, but I can't shake the feeling that I should have done something differently. Maybe called more, visited more, encouraged him to see doctors more regularly. I keep going over all the ways I failed him, and it just reinforces this feeling that I ruin everything I touch. Even in here, talking to you, I feel like I'm just complaining and wasting your time when you could be helping someone who actually has a chance of getting better.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "I'm even failing at therapy by being too negative"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I notice that even here, in this moment, you're worried about being too much, about wasting my time. This pattern of assuming you're a burden runs very deep, doesn't it? We're going to need to explore this more in our future sessions. For today, I want you to know that your pain is real and valid, and you deserve support as you navigate this grief and these long-standing beliefs about yourself.",
+      "therapist_move": "validation and treatment planning"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I appreciate you saying that, but honestly, I'm not sure I believe it yet. I mean, I'll keep coming if you think it might help, but I can't promise I'll be a good patient. I have a hard time imagining that talking about all this will actually change anything fundamental about who I am or how my life works. But I guess my mom will be happy that I'm trying, even if it doesn't lead anywhere meaningful.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "At least I can say I tried when this inevitably doesn't work"
+    }
+  ],
+  "persona_id": "P046",
+  "severity": "mild",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0019",
+  "method": "claude_generated"
+}

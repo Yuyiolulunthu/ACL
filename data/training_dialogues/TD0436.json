@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Ahmed. I'm glad you made it in today. How are you feeling as we begin our session?",
+      "therapist_move": "opening assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here. That's about all I can say.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 1
+      },
+      "internal_thought": "Same routine, different day. Nothing will change anyway."
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I notice you sound quite low today. Can you tell me what's been going on for you since our last session?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Same as always. Work, sleep, repeat. Nothing changes.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "Why do they keep asking when they know nothing ever gets better?"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds exhausting - feeling stuck in that cycle. I'm wondering about your relationship with Sarah. How have things been between you two lately?",
+      "therapist_move": "exploring relationships"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "She's... she's trying. But I know I'm dragging her down. She deserves better than this.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "I'm poison to everyone around me. She'll figure it out eventually."
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You say she deserves better - that suggests you see yourself as somehow inadequate or harmful to her. I'm curious about where this belief about yourself comes from.",
+      "therapist_move": "exploring unconscious beliefs"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "It's just true. Look at me. Can't even function properly since... since dad died.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Everything fell apart after that and I can't put it back together."
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "Your father's death was a profound loss, Ahmed. I wonder if there's something about how you experienced that loss that connects to these feelings about not being good enough for Sarah.",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I don't know. Maybe. I just... I couldn't even help him when he was sick.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "I failed him completely. What kind of son does that make me?"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "It sounds like you carry a lot of guilt about your father's illness. Tell me more about what you mean by not being able to help him.",
+      "therapist_move": "exploring guilt and responsibility"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "He needed me and I was useless. Just like always.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "I let him down when it mattered most. I let everyone down."
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "That word 'useless' - it's quite harsh. I'm wondering if this is how you've felt about yourself for a long time, perhaps even before your father became ill.",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Does it matter? Nothing I do makes a difference anyway.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "Why are we digging into this? It won't change anything."
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I notice when we get close to examining these feelings, you pull back. It's like there's a part of you that protects against looking too closely at the pain.",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "What's the point? Talking doesn't bring him back.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 1
+      },
+      "internal_thought": "I don't want to go there. It just makes everything worse."
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You're right - talking won't bring him back. But perhaps it might help you understand why you're so convinced you're destined to disappoint everyone you care about, including Sarah.",
+      "therapist_move": "connecting patterns across relationships"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Because that's what I do. I disappoint people.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "It's just who I am. There's no changing that."
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "We're going to need to stop for today, but I want you to know that this belief you have - that you inevitably disappoint people - this is something we can continue to explore. There's more to understand here.",
+      "therapist_move": "summarizing and planning"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "If you say so.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 1
+      },
+      "internal_thought": "Same time next week for more of the same. Nothing will change."
+    }
+  ],
+  "persona_id": "P042",
+  "severity": "severe",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0436",
+  "method": "claude_generated"
+}

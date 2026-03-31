@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Olivia. Thank you for coming in today. I'm wondering how you're feeling right now, in this moment.",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Fine, I guess. Just tired.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "Why are they asking? I shouldn't even be here taking up their time"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I can hear the tiredness in your voice. It sounds like it's been a difficult time for you lately.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Everything's just... falling apart. The money problems aren't going anywhere.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "I shouldn't be complaining, other people have it worse"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds incredibly overwhelming - feeling like everything is falling apart, especially with the financial stress you're carrying. What's that been like for you?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "It's my fault we're in this mess. I should've seen it coming.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "Of course it's my fault, I mess everything up"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I hear you placing a lot of responsibility on yourself. It sounds like you're carrying a heavy burden of blame. Can you tell me more about what makes you feel it's your fault?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I don't know... just should've done better.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "They wouldn't understand, everyone else manages fine"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It sounds like there's a part of you that has very high expectations for yourself - that you 'should have' done better. I'm curious about what 'better' looks like in your mind.",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Just... not screw things up like I always do. Other people don't have these problems.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Here I go again, making excuses when I should just handle things"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "There's such pain in what you're sharing - this feeling that you're different, that you're the one who screws things up while others manage fine. That must feel very lonely.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I don't need pity.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "They're just being nice because it's their job"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I appreciate you letting me know that. It wasn't pity I was offering, but I can understand how it might have felt that way. What would be more helpful for you right now?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Nothing helps. That's the problem.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "Nothing ever changes no matter what I do"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "That feeling of 'nothing helps' sounds exhausting - like you've been trying and trying, and nothing seems to make a difference. Is that what it's been like?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Why keep trying when it just makes things worse?",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "I should just stop bothering everyone and accept this is how things are"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "There's such despair in that question - this feeling that trying might actually make things worse rather than better. That must be an incredibly difficult place to be.",
+      "therapist_move": "sitting with silence"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "My husband... he tries to help but I just drag him down too.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "He'd be better off without me being such a burden"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "It sounds like you care deeply about your husband, and there's worry there about how your struggles might be affecting him. What's it like to carry that concern along with everything else?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "He deserves better than this mess.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "I don't deserve good things, and he doesn't deserve to be stuck with me"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I can see how much pain you're in, Olivia. The way you see yourself right now - as a mess, as someone who drags others down - that's causing you tremendous suffering. Our time is almost up for today, but I want you to know that what you've shared takes courage.",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I guess. Same time next week?",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "I don't know why I keep coming here, nothing's going to change"
+    }
+  ],
+  "persona_id": "P027",
+  "severity": "severe",
+  "therapist_orientation": "person_centered",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0081",
+  "method": "claude_generated"
+}

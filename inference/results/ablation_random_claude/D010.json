@@ -1,0 +1,152 @@
+{
+  "method": "ablation_random",
+  "generator": "claude",
+  "dialogue_id": "D010",
+  "persona_id": "P016",
+  "severity": "mild",
+  "turns": [
+    {
+      "turn_id": 1,
+      "therapist_utterance": "Hello Rachel. I'm glad you decided to come in today. How are you feeling right now, in this moment?",
+      "patient_response": "*shifts uncomfortably in chair and avoids eye contact*\n\nI'm here, aren't I? That's about all I can manage right now. \n\n*glances up briefly then looks away*\n\nLook, I know you're going to ask me to rate my feelings or tell you what's going on in my head, but honestly? I feel like I'm just going through the motions. Same as always.\n\n*crosses arms*\n\nMy principal basically made it clear that the \"employee assistance program\" wasn't really optional if I wanted to keep my job, so... here we are.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 3,
+      "therapist_utterance": "It sounds like part of you is willing to be here, even though another part feels uncertain about whether this will be helpful. That takes courage, to show up even when you're not sure.",
+      "patient_response": "*face crumples slightly before I catch myself and look away*\n\nCourage? That's... that's not what this is.\n\n*voice becomes quieter, more strained*\n\nI'm here because I'm falling apart and everyone can see it. My students, my colleagues... I used to be good at hiding it, you know? But now I can barely get through a day without feeling like I'm drowning.\n\n*wraps arms tighter around myself*\n\nThere's this... this emptiness inside me that just swallows everything. I wake up and it's there. I go to bed and it's there. I try to teach these kids about literature and life and hope, but I feel like such a fraud because I don't... I don't feel any of those things anymore.\n\n*voice breaks slightly*\n\nThe worst part is watching everyone else just... live. Like it's easy. Like happiness is this thing that just happens to people. And I'm standing on the outside looking in, wondering what's so fundamentally broken in me that I can't have that.\n\n*quickly wipes at eyes*\n\nSo no, it's not courage. It's desperation.",
+      "strategy_selected": "emotional_expression",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 5,
+      "therapist_utterance": "That sounds really painful, Rachel. You hoped for something different with the move, and instead you're feeling like it confirmed some difficult beliefs about yourself. Can you tell me more about what it's been like for you in this new city?",
+      "patient_response": "*stiffens and looks confused*\n\nWait, what? What move? I... I didn't move anywhere. I've been teaching at the same school for three years.\n\n*rubs forehead, looking frustrated*\n\nGod, I can't even... I can't even keep a simple conversation straight. This is exactly what I'm talking about - I'm losing it.\n\n*voice becomes more agitated*\n\nI keep thinking about last Tuesday. Over and over. There was this moment in my AP Lit class where we were discussing \"The Great Gatsby\" and this kid, Marcus, he made this really insightful comment about the green light symbolism. And instead of encouraging him, I just... I snapped. Told him he was overthinking it.\n\n*starts speaking faster, more urgently*\n\nI saw his face just fall. And I knew I should apologize, I knew I should tell him he was right, that it was a brilliant observation. But I just... I couldn't. I just kept going with the lesson like nothing happened.\n\n*hands clench into fists*\n\nI keep replaying it. What I should have said. How I could have handled it differently. I ruined that moment for him, probably made him think twice about participating again. Just like I ruin everything else.\n\n*voice cracks*\n\nI should have been better. I should have been the teacher he deserved",
+      "strategy_selected": "rumination",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 7,
+      "therapist_utterance": "That loneliness sounds really hard to carry, especially when you're in a new environment where you were hoping to build connections. It makes sense that eating lunch alone and feeling like an outsider would be difficult.",
+      "patient_response": "*looks up with a sharp, confused expression*\n\nWhat are you talking about? I'm not... I didn't say anything about eating lunch alone or being in a new environment. Are you even listening to me?\n\n*voice becomes flat and distant*\n\nWhatever. I'm tired.\n\n*slumps back in chair and stares at the floor*",
+      "strategy_selected": "minimal_response",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 9,
+      "therapist_utterance": "I hear you making sense of these painful experiences by turning them inward, blaming yourself. That must feel heavy, carrying that belief that there's something fundamentally wrong with you. What does that feel like, to carry that?",
+      "patient_response": "*lets out a bitter laugh*\n\nOf course you'd say that. \"Turning them inward.\" Like this is just some... some cognitive distortion I can think my way out of.\n\n*looks up with eyes narrowed*\n\nYou want to know what it feels like? It feels like the truth. It feels like finally seeing clearly instead of lying to myself.\n\n*voice becomes sharper*\n\nYou're sitting there with your degree and your theories, probably thinking \"Oh, here's another depressed person who just needs to reframe their thoughts.\" But what if I'm not wrong? What if I really am the problem?\n\n*leans forward slightly*\n\nMarcus isn't the first student I've let down. My ex-boyfriend didn't leave because of \"communication issues\" - he left because being around me was exhausting. My friends from college don't call anymore because I'm a black hole of negativity.\n\n*voice cracks but stays defensive*\n\nSo when you ask me what it \"feels like\" to believe there's something wrong with me... it feels like accepting reality. It feels like stopping the pretense that I'm going to magically become someone worth caring about.\n\n*sits back, arms crossed*\n\nAnd now you're going to tell me that's \"the depression talking,\" right? Like that makes it less true.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 11,
+      "therapist_utterance": "You're describing something really complex - this cycle where your fear of not being worth knowing might influence how you interact, which then seems to confirm your worst fears about yourself. That sounds incredibly draining.",
+      "patient_response": "*face hardens, jaw clenching*\n\nStop. Just... stop with the psychobabble.\n\n*voice becomes cold and bitter*\n\nYou're making it sound like some neat little pattern we can just identify and fix. Like I'm some puzzle you can solve in your little therapy hour.\n\n*stands up abruptly, pacing*\n\nI'm not \"afraid\" of not being worth knowing - I KNOW I'm not worth knowing. There's a difference. And it's not some self-fulfilling prophecy or whatever textbook term you want to slap on it.\n\n*whirls around to face therapist*\n\nI push people away because that's what broken people do. Because deep down, even when I try to be normal, even when I try to be the person they want me to be, the real me always comes out eventually. The bitter, empty, pathetic me.\n\n*voice breaks slightly but stays angry*\n\nMy ex used to say I was \"emotionally unavailable.\" My mother says I'm \"difficult.\" My students probably think I'm just another burned-out teacher who hates her job.\n\n*sits back down heavily*\n\nThey're all right. So forgive me if I don't want to sit here and pretend this is some fixable cycle. Sometimes people are just... damaged goods. Sometimes the truth is ugly.\n\n*looks away*\n\nAnd I'm tired",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 13,
+      "therapist_utterance": "You're right that understanding alone doesn't take away the pain of those lonely evenings. It sounds like you're feeling frustrated that insight isn't enough to change how isolated you feel. That makes complete sense.",
+      "patient_response": "*stares blankly, then shakes head slowly*\n\nWhat lonely evenings? What are you... \n\n*voice becomes strained and confused*\n\nI don't understand what you're hearing. I'm talking about Marcus. About how I destroyed that moment in class. About how I keep thinking about it, over and over.\n\n*starts speaking faster, agitated*\n\nI should have said \"That's brilliant, Marcus. Tell us more about what you see in that symbolism.\" I should have smiled at him. I should have written his comment on the board so everyone could see how smart he is. But instead I just... I crushed him.\n\n*hands start trembling slightly*\n\nAnd now I can't stop thinking about it. It's been five days and I keep seeing his face. The way his shoulders dropped. The way he didn't raise his hand for the rest of the week.\n\n*voice becomes desperate*\n\nI could have been better. I could have been the teacher who changes a kid's life instead of the one who makes him doubt himself. But I wasn't. I'm never good enough when it matters.\n\n*looks directly at therapist with frustration*\n\nWhy do you keep talking about things I didn't say? Can't you see I'm stuck? I'm trapped in this moment and I can't get out of it. I can't stop replaying what I should have done differently.",
+      "strategy_selected": "rumination",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 15,
+      "therapist_utterance": "It sounds like you're comparing your inner struggle to what appears to be others' ease with relationships, and that comparison feels really painful. You're asking yourself 'what's wrong with me' - that question seems to carry a lot of weight.",
+      "patient_response": "*stops mid-breath, staring at you with growing frustration*\n\nAre you... are you even in the same room as me right now? What relationships? What comparisons? \n\n*voice rises, becoming more agitated*\n\nI'm talking about Marcus! About my student! About how I failed him in that one moment and I can't stop thinking about it!\n\n*stands up again, pacing frantically*\n\nYou keep responding to things I'm not saying. It's like you're having a conversation with someone else entirely. \n\n*stops pacing, voice breaking*\n\nDo you know how crazy that makes me feel? I'm sitting here pouring out this thing that's eating me alive about Marcus, about how I let him down, and you're talking about... about relationships and comparisons and lonely evenings I never mentioned.\n\n*sits down heavily, putting head in hands*\n\nMaybe this is it. Maybe this is proof that I really am losing it. Maybe I can't even communicate properly anymore. Maybe the words coming out of my mouth aren't the words you're hearing.\n\n*looks up with desperate confusion*\n\nAm I making any sense at all? Because right now I feel like I'm screaming underwater and no one can hear me. And if I can't even get through to my therapist, then what hope do I have with anyone else?\n\n*voice becomes small and lost*\n\nI just...",
+      "strategy_selected": "emotional_expression",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 17,
+      "therapist_utterance": "I can hear how much pain is in that conclusion - that maybe you're just 'meant to be alone.' That sounds like a way of protecting yourself from more disappointment, but also like it comes with its own kind of hurt.",
+      "patient_response": "*stares at you for a long moment, then lets out a harsh, exhausted laugh*\n\nI don't know what you're hearing, but it's not what I'm saying.\n\n*slumps back in chair, all fight suddenly gone*\n\nFine. Whatever.",
+      "strategy_selected": "minimal_response",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 19,
+      "therapist_utterance": "It makes sense that you'd want to protect yourself from more disappointment. Hoping and then being let down can feel more painful than not hoping at all. And yet, here you are, sitting in this room with me. What brought you here today?",
+      "patient_response": "*looks up with a mix of exhaustion and irritation*\n\nWhat brought me here? You want to know what brought me here?\n\n*voice flat and tired*\n\nMy principal. Dr. Henderson. She \"strongly suggested\" I talk to someone after I... after the incident with Marcus got reported to her.\n\n*shifts uncomfortably*\n\nApparently when a student's parent calls concerned about their kid suddenly hating English class, and when that kid specifically mentions feeling \"stupid\" after something their teacher said, well... that gets attention.\n\n*rubs temples*\n\nSo here I am. Mandatory wellness check or whatever corporate speak they're using these days. Because God forbid a teacher has a bad moment - we have to be perfect little inspiration machines 24/7.\n\n*looks directly at you with bitter resignation*\n\nI'm here because I have to be here. Because if I don't do my time in therapy, it goes in my file. Because I need this job, even though I'm apparently terrible at it.\n\n*voice becomes quieter, more defeated*\n\nSo no, I'm not here because I'm hopeful about anything. I'm here because I don't have a choice. Just like everything else in my life lately.",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 21,
+      "therapist_utterance": "So there's a part of you that your rational mind calls 'stupid,' but that still brought you here today. That part that still has some hope, even when the rest of you feels certain nothing will change. I'm grateful that part of you exists, and that it brought you here to share this with me.",
+      "patient_response": "*face hardens, pulls back physically*\n\nNo. Stop.\n\n*voice becomes sharp and defensive*\n\nYou're doing it again. You're not listening. I just told you I'm here because my boss made me come. There's no \"hopeful part\" - there's a woman who needs her paycheck.\n\n*stands up abruptly*\n\nAnd don't... don't you dare try to make this into some beautiful metaphor about hidden hope. I'm not your inspiration story. I'm not your breakthrough case.\n\n*starts moving toward the door*\n\nYou know what? Maybe we should just... maybe this session should end early. I'll tell Dr. Henderson I came, I'll get my attendance slip or whatever, and we can both move on with our lives.\n\n*pauses at the door, hand on handle*\n\nI don't need you to be \"grateful\" for parts of me that don't exist. I don't need you to find meaning in my mandatory compliance. \n\n*voice cracks slightly*\n\nI just need to get through this hour so I can go home and grade papers and pretend I didn't completely mess up a kid's relationship with literature.\n\n*doesn't actually leave, but stays by the door*\n\nCan we just... can we just talk about normal therapy things? Like coping strategies or whatever?",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 3,
+        "defensiveness": 8,
+        "engagement": 4
+      }
+    }
+  ]
+}

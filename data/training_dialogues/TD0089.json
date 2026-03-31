@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good afternoon, Grace. I'm glad you could make it in today. How are you feeling right now, sitting here with me?",
+      "therapist_move": "establishing rapport"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I suppose that's something. Though honestly, I'm not sure why I came. I keep telling myself maybe this will help, but deep down I know it probably won't. Nothing really changes for me, you know? I go through the motions but everything just stays the same.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 6,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I'm already doubting this will work, just like everything else in my life"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear that sense of going through the motions, and yet you did choose to come today despite your doubts. That suggests something in you is still reaching out, even if it feels futile. Tell me, when you say nothing changes, what does that look like in your daily life?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Well, I go to work at the bank, come home, see my kids when it's my custody days. But it all feels so mechanical. Like I'm watching someone else live my life. I used to enjoy things - reading, gardening, even just talking with friends. Now I do these things because I'm supposed to, but there's no joy in any of it. It's like the color has been drained out of everything.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "At least I can still describe what's wrong, even if I can't fix it"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That image of color being drained out - that's a powerful way to describe what you're experiencing. It sounds like there's a part of you that remembers what it felt like when things had color. When did you first notice this draining beginning?",
+      "therapist_move": "exploring timeline"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I think it started after... well, after I lost the baby. That was about eight months ago. My ex-husband and I, we were trying to work things out, and when I got pregnant, I thought maybe this was our second chance. But then I miscarried at twelve weeks, and he just... pulled away again. I guess I should have known better than to hope for something good.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 7
+      },
+      "internal_thought": "I'm sharing something real, but I know how this story ends - badly"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "That's an enormous loss, Grace - not just the baby, but also the hope for your marriage that came with the pregnancy. I'm curious about your phrase 'I should have known better than to hope.' What does hope mean to you, and what happens when you allow yourself to feel it?",
+      "therapist_move": "exploring unconscious patterns"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Hope feels dangerous. Every time I've hoped for something good, it gets taken away. When I was younger, I hoped my parents would stop fighting and stay together - they divorced when I was ten. I hoped my first marriage would work - it didn't. I hoped this pregnancy would bring us back together, and look how that ended. It's like I'm cursed or something. Maybe it's better to just expect the worst.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "See? Every time I open up, it just confirms how broken everything is"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I'm hearing a pattern where hope becomes associated with disappointment and loss. It makes sense that you'd want to protect yourself from that pain. But I wonder - what was it like for that ten-year-old girl when her parents divorced? How did she make sense of that?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I remember thinking it was my fault somehow. Like if I had been a better daughter, maybe they would have stayed together. I used to clean my room obsessively, trying to be perfect. I still do that actually - everything has to be just so, or I feel like something terrible will happen. But even when I do everything right, bad things still happen. So what's the point?",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "I'm telling her about my OCD patterns, but it just proves how messed up I am"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "That little girl created a very understandable strategy - if I can just be perfect enough, I can prevent bad things from happening. But that's an enormous burden for a child to carry, and it sounds like you're still carrying it. What do you think would happen if you weren't perfect?",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Everything would fall apart. I mean, it already is falling apart even with all my efforts, but at least I know I tried. If I stopped trying to control things, stopped organizing everything perfectly, then when things go wrong I'd have no one to blame but myself. At least this way I can say I did everything I could. Though I guess that doesn't really matter since nothing good lasts anyway.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "She's making me think about this, but it's just confirming how trapped I am"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "So perfectionism becomes both a way to try to control outcomes and a way to avoid self-blame when things go wrong. It's like you're trying to build a fortress against disappointment, but the fortress itself has become a prison. What do you imagine I'm thinking about you as you share this with me?",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Probably that I'm pathetic. That I should just get over it and move on. That's what everyone thinks, isn't it? My ex-husband certainly did - he said I was dwelling on things too much. Maybe you're thinking about how to fix me, but I'm not sure I can be fixed. I've been broken for so long, I don't even remember what whole feels like anymore.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 4
+      },
+      "internal_thought": "She's probably judging me just like everyone else does"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "Actually, what I'm thinking is how much courage it takes to keep functioning and caring for your children while carrying this much pain. I'm not thinking about fixing you - I'm thinking about understanding how you've survived all these losses. But I notice you immediately assumed I'd judge you harshly. Does that happen often in relationships?",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I suppose I do assume people will leave eventually. It's easier to expect it than to be surprised by it. With my divorce, with friends who've drifted away, even with my kids sometimes - I worry they prefer their dad's house because it's more fun there. I can't compete with someone who doesn't carry all this heaviness around. Maybe I push people away before they can hurt me.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "I'm being honest, but it just confirms how I sabotage everything good"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That's a profound insight - that you might push people away as protection against being left. It's like you're trying to control the timing of the inevitable disappointment. But what if that very protection is creating some of what you fear? How do you think your children experience your 'heaviness'?",
+      "therapist_move": "identifying patterns across relationships"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "They probably see me as the sad mom who doesn't laugh much anymore. I try to be present for them, but I know I'm not the same as I used to be. Before everything fell apart, I used to be more spontaneous, more playful. Now I feel like I'm just going through the motions of motherhood. They deserve better than what I can give them right now.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 7
+      },
+      "internal_thought": "Even talking about my kids just reminds me of how I'm failing them too"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I hear how much you love your children in your concern for them. The fact that you worry about not being enough shows how much you care. As we wrap up today, I'm wondering what it was like to share these difficult feelings with me. Did anything feel different about putting words to these experiences?",
+      "therapist_move": "summarizing and processing"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "It felt strange to say it all out loud. Part of me feels a tiny bit lighter, like maybe I'm not completely crazy for feeling this way. But mostly I just feel tired now, like talking about it made it all more real somehow. I suppose I should schedule another appointment, though I'm not convinced anything will really change. That's just how things are for me - nothing good lasts.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Maybe talking helped a little, but I can't let myself believe it will actually make a difference"
+    }
+  ],
+  "persona_id": "P006",
+  "severity": "mild",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0089",
+  "method": "claude_generated"
+}

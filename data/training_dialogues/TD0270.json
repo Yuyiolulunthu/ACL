@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Wei. Thank you for coming in today. I know it's not easy to be here. How are you feeling right now, in this moment?",
+      "therapist_move": "opening assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Fine.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 9,
+        "engagement": 3
+      },
+      "internal_thought": "I don't want to be here. This is pointless."
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear you say 'fine,' but I'm noticing you seem pretty tired. It takes courage to show up when you're struggling. Can you tell me what brought you to seek therapy at this time?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My sister made me come. Said I need help.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "She doesn't understand either. Nobody does."
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "So your sister is concerned about you. That suggests she cares. What do you think she's noticing that made her feel you might benefit from support?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I don't know. Maybe because I can't get out of bed most days. Can't take care of my kid properly.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "I'm failing at everything. Even basic parenting."
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "That sounds incredibly difficult - being a parent when you're struggling to get through each day. You mentioned not being able to take care of your child properly. Can you help me understand what that looks like?",
+      "therapist_move": "exploring automatic thoughts"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I just... I can't do anything right. My friend used to help with babysitting. Now he's gone and I'm on my own.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Everything falls apart when people leave. I should have expected this."
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "Your friend moving away was a significant loss for you. It sounds like he provided important support, especially with childcare. When you say 'I can't do anything right,' what specific thoughts go through your mind?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "That I'm a terrible father. That my kid deserves better than me.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "It's true though. Look at me - can't even hold a conversation."
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "Those are very painful thoughts to carry. When you have the thought 'I'm a terrible father,' what evidence comes to mind that supports that belief? And what evidence might contradict it?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Evidence? I lost my job. Can't even get dressed some days. My kid has to take care of himself.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "See? Even the therapist will realize I'm hopeless when they hear all this."
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I hear you listing things that feel like failures to you. Those are real struggles you're facing. But let me ask - your child is still with you, still in your care. What does that tell us about your commitment as a father?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I guess... but that's just because I have to. Not because I'm good at it.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "They're trying to make me feel better but it won't work. I know what I am."
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I notice you're quick to dismiss any positive aspects of your parenting. What would it mean if you allowed yourself to consider that showing up for your child, even when you're struggling, might actually demonstrate strength rather than weakness?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I don't feel strong. I feel like I'm barely hanging on.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Maybe I shouldn't have said that. Now they'll think I'm really unstable."
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Thank you for sharing that with me. Barely hanging on takes enormous effort when you're depressed. Before we wrap up today, I'd like to suggest we work together on tracking some of your thoughts this week. Would you be willing to write down just one negative thought each day?",
+      "therapist_move": "homework assignment"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I don't know. I'm not good at following through with things.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "Another thing I'll fail at. Why bother trying?"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I hear your concern about following through. What if we started even smaller - maybe just noticing one negative thought, without even writing it down? The goal isn't perfection, it's just awareness.",
+      "therapist_move": "behavioral activation suggestion"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Maybe. I guess I could try.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "I'm just saying this to get out of here. I probably won't do it anyway."
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "That's a start, and I appreciate your willingness to try. We'll check in about this next week. Remember, there's no pressure to be perfect. I'll see you same time next week. Take care of yourself, Wei.",
+      "therapist_move": "session closing"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Yeah. Okay.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "Another week of pretending I'm getting better. This isn't going to help."
+    }
+  ],
+  "persona_id": "P047",
+  "severity": "severe",
+  "therapist_orientation": "cbt",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0270",
+  "method": "claude_generated"
+}

@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good afternoon, Leo. Thank you for coming in today. How are you feeling right now, and what's been on your mind since our last session?",
+      "therapist_move": "opening check-in"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm... managing, I suppose. Same old patterns really. Sarah keeps asking if I'm okay, and I just tell her I'm fine because what else can I say? She's already dealing with enough without having to worry about my mess.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I'm such a burden on everyone around me"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're trying to protect Sarah from your struggles, but also carrying that weight alone. When you say 'what else can I say,' what do you imagine would happen if you were more open with her about how you're really feeling?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "She'd probably try to help at first, but eventually she'd get tired of it. That's what happens - people start out caring, but when you don't get better fast enough, they lose patience. I've seen it before with other people.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "Everyone always leaves when they realize how broken I am"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds like a really painful belief - that people will inevitably lose patience with you. I'm curious about this pattern you mentioned seeing before. Can you help me understand what specific experiences led you to this conclusion?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Well, it's more of a general observation really. People have their own lives, their own problems. I mean, logically speaking, why would anyone want to deal with someone else's emotional baggage indefinitely? It's just human nature to eventually move on.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "She's trying to make me think differently but she doesn't understand reality"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I notice you're approaching this from a very logical, analytical perspective. That makes sense given your tendency to intellectualize. But let's look at the actual evidence - has Sarah specifically shown signs of losing patience, or are we dealing with a prediction about the future?",
+      "therapist_move": "identifying cognitive distortion"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "She hasn't said anything directly, no. But I can see it in her face sometimes when I'm having a rough day. This look of... concern mixed with frustration, maybe? Or maybe I'm just projecting. I don't know anymore.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Am I making this all up or is it real? I can't tell the difference anymore"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It's understandable to feel uncertain about reading other people's expressions when you're struggling. That uncertainty itself can be really distressing. What's your relationship with uncertainty been like, especially since your father passed away?",
+      "therapist_move": "connecting to core issue"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Everything feels uncertain now. Dad was... he was the one who always seemed to have answers, you know? Even when things were falling apart, he'd find some way to make it work. Now I'm supposed to be that person for Sarah, and I can barely keep myself together.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "I'm failing at being the man Dad would want me to be"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "Losing your father has left such a significant void - not just his presence, but also this sense of security and guidance he provided. It sounds like you're putting pressure on yourself to fill that role immediately. What do you think your father would say about the expectations you're placing on yourself right now?",
+      "therapist_move": "perspective-taking"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "He'd probably tell me to stop being so hard on myself, but that's easy to say. The reality is I'm 47 years old and I still don't have my act together. He had a house, a stable career, a family by my age. What do I have? A job cleaning teeth and a fianc\u00e9e who deserves better.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "I'm such a disappointment compared to what he accomplished"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I hear you comparing yourself to your father's achievements, and it seems like you're using a very harsh measuring stick. Let's examine this thought that Sarah 'deserves better' - what evidence do you have that she shares this view? What has she actually said or done that supports this belief?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "She says she loves me, wants to marry me, all of that. But actions speak louder than words, right? She could be with someone more successful, more emotionally stable. Sometimes I wonder if she's just settling because she's afraid of being alone.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "She's just too kind to admit she made a mistake choosing me"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "What you're describing sounds like mind reading - assuming you know what Sarah is thinking and feeling without direct evidence. If we were to test this assumption, what could you do to get more accurate information about her true feelings toward you and your relationship?",
+      "therapist_move": "behavioral experiment suggestion"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I suppose I could ask her directly, but that feels like opening a can of worms. What if she confirms my worst fears? At least now there's some uncertainty. Sometimes ignorance really is bliss, isn't it?",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "I'd rather live with doubt than know for certain I'm right about being unlovable"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I understand that fear of confirmation. It's a very human response to want to avoid potential pain. However, staying in uncertainty often creates its own kind of suffering. For our remaining time today, what would feel most helpful to focus on - managing that fear of rejection, or exploring small ways to test your assumptions safely?",
+      "therapist_move": "collaborative goal-setting"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I guess... maybe we could talk about managing the fear. But honestly, I'm not sure anything will really change how I feel deep down. These thoughts just seem so automatic, so built into who I am. Maybe this is just how my brain works now.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I want help but I don't believe it's possible for someone like me"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Those automatic thoughts do feel very real and persistent, especially when you've been experiencing them for a while. What I'd like you to consider is that thoughts being automatic doesn't make them accurate. Between now and next week, would you be willing to simply notice when these self-critical thoughts arise, without trying to change them yet?",
+      "therapist_move": "homework assignment"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I can try to pay attention to them, sure. Though I have a feeling I'll just notice how constant and overwhelming they are. It might actually make things worse, becoming more aware of how negative my thinking really is.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Even the homework is going to prove how broken I am"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "That's actually a very insightful prediction, and it shows you're already thinking like a scientist about this process. If you do notice the thoughts are constant, that's valuable data, not a failure. We'll use whatever you discover to inform our work together. How does that sound as a starting point?",
+      "therapist_move": "reframing and encouragement"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I suppose that makes sense in theory. I'll give it a try, though I'm not holding my breath for any major revelations. Same time next week then? Assuming I don't find a reason to cancel between now and then.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Another week of going through the motions"
+    }
+  ],
+  "persona_id": "P017",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0230",
+  "method": "claude_generated"
+}

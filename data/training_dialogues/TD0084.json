@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Jennifer, thank you for coming in today. I know it took courage to be here. How are you feeling right now, in this moment?",
+      "therapist_move": "establishing rapport"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know why I'm here. This won't change anything.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "Another person who's going to pretend they can fix me"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're feeling pretty hopeless about therapy helping. That's actually quite common, and it tells me something important about how much pain you're carrying right now.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Pain doesn't even begin to cover it.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "At least they're not trying to cheer me up yet"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "I'm wondering if this feeling of nothing being able to help is familiar to you from other times in your life. When you were younger, were there situations where you felt this same sense of helplessness?",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I've always been useless. Even as a kid, I couldn't do anything right.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "Why am I even talking about this"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You say 'always been useless' - that's such a harsh way to describe yourself. I'm curious about who might have given you that message early on. What was it like in your family when you made mistakes?",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "My parents... they meant well, but nothing I did was ever good enough. I learned to stay quiet.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "I shouldn't be talking about this, it makes me too vulnerable"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "So you learned to protect yourself by staying quiet, by not drawing attention. And I notice you're doing something similar here with me - keeping your responses brief, maybe protecting yourself from disappointment.",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "What's the point of talking? You'll just end up like everyone else.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "They're already analyzing me like I'm broken"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You expect me to disappoint you, to let you down like others have. That's a painful way to live - always bracing for abandonment. Tell me about your husband. How did his death affect these feelings?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "He was the only one who... and now he's gone. I can't do this alone.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 0,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "I shouldn't have said that, now I'm falling apart"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "He was your safe person, the one who made you feel like you mattered. And when he died, it confirmed your deepest fear - that you're alone and can't handle life. The chronic illness diagnosis must have felt like another confirmation of your helplessness.",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I keep thinking about how I failed him. I should have noticed the signs earlier, done something.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "I can't stop thinking about all the ways I messed up"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You're punishing yourself, taking responsibility for things beyond your control. This self-blame feels familiar, doesn't it? Like how you blamed yourself as a child when your parents weren't satisfied with you.",
+      "therapist_move": "identifying patterns across relationships"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Maybe, but it doesn't change anything. He's still dead, and I'm still sick.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "They're trying to make connections but it's too late for all that"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You're right - understanding patterns doesn't bring him back or cure your illness. But I wonder if you're dismissing this insight because hope feels dangerous. If you allowed yourself to believe things could be different, you'd risk being disappointed again.",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Hope is for people who have something to hope for.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "Why would I set myself up for more pain"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That's a profound statement - you've convinced yourself you're not worthy of hope. As we wrap up today, I'm struck by how hard you work to protect yourself from any possibility of connection or change. It's exhausting to live that way.",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I'm tired of everything.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 2
+      },
+      "internal_thought": "I just want this to be over"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I can hear how exhausted you are. Even showing up today took enormous strength, though I know it doesn't feel that way to you. I'd like to see you again next week. Will you consider coming back?",
+      "therapist_move": "establishing rapport"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I guess. Not like I have anything else to do.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "Maybe they won't give up on me immediately, but they will eventually"
+    }
+  ],
+  "persona_id": "P002",
+  "severity": "severe",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0084",
+  "method": "claude_generated"
+}

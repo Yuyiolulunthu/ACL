@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, David. I appreciate you coming in today. I know it can be difficult to take that first step. How are you feeling right now, being here?",
+      "therapist_move": "establishing rapport"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know why I'm here. My girlfriend made me come.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 8,
+        "engagement": 1
+      },
+      "internal_thought": "This is pointless and I shouldn't have to be here"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like this wasn't entirely your choice. That can make it feel even more challenging. I'm curious about what it's like for you to feel pushed into something, especially something as personal as therapy.",
+      "therapist_move": "exploring resistance patterns"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "I don't like being told what to do. But she's worried about me.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "She probably thinks I'm broken or something"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "Her worry seems to matter to you, even if coming here feels forced. Can you tell me what she's been noticing that has her concerned?",
+      "therapist_move": "gentle exploration"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Says I don't talk anymore. Don't go out. Whatever.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "Why should I go out when there's no point"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "It sounds like there's been a shift in how you engage with the world. I wonder if this pattern of withdrawing is familiar to you from other times in your life, perhaps when you've felt let down or disappointed?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "My best friend moved across the country six months ago. Haven't really felt like doing much since then.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "He was the only one who really got me and now he's gone"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "That's a significant loss. Losing someone who was important to you can stir up deep feelings, sometimes even feelings from much earlier losses. What was it about this friendship that made it so meaningful?",
+      "therapist_move": "exploring relationship patterns"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "He was... he didn't judge me. We worked together for eight years. Now it's just me dealing with everything alone again.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I always end up alone anyway, so what did I expect"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You said 'alone again' - that word 'again' suggests this feeling of being left alone might be a familiar one. I'm wondering about other times in your life when important people have left or disappointed you.",
+      "therapist_move": "identifying patterns across relationships"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Everyone leaves eventually. That's just how it goes.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Why should this therapist be any different"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "That sounds like a belief you've developed to protect yourself - if you expect everyone to leave, maybe it won't hurt as much when they do. But I wonder if that same protection might also keep you from fully connecting, even when someone wants to stay.",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Maybe I'm just not worth staying for. That's probably it.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "I'm just a burden to everyone, including her"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "There's something painful about how quickly you turn that hurt and disappointment inward, toward yourself. I notice you do that - when someone leaves, you conclude it must be because there's something wrong with you. Where do you think you learned that?",
+      "therapist_move": "exploring unconscious patterns"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I don't want to talk about my childhood or whatever you're getting at.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "This is getting too close to things I don't want to think about"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I can respect that boundary. Even your resistance tells me something important - that there are parts of your experience that feel too vulnerable to examine right now. That's actually a form of self-protection.",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Look, I came here like she wanted. But talking about this stuff isn't going to bring my friend back or fix anything.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "Nothing can fix what's wrong with me"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "You're absolutely right - nothing will bring your friend back, and I imagine that reality feels pretty devastating. But I wonder if understanding these patterns might help you feel less trapped by them, even if the pain doesn't disappear.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I already know this won't help. I shouldn't have bothered coming.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 1
+      },
+      "internal_thought": "I'm wasting both our time here"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "Even in saying you shouldn't have bothered, you're still here. Part of you showed up today, despite believing it won't help. I think we should meet again next week and continue to explore what brought you here, even if it doesn't feel helpful right now.",
+      "therapist_move": "acknowledging ambivalence"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Fine. But don't expect much.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "At least this will keep her off my back for another week"
+    }
+  ],
+  "persona_id": "P036",
+  "severity": "severe",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0320",
+  "method": "claude_generated"
+}

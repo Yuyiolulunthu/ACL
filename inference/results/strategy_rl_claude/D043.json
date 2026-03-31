@@ -1,0 +1,152 @@
+{
+  "method": "strategy_rl",
+  "generator": "claude",
+  "dialogue_id": "D043",
+  "persona_id": "P010",
+  "severity": "mild",
+  "turns": [
+    {
+      "turn_id": 1,
+      "therapist_utterance": "Good morning, Nadia. Thank you for coming in today. How are you feeling right now, in this moment?",
+      "patient_response": "*shifts uncomfortably in the chair, glancing around the room before making brief eye contact*\n\nOh, well... good morning. I suppose I'm feeling... I don't know, the usual mixture of things, really. There's this heavy sort of tiredness that seems to follow me everywhere, like I'm dragging something invisible behind me. My energy is pretty low today - though honestly, when isn't it these days?\n\n*fidgets with hands*\n\nI mean, I appreciate you asking, but I'm not sure how much good talking about it does. Part of me thought maybe... maybe coming here might help somehow, even though I have my doubts. Everyone keeps saying I should \"reach out\" and \"get help,\" so here I am, I guess. Though I can't shake the feeling that I'm just going to end up disappointing you too, like I seem to disappoint everyone else lately.\n\n*pauses, looking down*\n\nThe morning was particularly difficult - just that overwhelming sense that another day is starting and I have to somehow get through it. But I suppose... I suppose I'm curious what you might have to say, even if I'm not convinced anything will really change. Things have a way of getting worse rather than better in my experience.\n\nHow are you supposed to answer that question anyway? \"How am I feeling?\" It's all just... complicated.",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 5,
+        "defensiveness": 3,
+        "engagement": 6
+      }
+    },
+    {
+      "turn_id": 3,
+      "therapist_utterance": "I hear you questioning whether there's a point, and also that part of you that made the effort to be here despite those doubts. That sounds like it took some real strength to show up when you're feeling this way.",
+      "patient_response": "*looks up briefly, then away again, a slight frown crossing my face*\n\nStrength? I... well, I suppose that's one way to look at it, though it doesn't feel like strength from where I'm sitting. It feels more like... desperation, maybe? Or just going through the motions because I've run out of other options. Everyone around me - my colleagues, my sister, even my neighbor - they all keep suggesting therapy with this hopeful look in their eyes, and I got tired of disappointing them by not trying.\n\n*shifts weight, voice becoming more hesitant*\n\nThough I have to admit, there's maybe... maybe a tiny part of me that wonders if you might see something I'm missing. Even though my rational mind tells me that's probably just wishful thinking. I mean, I've been dealing with this fog for months now, and if there was some obvious solution, wouldn't I have found it by now?\n\n*pauses, wrapping arms around myself*\n\nBut then again, I keep thinking - what if I'm just too weak to implement whatever insights you might offer? What if I'm one of those people who's just... broken in a way that can't be fixed? I've seen other people bounce back from difficult times, and I wonder what's wrong with me that I can't seem to do the same.\n\n*looks directly at you for a moment*\n\nI",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 5,
+        "defensiveness": 3,
+        "engagement": 6
+      }
+    },
+    {
+      "turn_id": 5,
+      "therapist_utterance": "Nadia, I can hear how much pain you're carrying right now, and how much you care about your daughter. When you say everyone would be better off without you, that sounds like you're in a really dark place. Can you tell me more about what that feels like?",
+      "patient_response": "*immediately tenses up, eyes darting away*\n\nOh, I... I don't think I actually said anything about my daughter, did I? I mean, I might have mentioned her in passing, but... \n\n*voice becomes more hurried, deflecting*\n\nYou know, I actually realized I haven't even asked about your approach here. What kind of therapy do you practice? I've been reading about different methods online - cognitive behavioral, dialectical, all these acronyms that sound very official and scientific. I spent hours last night going down internet rabbit holes about treatment options, which is probably not the most productive use of my time, but that's what happens when you can't sleep, right?\n\n*fidgets with sleeve*\n\nAnd speaking of sleep - that's really been the bigger issue lately. The insomnia is just... well, it makes everything else harder to cope with. Maybe we should focus on that instead? Practical things like sleep hygiene and routines. That seems more manageable than... other topics.\n\n*glances toward the window*\n\nIt's interesting how different this office feels than I expected. I was picturing something more clinical, but this is actually quite warm. Do you find that the environment affects how your sessions go? I imagine you've thought a lot about the setup here...\n\n*trails off, clearly trying to steer away from deeper emotional territory*",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 5,
+        "defensiveness": 3,
+        "engagement": 6
+      }
+    },
+    {
+      "turn_id": 7,
+      "therapist_utterance": "You're describing yourself as 'too much work' and 'broken' - those are really harsh words. I'm wondering if those are words that feel true to you, or if they might be echoes of what you imagine others think about you?",
+      "patient_response": "*shifts uncomfortably, looking down at hands*\n\nOh... well, I mean... those are just... they're just practical observations, really. When you look at the evidence objectively - the missed deadlines at work, the way conversations seem to drain people when I'm around, how my sister's voice changes when she calls to \"check in\" on me...\n\n*voice becomes more rushed and deflective*\n\nBut you know, speaking of work, that's actually been occupying a lot of my mental space lately. There's this new software deployment we're working on, and the complexity of the architecture is really quite fascinating. Much more interesting than dwelling on... personal interpretations of things. I've been diving deep into microservices patterns - it's amazing how you can break down these seemingly impossible problems into manageable components.\n\n*straightens up slightly, as if finding safer ground*\n\nThat's probably what I should be focusing my energy on anyway - concrete, solvable problems. Code doesn't have feelings that get hurt, you know? Either it works or it doesn't. There's something refreshing about that clarity compared to... well, compared to trying to parse human interactions and what people might or might not be thinking.\n\n*glances at the clock*\n\nActually, I'm curious - how long have you been practicing? You must see so many different types of people with various... situations. I imagine some cases are more straightforward",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 5,
+        "defensiveness": 3,
+        "engagement": 6
+      }
+    },
+    {
+      "turn_id": 9,
+      "therapist_utterance": "It sounds like the breakup really reinforced some painful beliefs you had about yourself. That must have been incredibly hurtful, especially when someone you cared about seemed to move on so quickly.",
+      "patient_response": "*freezes momentarily, then looks away sharply*\n\nI... what breakup? I don't recall mentioning... \n\n*voice becomes tight and controlled*\n\nYou know, I think there might be some confusion here. Maybe you're thinking of another client? These sessions must blur together after a while - I imagine you see so many people dealing with relationship issues and... \n\n*stands up abruptly, then sits back down, clearly agitated*\n\nLook, I'd really rather not... I mean, even if there were something like that, which I'm not saying there is, but hypothetically - sometimes things are better left in the past, don't you think? Picking at old wounds doesn't seem particularly productive.\n\n*wraps arms around herself defensively*\n\nBesides, I came here to work on practical things. Sleep issues, work stress, maybe some coping strategies for the general... malaise. Not to dig into every painful detail of my personal life. That just seems like... like emotional archaeology or something. What's the point of excavating things that are already buried?\n\n*voice becomes more strained*\n\nCan we... can we maybe talk about something else? I was actually hoping you might have some recommendations for meditation apps or something concrete like that. Something I can actually use instead of just... dwelling on things that can't be changed anyway.",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 5,
+        "defensiveness": 3,
+        "engagement": 6
+      }
+    },
+    {
+      "turn_id": 11,
+      "therapist_utterance": "I notice you're taking a lot of responsibility for the relationship ending, perhaps more than belongs to you alone. What would it be like to consider that relationships involve two people, and that sometimes things don't work out for reasons that aren't about anyone being 'wrong'?",
+      "patient_response": "*stiffens visibly, a bitter laugh escaping*\n\nTwo people? I... no, no, you don't understand. When someone can replace you that easily, that quickly... when they can just move on like you never mattered at all... that's not about \"things not working out.\" That's about one person being fundamentally inadequate.\n\n*voice becomes increasingly self-critical*\n\nI mean, look at the facts - I was the one who was always too tired, too negative, too much work. I was the one bringing the mood down, making everything harder than it needed to be. David even said... he said I was like this black hole that just sucked the joy out of everything. And he wasn't wrong, was he? \n\n*hunches forward, voice dropping*\n\nYou can't just... redistribute blame when one person is clearly the problem. I drove him away with my constant negativity, my inability to just be happy, my need for reassurance all the time. That's on me. That's who I am - someone who takes bright, optimistic people and drags them down until they can't stand it anymore.\n\n*shakes head emphatically*\n\nAnd the worst part is, I knew I was doing it. I could see myself being too much, being needy, being this... this burden. But I couldn't stop. I'm just... I'm broken in some fundamental way",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 5,
+        "defensiveness": 3,
+        "engagement": 6
+      }
+    },
+    {
+      "turn_id": 13,
+      "therapist_utterance": "Nadia, I can feel how deeply you believe there's something fundamentally wrong with you. That belief seems to color how you see everything - your relationships, your worth, your future. What would it be like to sit with the possibility that this belief might not be an absolute truth?",
+      "patient_response": "*recoils slightly, shaking head with a pained expression*\n\nNo, no you don't... you're trying to be kind, but that's exactly the problem. You're being gentle with me because that's your job, but out there in the real world? People don't have to pretend I'm not exactly what I am.\n\n*voice becomes more agitated*\n\nWhat would it be like? It would be like living in a delusion. It would be like convincing myself that up is down and black is white. I've tried that before - telling myself maybe I wasn't the problem, maybe things would get better, maybe I deserved... but then reality hits. Again and again.\n\n*wraps arms tighter around herself*\n\nLook at the evidence! Fifty-seven years of the same patterns. Relationships that fizzle out, friendships that fade, coworkers who avoid prolonged conversations with me. My own daughter calls out of obligation, not because she actually wants to talk to me. Even my mother used to sigh whenever I walked into a room.\n\n*voice cracks slightly*\n\nThis isn't some temporary rough patch or distorted thinking - this is who I've always been. I'm the person who makes others feel drained. I'm the one who brings problems instead of solutions. And at my age? People don't fundamentally change. This is it. This is all I",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 5,
+        "defensiveness": 3,
+        "engagement": 6
+      }
+    },
+    {
+      "turn_id": 15,
+      "therapist_utterance": "You're describing this pattern where any small mistake becomes evidence of something larger and more permanent about who you are. I'm curious - when your daughter makes a mistake, do you see it as proof that she's fundamentally flawed?",
+      "patient_response": "*shifts uncomfortably, voice becoming defensive*\n\nThat's... that's completely different. Sarah is young, she's still figuring things out. When she makes mistakes, they're just... they're learning experiences. She's building her life, she has potential, she has time to grow and change and become better.\n\n*pauses, then continues more quietly*\n\nBut I'm not... I'm not in that phase of life anymore. At fifty-seven, you are who you are. The patterns are set. When I make mistakes now, they're just... confirmation of what's already established.\n\n*fidgets with hands, avoiding eye contact*\n\nBesides, Sarah's mistakes are normal things - career decisions, maybe relationship stuff, figuring out her priorities. My mistakes are... they're character flaws. They're about being fundamentally unable to handle basic adult responsibilities without falling apart. There's a difference between stumbling while you're learning to walk and... and just being someone who can't walk properly, period.\n\n*voice becomes more strained*\n\nAnd anyway, she doesn't need to hear about my problems. She has her own life to worry about. The last thing she needs is her mother dumping more emotional baggage on her. She already got enough of that growing up with me as a parent. I probably damaged her enough already just by... by being the way I am.\n\n*shakes head*\n\nSo no,",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 5,
+        "defensiveness": 3,
+        "engagement": 6
+      }
+    },
+    {
+      "turn_id": 17,
+      "therapist_utterance": "I hear how you can extend such compassion to your daughter, but you hold yourself to a completely different standard. There's something really powerful about the love you have for her. I wonder what it means that you can see her potential and worth so clearly.",
+      "patient_response": "*expression hardens, pulling back defensively*\n\nDon't... don't do that. Don't try to use my love for my daughter to make some point about me. That's not fair.\n\n*voice becomes sharper*\n\nOf course I can see her worth - she's actually worthy. She's accomplished, she's kind, she has friends who genuinely enjoy her company. She didn't spend decades being a disappointment to everyone around her. The compassion I have for her is based on reality - she deserves it.\n\n*looks away, jaw tight*\n\nThis is exactly what therapists always do, isn't it? Try to flip things around, make it seem like the problem is just my \"perspective\" or my \"standards.\" As if changing how I think about myself will somehow change the actual facts of my life.\n\n*voice becomes more bitter*\n\nI've heard this before, you know. Other therapists have tried the same approach - \"Oh, if you can love others, you can learn to love yourself.\" But that's not how it works. Love isn't just some... some feeling you can redirect. It's based on who someone actually is, what they contribute, whether they make the world better or worse.\n\n*shakes head emphatically*\n\nSarah makes the world better. I make it harder. That's not a double standard - that's just accurate assessment. And trying to convince me otherwise isn't",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 5,
+        "defensiveness": 5,
+        "engagement": 6
+      }
+    },
+    {
+      "turn_id": 19,
+      "therapist_utterance": "You're carrying so much worry about the impact you're having on your daughter. I can hear how much you love her and want to protect her. What do you think she would say about who you are as a mother?",
+      "patient_response": "*face crumples slightly, then hardens again*\n\nShe would... she would probably say nice things because that's who she is. She's kind. But that doesn't make them true.\n\n*voice becomes strained*\n\nLook, Sarah learned early to manage my moods, to be careful around me when I was having bad days. She became this incredibly self-sufficient kid because she had to be. She learned not to bring me problems because I was already overwhelmed by my own.\n\n*wraps arms tighter around herself*\n\nAnd now? Now she calls once a week like clockwork, asks how I'm doing in that careful way people use when they're checking if you're stable. She probably worries about me constantly. Probably tells her friends about her difficult mother who can't seem to get her life together.\n\n*shakes head firmly*\n\nEven if she said I was a good mother - which she might, because she's generous - it would be because she doesn't want to hurt me. Or because she's comparing me to worse mothers she knows. But the truth is, I gave her anxiety. I taught her to walk on eggshells. I modeled for her that life is something you endure rather than enjoy.\n\n*voice cracks*\n\nA good mother would have been stable, would have been someone Sarah could lean on instead of someone she had to prop up. That's not... that's",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 5,
+        "defensiveness": 5,
+        "engagement": 6
+      }
+    },
+    {
+      "turn_id": 21,
+      "therapist_utterance": "Nadia, I want to reflect back what I've heard today. You're carrying enormous pain and self-criticism, yet you show up - for therapy, for your daughter, for your work. That takes courage, even when it doesn't feel like it. As we wrap up today, what feels most important for you to remember from our conversation?",
+      "patient_response": "*looks down at hands, voice becoming flat and tired*\n\nI... I don't know. I mean, you're trying to reframe everything as some kind of strength, but that's not what I'm hearing when I talk. I'm hearing someone who's exhausted and bitter and can't stop complaining about her life.\n\n*sighs heavily*\n\nThe \"showing up\" thing... that's just... that's just what you do, isn't it? You go through the motions because the alternative is even worse. It's not courage, it's just... survival. Like a hamster on a wheel.\n\n*finally looks up briefly, then away again*\n\nI guess if I had to take something from today, it would be that... that I really am stuck in these patterns. Hearing myself talk, seeing how I automatically assume the worst about everything - even when you try to point out something different, I just... I shut it down immediately.\n\n*voice becomes quieter*\n\nBut knowing that doesn't change it. It just makes me more aware of how trapped I am in my own head. Which is... which is probably worse, actually. Now I can see the cage but I still can't get out of it.\n\n*shakes head slowly*\n\nI'll be back next week because that's what I do. But I don't... I don't expect anything to be different.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 5,
+        "defensiveness": 5,
+        "engagement": 6
+      }
+    }
+  ]
+}

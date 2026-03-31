@@ -1,0 +1,165 @@
+{
+  "method": "ablation_random",
+  "generator": "claude",
+  "dialogue_id": "D022",
+  "persona_id": "P047",
+  "severity": "severe",
+  "turns": [
+    {
+      "turn_id": 1,
+      "therapist_utterance": "Hi Wei, thank you for coming in today. I know it's not always easy to take that first step. How are you feeling right now, being here?",
+      "patient_response": "*looks down at hands, fidgets with sleeves*\n\nI'm here because... I don't know. People keep saying I should be. \n\n*long pause*\n\nFeeling? I feel like this is just going to be another thing I fail at. Another person who's going to realize I'm... broken. That there's nothing you can actually do for someone like me.\n\n*glances up briefly, then away*\n\nYou say it's not easy to take the first step, but what's the point if all the other steps just lead nowhere anyway?",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 9,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 3,
+      "therapist_utterance": "Tired... that sounds like it's been weighing on you for a while. Sometimes when we're carrying a lot, everything can feel exhausting. What's been on your mind lately?",
+      "patient_response": "*shifts uncomfortably, voice barely above a whisper*\n\nEverything. Nothing. I don't know anymore.\n\n*rubs forehead*\n\nI lost my job three months ago. Office manager... thought I was good at it, but obviously I wasn't good enough. They \"restructured\" - which is just a nice way of saying I wasn't worth keeping around.\n\n*bitter laugh*\n\nAnd now I can't even get out of bed most days. Can't pay rent. Can't... function like a normal person. My friends stopped calling weeks ago - probably got tired of my pathetic excuses.\n\n*looks directly down*\n\nSee, this is what I do. I mess everything up and then I make it everyone else's problem too. Even sitting here talking to you... I'm just wasting your time with someone who's fundamentally broken. You probably have people who actually can be helped.\n\n*voice gets quieter*\n\nI'm just... defective. Always have been.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 9,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 5,
+      "therapist_utterance": "It sounds like you're experiencing a lot of things crumbling around you right now. That must feel overwhelming. Can you help me understand what 'everything falling apart' looks like for you?",
+      "patient_response": "*stiffens slightly, shifts away*\n\nLook, I... I don't really want to get into all that. It's just... it's the same story everyone has, right? Life falls apart, people leave, nothing works out.\n\n*waves hand dismissively*\n\nBesides, talking about it doesn't change anything. What's done is done.\n\n*changes subject abruptly*\n\nHow long have you been doing this? Being a therapist, I mean. Do you actually think this stuff works, or is it just... I don't know, something people say helps?\n\n*fidgets with sleeves again*\n\nI just don't see the point in rehashing everything. It's not like understanding why I'm broken is going to fix me.",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 7,
+      "therapist_utterance": "That's a lot of significant losses happening close together - your job, your friend moving away, and then feeling like you're struggling as a parent on top of all that. It makes complete sense that you'd feel exhausted.",
+      "patient_response": "*looks up confused, frowning*\n\nWhat? I... I didn't say anything about friends moving away or being a parent. I don't have kids.\n\n*shifts uncomfortably*\n\nI said my friends stopped calling because they got tired of me. That's different. And I'm not a parent - I can barely take care of myself, let alone anyone else.\n\n*voice becomes flatter*\n\nAre you even listening to me? Or are you just... mixing me up with someone else? \n\n*looks away*\n\nThis is exactly what I'm talking about. Nobody really pays attention. I'm just another sad case file to get through.",
+      "strategy_selected": "emotional_expression",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 9,
+      "therapist_utterance": "I hear you describing yourself as useless, and I can feel how much pain is behind those words. When you look at everything that's happened - losing your job, your friend moving - how much of that feels like it was really about you being useless?",
+      "patient_response": "*tenses up, voice gets sharper*\n\nAgain with the friend moving thing - that's not... \n\n*trails off, shakes head dismissively*\n\nLook, can we just... not? I don't want to analyze every little detail. It doesn't matter if it was \"really about\" me or not. The end result is the same - I'm sitting here alone and unemployed.\n\n*crosses arms defensively*\n\nAnd honestly? Yeah, maybe it was about me being useless. Maybe that's just the truth and everyone's too polite to say it directly.\n\n*abruptly changes tone, looking around the room*\n\nIs that clock right? How much time is left in this session? I have... things I need to do.\n\n*voice gets quieter, more withdrawn*\n\nThis whole thing feels pointless. Picking apart every word I say isn't going to magically make me not broken.",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 11,
+      "therapist_utterance": "It sounds like you've come to believe that good things just aren't meant to last for you. That must feel so hopeless, like no matter what you do, loss is inevitable.",
+      "patient_response": "*stops fidgeting, goes very still*\n\n...Yeah.\n\n*long pause, stares at hands*\n\nThat's... that's exactly it. Every time something decent happens, I'm just waiting for it to end. Because it always does.\n\n*voice gets quieter, almost matter-of-fact*\n\nThe job lasted two years. Longest I'd ever kept one. I actually thought... maybe I'd figured something out. Had this routine, people seemed to respect my work. But then it was gone, just like that.\n\n*looks up briefly, then back down*\n\nI mean, maybe... maybe if I could figure out how to stop expecting the worst all the time. But then again, expecting the worst is what keeps me from getting blindsided when things inevitably fall apart.\n\n*shakes head*\n\nSee? Even when I try to think about changing something, I just end up back where I started. What's the point of hoping when you know it's just setting yourself up for more disappointment?\n\n*voice barely audible*\n\nI don't know how to stop seeing everything as temporary.",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 13,
+      "therapist_utterance": "Part of you is questioning why you're here, and yet another part of you showed up today. Even feeling as exhausted and hopeless as you do, something brought you through that door.",
+      "patient_response": "*shifts uncomfortably, looks away*\n\nYeah, well... my sister keeps nagging me about it. Said I need to \"get help\" or whatever.\n\n*shrugs dismissively*\n\nPlus my unemployment benefits require me to show I'm \"actively seeking improvement\" for my mental health status. So here I am, checking boxes.\n\n*voice gets more defensive*\n\nIt's not like I woke up this morning thinking \"Oh great, I can't wait to sit in this chair and feel worse about myself.\" I'm just... going through the motions because that's what people expect.\n\n*fidgets with sleeve edge*\n\nAnd honestly? Maybe part of me hoped it would be different somehow. But it's just more of the same - someone asking me questions I don't want to answer about things that can't be fixed.\n\n*looks at the clock again*\n\nSo yeah, I showed up. Doesn't really mean anything though. I show up to a lot of things. Doesn't make them work.",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 15,
+      "therapist_utterance": "So you're here because someone else thought it might help, not necessarily because you wanted to be. That can make it feel even harder to open up. How is it for you, having to be here when you didn't choose it yourself?",
+      "patient_response": "*face crumples slightly, voice gets strained*\n\nIt's... it's fucking awful, okay?\n\n*looks down, hands clenched*\n\nSitting here talking about how broken I am because other people think I should \"get better.\" Like I'm some project that needs fixing. And the worst part is... \n\n*voice cracks*\n\nThe worst part is I keep hoping maybe they're right. Maybe this time will be different. And I hate myself for that hope because I know... I know it's just going to hurt more when nothing changes.\n\n*wipes eyes roughly*\n\nI feel like this empty shell just going through motions so people will stop worrying about me. But inside there's just... nothing. Just this heavy, gray nothing that follows me everywhere.\n\n*voice becomes very quiet, vulnerable*\n\nSome days I can't even feel sad anymore. I'm just... hollow. And everyone keeps saying \"you have to want to get better\" but what if there's nothing left in me that wants anything at all?\n\n*looks up briefly, eyes wet*\n\nHow do you fix someone who's just... gone inside?",
+      "strategy_selected": "emotional_expression",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 17,
+      "therapist_utterance": "It sounds like you're feeling powerless, like important decisions about your life are being made by other people. That sense of having no control... that must be incredibly difficult to live with.",
+      "patient_response": "*immediately stiffens, walls going back up*\n\nI... no, that's not...\n\n*shakes head quickly*\n\nLook, I don't want to get into all that. It's not about control or whatever.\n\n*voice gets flat again*\n\nPeople make suggestions, I follow them. That's just how it works when you're this much of a mess. It's easier than having to make decisions and screw them up myself.\n\n*fidgets with hands, avoiding eye contact*\n\nCan we... can we talk about something else? Maybe something practical, like... I don't know, sleep schedules or whatever therapists usually cover.\n\n*glances at clock again*\n\nThis is getting too... I just don't want to go down this road today. It's not going to help anything anyway.\n\n*crosses arms defensively*\n\nBesides, what's the point of talking about control when I've already proven I can't handle having it? At least when other people make the decisions, I can't blame myself when things go wrong.\n\n*voice gets quieter*\n\nThat's something, right?",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 19,
+      "therapist_utterance": "Jake's leaving is still very present for you. It sounds like his promise to stay in touch felt important, but now you're doubting whether he meant it. Tell me about what Jake meant to you.",
+      "patient_response": "*blinks, looking confused*\n\nJake? I... what are you talking about? I don't know anyone named Jake.\n\n*shifts uncomfortably*\n\nAre you thinking of someone else's case or something? Because I haven't mentioned any Jake.\n\n*voice gets more guarded*\n\nLook, I'm already having a hard enough time keeping track of my own mess without getting mixed up with other people's stories.\n\n*rubs forehead*\n\nCan we just... stick to what's actually going on with me? I've got enough real problems without adding fictional ones.\n\n*looks skeptical*\n\nUnless you meant something else and I'm just too tired to follow. But no, there's no Jake in my life who's leaving or promised anything.",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 10,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 21,
+      "therapist_utterance": "Losing someone who truly understood you... that's not just losing a friend, that's losing a part of yourself that felt seen and accepted. No wonder you feel so alone right now.",
+      "patient_response": "*looks increasingly confused and irritated*\n\nI don't know what you're talking about. I haven't lost anyone named Jake or... anyone recently who understood me.\n\n*voice gets sharper*\n\nAre you even listening to me? I told you I don't know any Jake. Why do you keep pushing this?\n\n*crosses arms tighter*\n\nLook, if this is some kind of therapy technique where you make up scenarios, just tell me. But don't sit there acting like you know my life when you clearly have me mixed up with someone else.\n\n*stares directly at therapist for the first time*\n\nI came here to talk about my actual problems - being unemployed, depressed, having my sister on my case. Not some made-up friend drama.\n\n*voice gets flat and tired again*\n\nThis is exactly why I hate doing this. Nobody actually listens.",
+      "strategy_selected": "minimal_response",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 10,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 23,
+      "therapist_utterance": "I can see how much hurt is underneath those words. We're coming near the end of our time today. I wonder how it's been for you, sharing some of these feelings that you've been carrying alone.",
+      "patient_response": "*lets out a bitter laugh*\n\nSharing? Is that what we're calling this?\n\n*shakes head*\n\nYou spent half the session talking about some Jake person who doesn't exist. That's not exactly... sharing.\n\n*looks away*\n\nAnd I haven't been \"carrying these feelings alone\" - I've been trying to bury them. There's a difference.\n\n*voice gets quieter, more resigned*\n\nLook, I know you're trying to do your job or whatever, but let's not pretend this was some breakthrough moment. I came in feeling like shit, I'm leaving feeling like shit. \n\n*glances at clock*\n\nAt least it's almost over.\n\n*stands up slowly*\n\nSame time next week, right? Because apparently that's what I do now - show up and talk in circles while nothing changes.\n\n*pauses at the door, not looking back*\n\nThanks, I guess.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 10,
+        "engagement": 4
+      }
+    }
+  ]
+}

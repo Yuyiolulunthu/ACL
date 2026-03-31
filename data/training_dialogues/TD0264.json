@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Mei. Thank you for coming in today. I know it can be difficult to be here, especially after what you've been going through. How are you feeling right now, in this moment?",
+      "therapist_move": "establishing rapport"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Fine, I guess. Same as always.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 9,
+        "engagement": 3
+      },
+      "internal_thought": "Here we go with the same questions everyone asks"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I can hear something beneath that 'fine' - perhaps some resignation? You mentioned failing the certification exam when we scheduled this appointment. That must have been particularly difficult given how hard you prepared.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Yeah, well... that's what I do. I mess things up when they matter most.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 4
+      },
+      "internal_thought": "Of course I failed, I always do"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That's a very harsh judgment you're making about yourself. I'm curious - when you say you 'mess things up when they matter most,' does this pattern feel familiar to you? Have you experienced this feeling before in your life?",
+      "therapist_move": "exploring patterns"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I don't know... maybe. Everything just falls apart eventually.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "Why does this always happen to me"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You speak as if you're expecting things to fall apart. I wonder if this expectation might be connected to some earlier experiences in your life - perhaps in your childhood or in your marriage? What comes to mind when you think about other important things that have 'fallen apart'?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "My marriage... my dad leaving when I was twelve. Same story, different people.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "It's all the same pattern, I'm just destined to be abandoned"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "That's a significant connection you're making - between your father leaving and your marriage ending. It sounds like you might be carrying a deep fear that the people who matter to you will inevitably leave. How does it feel to make that connection?",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I already knew that. Doesn't change anything though.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "Talking about it doesn't fix anything"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I notice you seem to dismiss the insight quickly, as if protecting yourself from feeling too much about it. Perhaps the 'knowing' in your head is different from truly feeling and processing these experiences. What would it mean if you allowed yourself to really feel the pain of those losses?",
+      "therapist_move": "working with resistance"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "What's the point? Just makes it hurt more.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 9,
+        "engagement": 3
+      },
+      "internal_thought": "I can't handle feeling any worse than I already do"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "It sounds like you've learned to protect yourself by not feeling too deeply - perhaps that was necessary when you were twelve and your father left. But I wonder if that same protection might also be keeping you from connecting with others now, including your children?",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "My kids... they're better off with their dad anyway. He's not a screw-up like me.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "I'm just dragging everyone down with me"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "Mei, I'm hearing how deeply you believe you're somehow damaged or harmful to the people you love. That belief seems to echo what you might have felt as a child - that somehow you weren't enough to make your father stay. But what if that twelve-year-old's understanding of why he left wasn't accurate?",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I just... I can't keep doing this. Same conversations, same problems.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Nothing ever changes, I'm stuck in this forever"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I can feel your exhaustion, and I want you to know that feeling stuck in these patterns makes complete sense given what you've experienced. The fact that you're here, even feeling this way, suggests some part of you is still fighting. What brought you here today, really?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "My ex said I should... for the kids. But I don't think it matters.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "Even he thinks I need fixing"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "So you came for your children, even though you don't believe it will help. That tells me something important about who you are beneath all this pain - someone who still shows up for the people she loves, even when she's suffering. I'd like to continue exploring these patterns with you. Would you be willing to come back next week?",
+      "therapist_move": "summarizing and planning"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess... if you think it might help them somehow.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "I'll keep trying for them, even if it's pointless for me"
+    }
+  ],
+  "persona_id": "P049",
+  "severity": "severe",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0264",
+  "method": "claude_generated"
+}

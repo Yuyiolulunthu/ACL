@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Victor. I'm glad you could make it in today. How are you feeling as we begin our session?",
+      "therapist_move": "opening check-in"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I guess. My wife said I should keep coming, so here I am. I'm not really sure what to say - I feel like I'm just going through the motions at this point. Everything still feels pretty overwhelming since we moved here.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 4,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I'm only here because Sarah wants me to be, not because I think it'll actually help"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear that you're feeling uncertain about the process, yet you're here. That suggests there might be a part of you that's hoping for something, even if it feels distant right now. Can you tell me more about what feels overwhelming about the move?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "It's just everything, you know? New job, new people, nothing feels familiar. I keep thinking I made a huge mistake pushing Sarah to move here for my work. Now I'm struggling at the retail job and she's having to carry more of the load. I should have known I'd mess this up somehow.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I always find a way to make things worse for the people I care about"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "You mention feeling responsible for Sarah having to 'carry more of the load.' I'm curious about this pattern of taking responsibility for others' experiences. Has this been something you've noticed in other relationships or situations?",
+      "therapist_move": "exploring patterns"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Yeah, I mean, that's just how it is, isn't it? If I can't pull my weight, someone else has to pick up the slack. My parents always had to work extra because I couldn't handle things other kids could. Even my friends back home - they probably don't even miss me being gone. I was always the one bringing everyone down anyway.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "It's just the truth - I've always been a burden to people"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You paint a picture of yourself as someone who consistently burdens others, going back to childhood. I wonder what it was like for you as a child when you felt you couldn't handle things the way other kids could. What was happening in your family then?",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "My dad was deployed a lot when I was young - military family. Mom was stressed trying to manage everything alone, and I was this anxious kid who had nightmares and couldn't sleep. She'd have to stay up with me instead of getting rest she needed. Even when dad came back, there was always this tension. I learned pretty quickly that keeping quiet and not asking for things was better for everyone.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 8
+      },
+      "internal_thought": "Talking about this just confirms how much trouble I've always been"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It sounds like you learned very early that your needs were secondary to keeping peace in the family. That anxious child who had nightmares - what do you think he needed that he wasn't getting?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I don't know, probably just to feel safe, I guess. But that wasn't realistic given the circumstances. Mom was doing her best with what she had. I should have been stronger, more independent. Instead I made everything harder. That's kind of the story of my life - good intentions but always falling short when people need me to step up.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 7
+      },
+      "internal_thought": "Even as a kid I was weak and needy"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You continue to judge that child - and yourself now - quite harshly. I notice you defend your mother while condemning yourself. It's interesting how you can extend compassion to her circumstances but not to your own as a frightened child.",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Well, she was the adult dealing with real problems. I was just a kid who couldn't handle normal stuff. But I see what you're getting at - Sarah says similar things sometimes. She tells me I'm too hard on myself, but honestly, I think she's just being kind. The truth is I really am not as capable as other people, and pretending otherwise doesn't help anyone.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "They want me to believe I'm not the problem, but I know better"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I'm struck by how quickly you dismiss both Sarah's perspective and any possibility that your harsh self-judgment might be distorted. What would it mean for you if Sarah were right - if you weren't actually the burden you believe yourself to be?",
+      "therapist_move": "examining resistance"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I guess if that were true, it would mean I've been wrong about myself for a long time. But that seems unlikely. I mean, I have evidence - all the times I've let people down, all the ways I've needed help when I should have been self-sufficient. If I started believing I wasn't the problem, what happens when I inevitably disappoint people again? At least now I'm prepared for it.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 7
+      },
+      "internal_thought": "It's safer to expect the worst than to get my hopes up and be crushed again"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "So your harsh self-judgment serves as a kind of protection - if you expect to fail and disappoint others, you won't be surprised or hurt when it happens. But I wonder what the cost of this protection might be, both for you and for your relationships.",
+      "therapist_move": "exploring unconscious motivations"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "The cost is probably that I don't really try anymore, not fully. With the new job, with making friends here, even with Sarah sometimes. Why invest completely when you know you're going to come up short? But then that becomes its own problem because not trying guarantees failure. It's like I'm stuck either way - fail because I'm not good enough, or fail because I didn't really try.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 8
+      },
+      "internal_thought": "At least I can see the trap I'm in, even if I don't know how to get out of it"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You've identified a painful bind - protecting yourself from disappointment, but in doing so, creating the very outcomes you fear. This pattern seems to echo what happened in your childhood - trying to be small and undemanding to avoid burdening others, but then feeling invisible and unworthy of care.",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Yeah, that makes sense when you put it like that. I keep recreating the same situation over and over. Even with Sarah - I hold back from really depending on her because I don't want to be too much, but then I feel distant and like she doesn't really know me. And when she tries to get closer, I worry that she'll see how much of a mess I really am and decide it's not worth it.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 8
+      },
+      "internal_thought": "This is exactly what I do, but knowing it doesn't make me feel any less trapped"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're caught between two fears - being too much for people, or not being enough. Both keep you at a distance from the very connection you long for. As we think about our work together, I'm curious what it's like for you to be here, sharing these vulnerable parts of yourself with me.",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Honestly? I keep waiting for you to get frustrated with me or tell me that I'm not making progress fast enough. I know you're trained to be patient, but I assume you must think I'm a hopeless case by now. I feel like I'm just rehashing the same problems without really changing anything. You probably have other clients who actually get better.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 7
+      },
+      "internal_thought": "Even my therapist must be getting tired of dealing with my problems"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "So even here, you anticipate that I'll eventually find you disappointing or burdensome - the same fear you carry into all your relationships. What would it be like if that weren't true? If I could continue to be present with you regardless of how quickly you change or how 'hopeless' you believe yourself to be?",
+      "therapist_move": "working with transference"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "That would be... different, I guess. Hard to believe, but different. I suppose if you could stick with me even when I'm stuck in these patterns, maybe it would mean I'm not as impossible to be around as I think. But I still worry that I'm wasting your time when you could be helping someone who might actually get better. I don't want to take up space I don't deserve.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 7
+      },
+      "internal_thought": "Maybe they mean it, but I still don't feel worthy of their patience"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "Even in considering the possibility that you deserve care and patience, you immediately worry about taking up too much space. This seems to be the core struggle - believing you have inherent worth, separate from what you produce or how little you need from others. We'll continue exploring this together.",
+      "therapist_move": "summarizing patterns"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I can see that pattern now that you point it out. I always find a way to diminish myself even when someone's trying to show me I matter. I guess that's something to think about between now and next week. Maybe I can try to notice when I'm doing it, even if I can't stop it yet. Though knowing me, I'll probably forget or find reasons why it doesn't apply.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "I can see the pattern but I doubt I'll be able to change it"
+    }
+  ],
+  "persona_id": "P044",
+  "severity": "mild",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0119",
+  "method": "claude_generated"
+}

@@ -1,0 +1,152 @@
+{
+  "method": "strategy_rl",
+  "generator": "claude",
+  "dialogue_id": "D010",
+  "persona_id": "P016",
+  "severity": "mild",
+  "turns": [
+    {
+      "turn_id": 1,
+      "therapist_utterance": "Hello Rachel. I'm glad you decided to come in today. How are you feeling right now, in this moment?",
+      "patient_response": "*shifts uncomfortably in chair, avoiding eye contact*\n\nHow am I feeling? That's... that's the question, isn't it? I keep going over what happened with my students last week. I snapped at this kid - Marcus - for not paying attention, and I just... I was so harsh. I keep thinking about the look on his face.\n\n*rubs temples*\n\nI should have handled it better. I should have just taken a breath, maybe asked him what was going on instead of... God, I can't stop thinking about it. What kind of teacher does that? What kind of person? \n\n*looks up briefly, then back down*\n\nI've been replaying it over and over. Like, maybe if I'd gotten more sleep the night before, or if I hadn't skipped lunch that day... I don't know why I even bother sometimes. I just end up hurting people. That's what I do.\n\n*pause*\n\nSo how am I feeling? Like I'm stuck in my own head, going in circles about the same damn thing. Again.",
+      "strategy_selected": "rumination",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 3,
+      "therapist_utterance": "It sounds like part of you is willing to be here, even though another part feels uncertain about whether this will be helpful. That takes courage, to show up even when you're not sure.",
+      "patient_response": "*looks up with a flicker of surprise, then quickly looks away*\n\nCourage? I... *pauses, fidgeting with sleeves*\n\nI mean, I guess I'm here because... because maybe there's a tiny chance this could help. Maybe. But honestly? I've tried things before and they never really stick. I read self-help books, I tried journaling for like two weeks, I even did some online therapy thing last year that was a complete waste of time.\n\n*shifts in chair*\n\nThe thing about Marcus though... I keep thinking maybe if I could figure out how to not be so... reactive? Like, there's this split second where I feel the anger rising and I just... I let it take over. And then I hate myself for it.\n\n*glances up briefly*\n\nI don't know if talking about it will actually change anything. I mean, knowing what you're doing wrong and being able to stop doing it are two completely different things, right? But I guess... I guess I'm tired of feeling like this all the time.\n\n*crosses arms defensively*\n\nSo yeah, maybe I'm willing to try. Even though it probably won't work. But what else am I going to do?",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 5,
+      "therapist_utterance": "That sounds really painful, Rachel. You hoped for something different with the move, and instead you're feeling like it confirmed some difficult beliefs about yourself. Can you tell me more about what it's been like for you in this new city?",
+      "patient_response": "*stiffens and looks away*\n\nWait, what? I didn't... I never said anything about moving to a new city. \n\n*shifts uncomfortably, voice becoming more guarded*\n\nLook, I don't know where you got that from, but that's not... we were talking about what happened with Marcus. About me losing my temper with my student. That's the issue here.\n\n*crosses arms tighter*\n\nI mean, yeah, everyone has to deal with change and whatever, but that's not really the point. The point is that I can't seem to get through a single week without screwing something up or hurting someone. That's just... that's just who I am.\n\n*glances toward the door briefly*\n\nCan we just stick to what I actually came here to talk about? I don't really need to get into my whole life story or anything. The problem is right there - I'm a terrible teacher who takes her bad moods out on kids. That's concrete. That's fixable, maybe.\n\n*fidgets with hands*\n\nEverything else is just... it doesn't matter.",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 7,
+      "therapist_utterance": "That loneliness sounds really hard to carry, especially when you're in a new environment where you were hoping to build connections. It makes sense that eating lunch alone and feeling like an outsider would be difficult.",
+      "patient_response": "*looks up sharply, irritation flashing across face*\n\nI... what are you doing? I didn't say any of that. You keep putting words in my mouth that I never said.\n\n*voice getting more defensive*\n\nLook, I don't know what kind of therapy technique this is supposed to be, but it's really annoying. I'm telling you about one specific thing - losing my temper with a student - and you keep trying to make it about... about loneliness and moving and whatever else you think is going on.\n\n*shifts away slightly*\n\nMaybe some people like to dive into their whole sob story, but that's not what I'm here for. I have a problem with anger management. That's it. That's what we should be focusing on.\n\n*pauses, then speaks more quietly but still guarded*\n\nAnd for the record, I eat lunch alone because I choose to. It's quieter in my classroom. I can grade papers. It's not some tragic thing.\n\n*looks toward the window*\n\nCan we please just... can we stick to what I actually say instead of whatever you think I mean?",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 9,
+      "therapist_utterance": "I hear you making sense of these painful experiences by turning them inward, blaming yourself. That must feel heavy, carrying that belief that there's something fundamentally wrong with you. What does that feel like, to carry that?",
+      "patient_response": "*face hardens, pulls back in chair*\n\nOh for fuck's sake. There you go again.\n\n*voice getting sharper*\n\nI'm not \"carrying beliefs\" or having some deep existential crisis. I'm telling you facts. I lost my temper at a kid. That's not me \"turning things inward\" - that's me acknowledging reality.\n\n*stands up abruptly, then sits back down*\n\nYou know what? Maybe this was a mistake. I came here thinking we could just... I don't know, work on some coping strategies or something practical. But you keep trying to dig into all this psychological stuff that has nothing to do with anything.\n\n*crosses arms defensively*\n\nI don't need to \"explore my feelings\" about supposedly being fundamentally flawed. That's not even... that's not what this is about. This is about me being a professional who needs to not snap at teenagers. Period.\n\n*looks toward the door again*\n\nCan we please just focus on anger management techniques or something actually useful? Or should I just find a different therapist who won't try to psychoanalyze every single thing I say?",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 11,
+      "therapist_utterance": "You're describing something really complex - this cycle where your fear of not being worth knowing might influence how you interact, which then seems to confirm your worst fears about yourself. That sounds incredibly draining.",
+      "patient_response": "*stops mid-fidget, goes completely still*\n\nI... what the hell are you even talking about?\n\n*voice drops to almost a whisper, but with an edge*\n\nYou're doing it again. Making up some whole narrative about my life that I never... I didn't say anything about fears or cycles or... \n\n*stands up quickly, then paces a few steps*\n\nYou know what? This is exactly why nothing ever works. People like you always want to make everything so complicated. Turn everything into some deep psychological drama.\n\n*turns back, voice getting louder*\n\nMaybe I'm just a shitty person, okay? Maybe there's no complex psychological reason for it. Maybe I'm just not good at my job, not good with people, and that's it. End of story.\n\n*sits back down heavily*\n\nI don't need you to find some deeper meaning in why I suck at life. I already know I do. What I needed was help with not yelling at kids, but apparently that's too simple for your fancy therapy techniques.\n\n*looks directly at therapist for the first time, eyes flashing with anger*\n\nSo are we going to talk about actual solutions, or are you going to keep trying to convince me that my problems are more interesting than they actually are?",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 13,
+      "therapist_utterance": "You're right that understanding alone doesn't take away the pain of those lonely evenings. It sounds like you're feeling frustrated that insight isn't enough to change how isolated you feel. That makes complete sense.",
+      "patient_response": "*stares in disbelief, then lets out a harsh laugh*\n\nAre you even listening to me? Or are you just reading from some script about lonely people?\n\n*voice rising with frustration*\n\nI never said ANYTHING about lonely evenings! You keep making up this whole sad story about me being isolated and whatever, and that's not... that's not what I'm talking about!\n\n*stands up again, more agitated*\n\nThis is insane. I came here about ONE THING - I lost my temper with a student named Marcus. That's it. But you keep spinning it into this whole thing about loneliness and cycles and... God knows what else.\n\n*starts moving toward the door*\n\nYou know what? Maybe I was right the first time. Maybe I don't deserve help, or maybe I'm just too screwed up for therapy to work. But at least when I fail on my own, I don't have to sit here listening to someone make up problems I don't even have.\n\n*pauses at the door, not quite leaving*\n\nI thought maybe, just maybe, someone could help me figure out how not to be such a disaster. But if you can't even hear what I'm actually saying...\n\n*trails off, hand on door handle*\n\nThis was a mistake.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 15,
+      "therapist_utterance": "It sounds like you're comparing your inner struggle to what appears to be others' ease with relationships, and that comparison feels really painful. You're asking yourself 'what's wrong with me' - that question seems to carry a lot of weight.",
+      "patient_response": "*freezes with hand still on door handle, shoulders tensing*\n\nStop. Just... stop.\n\n*turns around slowly, face flushed with anger and something else - maybe recognition*\n\nYou're doing it again! I didn't say any of that about comparing myself to other people or asking what's wrong with me or...\n\n*voice cracks slightly, then hardens again*\n\nWhy do you keep... why do you keep saying things that I'm not saying? It's like you're having a conversation with someone else entirely.\n\n*takes a step back into the room, but stays near the door*\n\nI don't care about other people's relationships. I don't sit around wondering what's wrong with me. I KNOW what's wrong with me - I'm a mess who can't even do her job without screaming at kids.\n\n*pauses, looking confused and frustrated*\n\nAnd I don't... I'm not struggling with anything. I'm just trying to fix one specific problem so I don't get fired.\n\n*voice getting quieter, more uncertain*\n\nWhy are you making this so complicated? Why can't you just... why can't anyone just take what I say at face value instead of looking for all this hidden meaning that isn't there?\n\n*grips door handle tighter*\n\nI should go. This isn't helping anything.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 17,
+      "therapist_utterance": "I can hear how much pain is in that conclusion - that maybe you're just 'meant to be alone.' That sounds like a way of protecting yourself from more disappointment, but also like it comes with its own kind of hurt.",
+      "patient_response": "*whips around, face going white then red*\n\nWhat the FUCK is wrong with you?!\n\n*voice shaking with rage*\n\nI never said I'm meant to be alone! I never said ANYTHING about being alone! You keep putting words in my mouth that I'm not saying!\n\n*takes several quick steps toward the therapist, then stops abruptly*\n\nAre you even a real therapist? Because this is... this is insane. You're literally having a conversation with someone who isn't here. Some sad, lonely person who apparently sits around crying about relationships and isolation and...\n\n*voice breaking slightly*\n\nThat's not me! That's not what I said! I came here about work, about one incident with one student, and you keep... you keep trying to make me into this tragic figure who's all heartbroken about being alone.\n\n*backing toward the door again, voice getting higher*\n\nMaybe that's your thing - maybe you specialize in lonely people so you see loneliness everywhere. But I'm not your typical patient, okay? I don't need someone to hold my hand and tell me it's okay to feel sad about my empty life.\n\n*grabs door handle again*\n\nBecause my life isn't empty! It's just... it's just fucked up right now because I can't control my temper!\n\n*voice drops to almost a whisper*\n\nWhy won",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 19,
+      "therapist_utterance": "It makes sense that you'd want to protect yourself from more disappointment. Hoping and then being let down can feel more painful than not hoping at all. And yet, here you are, sitting in this room with me. What brought you here today?",
+      "patient_response": "*stands completely still for a long moment, staring*\n\n*voice drops to a dangerous whisper*\n\nAre you... are you having some kind of breakdown? Because you just completely ignored everything I said and asked me what brought me here today like we haven't been talking for the past twenty minutes.\n\n*takes a step back, looking genuinely disturbed*\n\nI TOLD you what brought me here. Multiple times. I yelled at a student named Marcus. I'm about to lose my job. I need help with anger management so I don't screw up my career.\n\n*voice getting louder, more frantic*\n\nBut you keep talking about hope and disappointment and being alone like... like you're reading from someone else's file or something!\n\n*starts backing toward the door again, looking genuinely scared now*\n\nThis is... this isn't normal, right? Therapists are supposed to actually listen to what you're saying? They're not supposed to just keep talking about completely different problems that you never mentioned?\n\n*hand on door handle, voice shaking*\n\nI think... I think I need to find someone else. Someone who can actually hear me when I talk. Because whatever's happening here, it's not therapy.\n\n*pauses*\n\nUnless... unless this is what I deserve. Maybe even therapists can't stand to actually deal with my real problems.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 21,
+      "therapist_utterance": "So there's a part of you that your rational mind calls 'stupid,' but that still brought you here today. That part that still has some hope, even when the rest of you feels certain nothing will change. I'm grateful that part of you exists, and that it brought you here to share this with me.",
+      "patient_response": "*stops dead, hand frozen on the door handle*\n\n*turns around very slowly, face completely blank*\n\nWhat... what did you just say?\n\n*voice barely audible, confused*\n\nI... I never said anything about a part of me being stupid. I never said anything about hope. I never...\n\n*takes a shaky step back into the room, looking genuinely unsettled*\n\nYou're... you're talking to someone who isn't here. You keep responding to things I'm not saying, like you're having a whole other conversation in your head.\n\n*sits down heavily in the chair, looking defeated*\n\nMaybe I really am losing it. Maybe I'm so messed up that even when I try to explain what's wrong, it comes out as something completely different.\n\n*looks up with genuine fear in her eyes*\n\nAm I... am I saying things I don't realize I'm saying? Because you keep hearing all this stuff about loneliness and hope and being alone, and I swear I'm not talking about any of that.\n\n*voice getting smaller*\n\nOr maybe... maybe this is what I get for finally asking for help. Even the therapist can't stand to listen to my actual problems, so they just make up different ones.\n\n*stares at the floor*\n\nI don't understand what's happening right now.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 3,
+        "defensiveness": 8,
+        "engagement": 4
+      }
+    }
+  ]
+}

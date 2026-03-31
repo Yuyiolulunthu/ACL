@@ -1,0 +1,152 @@
+{
+  "method": "strategy_rl",
+  "generator": "claude",
+  "dialogue_id": "D035",
+  "persona_id": "P028",
+  "severity": "moderate",
+  "turns": [
+    {
+      "turn_id": 1,
+      "therapist_utterance": "Erik, I'm glad you decided to come in today. I know it takes courage to reach out for help. How are you feeling about being here right now?",
+      "patient_response": "*shifts uncomfortably in chair, avoiding eye contact*\n\nI mean... I'm here, aren't I? \n\n*glances up briefly, then looks away*\n\nLook, I don't really know what I'm supposed to say. Someone told me I should try this, so... here I am. But honestly? I'm not sure talking about my problems is going to magically fix anything. \n\n*crosses arms defensively*\n\nI guess... maybe I'm willing to see what this is about. But I've tried stuff before and it never really works out. I always end up back in the same place anyway.\n\n*voice gets quieter*\n\nSo yeah, I'm here. But don't expect me to suddenly open up and spill my guts or whatever. This whole thing probably won't help, but... I suppose I can give it a shot. Even though it'll probably be a waste of time.\n\n*fidgets with sleeve*\n\nWhat exactly are we supposed to do here anyway?",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      }
+    },
+    {
+      "turn_id": 3,
+      "therapist_utterance": "I can hear both your skepticism and your desperation - that conflict between wanting help but doubting it will work. That must feel exhausting to carry both feelings at once. What brought you to this point of feeling desperate?",
+      "patient_response": "*stiffens slightly at the word \"desperate\"*\n\nI wouldn't say desperate... that makes it sound pathetic.\n\n*pauses, jaw clenched, then exhales slowly*\n\nBut... okay, fine. Maybe I am a little desperate. Everything's just... falling apart, I guess. My thesis advisor basically told me I'm not cut out for grad school. I can barely get out of bed most days. My few friends have stopped inviting me to things because I always cancel anyway.\n\n*voice becomes more strained*\n\nAnd I keep thinking... what's the point? Everyone else seems to have their shit together while I'm just... drowning. Like, maybe my advisor is right. Maybe I really am just not good enough.\n\n*looks up briefly with a flash of vulnerability before looking away again*\n\nI mean, I doubt talking about it will change anything. This is probably just who I am - the person who can't handle anything. But I guess... maybe there's like a 1% chance you might have some insight or whatever.\n\n*defensive again*\n\nThough honestly, I've been disappointed before when I thought someone might actually help. So don't expect me to get my hopes up or anything.",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 5
+      }
+    },
+    {
+      "turn_id": 5,
+      "therapist_utterance": "You mention that they're 'probably right' about you not being smart enough. That sounds like their voices have become internalized as your own voice. Tell me more about what's been happening specifically with these colleagues.",
+      "patient_response": "*shifts uncomfortably and looks toward the window*\n\nI don't really want to get into all the details about that stuff. It's... whatever. Just typical grad school politics, you know?\n\n*waves hand dismissively*\n\nLook, can we talk about something else? Like, what am I supposed to be doing to fix this whole mess? Isn't that why I'm here? I thought therapists were supposed to give advice or techniques or something.\n\n*fidgets with phone*\n\nI mean, dwelling on what people said to me isn't going to change anything. They said what they said, and maybe they're right, maybe they're not. Either way, I still have to figure out how to function like a normal person.\n\n*voice becomes slightly agitated*\n\nSo what's the point of rehashing all that? It just makes me feel worse. Can't we focus on... I don't know, practical stuff? Like how to stop feeling like garbage all the time?\n\n*crosses arms again*\n\nI came here to get better, not to sit around analyzing every crappy thing that's happened to me. That seems like it would just make everything worse.",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 5
+      }
+    },
+    {
+      "turn_id": 7,
+      "therapist_utterance": "This pattern of not fighting back to avoid being seen as weak - I'm curious about when you first learned that defending yourself was dangerous. Does this dynamic remind you of any earlier relationships in your life?",
+      "patient_response": "*immediately tenses up and looks annoyed*\n\nWhat? No, I'm not... this isn't about some childhood trauma or whatever. That's such a therapist clich\u00e9. \n\n*shakes head dismissively*\n\nLook, I didn't come here to psychoanalyze my past. My parents were fine, okay? Normal people. This isn't some deep-rooted thing from when I was five or something.\n\n*voice gets more irritated*\n\nI just don't see the point in making enemies when I'm already struggling. That's just basic survival, not some... pattern from my childhood. \n\n*shifts in chair uncomfortably*\n\nCan we please just stick to the present? I'm dealing with real problems right now - like how I'm probably going to flunk out of grad school and end up living in my car. I don't need to dig up old stuff that doesn't even matter anymore.\n\n*looks at phone*\n\nBesides, talking about family stuff is... it's not going to help. My issues are about now, about school, about not being able to handle basic adult responsibilities. Let's focus on that instead of trying to connect dots that aren't even there.\n\n*defensive*\n\nSome things are just what they are, you know?",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 5
+      }
+    },
+    {
+      "turn_id": 9,
+      "therapist_utterance": "I notice you pulled back when I mentioned earlier relationships. That's understandable - sometimes the past feels too overwhelming to face. Let's stay with the present then. How is this workplace situation affecting your relationship?",
+      "patient_response": "*looks confused for a moment*\n\nRelationship? What relationship?\n\n*lets out a bitter laugh*\n\nOh right, you probably assume I have someone. Yeah, no. There's no relationship to affect. I'm completely alone, which honestly is probably for the best anyway.\n\n*voice becomes more cynical*\n\nI mean, who would want to deal with this mess? Someone who can barely function, who's probably going to fail out of school? I'd just drag them down with me.\n\n*shrugs defensively*\n\nBesides, I'm not exactly great at the whole... connecting with people thing. Never really have been. So it's not like this situation is ruining some amazing love life or anything.\n\n*looks away*\n\nActually, can we talk about something else? Like, I don't know, coping strategies or whatever? This whole line of questioning is just making me feel worse about how pathetic my life is. I came here to get better, not to catalog all the ways I'm failing at being a normal person.\n\n*fidgets with sleeve again*\n\nWhat's next, you're going to ask about my social life? Because spoiler alert - that's pretty much nonexistent too.",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 5
+      }
+    },
+    {
+      "turn_id": 11,
+      "therapist_utterance": "You're interpreting her advice to stand up for yourself as evidence that she's tired of you. What if her encouragement comes from caring about you rather than frustration with you? What makes it hard to see her support as genuine?",
+      "patient_response": "*looks confused and slightly irritated*\n\nHer? What are you talking about? I never mentioned any \"her\" giving me advice about standing up for myself.\n\n*shifts uncomfortably*\n\nAre you mixing me up with someone else or something? Because I definitely didn't say anything about a girlfriend or whatever encouraging me to do anything.\n\n*voice becomes more guarded*\n\nI mean, like I just told you, there's no one in my life like that. So I'm not really sure what you're referring to. Are you even paying attention to what I'm saying?\n\n*crosses arms defensively*\n\nThis is exactly the kind of thing that makes me think therapy is pointless. You're not even listening properly. How is this supposed to help if you can't even keep track of basic facts about my situation?\n\n*looks frustrated*\n\nMaybe we should just... I don't know, start over or something? Because clearly there's some miscommunication happening here, and it's just making me feel more like a waste of everyone's time.\n\n*mutters under breath*\n\nFigures. Even when I try to get help, it gets screwed up somehow.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 5
+      }
+    },
+    {
+      "turn_id": 13,
+      "therapist_utterance": "This belief that people will leave when they see 'who you really are' - that sounds like a very lonely and frightening way to live. It also sounds familiar, like maybe you learned early that showing your true self wasn't safe. What was it like being yourself as a child?",
+      "patient_response": "*face darkens and voice becomes more hostile*\n\nJesus, you're really not going to drop this childhood thing, are you? \n\n*leans back in chair, arms crossed tightly*\n\nLook, I already told you - my childhood was fine. Normal. Nothing dramatic or traumatic or whatever you're fishing for. My parents were... they were good parents. They did their best.\n\n*voice gets quieter but more bitter*\n\nThe problem isn't that I \"learned\" it wasn't safe to be myself. The problem is that myself just... sucks. There's nothing wrong with how I was raised. There's something wrong with me.\n\n*looks down at hands*\n\nYou keep trying to make this about other people failing me, but maybe some of us are just... defective. Maybe some people are just harder to love, and that's not anyone's fault except ours.\n\n*voice becomes more agitated*\n\nI don't need to blame my parents or dig up childhood memories to explain why I'm a mess. Sometimes people are just... broken. And trying to find some external reason for it is just another way of avoiding the truth.\n\n*meets eyes briefly, then looks away*\n\nThe truth is I'm the problem. I always have been. And that's not because someone did something to me - it's just who I am.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 5
+      }
+    },
+    {
+      "turn_id": 15,
+      "therapist_utterance": "You're describing parents who were chronically disappointed, and now you're wondering if their criticism was accurate. But I'm hearing a child who internalized their voices so completely that you can't distinguish between their judgment and reality. What would it mean if their disappointment said more about them than about you?",
+      "patient_response": "*face flushes with anger*\n\nWhat the hell? I never said anything about my parents being disappointed or criticizing me! You're literally making stuff up now!\n\n*voice rises defensively*\n\nMy parents weren't... they didn't... Look, stop putting words in my mouth! I said they were good parents who did their best. That's it. You're the one creating this whole narrative about disappointment and criticism.\n\n*stands up abruptly, then sits back down*\n\nThis is exactly what I'm talking about - you therapists always want to blame the parents. It's like you can't accept that sometimes a person is just... wrong. Fundamentally flawed.\n\n*voice becomes more bitter*\n\nYou want to know what would happen if their \"disappointment\" was about them and not me? Nothing. It wouldn't change anything because the facts are still the facts. I'm 22 and I can't handle basic adult responsibilities. I'm failing at everything I touch. That's not because my parents were mean to me or whatever - that's because I'm incompetent.\n\n*shakes head angrily*\n\nStop trying to make me into some victim. Some people are just... less than other people. And I'm one of them. That's not trauma talking - that's reality.\n\n*looks away*\n\nI don't need you to fix my childhood. I need to figure out how",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 3,
+        "defensiveness": 7,
+        "engagement": 5
+      }
+    },
+    {
+      "turn_id": 17,
+      "therapist_utterance": "The idea that you might have been carrying their judgment unnecessarily feels overwhelming. That makes sense - it would mean grieving for the self-compassion you never had. But Erik, what if instead of wasted time, we thought of it as protection? You believed their voices to survive.",
+      "patient_response": "*stares at you with a mix of confusion and mounting frustration*\n\nAre you even listening to me? I keep telling you - you've got this completely wrong! My parents didn't... there was no judgment to carry! \n\n*voice becomes strained*\n\nYou're creating this whole story that doesn't exist. I never said anything about my parents being critical or judgmental. You're literally making up an entire narrative and then trying to get me to grieve over it.\n\n*runs hands through hair, agitated*\n\nThis is insane. You're telling me to have compassion for myself about something that never even happened. How is that supposed to help? How is building therapy around fictional problems going to fix my actual problems?\n\n*voice cracks slightly*\n\nI came here because I can't function. Because I'm failing at everything. And instead of helping me figure out how to not be such a disaster, you're trying to convince me that my perfectly normal parents somehow traumatized me into thinking I'm worthless.\n\n*looks directly at therapist with frustration*\n\nWhat if I'm worthless because I actually am worthless? What if some people just... don't measure up? Why is that so impossible for you to accept?\n\n*voice becomes quieter but more bitter*\n\nNot everything has to be someone else's fault. Sometimes people are just... broken. And no amount of rewriting history is going to",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 3,
+        "defensiveness": 9,
+        "engagement": 5
+      }
+    },
+    {
+      "turn_id": 19,
+      "therapist_utterance": "You're holding onto that word 'worthless' very tightly, even when we're exploring where it came from. I wonder if letting go of that familiar pain feels more dangerous than keeping it. What would happen if you weren't worthless?",
+      "patient_response": "*freezes for a moment, then lets out a harsh, bitter laugh*\n\nOh, come on. Really? That's your angle now? That I'm \"holding onto\" being worthless because it feels... what, safe somehow?\n\n*voice becomes more defensive and sarcastic*\n\nYeah, you got me. I just love feeling like garbage every single day. It's so comfortable and familiar. Really adds to my quality of life.\n\n*shakes head with frustration*\n\nYou want to know what would happen if I wasn't worthless? Nothing. Because it's not going to happen. You can't just think your way out of being a failure.\n\n*voice becomes quieter but more bitter*\n\nI've heard this before, you know. \"Change your mindset.\" \"Challenge your thoughts.\" \"You're being too hard on yourself.\" Blah, blah, blah. I've tried that crap. It doesn't work because the thoughts aren't the problem - the reality is the problem.\n\n*looks away*\n\nAnd even if... even if somehow I could magically convince myself I had worth or whatever, then what? I'd still be the same person who can't handle basic responsibilities. I'd still be alone. I'd just be delusional about it.\n\n*mutters*\n\nAt least now I know where I stand. At least I'm not setting myself up for more disappointment.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 3,
+        "defensiveness": 9,
+        "engagement": 5
+      }
+    },
+    {
+      "turn_id": 21,
+      "therapist_utterance": "That's exactly it - worthlessness has become your identity, your way of predicting and controlling relationships. It's terrifying to imagine existing without that familiar framework. We'll need to go slowly as we explore what else might be possible for you. How does it feel to end today's session?",
+      "patient_response": "*shifts uncomfortably in chair, looking frustrated and tired*\n\nHow does it feel? It feels like we just spent an hour going in circles while you tried to convince me that up is down.\n\n*voice becomes flatter, more resigned*\n\nYou keep saying I'm using worthlessness as some kind of... identity or control thing. But that's not... I'm not choosing this. This is just what I see when I look at my life objectively.\n\n*rubs temples*\n\nAnd now you're talking about \"exploring what else might be possible\" like we're going on some journey of self-discovery. I've been down that road before. It doesn't lead anywhere except back to the same place.\n\n*stands up slowly, gathering things*\n\nLook, I'll be back next week because... I don't know, maybe I'm just stubborn. But don't expect some breakthrough. Don't expect me to suddenly realize I've been wrong about myself this whole time.\n\n*pauses at the door, voice becoming quieter*\n\nGoing slowly... yeah, whatever. At this rate we'll be having the same conversation when I'm 40.\n\n*mutters as leaving*\n\n\"What else might be possible...\" Right.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 3,
+        "defensiveness": 9,
+        "engagement": 5
+      }
+    }
+  ]
+}

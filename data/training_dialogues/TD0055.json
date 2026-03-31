@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Hannah. I'm glad you decided to come in today. I know it takes courage to be here, especially when you're going through such a difficult time with losing your job recently. How are you feeling right now?",
+      "therapist_move": "opening with validation"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here. That's about all I can say.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "I shouldn't have come here today"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I can hear how much effort it took just to get yourself here today. That speaks to something important in you, even if it doesn't feel that way right now. Can you tell me what brought you to seek therapy at this particular moment?",
+      "therapist_move": "exploring motivation for seeking help"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My sister made me come. Said I was... falling apart or whatever.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "This is a waste of their time"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "So your sister is concerned about you, and perhaps you're here more for her than for yourself right now. That's actually quite common. Sometimes the people who care about us can see things we can't see ourselves. What do you think she's noticing about you?",
+      "therapist_move": "exploring external perspective"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I don't know. I'm the same mess I've always been.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Nothing good lasts in my life"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You describe yourself as 'the same mess you've always been.' That suggests this feeling isn't new for you - that perhaps you've felt this way about yourself for a long time. Can you think back to when you first started seeing yourself this way?",
+      "therapist_move": "exploring origins of self-concept"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I don't know... forever? Everything I touch turns to shit eventually.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "Even if I try, it won't make a difference"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "That's such a painful way to experience yourself and your life - feeling like you have some kind of destructive touch. When you lost your photography job recently, did that feel like confirmation of this belief you have about yourself?",
+      "therapist_move": "connecting current event to core beliefs"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Yeah. I mean, I knew it would happen. Good things don't stick around for me.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "Here we go again, I'm going to mess this up"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You 'knew it would happen' - as if you were waiting for the other shoe to drop. That sounds exhausting, living in anticipation of loss. I'm curious about your recent separation as well. Does that feel connected to this same pattern you're describing?",
+      "therapist_move": "exploring patterns across relationships"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Of course it does. He figured out I'm... broken. They always do eventually.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "I am impossible to love"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You speak about being 'figured out' as if you're hiding something terrible about yourself, and that once people see the real you, they leave. That must create such loneliness and fear in relationships. What do you imagine people discover about you that makes them want to leave?",
+      "therapist_move": "exploring unconscious fears about self"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "That I'm... I need everything to be perfect and I can't handle when it's not. That I'm too much work.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I can't even explain what's wrong with me"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "So there's this part of you that desperately needs things to be perfect, and when they're not, it feels unbearable. And you worry that this need makes you 'too much work' for others to love. I wonder if this perfectionism might actually be a way of trying to prevent the very abandonment you fear?",
+      "therapist_move": "interpreting defense mechanism"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Maybe. But it doesn't work anyway. People leave regardless.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "If I ask for help, people will realize I'm doomed"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You're right that the perfectionism hasn't protected you from loss. But I'm struck by how you frame this - 'people leave regardless' - as if it's inevitable, as if you have no agency in these relationships. What might it mean to consider that relationships involve two people, each with their own struggles and patterns?",
+      "therapist_move": "challenging fatalistic thinking"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I guess. But it always ends the same way for me.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "Nothing good lasts in my life"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "There's such certainty in that statement - 'it always ends the same way.' I wonder if holding onto that certainty, as painful as it is, feels safer than risking hope or considering that things might be different. What would it mean for you if your future didn't have to repeat your past?",
+      "therapist_move": "exploring resistance to change"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I don't know. Scary, I guess. At least now I know what to expect.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "If I can't do something perfectly, there's no point trying"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "That makes so much sense - that the familiar pain feels safer than the unknown, even if the unknown might hold possibility. Our time is almost up for today. I want you to know that what you've shared takes real courage, and I hope we can continue exploring these patterns together. How are you feeling about returning next week?",
+      "therapist_move": "closing with validation and planning"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I'll probably be here. Not like I have anywhere else to be.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "This is a waste of their time"
+    }
+  ],
+  "persona_id": "P005",
+  "severity": "severe",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0055",
+  "method": "claude_generated"
+}

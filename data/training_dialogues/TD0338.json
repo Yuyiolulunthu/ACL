@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Yuki. I'm glad you decided to come in today. How are you feeling right now, being here?",
+      "therapist_move": "exploratory opening"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know why I'm here. My fianc\u00e9 made me come.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "This is pointless and I don't want to be here"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like coming here wasn't your choice. That must feel frustrating - being pushed into something you didn't want to do. Can you tell me what's been happening that led your fianc\u00e9 to suggest this?",
+      "therapist_move": "empathic reflection and exploration"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "He says I've been... different since the kids left for college. But what's the point of talking about it? Nothing's going to change.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "Even if I explain, it won't matter"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "When you say you've been different - that suggests something shifted when your children left. I'm curious about what that transition has been like for you. What was your relationship with them like before they left?",
+      "therapist_move": "exploring past relationships"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I was everything to them. Their whole world. Now they're gone and I'm... nothing.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "I really was nothing without them"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You describe yourself as being 'everything' to them, and now feeling like 'nothing' without them. That's a profound shift. I wonder if this pattern - of feeling valuable only when you're needed by others - might be familiar to you from other relationships in your life?",
+      "therapist_move": "connecting past to present patterns"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I keep thinking about when they were little, how they needed me for everything. Now they call maybe once a week if I'm lucky. I just go over it again and again - what I could have done differently.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I can't stop replaying all the moments I failed them"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You're caught in this cycle of revisiting the past, searching for what you might have done wrong. But I notice you haven't mentioned anything you did right. What do you imagine would happen if you stopped reviewing those moments?",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Then I'd have to face that they're really gone. That I failed as a mother.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "If I stop obsessing, I'll have to accept I'm worthless"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "So the rumination serves a purpose - it keeps you from feeling the full weight of what you see as failure. But Yuki, children growing up and leaving home is what's supposed to happen. What do you think it means about your own childhood that independence feels like abandonment to you?",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "My parents... they didn't really notice when I left. Maybe that's why I held on so tight.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "I never wanted my kids to feel invisible like I did"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "That's a powerful connection. You experienced not being noticed, not mattering to your parents, and you were determined your children would never feel that way. But now their natural growing up feels like rejection to that little girl inside you who was overlooked.",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "It doesn't matter what I understand. I'm still useless. My fianc\u00e9 will figure that out eventually too.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Understanding won't fix what's broken in me"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You're pushing away the possibility that understanding might matter, just like you're anticipating your fianc\u00e9 will push you away. Do you see how you're doing to yourself what you fear others will do - rejecting yourself before they can reject you?",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Maybe. But it's easier than hoping and being disappointed again.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I can't survive another abandonment"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That makes sense - hope feels dangerous when you've been hurt. But I'm wondering if there's a part of you that's testing me too, seeing if I'll stick around when you show me how 'useless' you think you are. What's it like to have me still here, still listening?",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "You're paid to be here. It's not real.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "If they really knew me, they'd leave too"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "You're working hard to convince me that my care isn't genuine, that there's nothing in you worth staying for. I think we've touched on something very deep today - this belief that you're only valuable when others need you. That's going to take time to explore more fully.",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Time won't change anything. I'll still be empty when my kids don't need me.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Even therapy can't fix what's fundamentally broken"
+    }
+  ],
+  "persona_id": "P003",
+  "severity": "severe",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0338",
+  "method": "claude_generated"
+}

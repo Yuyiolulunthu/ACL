@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Thank you for coming in today, Michael. I'm wondering how you're feeling right now, being here with me in this moment.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Honestly, I'm questioning why I'm here. My wife pushed me to come, but I keep thinking this is probably a waste of your time. You probably have patients with real problems.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "She's going to realize I don't belong here"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like there's a part of you that feels uncertain about being here, maybe even worried about taking up space. I'm curious about what makes you feel like your struggles aren't 'real problems.'",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "I mean, I have a job, a family. Other people deal with way worse and don't fall apart. I failed one exam and suddenly I can barely function.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "I'm being dramatic about nothing"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "You mentioned failing an exam and how that's affected your ability to function. That sounds like it's been really difficult for you. Can you tell me more about what that experience has been like?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "It was for my nursing certification advancement. I studied for months, but when I got the results... I don't know, it just confirmed what I already suspected about myself.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "This is too vulnerable, I should pull back"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "It sounds like the exam results touched something deeper - this sense of suspicion you had about yourself. I'm hearing pain in your voice as you share this with me.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Yeah, well, it just proves I'm not cut out for advancement. My back's been killing me lately too, probably stress-related. Everything just feels like it's falling apart, but I'm sure you hear this kind of thing all the time.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "I'm being too much, need to minimize this"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "Michael, I want you to know that what you're sharing isn't routine to me. Your pain matters, and the way you're experiencing this struggle is uniquely yours. It sounds like your body is responding to this stress too, with your back pain.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I appreciate you saying that, but honestly, how do you know this will help? I've tried pushing through things before and it never really works out. What if I'm just fundamentally broken?",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 8,
+        "engagement": 4
+      },
+      "internal_thought": "They're just being professional, they don't really believe I can change"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "That fear of being 'fundamentally broken' sounds incredibly heavy to carry. I can hear how much you've been fighting to push through, and yet you're still here, still trying. That tells me something important about your strength, even when you can't feel it.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I keep thinking about how my kids look at me, you know? They probably see right through me. I can barely get out of bed some mornings, and I'm supposed to be their role model.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I'm failing them too, just like everything else"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "The weight of feeling like you're not the father you want to be for your children... that sounds overwhelming. You care so deeply about them that even in your struggle, they're on your mind and in your heart.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Caring doesn't feel like enough though. I keep replaying that exam in my head, thinking about all the ways I could have prepared better. Maybe if I wasn't so weak, I could handle the studying and the pain and everything else.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "I should have been stronger, done more"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You're being so hard on yourself, Michael. I notice you use the word 'weak' - but sitting here with me, sharing these deep fears and pain, that takes tremendous courage. What would it be like to offer yourself the same compassion you'd give a friend going through this?",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I... I don't know. That sounds nice in theory, but when I try to be compassionate with myself, this voice in my head just says I'm making excuses. Like I'm supposed to be better than this.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Maybe they have a point, but it feels impossible"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That critical voice sounds so familiar to you, like it's been with you for a long time. It's interesting how it shows up right when you might be starting to treat yourself with kindness. What do you think that voice is trying to protect you from?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Maybe... maybe it's trying to keep me from getting comfortable with failure? But honestly, I don't know if that voice is wrong. What if being hard on myself is the only thing keeping me from completely giving up?",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "If I'm not hard on myself, I'll become even more pathetic"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "You're touching on something really important - this fear that without that harsh inner critic, you might give up entirely. It sounds like that voice feels necessary for survival, even though it's causing you pain. As we wrap up today, I'm wondering what it was like to share these thoughts with me.",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "It's... strange. Part of me feels a little lighter, but another part is already telling me this was just talking, that nothing's really changed. I guess I'll see if this actually helps anything.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "I shouldn't get my hopes up, this probably won't work either"
+    }
+  ],
+  "persona_id": "P039",
+  "severity": "moderate",
+  "therapist_orientation": "person_centered",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0346",
+  "method": "claude_generated"
+}

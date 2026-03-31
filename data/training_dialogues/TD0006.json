@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Marcus. I'm glad you made it in today. How are you feeling right now, in this moment?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, aren't I? Though I'm not really sure why I bothered coming. Nothing's going to change anyway.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "This is just another hour I'll waste talking about things that can't be fixed"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like there's a part of you that questions whether this will be helpful, and yet you're here. That takes effort, especially when you're feeling doubtful.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Effort? I guess. My wife keeps pushing me to come, says it might help. But honestly, I'm just going through the motions at this point.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "She means well but she doesn't understand that some things are beyond repair"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "So your wife cares about you and wants to see you get support, but for you it feels more like going through the motions. What's that like for you?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "It's exhausting, if I'm being honest. She tries so hard to help, but I know she's just staying with me out of obligation. After forty years of marriage, what else is she going to do? I keep thinking about last month, the anniversary, and how nothing I do makes any difference.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "The anniversary always brings everything back - all the ways I've failed and disappointed everyone"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "The anniversary last month sounds like it was particularly difficult for you. You mentioned feeling like nothing you do makes a difference - that sounds really heavy to carry.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "You have no idea. Every year it comes around and I remember how I completely failed when it mattered most. I was supposed to be the one who helped people, who made things better. Instead, I just made everything worse.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 2,
+        "engagement": 6
+      },
+      "internal_thought": "I can't even do my job right - what kind of social worker am I if I can't help when it counts?"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "Marcus, I can hear the pain in your voice when you talk about feeling like you failed. It sounds like you hold yourself to incredibly high standards, especially in your role as someone who helps others.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "High standards? No, just basic human decency. But I couldn't even manage that. And now everyone around me has to deal with the aftermath of my mistakes. My family, my colleagues - they all see what a mess I am.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "They're all just too polite to say what they really think about me"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "When you look around at your family and colleagues, you see people who view you as a mess. I wonder if there might be other ways to understand their presence in your life?",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Like what? That they actually want to be around me? Come on. My kids call out of duty, my wife stays because she's stuck with me, and my coworkers tolerate me because they have to. That's not love or respect - that's obligation.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "You're trying to make me see things differently but you don't know these people like I do"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "It sounds like you've given this a lot of thought, and right now it feels very clear to you that people are only in your life out of obligation. That must feel incredibly lonely.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Lonely doesn't begin to cover it. Sometimes I think about what would happen if I just... wasn't around anymore. Not in a dangerous way, just... gone. Would anyone really miss me, or would they just be relieved they don't have to pretend anymore?",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 2,
+        "engagement": 7
+      },
+      "internal_thought": "I shouldn't be saying this but it's the truth - maybe they'd all be better off without me"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "Marcus, thank you for sharing something so painful with me. Those thoughts about not being around - they speak to how much hurt you're carrying. You matter, and I'm concerned about you.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "You say I matter, but you barely know me. You're paid to sit here and listen - that's different from actually caring. I appreciate the concern, I guess, but words are easy.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Everyone says the right things but it's all just professional courtesy"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You're right that I'm paid to be here, and you're questioning whether my concern is genuine. It makes sense that you'd be cautious about trusting that someone could care about you.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Cautious is one way to put it. Realistic is another. I've learned not to expect too much from people because they always let you down eventually. Better to just keep to yourself and not bother anyone.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "It's safer this way - if I don't expect anything, I can't be disappointed again"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "So you've found a way to protect yourself by not expecting much from others and keeping to yourself. It sounds like that strategy came from real experiences of being let down.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Exactly. Look, I know our time's almost up, and I'm sure you have other patients who actually benefit from this. I'll probably keep coming because my wife wants me to, but I'm not holding my breath for any miracles.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "At least I showed up today - that's something, even if nothing changes"
+    }
+  ],
+  "persona_id": "P034",
+  "severity": "moderate",
+  "therapist_orientation": "person_centered",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0006",
+  "method": "claude_generated"
+}

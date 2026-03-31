@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Yuki. I'm glad you decided to come in today. I know it's not always easy to take that first step. How are you feeling about being here?",
+      "therapist_move": "establishing rapport"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know... I guess my daughter insisted. She thinks talking will fix everything, but I doubt it.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "This feels pointless already, but I promised her I'd try"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like your daughter cares about you and is worried. Sometimes the people who love us can see things we might not see ourselves. What do you think she's noticing that concerns her?",
+      "therapist_move": "exploring family dynamics"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "She says I've been... different since I stopped working. Like I don't care about anything anymore.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "She's right but what's the point of admitting it"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "Retirement can be a significant transition - losing the structure and identity that work provides. You mentioned you were a janitor. Tell me about what that work meant to you.",
+      "therapist_move": "exploring past identity"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "It wasn't much... just cleaning offices at night. But at least I was useful then. Now I'm just... taking up space.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "Even that simple job was more than I deserved"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I'm hearing that work gave you a sense of purpose and usefulness. When you say you're 'just taking up space' now, that sounds quite painful. What does a typical day look like for you these days?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I wake up... watch TV... maybe eat something. The hours just drag by. My husband left last month too, so it's just me and the silence.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 3,
+        "engagement": 4
+      },
+      "internal_thought": "Even he couldn't stand being around my misery"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "So you've experienced two major losses recently - your work identity and your marriage. That's an enormous amount of change. Can you tell me more about what happened with your husband?",
+      "therapist_move": "exploring relationship patterns"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "He said I became... impossible to live with. Always moping around, never wanting to do anything. He got tired of it.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "He's better off without me dragging him down"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're taking full responsibility for the marriage ending. I wonder if this pattern of self-blame is familiar to you - perhaps something you learned early in life about relationships?",
+      "therapist_move": "exploring childhood patterns"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "My mother always said I was too much trouble... maybe she was right. People leave eventually anyway.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "It's always been the same story - I'm the problem"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "That's a profound connection you're making - between your mother's words and how you see yourself now. It sounds like you internalized the belief that you're 'too much trouble.' How do you think carrying that belief all these years has affected your relationships?",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I don't know... I guess I always expected people to leave, so when they do, it just proves I was right.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Why bother hoping when disappointment is guaranteed"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "That expectation of abandonment might have protected you from disappointment, but it also sounds quite lonely. I'm wondering if part of you pushed your husband away before he could leave on his own - a kind of self-fulfilling prophecy.",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Maybe... but what's the point of thinking about it now? He's gone, I'm useless, and nothing's going to change that.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "This is just making me feel worse about everything"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I notice that when we start to explore these patterns, you seem to pull back - perhaps the same way you might have pulled back in relationships. Even here with me, there's a part of you that expects this won't help either.",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Well... it probably won't. I've been this way for 66 years. You can't fix someone who's fundamentally broken.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "They think they can understand me but they can't fix what's wrong with me"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That word 'broken' is very powerful. Your mother's voice telling you that you were 'too much trouble,' your belief that you're fundamentally flawed - these aren't facts about who you are, Yuki. They're wounds that have shaped how you see yourself.",
+      "therapist_move": "challenging core beliefs"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "But look at the evidence... my husband left, my job's gone, I sit alone all day. How is that not broken?",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "The facts speak for themselves - I'm a failure at everything"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I understand that the losses feel overwhelming and confirm your worst fears about yourself. But I'm curious - your daughter insisted you come here because she cares. That suggests someone sees value in you that you can't see right now.",
+      "therapist_move": "exploring unconscious motivations"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "She feels sorry for me, that's all. Probably wishes she had a different mother.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "Even my own daughter must be disappointed in how I turned out"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "As we wrap up today, I want you to know that this conversation has shown me someone who has endured a great deal of pain, yet still came here today despite feeling hopeless. That takes courage. I'd like to see you again next week to continue exploring these patterns.",
+      "therapist_move": "summarizing and planning"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I suppose... if you think it might help. Though I don't see how talking about it changes anything.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Maybe I owe it to my daughter to keep trying, even if it's pointless"
+    }
+  ],
+  "persona_id": "P033",
+  "severity": "severe",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0271",
+  "method": "claude_generated"
+}

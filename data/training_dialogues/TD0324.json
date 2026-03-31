@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Robert, thank you for coming in today. I know it took some courage to reach out for help. How are you feeling right now, sitting here with me?",
+      "therapist_move": "establishing rapport"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Honestly, I'm not sure why I'm here. My sister said I should talk to someone, but I don't really see the point. I've been thinking about this whole mess with my family for weeks and I just keep going in circles.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Here I am again, talking about the same problems with another person who probably can't help"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're caught in a pattern of thinking about these family conflicts repeatedly, yet feeling stuck. Tell me more about what happened with your family that's been weighing on you so heavily.",
+      "therapist_move": "exploring current issues"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "It's the same old story - I disappointed them again. My wife moved out last month after a big fight, and now my kids barely talk to me. I keep replaying that night over and over, wondering how I screwed everything up so badly.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I always mess things up - why would this be any different?"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "You describe this as 'screwing everything up' and disappointing them 'again.' This suggests there might be a pattern here that goes back further than just this recent conflict. What does this remind you of from earlier in your life?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I suppose it's always been like this. Growing up, my dad was never satisfied with anything I did. I could work on cars all day and he'd find something wrong with my technique. Now here I am, 57 years old, and I'm still the guy who can't do anything right.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Same story, different day - I've been failing people my whole life"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "There's something powerful happening here - you're connecting your father's critical voice to how you see yourself now. When you say you 'can't do anything right,' whose voice is that really? And how might that internalized criticism be affecting your relationships today?",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Look, I get what you're trying to do here, but analyzing my childhood isn't going to bring my wife back or fix things with my kids. The damage is done. Some people just aren't cut out for relationships, and maybe I'm one of them.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "They're trying to give me hope but I know better - I've seen this movie before"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I notice you're pulling back when we start to explore these deeper connections. That resistance itself is interesting - it might be protecting you from something. What feels dangerous about looking at these patterns between your past and present?",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Because if I really look at it, then I have to face the fact that I've been doing this my whole life. Maybe my dad was right about me - maybe I really am just weak and can't handle pressure. At least when I have a few drinks, I don't have to think about it so much.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "This is too painful - I can't keep feeling this raw and exposed"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "Robert, you just shared something deeply vulnerable about feeling weak and using alcohol to numb that pain. I'm wondering if this belief about being 'too weak' might actually be a way of avoiding the more frightening possibility - that you do have strength, but using it feels risky somehow.",
+      "therapist_move": "exploring unconscious motivations"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "That doesn't make sense. If I had strength, wouldn't I have used it by now? Wouldn't I have been a better husband, a better father? You're giving me too much credit - I think you'll figure that out eventually, just like everyone else does.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "They'll give up on me like everyone else when they see who I really am"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "There it is again - this expectation that I'll 'figure out' something disappointing about you and give up. That sounds like what might have happened with your father, and perhaps in your marriage. What would it mean if someone actually stayed, even knowing your struggles?",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I... I don't know. Nobody's ever really done that before. My wife tried for a while, I guess, but even she had her limits. Maybe I'm just not worth the effort it would take.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "What if they could actually stick around? No, that's just setting myself up for more disappointment"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I hear a glimmer of curiosity there, even as you protect yourself with 'not worth the effort.' That protection makes sense given your history. But I'm curious - what would you need to believe about yourself to think you might be worth someone's sustained care and attention?",
+      "therapist_move": "exploring defense mechanisms"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I can't even imagine that. Every time something good starts to happen, I find a way to mess it up. Like when my wife and I had good days, I'd start drinking because I knew it wouldn't last anyway. Why not speed up the inevitable?",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I sabotage things because disappointment hurts less when you cause it yourself"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That's a profound insight, Robert - you sabotage good things because you expect them to end badly anyway. It's almost like you're trying to have some control over the inevitable disappointment. But what if that 'inevitable' part is the story you learned as a child, not an actual truth?",
+      "therapist_move": "identifying patterns across relationships"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Maybe, but it feels pretty real to me. I mean, look at the evidence - my marriage failed, my kids don't want to see me, I'm sitting here talking to a stranger about my problems. That's not exactly a success story.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "The facts speak for themselves - I'm a failure and talking about it won't change that"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "You're here, though. Despite feeling hopeless, despite expecting disappointment, you showed up today. That suggests something in you is still fighting, even when your conscious mind has given up. What do you make of that contradiction?",
+      "therapist_move": "exploring unconscious motivations"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I don't know... maybe some stupid part of me still hopes things could be different. But hope feels dangerous. Every time I've hoped for something, it's just made the disappointment worse when it didn't work out.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 4,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "Hope feels like setting myself up to be hurt again, but I can't seem to stop wanting things to be different"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "So hope feels dangerous because it opens you up to pain, yet part of you brought you here today anyway. We're running out of time for today, but I want you to know that this 'stupid' part of you that still hopes? That might be the wisest part of all. Can we meet again next week to continue exploring this?",
+      "therapist_move": "summarizing and planning"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I guess so. Though I still think you're being overly optimistic about me. But yeah, I'll come back next week. Maybe we can talk more about... I don't know, maybe there's something here worth looking at.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I want to believe them but I'm terrified they're wrong about me having any hope"
+    }
+  ],
+  "persona_id": "P022",
+  "severity": "moderate",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0324",
+  "method": "claude_generated"
+}

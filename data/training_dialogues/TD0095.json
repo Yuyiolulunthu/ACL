@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Hannah, thank you for coming in today. I know it takes courage to be here. How are you feeling right now?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know why I'm here. This won't help.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 1
+      },
+      "internal_thought": "I shouldn't have come, this is pointless"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're feeling really doubtful about being here, and that makes complete sense. Sometimes it can feel overwhelming to even walk through the door. Can you tell me what brought you here today, even if it feels pointless right now?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Lost my job last month. Everything's falling apart again.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "Here we go again, same pattern repeating"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds really difficult, Hannah. Losing a job can feel devastating, especially when it feels like part of a larger pattern. When you say 'again,' it seems like this isn't the first time you've experienced things falling apart?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Nothing good ever lasts in my life. My relationship ended too. I mess everything up.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "I'm just confirming what I already know about myself"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I can hear the pain in your voice, Hannah. It sounds like you're carrying so much right now - the job loss, the end of your relationship. When you say you mess everything up, that sounds like a very heavy burden to carry. What does that feel like for you?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Like I'm cursed or something. Every time I think things might be okay, they fall apart. Why even try anymore?",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "This is just how my life is, there's no changing it"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "That sense of being cursed sounds absolutely exhausting, Hannah. It's like you're living with this expectation that good things will inevitably be taken away. I wonder what it's like to wake up each day carrying that weight?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I barely sleep anyway. When I do wake up, I just... why bother getting up?",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 2
+      },
+      "internal_thought": "Even basic things feel impossible"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "Hannah, what you're describing sounds like such a deep exhaustion - not just physical, but emotional too. It takes incredible strength just to be here talking with me right now. I'm wondering, in all of this darkness, is there anything, even something very small, that feels different or worth noticing?",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "You're just trying to make me feel better. There's nothing. I can't even do my photography anymore.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "They don't understand, they're just doing their job"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You're right that I can't make you feel better, Hannah, and I'm not trying to. I'm just sitting here with you in this pain. Photography used to be important to you - what's it like to have lost that connection too?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I look through the camera and see nothing worth capturing. Everything looks ugly now. I used to see beauty but...",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "Maybe they can understand this part at least"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "That loss of seeing beauty through your lens... that sounds like such a profound grief, Hannah. It's like losing a language you once spoke fluently. The world hasn't changed, but something in how you're able to connect with it has shifted.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Exactly. But it's not coming back. Nothing comes back once I lose it.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "At least someone gets it, but it doesn't change anything"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Hannah, I hear this deep conviction that once something is lost, it's gone forever. That must feel so final, so hopeless. I wonder if we could explore what that pattern has looked like in your life, without trying to change it right now, just understanding it better.",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "What's the point? Talking about it won't bring anything back. I shouldn't have come today.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 1
+      },
+      "internal_thought": "This is a waste of their time and mine"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I can feel how much you're struggling right now, Hannah, and how much effort it took just to show up today. There's no pressure to find answers or solutions. Sometimes just having someone witness the pain can be enough for now. You don't have to be anywhere other than exactly where you are.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess. I don't know. Everything still feels impossible.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 2
+      },
+      "internal_thought": "They seem to care but nothing's different"
+    }
+  ],
+  "persona_id": "P005",
+  "severity": "severe",
+  "therapist_orientation": "person_centered",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0095",
+  "method": "claude_generated"
+}

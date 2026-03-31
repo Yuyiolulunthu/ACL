@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Jerome. I appreciate you coming in today. How are you feeling as we begin our session?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I suppose. Though I'm not really sure why I bothered. It's not like talking is going to change anything about my situation. The diagnosis is still there, my body is still failing me.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "Why am I even here? This won't help anything."
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear a lot of discouragement in your voice about your diagnosis. It sounds like you're carrying a heavy burden. Tell me more about what it means to you when you say your body is failing you.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "It means I'm weak. I've always tried to be self-sufficient, to handle things on my own. But now I need help with basic tasks sometimes, and I hate it. I hate feeling like a burden on everyone around me.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "I'm admitting too much weakness already."
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "You mention hating to feel like a burden. I'm wondering about this pattern of self-sufficiency you describe - where do you think that comes from? What were your early experiences with asking for help?",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "My parents were... distant. Dad worked constantly and Mom was overwhelmed with four kids. If you needed something, you better figure it out yourself or wait until they had time, which was rarely. I learned early that asking for help just led to disappointment.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Why am I telling them this? This is too personal."
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "So you developed a survival strategy early on - become self-reliant because asking for help led to disappointment. I can see how that chronic illness diagnosis would challenge that core way of being in the world. How does this connect to your relationships now?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Well, my marriage fell apart, didn't it? Sarah said she felt shut out, that I never let her in. But what was I supposed to do, dump all my problems on her? That's not fair to anyone. People say they want to help until they realize what they're signing up for.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 5
+      },
+      "internal_thought": "See? Even my own wife couldn't handle me. No one can."
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I notice you seem to hold two conflicting beliefs - that people will leave if you show them your struggles, but also that your wife left because you didn't let her in. What do you make of that contradiction?",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "That's... I don't know. Maybe she left because she finally realized what kind of person I really am underneath. Someone who can't even keep his own body functioning properly. She probably saw the writing on the wall before I got the diagnosis.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "I'm just proving their point about being defective."
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "Jerome, I'm struck by how quickly you move to blame yourself and assume the worst about what others think of you. What would it mean if Sarah left for reasons that had nothing to do with your worth as a person?",
+      "therapist_move": "exploring unconscious motivations"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I suppose... but that's not really how it feels. It feels like everything I touch falls apart. My health, my marriage, even my relationship with my kids is strained because I'm not the father I used to be. I can't even take them hiking anymore without worrying about having an episode.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "I'm failing everyone who matters to me."
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You're describing a profound sense of loss - loss of your physical capabilities, your marriage, your role as the father you want to be. I wonder if part of what's happening is that you're grieving these losses while also trying to maintain the same standards for yourself.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Grieving... maybe. But grief is supposed to get better over time, isn't it? This just feels like it's getting worse. Every day I wake up and remember all over again that this is my life now. And everyone keeps saying I need to 'adapt' and 'find new ways to connect with my kids,' but why should they have to settle for less?",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 4
+      },
+      "internal_thought": "They're going to give me some platitude about acceptance."
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I hear you pushing back against the idea that your children should have to 'settle for less.' What if we explored what 'less' means to you? Is it possible that your definition of being a good father is tied to those old patterns of self-sufficiency?",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Maybe, but... I mean, what kind of example am I setting if I can't even take care of myself? They need a father who's strong, who can protect them and teach them how to be capable adults. Instead they're getting someone who needs help opening jars sometimes.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "I'm supposed to be their role model, not their burden."
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Jerome, I'm wondering if there's a parallel here between how you experienced your own father - someone who was rarely available when you needed help - and your fear of being that kind of disappointing figure for your children. What do you think?",
+      "therapist_move": "identifying patterns across relationships"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "That's... that's not something I really want to think about right now. My dad wasn't a bad person, he was just doing what he had to do to provide for us. I don't see how digging into ancient history is going to help me figure out how to be a better father today.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "This is getting too close to stuff I don't want to deal with."
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I can respect that you don't want to go there today. Sometimes our resistance to exploring certain areas tells us something important about what feels too vulnerable to examine. What feels most important for you to focus on right now?",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I don't know. Nothing feels important anymore, to be honest. I go through the motions at work, I show up for my custody days, but it all feels hollow. Like I'm just pretending to be a functional person when really I'm falling apart inside.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I shouldn't have admitted that. Now they know how broken I really am."
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "That sense of hollowness, of going through the motions while feeling like you're falling apart - that sounds incredibly isolating and exhausting. As we wrap up today, I'm curious what it was like to share some of these feelings here with me.",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Honestly? It feels like I just spent an hour proving what I already knew - that I'm a mess and there's no real solution to any of this. I appreciate you listening, I guess, but I'm not sure talking about it changes anything. I'll probably just go home and feel worse for having admitted all of this.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "I knew this was pointless. Now I feel exposed and nothing is different."
+    }
+  ],
+  "persona_id": "P030",
+  "severity": "moderate",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "D044",
+  "method": "claude_generated"
+}

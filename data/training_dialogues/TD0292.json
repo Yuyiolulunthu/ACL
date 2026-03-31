@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hi Erik, it's good to see you today. How are you feeling as we start this session?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Not great, honestly. I've been having a rough week again. Same old stuff, really.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Here we go again with the same questions"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're experiencing some of those familiar difficult feelings. When you say 'same old stuff,' what's been weighing on your mind most heavily this week?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "The bullying at my research lab keeps getting worse. My advisor just... he finds new ways to make me feel incompetent every day. I keep thinking maybe I'm just not cut out for graduate school, you know? Maybe I should just quit and save everyone the trouble.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "They probably think I'm weak for not standing up to him"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds incredibly painful, Erik. It seems like these experiences with your advisor are really affecting how you see yourself and your capabilities. I can hear the hurt in your voice.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Yeah, well, maybe he's just seeing what everyone else already knows. I mean, look at my track record - I mess up everything I touch. My fianc\u00e9e probably sees it too, she just hasn't said anything yet.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Even she must be getting tired of my problems"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I notice how quickly you moved from your advisor's treatment of you to questioning your worth in general, and even wondering about your fianc\u00e9e's feelings. It's like one painful experience becomes proof of something much bigger about yourself.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Well, isn't it though? I mean, patterns don't lie. Every time I think things might be getting better, something happens to remind me that I'm just... I don't know, fundamentally flawed somehow. It's exhausting pretending otherwise.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Why do I keep hoping things will change when they never do?"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "The exhaustion you're describing - that constant battle between hope and disappointment - that sounds like such a heavy burden to carry. What's it like for you when those moments of hope do appear?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Honestly? They feel dangerous now. Like, when I start to feel good about something, I just wait for the other shoe to drop. And it always does. So maybe it's better to just... expect the worst, you know?",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Hope just sets me up for more pain"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "It makes sense that hope would feel risky when you've experienced so much disappointment. It's like your mind is trying to protect you from more hurt by staying in that darker place. That protective mechanism must have developed for good reasons.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I guess... but it doesn't feel protective. It just feels like I'm stuck. Sometimes I wonder if my fianc\u00e9e would be better off without me dragging her down. She deserves someone who isn't constantly falling apart.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "I'm such a burden on everyone I care about"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "Erik, I can feel how much pain you're in when you talk about yourself this way. The love and concern you have for your fianc\u00e9e is clear, but I'm wondering if you might be making assumptions about what she needs or wants.",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Maybe, but I know what I see in the mirror every morning. And I know how I feel when she tries to comfort me - like I'm this broken thing that needs fixing. She shouldn't have to deal with that.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "They don't understand - I really am broken"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "That image of yourself as something broken that needs fixing - that's such a painful way to experience yourself. I'm curious about how long you've carried that sense of being fundamentally flawed.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "God, I don't know... feels like forever? Even as a kid, I always felt like there was something wrong with me that other people could see but I couldn't quite put my finger on. Like I was wearing a sign that said 'defective' that everyone else could read.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I've always been the odd one out"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That's such a lonely way to have moved through the world, Erik - feeling like you were carrying this invisible mark that set you apart. That little boy who felt defective... I imagine he was just trying to make sense of his world the best he could.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Yeah, well, maybe he was right though. Maybe some people just aren't meant to... I don't know, succeed or be happy or whatever. Maybe I should just accept that and stop fighting it.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "What if this is just who I am and nothing will change it?"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I hear how exhausted you are from fighting this internal battle, and how tempting it might feel to just surrender to these thoughts about yourself. At the same time, something brought you here today - some part of you that isn't ready to give up completely.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess... I mean, I keep coming back here even though I don't really believe it helps. My fianc\u00e9e keeps encouraging me to stick with it, but honestly? I think we just go in circles. Nothing really changes.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "This is probably just another waste of time"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "It takes courage to keep showing up even when you don't feel hopeful about the process. That says something important about you, Erik. As we wrap up today, what's one thing you're taking with you from our conversation?",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I don't know... maybe just that I'm really tired of feeling this way. But being tired of something doesn't make it go away, does it? I'll see you next week, I guess.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "Same time next week, same problems, same hopelessness"
+    }
+  ],
+  "persona_id": "P028",
+  "severity": "moderate",
+  "therapist_orientation": "person_centered",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0292",
+  "method": "claude_generated"
+}

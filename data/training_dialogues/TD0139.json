@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Marcus. I'm glad you decided to come in today. How are you feeling right now, and what's been on your mind since we last spoke?",
+      "therapist_move": "open-ended assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, aren't I? Though I'm not sure why I keep coming back. It's been a rough week, but then again, they all are these days.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "I shouldn't have come here today"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear that you're questioning whether therapy is helpful, and that's understandable when you're struggling. You mentioned it's been a rough week - can you tell me what specifically has been difficult?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "The anniversary is coming up again next month. Twenty-three years, and it still hits me like a truck. I keep thinking about all the things I should have done differently that day.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Nothing ever changes no matter what I do"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "The anniversary of that traumatic event continues to be a significant source of pain for you. I notice you mentioned 'should have done differently' - what thoughts are going through your mind about that day?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I was supposed to be there earlier. If I hadn't stopped for coffee, if I had just... maybe things would have been different. I'm a social worker, for God's sake - I should have seen the signs.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "If I make a mistake, it proves I'm not enough"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You're carrying a tremendous burden of responsibility and self-blame. Let's examine this thought that you 'should have seen the signs.' What evidence do you have that supports this belief, and what evidence might contradict it?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Evidence against it? I don't know... I guess other people didn't see it coming either. But that doesn't matter - I was trained for this kind of thing. I failed when it mattered most, and now my family has to live with my failure too.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "People only tolerate me out of obligation"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I'm hearing you say that your family 'has to live with your failure.' Can you tell me more about how you believe this affects your relationship with your wife and children?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "They try to be supportive, but I can see it in their eyes sometimes. They're tired of me being like this. My wife still says she loves me, but how can she? I'm not the man she married.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "If I let people get close, they'll discover I'm too broken"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're interpreting your family's concern as evidence that they're 'tired of you.' What are some alternative ways we might understand their continued support and expressions of love?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I suppose they could actually mean it when they say they care. But it's hard to believe that when I feel so... empty inside. Like there's nothing left of who I used to be.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "They're just being nice, they don't actually care"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You're acknowledging the possibility that they genuinely care, which is important. This feeling of emptiness you describe - when do you notice it most intensely? Are there any activities or moments where it feels less overwhelming?",
+      "therapist_move": "behavioral activation assessment"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Maybe when I'm at work sometimes, helping other families. But then I come home and remember that I couldn't even help my own family when it mattered. It all just circles back to the same place.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Nothing ever changes no matter what I do"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I notice you mentioned that helping other families at work sometimes provides relief from that emptiness. That's significant - it suggests that connection and purpose can still break through. What would it be like to schedule more of those meaningful activities?",
+      "therapist_move": "behavioral activation suggestions"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "You think scheduling activities is going to fix this? I've been carrying this weight for over two decades. Some behavioral exercises aren't going to make that disappear.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "The future is bleak and will never improve"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You're absolutely right that this isn't about making the pain disappear - that would minimize what you've been through. I'm wondering if we could explore small ways to manage the intensity, not eliminate it. What are your thoughts about that distinction?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I... I guess that makes more sense. I don't expect to ever be 'normal' again. But maybe I'm just too tired to think about all this right now.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "I'm too tired to even think about this"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That fatigue is real and understandable. Before we finish today, I'd like to give you a simple thought record to try this week - just noting when these self-blame thoughts are strongest. No pressure to change them, just observe. How does that sound?",
+      "therapist_move": "homework assignments"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Fine, I can try that. Though I'm not sure what good it'll do. The thoughts are pretty much constant anyway. But sure, I'll write them down if that's what you want.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I should just keep quiet and not bother anyone"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I appreciate your willingness to try, even when you're skeptical. Remember, this is about gathering information, not judgment. We'll review what you notice next week. How are you feeling about ending our session today?",
+      "therapist_move": "session closure"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "About the same as when I walked in, honestly. Tired and not sure this is helping. But I'll see you next week, I suppose. My wife keeps asking if I'm going to my appointments.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "People only tolerate me out of obligation"
+    }
+  ],
+  "persona_id": "P034",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0139",
+  "method": "claude_generated"
+}

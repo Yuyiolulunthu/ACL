@@ -1,0 +1,165 @@
+{
+  "method": "ablation_no_state",
+  "generator": "claude",
+  "dialogue_id": "D029",
+  "persona_id": "P011",
+  "severity": "moderate",
+  "turns": [
+    {
+      "turn_id": 1,
+      "therapist_utterance": "Good morning, Ahmed. I appreciate you coming in today. How are you feeling right now, and what brought you here today?",
+      "patient_response": "*slumps in chair, avoiding eye contact*\n\nHow am I feeling? That's a loaded question, isn't it. \n\n*sighs heavily*\n\nI'm here because... I don't know. Someone said I should talk to someone. But honestly, what's the point? You're just going to ask me a bunch of questions, maybe prescribe some pills, and send me on my way. Nothing's going to change.\n\n*stares at the floor*\n\nI feel tired. All the time. And before you start analyzing that - yeah, I know what that means. I work at a coffee shop, ironic right? Surrounded by caffeine all day and I still can't shake this... heaviness.\n\n*pause*\n\nSo what now? You want me to tell you my life story so you can figure out what's \"wrong\" with me? We both know how this ends.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 4,
+        "defensiveness": 7,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 3,
+      "therapist_utterance": "It sounds like you're feeling pretty low right now, and it makes sense that you might feel uncertain about being here. Can you tell me a bit about what's been going on in your life recently that's contributing to these feelings?",
+      "patient_response": "*lets out a bitter laugh*\n\nOh, you want the recent highlights? Sure, let's dive into that mess.\n\n*shifts uncomfortably, still not making eye contact*\n\nRecently... well, my landlord's probably going to raise the rent again. Can barely afford the place as is on what I make slinging coffee for people who don't even look at me. And why should they? I'm just... there.\n\n*voice gets quieter, more resigned*\n\nMy sister stopped calling a few weeks ago. Used to check in, you know? But I guess she finally got tired of my... this. Can't blame her really. Who wants to deal with someone who just drags everyone down?\n\n*rubs temples*\n\nSee, this is exactly what I mean. You ask me what's going on, I tell you, and now you're probably thinking \"classic depression case, textbook stuff.\" You've got your little mental checklist going already, don't you? Social isolation, financial stress, negative self-talk...\n\n*finally glances up briefly, then back down*\n\nNothing's actually *happened* recently. That's the problem. It's just the same gray nothing, day after day. And it's never going to be different.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 4,
+        "defensiveness": 7,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 5,
+      "therapist_utterance": "That's a lot of significant losses and stressful events happening close together. The anniversary of your father's death and your separation - those are both major life changes that would be difficult for anyone to handle. How are you coping with all of this?",
+      "patient_response": "*looks up with confusion and slight irritation*\n\nWhat? My father... what are you talking about? My dad's been gone for fifteen years. And I've never been married, so I don't know what separation you're referring to.\n\n*shifts uncomfortably in chair*\n\nAre you... are you mixing me up with someone else? Because that's just perfect. Even my therapist can't be bothered to pay attention to who I actually am.\n\n*voice gets more bitter*\n\nThis is exactly what I'm talking about. You're not even listening to me. You've got some script in your head about what my problems should be, and you're just filling in the blanks.\n\n*slumps further down*\n\nLook, my life is plenty messed up without you inventing extra drama. The real problems are bad enough - the fact that I'm a 47-year-old nobody making minimum wage, watching everyone else move on with their lives while I'm stuck in the same dead-end job, pushing the same buttons every day...\n\n*trails off, staring at hands*\n\nMaybe this was a mistake. If you can't even keep track of who you're supposed to be helping...",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 4,
+        "defensiveness": 7,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 7,
+      "therapist_utterance": "I notice you mentioned that you 'always' push people away and that you're 'trapped in a cycle.' These sound like some pretty strong thoughts about yourself and your relationships. When you think about your marriage ending, what specific thoughts go through your mind?",
+      "patient_response": "*looks up sharply, anger flashing in eyes*\n\nAre you even listening to me? I just told you - I've NEVER been married. There is no marriage that ended. There's no ex-wife. There's nothing.\n\n*voice rises slightly, frustrated*\n\nThis is unbelievable. You're sitting there with someone else's file or something, asking me about events that never happened to me. Do you have any idea how that feels? To finally drag yourself to therapy and the person who's supposed to help you doesn't even know who you are?\n\n*shakes head, looking defeated*\n\nYou know what? This just proves my point. Even when I try to get help, it's a disaster. You can't even be bothered to get basic facts straight about my life.\n\n*slumps back, voice getting quieter and more bitter*\n\nI said I always end up alone - not that I push people away from some marriage. I end up alone because that's just what happens. People drift away, they get tired of the negativity, they find better things to do. It's not complicated.\n\n*stares at the floor again*\n\nMaybe I should just leave. Clearly this isn't going to work if you think I'm someone else entirely.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 4,
+        "defensiveness": 7,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 9,
+      "therapist_utterance": "Those are really painful thoughts, Ahmed. I can hear how much hurt you're carrying. Let's examine that thought about being 'meant to be alone.' What evidence do you see that supports this belief, and what evidence might challenge it?",
+      "patient_response": "*lets out a hollow laugh*\n\nEvidence? You want evidence? Look around - I'm 47 and here I am, sitting alone in a therapist's office because I have nobody else to talk to.\n\n*counts on fingers bitterly*\n\nMy sister stopped calling. The few coworkers I thought might be friends? They go out after shifts and don't invite me. I come home to an empty apartment every night, eat dinner by myself, watch TV by myself, go to bed by myself.\n\n*voice gets more agitated*\n\nAnd you want me to find evidence that *challenges* this? What, because some customer said \"thank you\" when I handed them their latte? Because the cashier at the grocery store made eye contact?\n\n*shakes head*\n\nThis is exactly the kind of therapist BS I expected. \"Let's reframe your negative thoughts!\" \"Look for the silver lining!\" You're going to sit there and try to convince me that all this evidence of my isolation is just... what, my imagination?\n\n*leans forward slightly, voice getting sharper*\n\nThe evidence that challenges it? There isn't any. That's the whole point. Some people are just meant to end up alone, and pretending otherwise is just setting yourself up for more disappointment.\n\n*sits back*\n\nSo no, I'm not going to play along with this cognitive restructuring game or whatever you",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 4,
+        "defensiveness": 7,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 11,
+      "therapist_utterance": "I hear your skepticism, and that makes sense given your experiences. I'm not here to convince you of anything, but rather to help you explore these thoughts. You mentioned your sister calls - even if you think it's obligation, she's choosing to maintain contact. What do you think that might say about you as a person?",
+      "patient_response": "*stares at you with disbelief*\n\nAre you serious right now? I literally just told you my sister STOPPED calling. She used to call, but she doesn't anymore. She finally gave up on me like everyone else does.\n\n*voice gets more frustrated*\n\nThis is the second time you've gotten basic facts about my life completely wrong. First you're asking about some imaginary marriage, now you're telling me my sister calls when I just explained she doesn't anymore.\n\n*runs hands through hair*\n\nYou know what this tells me about me as a person? That I'm so forgettable, so unremarkable, that even the person who's supposed to be helping me can't keep track of what I'm actually saying.\n\n*leans back, voice getting flatter*\n\nMy sister used to call out of obligation, yeah. Family duty. But even that wasn't enough to keep her around once she realized how much of a drain I am. She tried for a while, I'll give her credit. But people have limits.\n\n*looks directly at you for the first time, with resignation*\n\nThe fact that you can't even follow my story just proves my point. If a trained professional can't pay attention to me for thirty minutes, why would anyone else bother?",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 4,
+        "defensiveness": 7,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 13,
+      "therapist_utterance": "I'm noticing a pattern in how you interpret social interactions - you tend to assume the most negative explanation. This is something we call 'mind reading' - assuming we know what others are thinking. What if we tried a small experiment this week to test some of these assumptions?",
+      "patient_response": "*gives a bitter, sarcastic smile*\n\nOh, so now you're going to label me with your psychology terms? \"Mind reading.\" Right. Because assuming people think badly of me is just some cognitive distortion, not... I don't know, pattern recognition from 47 years of living?\n\n*voice gets more cynical*\n\nAnd let me guess - this \"small experiment\" is going to be something like \"smile at a stranger\" or \"start a conversation with a coworker\" so I can see how wrong I am about people, right?\n\n*shakes head*\n\nYou know what happens when I try that stuff? Awkward silences. People looking at their phones. Polite responses that lead nowhere. Then I feel even worse because I actually tried and got rejected anyway.\n\n*leans forward, voice getting sharper*\n\nBut sure, let's do your little experiment so you can prove your point. When it goes exactly like I expect it to - when people are polite but distant, when conversations die, when I end up feeling more isolated than before - are you going to admit that maybe, just maybe, some of us really are meant to be alone?\n\n*sits back with arms crossed*\n\nOr are you just going to find another way to tell me it's all in my head? That I'm \"catastrophizing\" or whatever other term you want to slap on reality?",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 4,
+        "defensiveness": 7,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 15,
+      "therapist_utterance": "I appreciate your willingness to consider it, even with your doubts. How about this - when you notice yourself assuming someone is thinking something negative about you, could you write down what you think they're thinking, and then consider one alternative explanation? Just as an observation, not trying to force yourself to believe it.",
+      "patient_response": "*stares at you with a mix of disbelief and irritation*\n\nYou think I was being willing? I was being sarcastic. I don't want to do your experiment because I already know how it's going to go.\n\n*voice gets more agitated*\n\nAnd now you want me to carry around a notebook like some kind of homework assignment? Write down every time someone looks at me funny or cuts a conversation short? \n\n*laughs bitterly*\n\nYou know what the \"alternative explanation\" always is in these therapy exercises? \"Maybe they're just having a bad day.\" \"Maybe they're distracted.\" \"Maybe they didn't hear you.\" It's all the same feel-good nonsense that ignores what's actually happening.\n\n*leans forward*\n\nHere's what's really going on - you're setting me up to fail so you can blame me for not trying hard enough. When I come back next week and tell you that yes, people were cold and dismissive, you'll say I wasn't open-minded enough about the \"alternative explanations.\"\n\n*voice gets flatter, more resigned*\n\nThis is just another way for me to disappoint someone. I'll either not do it and you'll think I'm not committed, or I'll do it and prove myself right, and then you'll think I'm too negative to help.\n\n*sits back*\n\nEither way, I end up",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 4,
+        "defensiveness": 7,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 17,
+      "therapist_utterance": "That's a very honest response, and I respect that you're willing to try despite your doubts. Sometimes the goal isn't to feel better immediately, but just to become more aware of our thought patterns. Can you tell me more about those repetitive thoughts you mentioned - when do they tend to be strongest?",
+      "patient_response": "*looks at you with confusion and growing frustration*\n\nWhat? When did I say I was willing to try? I literally just spent five minutes explaining why I DON'T want to do your assignment and why it's going to backfire.\n\n*voice gets sharper*\n\nThis is the third time now you've completely twisted what I said. First the sister thing, then acting like I agreed to your experiment when I was being sarcastic, and now you're saying I'm \"willing to try\" when I just told you all the ways this is going to go wrong.\n\n*runs hands over face*\n\nAre you even listening to me? Or are you just hearing what you want to hear so you can move on to the next item in your therapy playbook?\n\n*leans back, voice getting more bitter*\n\nYou want to know when the repetitive thoughts are strongest? Right now. Sitting here watching a professional who's supposed to help me completely ignore everything I'm actually saying. \n\n*stares at ceiling*\n\nThey're strongest when I'm trying to connect with someone and it becomes crystal clear that I'm just... invisible. That people hear what they expect to hear instead of what I'm actually saying. Like right now.\n\n*looks back at you*\n\nThis is exactly how every conversation goes. I might as well be talking to myself.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 4,
+        "defensiveness": 7,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 19,
+      "therapist_utterance": "Those quiet moments can definitely be when our minds are most active with difficult thoughts. It sounds like you're dealing with grief from multiple losses. As we wrap up today, what feels most important for you to focus on between now and next week?",
+      "patient_response": "*stares at you in complete disbelief, then lets out a harsh laugh*\n\nAre you kidding me right now? \"Quiet moments\"? \"Grief from multiple losses\"? \n\n*voice rises with frustration*\n\nI wasn't talking about quiet moments - I was talking about RIGHT NOW. About you not listening to a single thing I've said this entire session. About how you keep mishearing me and then responding to things I never said.\n\n*stands up abruptly*\n\nYou know what? This is exactly what I'm talking about. This is why I end up alone. Even when I try to explain what's happening, people just... tune out. Create their own version of what I said.\n\n*grabs jacket*\n\nWhat feels most important between now and next week? Not coming back here. Not wasting my time trying to communicate with someone who clearly isn't present for any of it.\n\n*pauses at the door, voice getting more resigned*\n\nYou want to know what this proves? That I really am as worthless and forgettable as I thought. If I can't even get through to someone whose job it is to listen to me, then what's the point of trying with anyone else?\n\n*looks back one last time*\n\nThanks for the reminder of why I belong alone. At least when I talk to myself, someone actually hears what I'm saying.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 4,
+        "defensiveness": 7,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 21,
+      "therapist_utterance": "That sounds like a reasonable starting point - just noticing, without pressure to change anything dramatically. The fact that you're here today and willing to try something new, even with doubts, says something about your strength. How does it feel to consider meeting again next week?",
+      "patient_response": "*stops with hand on door handle, turns around slowly with an expression of complete incredulity*\n\nAre you... are you having some kind of breakdown? Did you hit your head? \n\n*voice gets dangerously quiet*\n\nI just told you I'm NOT coming back. I just said this whole thing is pointless. I'm literally walking out the door and you're asking me how it feels to meet AGAIN next week?\n\n*lets out a bitter, hollow laugh*\n\nThis is... this is actually incredible. You're not just not listening - you're having an entirely different conversation with someone who isn't even in the room.\n\n*drops hand from door, turns to face you fully*\n\nYou know what? Maybe I should stay and study this. This is like watching someone talk to a ghost. You keep responding to things that never happened, conversations we never had.\n\n*voice gets more heated*\n\nThere was no \"reasonable starting point.\" There was no agreement to try anything. I've been telling you this whole time that I don't want to do your exercises and that this isn't working.\n\n*shakes head*\n\nBut sure, let's schedule next week so you can continue talking to whatever imaginary version of me lives in your head. Maybe that guy will be more cooperative than I am.\n\n*voice drops to almost a whisper*\n\nThis is actually worse than being alone. At least when I'm alone",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 4,
+        "defensiveness": 7,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 23,
+      "therapist_utterance": "That's completely understandable, Ahmed. Managing expectations after disappointment is a natural protective response. I appreciate your honesty about your doubts, and I think it's actually helpful that you can express them. We'll take this one session at a time, no pressure for dramatic changes.",
+      "patient_response": "*stops mid-stride, slowly turns around with a look of genuine alarm*\n\nOh my God. You're... you're actually not well, are you?\n\n*voice becomes concerned despite the anger*\n\nI'm not talking about \"managing expectations\" or \"protective responses.\" I'm telling you that you are literally responding to conversations that didn't happen. You keep having dialogue with someone else entirely.\n\n*steps back toward the chair, but doesn't sit*\n\nLook, I came in here depressed, not delusional. But you... you're answering questions I never asked, thanking me for agreements I never made, scheduling appointments I just refused.\n\n*voice gets more urgent*\n\nThis isn't about me being negative or resistant to therapy. This is about you being completely disconnected from reality right now. You're scaring me.\n\n*pauses, then speaks more quietly*\n\nAre you okay? Like, genuinely - are you having some kind of medical episode? Because if you are, I should call someone. This isn't normal therapist behavior.\n\n*looks around the room*\n\nI mean, what happens to your other patients if you're just... making up entire conversations with them too? \n\n*sits down hesitantly*\n\nI don't know what to do here. I came in feeling like garbage about myself, and now I'm worried about YOUR mental state.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 4,
+        "defensiveness": 7,
+        "engagement": 4
+      }
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Nadia. I'm glad you could make it in today. How are you feeling right now, in this moment?",
+      "therapist_move": "open-ended assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here. That's about all I can say.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 1
+      },
+      "internal_thought": "This is already exhausting and we just started"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I appreciate you making the effort to be here, especially when things feel difficult. Can you tell me what's been weighing on your mind lately?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Everything's falling apart. Lost my job prospects after failing that exam. My husband left. What's the point of talking about it?",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "They can't fix any of this mess"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds overwhelming - experiencing both a career setback and a separation. When you say everything's falling apart, what thoughts go through your mind about these events?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "That I ruin everything I touch. I'm not smart enough, not good enough. He figured that out.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "At least I'm being honest about how worthless I am"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I hear you saying some very harsh things about yourself. Let's examine that thought 'I ruin everything I touch.' Can you think of any evidence that might challenge that belief?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "There isn't any. Look at my life right now.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "They want me to pretend things aren't as bad as they are"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I understand it feels that way right now. Before these recent events, were there times in your career or relationships where you felt competent or valued?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Maybe. But that doesn't matter now, does it? People leave. Things end.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "Even if there were good times, they just prove how far I've fallen"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're viewing these setbacks as permanent and all-encompassing. That's understandable when you're in pain. What would it mean to you if these situations could change?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "They won't change. I'm too tired to even pretend they might.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 1
+      },
+      "internal_thought": "Why do they keep pushing when I've already given up"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "That exhaustion you're feeling is real and valid. Depression can make everything feel impossible. What's one small thing you've managed to do this week, even if it felt insignificant?",
+      "therapist_move": "behavioral activation"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I got dressed. Came here. But it doesn't feel like accomplishments when you're just... existing.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "Even basic tasks feel pointless when you're this empty"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "Getting dressed and coming here required effort when you're feeling this low. That's not nothing. How do you typically talk to yourself about these small actions?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I tell myself it's pathetic that basic human functions feel like mountains to climb.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "At least I'm consistent in how much I hate myself"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That inner critic of yours is particularly harsh. If a friend told you they were struggling to do basic tasks because they were depressed, what would you say to them?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I'd probably be kinder to them than I am to myself. But that's different.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I can see what they're trying to do but it won't work on me"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "What makes it different when it's you versus a friend in the same situation?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Because I know the truth about myself. They don't deserve the harshness I do.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "I'm fundamentally flawed in ways others aren't"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "We're going to need to continue exploring this belief that you deserve harsh treatment while others don't. For now, I'd like you to notice when that critical voice appears this week. Just notice, without trying to change it yet.",
+      "therapist_move": "homework assignment"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I'll try to remember. But it's pretty much constant, so...",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "This homework feels pointless but I'll go through the motions"
+    }
+  ],
+  "persona_id": "P020",
+  "severity": "severe",
+  "therapist_orientation": "cbt",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0225",
+  "method": "claude_generated"
+}

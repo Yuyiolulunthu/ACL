@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Leo. I'm glad you're here today. How are you feeling as we start our session?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Honestly, I'm not sure why I keep coming to these. I mean, I appreciate that you listen, but it feels like we just go in circles. I suppose I'm here because my fianc\u00e9e thinks it's helping, though I doubt she really sees any difference.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "She probably just wants me to get better so I'm less of a burden"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're carrying some doubt about whether this process is meaningful for you, and perhaps wondering if others see value in something you're not sure you feel yourself. That uncertainty sounds difficult.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "That's the thing - I can analyze why I feel this way all day long. I know it's connected to losing Dad, I know the panic attacks started getting worse after that. But knowing doesn't seem to change anything. If anything, it just makes me feel more pathetic that I can't just... think my way out of this mess.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Smart people should be able to fix themselves, but here I am, still broken"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "You're experiencing that frustrating gap between understanding something intellectually and feeling it shift emotionally. It sounds like you're being quite hard on yourself for not being able to 'think your way out' of grief and trauma.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Sometimes I wonder if I'm just... fundamentally different from other people. Like, everyone else who loses a parent seems to eventually move forward, but here I am over a year later still having panic attacks at work. My patients probably think I'm incompetent.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "They must wonder what's wrong with their hygienist who can barely keep it together"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You're carrying this belief that your grieving process somehow marks you as fundamentally different or flawed compared to others. I'm curious about what it's like to hold that belief while also trying to show up for your patients every day.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "It's exhausting. I put on this professional mask and try to be normal, but inside I'm just... empty. And then I feel guilty because these people are paying for dental care, not to deal with my emotional baggage. Even my fianc\u00e9e - she's been so patient, but I can see it wearing on her too.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "She deserves someone who isn't constantly falling apart"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "That exhaustion of maintaining that professional facade while feeling empty inside sounds overwhelming. And I hear the concern you have for how your struggles might be affecting the people you care about.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "You know what the worst part is? Sometimes I catch myself thinking that maybe everyone would be better off if I just... wasn't around to burden them. Not that I'd do anything, but the thought crosses my mind. Then I feel even more ashamed because what kind of person thinks that?",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 2,
+        "engagement": 8
+      },
+      "internal_thought": "I shouldn't be telling her this, but maybe someone needs to know how dark it gets"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "Leo, thank you for sharing something so painful and personal with me. Those thoughts of not wanting to be a burden are actually quite common when someone is carrying as much pain as you are. It takes courage to voice them.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "But see, that's what I mean - you're being kind, but I know these thoughts aren't normal. Normal people don't fantasize about disappearing when things get hard. My dad never would have thought like this, even when he was dying. He stayed strong for everyone.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "She's just trying to make me feel better, but I know I'm weaker than I should be"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "It sounds like you hold your father up as a standard of strength, and you're measuring your own response to pain against what you imagine his would have been. I wonder what it might be like to consider that strength can look different for different people.",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I suppose that makes sense intellectually, but it doesn't change how I feel. When I'm having a panic attack during a routine cleaning, I'm not thinking about different types of strength. I'm just thinking about how I'm failing again. How I can't even do my job properly anymore.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "Therapy logic doesn't work when you're actually falling apart in real time"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You're right that in those moments of panic, intellectual understanding doesn't provide relief from the immediate experience of feeling like you're failing. That disconnect between knowing and feeling is real and frustrating.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Exactly. And then I go home and my fianc\u00e9e asks how therapy went, and I don't know what to tell her. That we talked about feelings again? That I'm still the same broken person I was when I walked in here? She deserves to see some progress for all the support she's given me.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "She's invested so much in me getting better and I keep disappointing her"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "There's such pain in feeling like you're not living up to what you believe others need from you, especially someone you love. It sounds like you carry a lot of pressure to show measurable progress, not just for yourself but for her.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I just... I don't want to keep being this version of myself. But I also don't really believe I can be different. It's like I'm stuck watching myself disappoint everyone while being powerless to change it. Maybe some people just don't get better.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "What if I'm just one of those people who stays broken forever?"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That feeling of being trapped - wanting to change but not believing it's possible - sounds incredibly painful and isolating. You're holding both the desire for something different and the fear that you might be stuck as you are.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Yeah, that's... that's exactly it. I keep showing up here because part of me hopes something will shift, but honestly, I expect to leave feeling the same way I came in. At least my fianc\u00e9e can't say I'm not trying, right?",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Maybe just going through the motions is enough to keep everyone else satisfied"
+    }
+  ],
+  "persona_id": "P017",
+  "severity": "moderate",
+  "therapist_orientation": "person_centered",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0413",
+  "method": "claude_generated"
+}

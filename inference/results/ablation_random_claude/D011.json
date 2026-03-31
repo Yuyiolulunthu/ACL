@@ -1,0 +1,165 @@
+{
+  "method": "ablation_random",
+  "generator": "claude",
+  "dialogue_id": "D011",
+  "persona_id": "P036",
+  "severity": "severe",
+  "turns": [
+    {
+      "turn_id": 1,
+      "therapist_utterance": "Good morning, David. I'm glad you decided to come in today. How are you feeling right now?",
+      "patient_response": "*shifts in chair, doesn't make eye contact*\n\nSame as always. Shouldn't have come... just wasting your time.\n\n*long pause, stares at hands*\n\nKeep thinking about last week. When my daughter called and I... I just hung up on her. Should've talked to her. Should've been a better dad. But I hung up.\n\n*rubs forehead*\n\nCan't stop thinking about it. Over and over. What kind of father does that? She probably thinks I don't care about her. Should've picked up when she called back. Should've... but I didn't. Just like I always do. Push everyone away.\n\n*voice gets quieter*\n\nShe's better off without me calling her back anyway. They all are.",
+      "strategy_selected": "rumination",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 3,
+      "therapist_utterance": "It sounds like you have some doubts about being here. That's completely understandable - starting therapy can feel uncertain. Can you tell me what prompted you to schedule this appointment?",
+      "patient_response": "*looks away, jaw tightens*\n\nDon't really know. Wife kept nagging me about it. Said I had to do something or... \n\n*trails off, shrugs*\n\nAnyway. Doesn't matter why I'm here. Nothing's gonna change.\n\n*shifts uncomfortably*\n\nYou gonna ask me about my childhood or something? How I feel about my mother? \n\n*bitter laugh*\n\nLook, I just... I can't sleep. Can't eat. Can barely get through work. That's it. That's all there is.\n\n*fidgets with sleeve*\n\nMaybe you got some pills or something. Something to just... make it stop.",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 5,
+      "therapist_utterance": "So your girlfriend is concerned about you. What do you think she's noticing that made her suggest therapy?",
+      "patient_response": "*looks up sharply, then back down*\n\nWife. Not girlfriend. We're... we've been married fifteen years.\n\n*long pause, voice gets flatter*\n\nShe sees me just... sitting there. Staring at nothing. Coming home from work and just... nothing. Don't talk to her anymore. Don't touch her. \n\n*rubs face with both hands*\n\nShe tries to get me to eat dinner with her and I just... can't. Sit there picking at my food while she talks about her day and I got nothing to say back.\n\n*voice drops to almost a whisper*\n\nLast month she found me crying in the garage at 2 AM. Just sitting on the floor crying like some... \n\n*stops, shakes head*\n\nShe doesn't deserve this. Doesn't deserve being married to someone who can't even... who just drags her down. She's trying so hard and I'm just... broken.\n\n*looks directly at therapist for first time*\n\nShe should leave me. Would be better off.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 7,
+      "therapist_utterance": "When you say you can't function properly, what specific things have been difficult for you lately?",
+      "patient_response": "*exhales heavily*\n\nEverything. Getting out of bed takes... takes forever. Just laying there thinking what's the point.\n\n*counts on fingers mechanically*\n\nCan't focus at work. Made three mistakes on measurements last week. Boss had to redo the whole section. Twenty years doing construction and I'm screwing up basic stuff.\n\n*voice gets quieter*\n\nHaven't showered in... four days? Five? Don't see the point. \n\n*pauses, stares at floor*\n\nUsed to coach my nephew's little league on weekends. Told them I was too busy this season. Just... couldn't handle being around all those kids and parents. Pretending everything's fine.\n\n*shifts uncomfortably*\n\nBills piling up on the kitchen table. Just can't deal with opening them. Wife's been handling everything.\n\n*looks up briefly, then away*\n\nKeep thinking maybe I should just... drive off somewhere. Not come home one day. They'd figure it out eventually. Wouldn't have to watch me fall apart anymore.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 9,
+      "therapist_utterance": "That sounds overwhelming. Has there been anything specific that happened recently that might have triggered these feelings getting worse?",
+      "patient_response": "*stares at hands for a long moment*\n\nDon't know. Maybe.\n\n*shrugs, doesn't elaborate*\n\nThings just got... harder.",
+      "strategy_selected": "minimal_response",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 11,
+      "therapist_utterance": "Losing a close friend like that must be really painful. Twenty years is a significant relationship. What has that loss meant to you?",
+      "patient_response": "*freezes, looks up with confusion and slight irritation*\n\nWhat friend? I didn't... I didn't say anything about losing a friend.\n\n*shifts back in chair defensively*\n\nYou hearing things or something? I just said things got harder. That's it.\n\n*long pause, then quieter*\n\nLook, maybe... maybe there's stuff. But I'm not gonna sit here and spill my guts to someone I just met. \n\n*rubs back of neck*\n\nWife thinks talking fixes everything. Like if I just... say the right words, suddenly I'll be normal again.\n\n*bitter laugh*\n\nDoesn't work that way. Some things you just gotta live with.\n\n*stares at the floor*\n\nProbably shouldn't have come here. This is just... wasting your time.",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 13,
+      "therapist_utterance": "I'm hearing you say that everyone leaves eventually. Can we examine that thought? Are there people in your life who haven't left?",
+      "patient_response": "*shifts uncomfortably, long pause*\n\nI don't know.\n\n*shrugs*\n\nWhatever.",
+      "strategy_selected": "minimal_response",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 15,
+      "therapist_utterance": "What evidence do you have that she thinks you're not worth it? Has she said or done anything specific that suggests she's planning to leave?",
+      "patient_response": "*looks confused and slightly agitated*\n\nShe? Who are you talking about? I didn't mention anyone thinking I'm not worth it.\n\n*rubs forehead tiredly*\n\nYou keep putting words in my mouth. Makes me think you're not even listening.\n\n*long pause, voice gets flatter*\n\nBut since you brought it up... my wife. She doesn't say it outright. Nobody does. They just... get tired. Stop trying as hard.\n\n*stares at wall*\n\nShe used to ask how my day was. Now she just nods when I walk in. Can't blame her. What's she supposed to do with \"terrible\" every single day?\n\n*voice barely audible*\n\nShe deserves better than this. Than me dragging her down with me. \n\n*shakes head*\n\nIt's not about what she says. It's about what she doesn't say anymore. The way she looks at me sometimes... like she's already planning what life looks like without me in it.\n\n*bitter laugh*\n\nAnd she should be. This isn't living. This is just... existing. Badly.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 17,
+      "therapist_utterance": "It sounds like you're making an assumption about how she feels without direct evidence. What if we tried a small experiment - maybe checking in with her about how she actually feels about your relationship?",
+      "patient_response": "*lets out a harsh laugh*\n\nAn experiment? What am I, your lab rat?\n\n*shakes head, voice getting more bitter*\n\nYou want me to go home and ask my wife if she still loves me? If she's planning to leave? Yeah, that'll go great. Either she lies to make me feel better, or she tells the truth and confirms what I already know.\n\n*leans forward, elbows on knees*\n\nYou think I'm stupid? You think I can't see what's happening? She's just... waiting. Trying to find the right time, the right way to do it without looking like the bad guy.\n\n*voice drops*\n\nAnd when I ask her that question - when I force her to either lie or hurt me - that'll be the moment she realizes she doesn't have to pretend anymore. That'll be when she finally gets permission to stop caring.\n\n*stares at floor*\n\nSo thanks for the \"experiment.\" Now I get to go home knowing I'm about to ruin the last good thing in my life just because some stranger thought it was a good idea.\n\n*bitter pause*\n\nThis is exactly why people like me don't get better. Every time we try, we just make things worse.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 19,
+      "therapist_utterance": "I notice you seem certain about the outcome before trying. What makes you so sure she would lie rather than tell you the truth?",
+      "patient_response": "*face hardens, voice gets defensive*\n\nBecause that's what people do. They lie to spare your feelings until they can't anymore.\n\n*rubs temples*\n\nYou want the truth? Fine. She's a good person. Too good. She's not gonna look me in the eye and say \"Yeah, David, you're right. You are dragging me down and I can't wait to get out.\"\n\n*voice getting more agitated*\n\nShe'll say what she thinks I need to hear. \"Of course I love you.\" \"We'll get through this together.\" All that... bullshit. Because she thinks it'll help. Because she doesn't want to be the one who pushes me over the edge.\n\n*long pause, voice quieter but more bitter*\n\nAnd then what? I feel better for a day? A week? Until reality sets in again and I realize nothing actually changed except now she knows how pathetic I really am. Now she knows I need constant reassurance like some... like a kid.\n\n*looks up briefly*\n\nYou think she wants to be married to someone who needs her to tell him she loves him because he can't figure it out himself? Someone so broken he has to ask?\n\n*shakes head*\n\nThat's not a husband. That's a patient. And eventually, patients get discharged.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 21,
+      "therapist_utterance": "As we wrap up today, I'm wondering if you'd be willing to keep track of some of these thoughts we've discussed - when you notice yourself predicting that people will leave or let you down. Just observing them for now.",
+      "patient_response": "*stares at you for a long moment*\n\nKeep track of them? \n\n*lets out a tired sigh*\n\nYou want me to write down every time I think my wife's gonna leave me? Every time I realize I'm screwing something up? That's gonna be a real short list - it's basically all the time.\n\n*shifts in chair, looking exhausted*\n\nBut... whatever. Fine. I'll write it down if that's what you want. Though I don't see how watching myself fall apart in real time is gonna help anything.\n\n*pauses, voice getting quieter*\n\nMaybe you're right though. Maybe I am just... making assumptions. I don't know anymore. Everything feels so... dark. Like I can't see anything clearly.\n\n*rubs face with both hands*\n\nI'll try. But don't expect some big breakthrough or anything. These aren't just thoughts - they're what I see happening every day. Writing them down isn't gonna change that.\n\n*stands up slowly*\n\nSame time next week?\n\n*pause at door*\n\nAnd... thanks, I guess. For listening to all this garbage without running away. Yet.",
+      "strategy_selected": "emotional_expression",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 23,
+      "therapist_utterance": "I appreciate your willingness to try, even with your doubts. That takes courage. Let's schedule another session for next week to see how things go.",
+      "patient_response": "*pauses at the door, hand on handle*\n\nCourage? \n\n*turns back slightly, expression skeptical*\n\nThis isn't courage. This is just... showing up because I don't know what else to do. Because everyone keeps telling me I should \"try.\"\n\n*voice flat*\n\nBut sure. Schedule it. I'll be here. Probably with the same problems, same thoughts, same... everything.\n\n*opens door, then stops*\n\nYou know what's gonna happen, right? I'm gonna write down all these thoughts like you want. And it's just gonna prove I was right all along. That's not courage - that's just documenting the inevitable.\n\n*shrugs*\n\nBut hey, maybe that's what you need to see to understand this isn't fixable.\n\n*starts to leave, then mutters*\n\nSee you next week. Assuming my wife doesn't decide she's had enough by then.\n\n*walks out without looking back*",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      }
+    }
+  ]
+}

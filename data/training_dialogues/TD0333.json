@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good afternoon, Nadia. I'm glad you're here today. How are you feeling about being in this space right now?",
+      "therapist_move": "establishing rapport"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know. Fine, I guess.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 1
+      },
+      "internal_thought": "I shouldn't even be here. This won't help anything."
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I notice you seem quite tired. Can you tell me what's been weighing on you lately? I understand your friend recently moved away.",
+      "therapist_move": "empathic observation"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Yeah, she left last month. It's... whatever. People leave.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "I can't talk about this. It hurts too much and they won't understand anyway."
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're protecting yourself from feeling the full impact of this loss. The way you say 'people leave' suggests this might connect to other experiences of being left behind. What comes up for you when I say that?",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I don't know what you want me to say. It just is what it is.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 1
+      },
+      "internal_thought": "They're trying to dig into stuff that doesn't matter. This is pointless."
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I can feel your reluctance to go deeper, and that's understandable. Sometimes it feels safer to keep painful feelings at a distance. I'm wondering if this pattern of people leaving has roots in earlier relationships - perhaps in your childhood?",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "My childhood was fine. Normal. I don't see how that matters now.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 1
+      },
+      "internal_thought": "Why do they always want to blame everything on childhood? Some of us just aren't worth staying for."
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You mentioned that you're a teacher, that you have two children and a husband. Yet when your friend left, it seems to have affected you deeply. What was special about that particular relationship?",
+      "therapist_move": "exploring relationship patterns"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "She was... she actually listened. But I probably drove her away somehow.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Of course I ruined it. I ruin everything good in my life."
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You immediately blame yourself for her leaving, even though you mentioned she moved away - presumably for reasons unrelated to you. This self-blame seems automatic, almost like a reflex. Where do you think you learned to turn against yourself so quickly?",
+      "therapist_move": "identifying patterns"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I don't know. Maybe because it's usually my fault when things go wrong.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 2
+      },
+      "internal_thought": "They're trying to make me feel better but they don't know me. I really am the problem."
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "That belief - that you're usually at fault - sounds like something you've carried for a long time. It's so deeply embedded that you don't even question it. I'm curious about how this shows up in your marriage, with your children, in your classroom. Do you find yourself anticipating rejection there too?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I... yeah. I keep waiting for my husband to realize he made a mistake. The kids deserve better.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "God, even saying it out loud makes it feel more real. They're going to leave me too."
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "There's something profound happening here. You live in constant anticipation of abandonment, which creates a kind of emotional isolation even when you're surrounded by people who care about you. This hypervigilance for rejection - it must be exhausting.",
+      "therapist_move": "empathic interpretation"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "It doesn't matter. Nothing I do will change anything anyway.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "They're just saying nice things. Deep down they probably think I'm hopeless too."
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I notice something happening right now between us. When I offered understanding, you immediately dismissed it and retreated back into hopelessness. It's as if you won't allow yourself to receive care, even in this moment. What would it mean if you let my words actually reach you?",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "It would mean getting my hopes up for nothing. Again.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "I can't let myself believe this could help. It'll just hurt worse when it doesn't work."
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "So hope itself has become dangerous - a setup for disappointment. We're going to need to explore this more deeply in our future sessions. For now, I want you to know that your reluctance to trust this process makes complete sense given your experiences. We'll take this very slowly.",
+      "therapist_move": "working with resistance"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Okay. I guess I can try to come back next week.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "I don't think it'll help, but maybe I owe it to myself to try. Even if I'm just wasting everyone's time."
+    }
+  ],
+  "persona_id": "P007",
+  "severity": "severe",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0333",
+  "method": "claude_generated"
+}

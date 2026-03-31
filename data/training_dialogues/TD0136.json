@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Hannah. I'm glad you decided to come in today. How are you feeling right now?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here. That's about all I can say.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "This is already feeling pointless"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I can hear that you're struggling to find words right now. Sometimes just showing up is really difficult. Can you tell me what brought you here today?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Lost my job. My relationship ended. Everything's falling apart like it always does.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "See? Nothing good ever lasts for me"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds like you've been dealing with some really significant losses recently. When you say 'like it always does,' it sounds like this feels like a pattern to you. How long have you been feeling this way?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Forever, I guess. I should have known the job wouldn't last. I should have known he'd leave too.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "I'm so stupid for thinking anything would work out"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I notice you're using the word 'should' a lot - that you should have known these things would happen. What evidence do you have that you could have predicted these outcomes?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Because it always happens. Good things don't stick around for me.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "They're trying to make me think differently but they don't get it"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It sounds like you have a belief that good things don't last for you. Let's examine that thought. Can you think of any good experiences or relationships that have lasted in your life, even if they eventually changed?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I don't know... maybe. But they all end badly anyway.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "Even if there were good times, they're all ruined now"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I hear you saying that even when there might have been good experiences, you focus on how they ended. That's understandable given the pain you're in. What's it like to think about the possibility that endings don't erase the value of what came before?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "It doesn't matter if they had value. They're gone now.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "Why are they trying to make me see things differently? It won't change anything"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You're right that they're gone now, and that loss is real and painful. I'm wondering though - when you think 'it doesn't matter if they had value,' how does that thought make you feel in your body right now?",
+      "therapist_move": "connecting thoughts and feelings"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Empty. Tired. Like there's no point.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "At least they're not trying to argue with how I feel"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "That emptiness and exhaustion sound overwhelming. When you're feeling this way, what does a typical day look like for you? Are you still able to do your photography work?",
+      "therapist_move": "behavioral activation assessment"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I haven't touched my camera since I lost the job. What's the point of taking pictures when everything just disappears anyway?",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "Even my photography feels meaningless now"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "It makes sense that photography might feel pointless right now when you're in so much pain. I'm curious though - before these recent losses, what did photography mean to you? What drew you to it originally?",
+      "therapist_move": "exploring values and meaning"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I used to think I could capture moments... make them last. But I was wrong about that too.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Even my passion was just another delusion"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "What I hear is that photography was about preserving moments for you, which sounds really meaningful. The pain you're feeling now doesn't change that those captured moments existed. As we wrap up today, what would it be like to consider that taking even one photograph this week might be a small step?",
+      "therapist_move": "behavioral activation suggestion"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I don't think I can. I'll probably just mess it up anyway.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "They don't understand that I can't even do simple things anymore"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I can hear how hard it feels right now to imagine taking any action. That's okay. For this week, maybe just noticing one thing - anything - that catches your eye could be enough. No pressure to photograph it. We'll continue working on this together next time. How does that sound?",
+      "therapist_move": "graded task assignment"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I guess I can try to notice things. But I don't think it'll help.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I'm saying yes but I know this won't change anything"
+    }
+  ],
+  "persona_id": "P005",
+  "severity": "severe",
+  "therapist_orientation": "cbt",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0136",
+  "method": "claude_generated"
+}

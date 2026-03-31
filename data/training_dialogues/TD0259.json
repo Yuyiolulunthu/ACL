@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good afternoon, Robert. I'm glad you decided to come in today. How are you feeling right now, and what brought you here?",
+      "therapist_move": "opening assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Well, my wife moved out last month and things have been... rough. I keep thinking about all the ways I messed things up, going over every argument we had. I know I should probably talk to someone, but honestly, I'm not sure this is going to change anything.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Here I am again, rehashing the same problems with another person who probably can't help"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're carrying a heavy burden right now, especially with your separation and all those thoughts cycling through your mind. You mentioned thinking about the ways you messed things up - can you tell me more about what goes through your mind when you're having those thoughts?",
+      "therapist_move": "empathic reflection and Socratic questioning"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "It's like a broken record, you know? I keep replaying the same fights, the same moments where I said the wrong thing or didn't say anything at all. I analyze every detail, but it never leads anywhere useful. I just end up feeling more convinced that I'm the problem.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Even talking about it now, I can feel myself getting stuck in the same loop"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds exhausting - having those thoughts on repeat without finding resolution. When you say you're 'the problem,' what specific thoughts come up? What evidence do you find yourself focusing on?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I guess I think about how I never handled stress well, especially when work got busy. I'd come home tired and just shut down instead of talking to her. She needed someone stronger, someone who could actually be there for her emotionally, but I'm just not built that way.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I'm laying out all my failures like evidence in a case against myself"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I notice you're using some pretty definitive language - 'never handled stress well,' 'just not built that way.' These sound like conclusions you've drawn about yourself. Can you think of any times, even small ones, when you did handle stress differently or were emotionally available?",
+      "therapist_move": "examining evidence and cognitive restructuring"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I mean, maybe sometimes... but those were probably just exceptions. Look, I appreciate what you're trying to do here, but I've lived with myself for 57 years. I know my patterns pretty well by now, and changing them seems like wishful thinking at this point.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "They're going to try to convince me I'm not as bad as I think, but they don't know the full story"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I hear your skepticism, and that makes sense given what you've been through. You mentioned that changing patterns seems like wishful thinking - what makes you feel so certain about that? Have you tried to make changes before?",
+      "therapist_move": "validating resistance and Socratic questioning"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I've tried before, sure. After other fights with my wife, I'd promise myself I'd do better, be more present. But then work would get stressful again, or something would happen with my dad's health, and I'd fall right back into the same habits. It's like I'm wired wrong or something.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Every time I've tried to change, life proves that I can't handle it"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "So it sounds like when stressful situations arose, you fell back into familiar coping patterns, and you're interpreting that as being 'wired wrong.' What if we looked at it differently - what if those were learned responses to stress that served a purpose at some point, rather than fixed flaws?",
+      "therapist_move": "cognitive restructuring and reframing"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I suppose that makes some logical sense, but it doesn't really change how things ended up, does it? My wife is still gone, and I'm still here drinking a few beers too many most nights, going over the same conversations in my head. Even if these are 'learned responses,' I clearly can't unlearn them.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "They're trying to reframe it, but the outcome is still the same - I failed"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You're right that the current situation is painful regardless of how we understand it. I'm curious about something you mentioned - the drinking and going over conversations. When you're having those beers and replaying things, what are you hoping will happen? What are you looking for in those moments?",
+      "therapist_move": "exploring function of behaviors"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Honestly? I think part of me hopes I'll figure out some magic solution, like if I analyze it enough, I'll find the one thing I could have said differently that would have saved everything. But mostly it just numbs the feeling that I've lost the best thing in my life and it's entirely my fault.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I'm being more honest than I planned to be, but what's the point of holding back now"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "That's a lot of pain you're carrying - the loss, the self-blame, and that exhausting search for a solution that could undo everything. It sounds like the rumination and drinking are ways of trying to manage that pain, even though they're not bringing the relief you're looking for. What would it be like to try a different approach to those difficult moments?",
+      "therapist_move": "empathic reflection and behavioral activation exploration"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Different how? I've tried distracting myself with work or TV, but my mind just wanders back. And honestly, sometimes I wonder if I deserve to feel better about this. Maybe the guilt and replaying everything is just what I have to live with now.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Even if there were other ways to cope, I'm not sure I deserve relief from this pain"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I hear you questioning whether you deserve to feel better, which tells me how much you're suffering. That belief that you should live with this pain - where do you think that comes from? And what would you say to a friend who was going through something similar?",
+      "therapist_move": "challenging self-punishment beliefs and perspective taking"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I'd probably tell a friend that everyone makes mistakes and deserves a chance to move forward. But it's different when it's me, you know? I had one job - to be a good husband - and I failed at it. It feels like pretending to deserve better is just making excuses for myself.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I can see the logic in what they're saying, but applying it to myself feels wrong somehow"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "It's interesting how you can extend compassion to a friend but not to yourself. That double standard seems to be adding to your suffering. As we wrap up today, I wonder if you'd be willing to notice when you're having those thoughts about deserving to suffer, and just observe them without necessarily believing them. What do you think about that?",
+      "therapist_move": "homework assignment and mindfulness approach"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I can try to notice them, I guess. But I have a feeling those thoughts are going to feel pretty convincing most of the time. I'll come back next week, but I'm not holding my breath that anything's really going to change. This is just who I am now.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I'll go through the motions, but deep down I know this won't make a real difference"
+    }
+  ],
+  "persona_id": "P022",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0259",
+  "method": "claude_generated"
+}

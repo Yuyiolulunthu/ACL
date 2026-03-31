@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Jennifer. Thank you for coming in today. I know it can be difficult to make it here, especially when you're going through a tough time. How are you feeling right now?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I guess. Don't really know why though.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 2
+      },
+      "internal_thought": "This is pointless but I promised my sister I'd try"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I can hear that you're feeling uncertain about being here. That's completely understandable - it takes courage to walk through that door. Can you tell me a little about what's been happening in your life recently that brought you here?",
+      "therapist_move": "psychoeducation about depression"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My ex left three months ago. Everyone keeps saying I need to 'get help' but I don't see the point.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "They all think talking will magically fix everything"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "A breakup can be incredibly painful, especially when others are telling you what you should do. It sounds like you're not convinced that therapy will be helpful. What makes you feel that way?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Because nothing ever changes. I just mess everything up eventually.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "It's always the same pattern, I'm the problem"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "When you say you 'mess everything up eventually,' that sounds like a pretty strong belief about yourself. Can you help me understand what that looks like in your relationships?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I drive people away. It's what I do. My ex, my first husband... they all leave once they really get to know me.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "The pattern is clear - I'm unlovable"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "That must feel overwhelming to carry that belief. When you think about your relationships ending, what specific thoughts go through your mind about why they left?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "They realize I'm too much work. Too needy, too damaged... who wants to deal with that?",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 3,
+        "engagement": 4
+      },
+      "internal_thought": "I'm a burden on everyone"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I notice you're using some very harsh words about yourself - 'too much work,' 'damaged.' If a close friend came to you with the same situation, would you describe them the same way?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "That's different. They wouldn't have made the same mistakes I have.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Nice try but my situation is unique"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "It sounds like you hold yourself to a different standard than you would others. Let's explore this pattern you mentioned - can you think of any relationships where the ending wasn't entirely about you 'driving them away'?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I... well, my ex had his own issues I guess. But still, if I was worth staying for...",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Maybe there were other factors but I'm still the common denominator"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You started to acknowledge that your ex had his own issues, but then you pulled back to focusing on your worth. What would it mean for you to consider that relationship endings might involve factors beyond just your value as a person?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I don't know... it's just easier to blame myself, I think.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "This is getting too complicated"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That's a really honest insight - that it feels easier to blame yourself. Sometimes taking all the blame can feel like control, even when it's painful. How has carrying this belief affected your daily life these past three months?",
+      "therapist_move": "behavioral activation suggestions"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I barely function. Work, home, sleep. Can't even handle basic things most days.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 3,
+        "engagement": 4
+      },
+      "internal_thought": "I'm falling apart and everyone can see it"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Thank you for sharing that with me. It takes strength to acknowledge when we're struggling. For our next session, would you be willing to try keeping track of one small activity each day that gives you even the slightest sense of accomplishment?",
+      "therapist_move": "homework assignments"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I don't accomplish anything worth tracking.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 2
+      },
+      "internal_thought": "They want me to pretend things matter when they don't"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "Even getting dressed, making coffee, or showing up to work counts as an accomplishment when you're dealing with depression. We're not looking for big achievements - just noticing small moments. What do you think about starting there?",
+      "therapist_move": "psychoeducation about depression"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I guess I could try, but I already know what I'll find. Nothing.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "This is just going to prove how empty my life is"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "I hear your skepticism, and that's okay. Sometimes our expectations can influence what we notice. We'll explore what you discover together next week. Before we end today, how are you feeling about coming back next session?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I'll be here. Don't expect any miracles though.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "At least I can say I tried when people ask"
+    }
+  ],
+  "persona_id": "P019",
+  "severity": "severe",
+  "therapist_orientation": "cbt",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0281",
+  "method": "claude_generated"
+}

@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Hiroshi. I'm glad you decided to come in today. How are you feeling right now, in this moment?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know... tired, I guess. My wife moved out last month and my best friend Ken just relocated across the country for work. Feels like everyone's leaving.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Why am I even telling her this? She probably thinks I'm pathetic."
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "That sounds incredibly difficult - losing two important people in your life so close together. When you say everyone's leaving, it sounds like you're feeling quite alone right now.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Yeah, well, that's just how it goes, right? People move on. I should be used to it by now - nothing good ever sticks around in my life anyway.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "See? I knew this would happen eventually. I'm just not worth staying for."
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "You're saying 'nothing good ever sticks around' - that sounds like a pattern you've noticed before. Can you tell me more about what that feels like for you?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I keep thinking about all the times Ken and I hung out at the garage, working on cars, just talking. Now he's gone and I'm just... here. Going through the same motions every day, fixing other people's problems while mine pile up.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I can't stop replaying all those good times. They're gone forever."
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "It sounds like Ken was really important to you - someone who understood you and was there during both work and personal times. Losing that connection must feel enormous.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Look, I know you're trying to help, but talking about it doesn't bring him back. Doesn't fix my marriage either. I'm just supposed to accept that this is how things are now?",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "She's just going to tell me to 'process my feelings' or some other therapy nonsense."
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You're right - talking won't bring Ken back or fix your marriage. I hear your frustration with that reality. What does acceptance look like to you right now?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I don't know. Maybe I'm just weak for not being able to handle this better. Other guys lose friends, get divorced - they don't fall apart like this. What's wrong with me?",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I'm 44 years old and I can't even cope with normal life changes. I'm pathetic."
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "Hiroshi, I don't hear weakness when you talk - I hear someone who cared deeply about important relationships and is grieving their loss. That takes courage to acknowledge and feel.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Courage? I spend half my time staring at my phone wanting to call Ken, knowing he's busy with his new life. The other half I'm wondering if I should even bother trying to save my marriage. That's not courage, that's being stuck.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "She's trying to make me feel better but she doesn't understand how paralyzed I feel."
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "Being stuck can feel awful. You're caught between wanting to reach out to Ken and not wanting to impose, between fighting for your marriage and protecting yourself from more hurt.",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Maybe we should talk about something else. This isn't really getting anywhere, is it? I mean, what's the point of going over and over the same stuff?",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "This is too painful. I need to get away from these feelings."
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "It sounds like staying with these feelings is really painful right now. That makes sense - grief and loss are some of the hardest things we face. What would feel right for you in this moment?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I guess... I thought maybe therapy would give me some answers. Some way to fix this mess. But it just feels like we're talking in circles, and I still feel like crap.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I was stupid to think this would actually help. Nothing ever really helps."
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I can hear how discouraged you're feeling - you came here hoping for relief and instead you're sitting with the same pain. That disappointment is real and valid.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Yeah, well, I should have known better. This is just how things go for me. I try something, it doesn't work, I end up more disappointed than before.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "Same old pattern. Get my hopes up, get let down. Why do I keep doing this to myself?"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Even in your disappointment, you showed up today. You've been willing to sit with difficult feelings for almost an hour. That says something about who you are, regardless of how it feels right now.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess. I don't know if I'll be back next week though. This whole thing just feels... I don't know, pointless maybe. But thanks for listening, I suppose.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 2
+      },
+      "internal_thought": "I'm just going through the motions now. Nothing's really changed."
+    }
+  ],
+  "persona_id": "P015",
+  "severity": "moderate",
+  "therapist_orientation": "person_centered",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0212",
+  "method": "claude_generated"
+}

@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, James. Thank you for coming in today. I'm wondering how you're feeling right now, being here in this moment.",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here because my wife said I should be, honestly. I don't really know what to expect from this. Part of me wonders if talking about things just makes them worse somehow.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "She's probably just going through the motions like everyone else"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like there's some uncertainty about whether this will be helpful, and maybe some concern that opening up could be painful. Your wife encouraged you to come - I'm curious about what's been happening that led to that conversation.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "We've been having problems for months now. I know it's mostly my fault - I've become this person who just drags everyone down. The kids avoid me when I get home from work, and I can't blame them really.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "I'm just confirming what everyone already knows about me"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "You're carrying a lot of pain right now, James. When you say you've become someone who 'drags everyone down,' I hear how much you're hurting about the distance you're feeling from your family. Can you tell me more about what that feels like for you?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "It's like I'm watching my life from the outside, you know? I see myself being short with them, not really present, and I think 'this isn't who I want to be.' But then I just keep doing it anyway.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 2,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe she can actually understand this feeling"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "That disconnect between who you want to be and how you find yourself acting sounds incredibly frustrating and painful. You can see it happening, but feel powerless to change it in the moment.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Exactly. And the thing is, I know my family deserves better. My kids are good kids, and my wife... she's been patient for so long. But patience runs out eventually, doesn't it?",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I'm already losing them and there's nothing I can do about it"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You love your family deeply, and that love makes it even more painful to feel like you're not showing up the way you want to. There's this fear that their patience might run out. What would it mean to you if that happened?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I guess it would confirm what I already suspect - that I'm just not worth the effort. People can only deal with someone like me for so long before they realize they'd be better off without me.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 4
+      },
+      "internal_thought": "I'm just stating facts about myself at this point"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "James, I hear this deep belief you carry that you're 'not worth the effort' - that's such a heavy burden to carry every day. When did you first start feeling this way about yourself?",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I don't know, maybe I've always felt it on some level. Growing up, I was never the smart one or the talented one. Just... there. Even now, I clean buildings for a living while other people do important work.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "This is just how things are - some people matter and some don't"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You've carried this feeling of not being 'enough' for a very long time. I'm struck by how you describe your work - you provide a service that matters, that people depend on, yet you dismiss its value. I wonder if that reflects how you see yourself in other areas too.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I suppose you're trying to help me see it differently, but that feels like putting a positive spin on something that just is what it is. I appreciate the effort, but I've tried thinking more positively before.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Here comes the part where she tries to fix me with optimism"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You're right - I'm not trying to put a positive spin on your pain or suggest that thinking differently will magically fix things. Your feelings are real and valid. I'm simply wondering if there might be space to look at these beliefs you hold about yourself with curiosity rather than certainty.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Maybe. I mean, I guess I can see how some of my thinking might be... automatic. But even recognizing that doesn't change how I feel when I look in the mirror or come home to my family.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "She's not trying to fix me, but I still don't think this will actually help"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That's such an important distinction you're making - that understanding something intellectually doesn't immediately change how we feel. The feelings are still very real and present. You don't have to feel differently right now.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Yeah. I guess I just wonder if anything will ever actually change, you know? Like, will I still be having this same conversation with myself in five years?",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 4
+      },
+      "internal_thought": "Probably yes, and we both know it"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That uncertainty about the future, wondering if this pain will always be with you - that's frightening. Right now, it's hard to imagine things being different. What feels most important for you as we end today's session?",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I don't know. Maybe just... not making things worse for my family while I figure this out. If I can figure it out. I'll probably come back next week, though I'm not sure what good it'll do.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "At least I showed up, I guess that's something"
+    }
+  ],
+  "persona_id": "P021",
+  "severity": "moderate",
+  "therapist_orientation": "person_centered",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0397",
+  "method": "claude_generated"
+}

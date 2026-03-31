@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Yuki. Thank you for coming in today. I know it can be difficult to take that first step. How are you feeling right now, being here?",
+      "therapist_move": "rapport building"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know why I'm here. My fianc\u00e9 made the appointment.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "This is pointless, nothing will help"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like your fianc\u00e9 cares about you and wanted you to have support. Even though you didn't initiate this yourself, you're here now. Can you tell me a little about what's been going on for you lately?",
+      "therapist_move": "gentle exploration"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Everything's wrong. The kids are gone, I lost my job... I just sit around all day doing nothing.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "See, even talking about it proves how pathetic I am"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds like a lot of major changes happening at once - your children leaving for college and losing your job. Those are significant life transitions that would be challenging for anyone. When did these changes occur?",
+      "therapist_move": "normalizing and timeline gathering"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Six months ago. Both kids left in August, then I got laid off in September.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "They're just going through the motions"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "Six months of dealing with these major changes. That must feel overwhelming. You mentioned sitting around doing nothing during the day. What does a typical day look like for you now compared to before these changes happened?",
+      "therapist_move": "behavioral assessment"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Before I had purpose. I managed an office, made sure everything ran smoothly. The kids needed me. Now I'm just... useless. I stay in bed until noon, maybe watch TV.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "At least I'm being honest about how worthless I am"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I hear you describing yourself as 'useless' - that's a very harsh judgment. You were clearly skilled at your job and devoted to your children. Those qualities don't just disappear. What thoughts go through your mind when you wake up in the morning?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "What's the point of getting up? There's nothing to do, nowhere to be. No one needs me anymore.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "They're trying to make me feel better but they don't understand"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "That thought 'no one needs me anymore' seems to be weighing heavily on you. Let's examine that belief. Is it possible that your worth as a person extends beyond just being needed by your children and employer?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I don't know what else I am if I'm not taking care of someone. That's all I've ever been good at.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "They're trying to trick me into thinking I matter"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "It sounds like your identity has been very much tied to caring for others. That's not uncommon, especially for parents and people in management roles. But I'm curious - what evidence do we have that caring for others is literally all you're good at?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I can't think of anything else. Even my fianc\u00e9... he probably just feels sorry for me now.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "Why would anyone want to be with this broken version of me"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You're interpreting your fianc\u00e9's care as pity. What evidence do you have that supports this interpretation versus the possibility that he genuinely loves and wants to support you through a difficult time?",
+      "therapist_move": "challenging cognitive distortion"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "He says he loves me, but... look at me. I can barely function.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "If he really knew how broken I am inside, he'd leave"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You're going through depression, which affects your functioning, but that doesn't change who you are as a person. For next week, I'd like to suggest keeping track of small activities you do each day, even getting out of bed counts. Would you be willing to try that?",
+      "therapist_move": "behavioral activation assignment"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I guess... but it won't change anything. I'll just be writing down how little I accomplish.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "Another task I'll fail at"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I understand your skepticism. Right now it feels like nothing will help, and that's part of what depression does - it makes everything seem hopeless. We'll start very small and see what we notice. Our time is up for today. How was it for you to talk about these things?",
+      "therapist_move": "session wrap-up"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Exhausting. I feel worse now.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "I knew this would be a waste of time"
+    }
+  ],
+  "persona_id": "P003",
+  "severity": "severe",
+  "therapist_orientation": "cbt",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0361",
+  "method": "claude_generated"
+}

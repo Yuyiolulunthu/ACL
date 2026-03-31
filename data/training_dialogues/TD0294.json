@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello James. I'm glad you decided to come in today. How are you feeling about being here?",
+      "therapist_move": "opening assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here because my wife said I should be, honestly. I don't really know if this is going to accomplish anything, but I figured I'd give it a shot. She thinks talking will help, but I've never been good at that kind of thing.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "This feels pointless already, but I don't want to disappoint her more than I already have"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like there's some ambivalence - part of you wanting to be here for your wife, and another part that's skeptical about whether this will work. Can you tell me what's been going on that brought you to this point?",
+      "therapist_move": "exploring ambivalence"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "We've been having a lot of fights lately. The kids are stressed, my wife is frustrated with me, and I just feel like I'm failing everyone. I come home from work exhausted, and instead of being the husband and father they need, I just retreat to my room.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I'm such a disappointment to them - they deserve better than me"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds incredibly painful - feeling like you're letting down the people you care about most. When you say you retreat to your room, what's happening inside you in those moments?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I guess I just shut down. It's like there's this weight pressing down on me, and I can't think straight. I tell myself I should go back out there and engage, but then I think about how I'll probably just make things worse anyway.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "Even trying to explain this feels overwhelming"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "This pattern of retreating when you feel overwhelmed - does this remind you of anything from your past? Perhaps how you handled difficult situations growing up?",
+      "therapist_move": "exploring childhood patterns"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "My dad was never around much, always working. And when he was home, he was either angry or completely checked out. I swore I'd be different, but here I am doing the exact same thing. It's like I'm programmed to fail at this.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I'm just repeating the same mistakes - I can't escape this pattern"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It's striking how you see yourself as 'programmed to fail.' You recognize the pattern from your father, but you seem to interpret your awareness of it as evidence of your inevitable failure rather than potential for change. What do you make of that?",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I suppose that's a fair point, but knowing something intellectually and actually changing it are two different things, aren't they? I can analyze myself all day long, but at the end of the day, I still come home and disappoint my family.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Even when I understand things, I still can't fix them - what's the point of insight?"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You're intellectualizing this experience - staying in your head rather than feeling it. I wonder if this is how you protected yourself as a child when your father was absent or angry? By thinking rather than feeling?",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Maybe. I learned early that getting emotional didn't get you anywhere. My mother was always crying about dad not being present, and it didn't change anything. So I figured it was better to just think through problems rationally, but apparently that's not working either.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I can see what they're getting at, but I still don't think it changes anything"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "So you learned to shut down emotions to avoid your mother's pain and your father's anger. But now that same protection is creating distance from your wife and children. How does it feel to make that connection?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "It makes sense, I guess, but it also makes me feel even more trapped. Like I'm destined to repeat these patterns no matter what I do. Even understanding where it comes from doesn't seem to give me any power to change it.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Great, now I understand why I'm broken, but I'm still broken"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You keep coming back to this idea that you're trapped, destined to fail. I'm curious about what it would mean if you weren't trapped - if change were actually possible. What comes up for you when I say that?",
+      "therapist_move": "exploring unconscious motivations"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Honestly? It scares me. Because if change is possible and I still don't manage it, then what does that say about me? At least if I'm destined to fail, it's not really my fault. But if I could change and I don't... that makes me even more of a failure.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "I'm terrified of hoping because what if I try and still fail?"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That's a profound insight, James. You're describing how hopelessness can actually feel safer than hope - because hope carries the risk of disappointment. This might be exactly what's happening in your relationship with your family right now.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Right, so now I understand why I sabotage myself, but I still don't know how to stop doing it. It's like being aware that you're in quicksand but still sinking anyway. The knowledge doesn't automatically give you the strength to pull yourself out.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Even my insights feel like dead ends - I can see the problem but can't fix it"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're expecting yourself to change overnight, and when that doesn't happen, you use it as evidence that change is impossible. What if we thought about this differently - as a gradual process rather than an immediate transformation?",
+      "therapist_move": "working with resistance"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I can intellectually accept that change takes time, but my family is suffering now. My kids are watching me withdraw just like I watched my father withdraw. How much time do I have before I completely mess them up too?",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Time is running out and I'm still the same person who hurts everyone"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "The urgency you feel is understandable, but it might also be part of what keeps you stuck. As we wrap up today, I'm curious - what would it look like to take just one small step toward connection with your family this week?",
+      "therapist_move": "planning next steps"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I suppose I could try staying in the living room after dinner instead of going straight to my room. But honestly, I'm not sure what I'd even say to them. I've been disconnected for so long, I don't know how to just suddenly be present.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I want to try but I'll probably just sit there awkwardly and make everyone uncomfortable"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "That's actually a meaningful step - just your physical presence, even without words. We'll continue exploring these patterns and work on small ways to reconnect. I'd like to see you again next week to see how things go.",
+      "therapist_move": "summarizing and scheduling"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "Alright, I'll try the staying in the living room thing, though I can't promise it'll go well. I guess we'll see if any of this actually makes a difference. Same time next week?",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "I'll go through the motions but I don't expect much to change"
+    }
+  ],
+  "persona_id": "P021",
+  "severity": "moderate",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0294",
+  "method": "claude_generated"
+}

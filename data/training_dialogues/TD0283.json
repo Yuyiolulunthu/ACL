@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Yuki, thank you for coming in today. I'm wondering how you're feeling right now, being here in this moment with me.",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't really know why I'm here. My partner kept insisting I come, but honestly, I feel like I'm just wasting your time. You probably have more important people to see than someone like me.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "They're going to realize I'm not worth helping"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like there's a part of you that feels uncertain about being here, and maybe questioning your own worth in this space. I want you to know that your time here matters, and you matter.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "That's nice of you to say, but you don't really know me yet. Once you do, you'll probably see what everyone else sees. I can't even get promoted at work after thirty years - what does that tell you about me?",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Here I go already, complaining about work like it's the only thing wrong with me"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like not getting that promotion has been really painful for you, and it's stirring up some deep feelings about yourself. Can you tell me more about what that experience was like?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "It was... humiliating. They gave it to someone who's been there half as long as me. I keep thinking about all the times I stayed late, worked weekends, never complained. But apparently none of that mattered.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I shouldn't be getting emotional about this, it makes me look weak"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "That sounds incredibly painful - to have put so much of yourself into your work for so many years, and then to feel like it wasn't seen or valued. I can hear the hurt in your voice.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I just keep going over it in my head, you know? What did I do wrong? Was I not good enough? Maybe I'm just not leadership material. Maybe they saw something in me that I can't see - that I'm just... mediocre.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I'm doing it again, spiraling into the same thoughts over and over"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It sounds like your mind keeps returning to this question of whether you're good enough, trying to make sense of what happened. That must be exhausting, carrying those thoughts around.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "It is exhausting. But what's the point of talking about it? Nothing's going to change. I'm still going to be the same person who wasn't good enough for the promotion. Talking won't fix that.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "Why am I even bothering with this? It's not going to help"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I hear you saying that you're feeling stuck, like nothing can change. And I'm wondering if that feeling of being 'not good enough' is something that goes deeper than just this one promotion.",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Maybe. I mean, I've always felt like I had to work twice as hard as everyone else just to keep up. Even in school, even when I was younger. I guess I thought if I just worked hard enough, eventually someone would notice. But they never do.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I'm sharing too much, but maybe they need to understand why I am the way I am"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "It sounds like you've been carrying this feeling for a very long time - this sense that you have to prove your worth through working harder than everyone else. That must feel so lonely and tiring.",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Well, that's just reality, isn't it? Some people are naturally talented, naturally confident. And then there are people like me who have to scrape by. I should probably just accept that I'm not meant for bigger things.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "I'm sounding pathetic again, they probably think I'm just making excuses"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I notice how quickly you move to put yourself down, to accept what feels like a lesser place. I'm curious about what it would be like to just sit with your feelings about this promotion without immediately going to 'I'm not good enough.'",
+      "therapist_move": "sitting with silence"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I... I don't know. That feels scary, I guess. What if I let myself feel angry or disappointed and it just makes everything worse? What if I'm wrong to feel those things? Maybe I didn't deserve it anyway.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "I can't let myself get too upset about this, what's the point?"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "It makes sense that those feelings would feel scary - anger and disappointment can feel big and overwhelming. But I want you to know that feeling angry or disappointed doesn't make you wrong or bad. Those feelings might actually be telling you something important.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "But even if I let myself feel angry, what's the point? I still have to go to work every day and pretend everything's fine. I still have to work with the person who got my job. Nothing changes, I just feel worse.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "This is exactly why I don't like talking about feelings - it just makes everything feel more hopeless"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I can see how overwhelming it feels to imagine carrying these feelings into your daily life. You're facing a real challenge, and it makes sense that you'd want to protect yourself from more pain. I'm wondering how we might support you in navigating this difficult time.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I don't know. Maybe coming here occasionally will help, but I'm not expecting miracles. I've been this way for too long. I just... I guess I'll keep going to work and try not to think about it too much.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "This was probably a waste of time, but at least I can tell my partner I tried"
+    }
+  ],
+  "persona_id": "P025",
+  "severity": "moderate",
+  "therapist_orientation": "person_centered",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0283",
+  "method": "claude_generated"
+}

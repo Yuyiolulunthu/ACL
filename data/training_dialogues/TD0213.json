@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Yuki. Thank you for coming in today. I know it's been difficult since our last session, and I'm wondering how you've been feeling this past week.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Same as always. Empty house, empty days.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "Why do I even bother coming here? Nothing changes."
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "That emptiness sounds really painful. When you say 'empty days,' can you tell me what a typical day looks like for you right now? I'm trying to understand how you're spending your time.",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "I wake up around noon if I'm lucky. Stare at the walls mostly. What's the point of getting dressed when there's nowhere to go?",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "Even describing my pathetic routine is embarrassing."
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're experiencing what many parents go through when their children leave home - that sense of purpose shifting dramatically. You mentioned your fianc\u00e9 before - how has he been responding to what you're going through?",
+      "therapist_move": "psychoeducation about depression"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "He tries, I guess. But he doesn't understand why I can't just... move on.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "He's probably getting tired of dealing with me like this."
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "That feeling of being misunderstood can be incredibly isolating. Let's explore this thought that you should just 'move on' - where do you think that expectation comes from? Is that something you believe about yourself too?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Of course I should move on. Normal people don't fall apart when their kids leave. I'm just... defective.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 4
+      },
+      "internal_thought": "There's something fundamentally wrong with me that I can't handle what everyone else manages fine."
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I notice you used the word 'defective' to describe yourself. That's a very harsh judgment. Can you think of any evidence that contradicts this idea that you're defective? For instance, what kind of mother were you when your children were home?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I... I tried to be good to them. But look how I am now. They're probably relieved to be away from this mess.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "Even when I try to think of positives, it just proves how much of a burden I've become."
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You said you 'tried to be good to them,' but then immediately dismissed that by focusing on how you feel now. What if we separated those two things - your parenting then and your current struggle? Do you have any actual evidence that your children are relieved to be away from you?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "They don't call much. That says everything.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "They used to call every day when they first left, now it's maybe once a week. The distance is growing."
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "Let's examine this thought more closely. How often do they call now compared to when they first left? And is there another way to interpret this change besides them being relieved to be away from you?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Maybe they're just... busy. But it feels like they're moving on without me, and I'm stuck here falling apart.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "I suppose they could just be adjusting to college life, but the pain of missing them feels the same either way."
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "That's an important distinction you just made - they might be busy rather than avoiding you. You also said you feel 'stuck' - what would 'unstuck' look like to you? What would need to change?",
+      "therapist_move": "behavioral activation suggestions"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I don't know. Everything feels pointless without them here. Even if I tried to do something, it wouldn't matter.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "They're trying to get me to see hope where there isn't any. I can't fake optimism I don't feel."
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I hear you saying that things feel pointless and that trying wouldn't matter. These thoughts seem to be keeping you stuck in this cycle. What if we started very small - not to solve everything, but just to test whether this belief that 'nothing matters' is absolutely true?",
+      "therapist_move": "behavioral experiments"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Like what? Getting dressed? Making the bed? Those things don't bring meaning back to my life.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "They want me to pretend that small actions will fix this enormous emptiness I feel."
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "You're right that getting dressed won't bring back the same meaning you had when your children were home. But I'm wondering if we can explore what other sources of meaning might be possible for this new phase of your life. What mattered to you before you became a mother?",
+      "therapist_move": "exploring values"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "That was so long ago. I was different then.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "I can't even remember who I was before kids. That person feels like someone else entirely."
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "It makes sense that it feels like a long time ago - you've been focused on being a mother for many years. For our next session, I'm wondering if you'd be willing to try one small thing: maybe write down one memory from before you had children, something that brought you joy or satisfaction. Not to solve everything, just to reconnect with that part of yourself.",
+      "therapist_move": "homework assignments"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I suppose I could try. But I don't think it will help.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "I'll probably just sit there staring at a blank page, but maybe I owe them the effort of trying."
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "I appreciate your willingness to try, even while feeling doubtful. That takes courage. We'll check in about how that goes next week. Before we end today, how are you feeling about our conversation? Is there anything else you want to make sure we address?",
+      "therapist_move": "session wrap-up"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "Same as when I came in, really. Empty house will still be empty when I get home.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "Nothing really changes in these sessions. The fundamental problem remains - my kids are gone and I don't know who I am without them."
+    }
+  ],
+  "persona_id": "P003",
+  "severity": "severe",
+  "therapist_orientation": "cbt",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0213",
+  "method": "claude_generated"
+}

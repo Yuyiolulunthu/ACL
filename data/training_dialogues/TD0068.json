@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Aaliyah. I'm glad you decided to come in today. How are you feeling right now, in this moment?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I guess I'm okay, I mean, I'm here aren't I? Though honestly I'm not really sure what I'm supposed to say or if this is even going to help. My mom keeps telling me I need to talk to someone, but I don't really know what talking is going to do about anything. I feel like I'm just going through the motions, you know?",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I'm here but I don't really believe this will change anything"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear that you're feeling uncertain about being here and whether it will help. It sounds like there's a part of you that came because your mom encouraged you, but you're also questioning what talking can really accomplish. That ambivalence makes complete sense.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Yeah, exactly. I mean, it's not that I don't want things to be different, but I've been feeling this way for so long now. Ever since my dad died last year, it's like everything just feels pointless. I keep thinking maybe I should be over it by now, but I'm not, and that just makes me feel worse about myself. Like I can't even grieve properly.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I can't even do grief right, what's wrong with me?"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "Losing your father was a profound loss, and there's no timeline for grief. What you're experiencing sounds completely natural. When you say you feel like you can't grieve properly, what does that mean to you?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I don't know, I just feel like I should be stronger. Everyone else seems to be moving on, but I'm still stuck. I cry at random times, I can't focus at work, and I feel like I'm disappointing everyone around me. My dad always said I was strong, but look at me now. I'm falling apart and I can't seem to put myself back together no matter how hard I try.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "Dad would be ashamed of how weak I've become"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're carrying so much pain right now, and on top of that, you're judging yourself harshly for how you're grieving. Your father saw strength in you, and I wonder if that strength might look different now than it did before - maybe it's the strength to keep going even when everything feels overwhelming.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I suppose, but it doesn't feel like strength. It feels like I'm just barely surviving each day. And the worst part is, I keep thinking about how things were never going to work out anyway. Even before dad died, I was already alone. I'm 38, single, living with my parents - well, parent now. It's like his death just confirmed what I already knew deep down, that nothing good lasts and I'm meant to be alone.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "His death just proved that everyone I love leaves eventually"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "That sounds like such a heavy burden to carry - not just the grief of losing your father, but also these beliefs about being alone and nothing good lasting. When you think about your relationship with your father, did that feel good while it lasted?",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Yeah, it did. He was the one person who really got me, you know? But that's exactly my point - even the best thing in my life is gone now. And I keep thinking, what if I had been a better daughter? What if I had spent more time with him instead of always being so anxious about everything? Maybe I could have done something differently, but I was too caught up in my own problems to really be there for him.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I failed him when he needed me most"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I can hear how much your father meant to you and how much love was there between you two. The guilt you're carrying about not being 'good enough' as a daughter sounds incredibly painful. What do you think your father would say to you right now if he could hear these thoughts you're having about yourself?",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "He'd probably tell me to stop being so hard on myself, but that's easy to say. The reality is he's not here anymore and I have to live with all the things I didn't do or say. And even if he would forgive me, it doesn't change the fact that I'm still the same anxious, inadequate person I was before. I mean, look at me - I can't even handle a simple conversation without overthinking every word.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Even his love couldn't fix what's wrong with me"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You're noticing that even imagining your father's compassionate voice, part of you pushes back against it. It seems like there's a strong voice inside that insists you're inadequate. I'm curious about what it's like to carry both - the memory of his love and acceptance, and this harsh inner critic.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "It's exhausting, honestly. Sometimes I remember how he used to look at me like I was capable of anything, but then reality kicks in and I realize that was probably just him being a good dad, not because I actually am capable. I've been at the same warehouse job for ten years, I've never had a real relationship that lasted, and now I'm back to being dependent on my mom. The evidence is pretty clear that I'm not the person he thought I was.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "The facts don't lie - I'm a disappointment"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You're looking at your life through such a critical lens right now. I'm wondering what it would be like to consider that maybe your father's love wasn't conditional on achievements or relationship status - that maybe he saw something in you that was simply you, regardless of external circumstances.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I want to believe that, I really do, but it's hard when everything feels so bleak. Even if he loved me unconditionally, he's still gone and I'm still here struggling with the same issues I've always had. My anxiety makes it impossible to connect with people, and now that he's not here to buffer that loneliness, it's like I'm seeing clearly for the first time how isolated I really am. I don't see how that's going to change.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Even if I want to believe it, wanting doesn't change reality"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Your anxiety and the isolation you're feeling are so real and painful. It makes sense that without your father's presence, you're more aware of how alone you feel. What's it been like sharing these feelings here with me today?",
+      "therapist_move": "sitting with silence"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "It's weird, actually. I keep waiting for you to tell me to just snap out of it or give me some quick fix, but you haven't. I guess it feels somewhat relieving to say all this out loud, but I also feel guilty for dumping all my problems on you. And I still don't really believe that talking about it is going to make the pain go away or suddenly make me a different person.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "This feels okay but I don't want to get my hopes up"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "It sounds like there's been some relief in being heard without judgment, and also some skepticism about whether this can really help. Both of those feelings make complete sense. As we wrap up today, I'm wondering what this experience has been like for you overall.",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Honestly, it's been better than I expected, but I'm trying not to read too much into that. I have this tendency to get hopeful about things and then get disappointed when they don't work out. I guess I'm willing to try this again, but I'm not expecting any miracles. The problems are still there, I still miss my dad terribly, and I still feel pretty hopeless about my future. But maybe it's okay to just sit with that for now.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I don't want to get my hopes up only to be let down again"
+    }
+  ],
+  "persona_id": "P046",
+  "severity": "mild",
+  "therapist_orientation": "person_centered",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0068",
+  "method": "claude_generated"
+}

@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Kevin. I'm glad you're here today. How are you feeling right now, in this moment?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know... tired, I guess. I almost didn't come. I keep thinking this is pointless and I'm just wasting your time.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "I shouldn't have come here today"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like there's a part of you that doubts whether being here is worthwhile, and yet you did make the effort to come. That takes courage. What brought you in today despite those doubts?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My wife... she's been after me for months to talk to someone. She says I've changed since the diagnosis. I just... I don't feel like myself anymore.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I can't even explain what's wrong with me"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like receiving this diagnosis has had a profound impact on how you see yourself. Can you tell me more about what 'not feeling like yourself' means to you?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I used to be... capable, you know? I took care of things around the house, managed everything while my wife worked. Now I can barely get through the day without feeling exhausted.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Everyone else handles this fine, what's wrong with me"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You're describing such a significant shift in your daily experience - from feeling capable and managing well to struggling with exhaustion. That must feel overwhelming and disorienting.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Yeah, but other people deal with chronic illness all the time. They don't fall apart like I have. I should be stronger than this.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "If I make a mistake, it proves I'm a failure"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I hear you comparing yourself to others and finding yourself lacking. It sounds like you have very high expectations for how you 'should' be handling this. What would you say to a friend who was going through the same thing?",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I'd probably tell them to be patient with themselves, that it's normal to struggle. But that's different. They'd deserve compassion. I just... I feel like I'm failing everyone, especially my wife.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "I don't deserve good things"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "So you can offer compassion to others but struggle to extend that same kindness to yourself. You mentioned feeling like you're failing your wife - can you help me understand what that looks like for you?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "She has to do everything now. Work full-time and then come home to take care of me and the house. I see how tired she is, and it's my fault. I'm supposed to be the one handling things at home.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "If I let people get close, they'll discover I'm useless"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You're carrying such a heavy burden of responsibility and guilt. It sounds like you see your worth tied very closely to what you can do for others, rather than who you are as a person.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "But what am I if I can't even do that? I mean, what's the point of me being here if I'm just... a burden? Sometimes I think she'd be better off without me.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "I can't handle life on my own"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "Kevin, I'm concerned when I hear you saying you think your wife would be better off without you. Those are some very dark thoughts. Can you tell me more about what's going through your mind when you have those thoughts?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I just... I keep going over and over it in my head. How much easier her life would be, how she could find someone who actually contributes something. I know it's not rational, but I can't stop thinking about it.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "They'll give up on me like everyone else"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Those repetitive thoughts sound exhausting and painful. You're in so much emotional pain right now. I want you to know that your life has value beyond what you can do or provide for others.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I appreciate you saying that, but it's hard to believe. Maybe talking about this isn't helping. I don't want to just complain for an hour.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "I should just keep quiet and not bother anyone"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "It's not complaining, Kevin. You're sharing your authentic experience, and that takes courage. Even if it's difficult to believe right now, your feelings and struggles matter. Where do we go from here?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I don't know. Part of me wants to keep trying, but another part thinks nothing will change. I've been stuck in this place for months now.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "If I trust someone, they will inevitably let me down"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I can hear both parts of you - the part that wants to keep trying and the part that feels hopeless about change. Both of those feelings make complete sense given what you've been through. Would you be willing to come back next week?",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Yeah, I guess so. My wife will be happy at least. I'm still not sure this will help, but... maybe I owe it to both of us to try.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "If I can't do something perfectly, there's no point trying"
+    }
+  ],
+  "persona_id": "P029",
+  "severity": "moderate",
+  "therapist_orientation": "person_centered",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0047",
+  "method": "claude_generated"
+}

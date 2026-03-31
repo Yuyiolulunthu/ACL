@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hannah, thank you for coming in today. I know it takes courage to be here. How are you feeling right now in this moment?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know why I'm here. This isn't going to help.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 1
+      },
+      "internal_thought": "I shouldn't have come. This is pointless."
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're feeling pretty skeptical about this process, and maybe questioning whether it's worth your time. Those feelings make complete sense - it can be hard to believe that talking will make a difference when you're hurting.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Everything just falls apart anyway. My job, my relationship... nothing good stays.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Here I go again, saying the same things over and over"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "You've experienced some really significant losses recently - losing your job and your relationship ending. It sounds like you're seeing a pattern where good things don't last, and that must feel overwhelming and discouraging.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Yeah. So what's the point?",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 2
+      },
+      "internal_thought": "They're just going to tell me things get better, but they don't"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "That question - 'what's the point?' - sounds like it comes from a place of deep pain. When we've been hurt repeatedly, it can feel like protecting ourselves by not hoping is the only safe option. Can you tell me more about what it's like to carry that feeling?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "It's like... I'm cursed or something. I mess everything up. My photos were never good enough, my relationship... I drove him away.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "I'm just confirming what I already know - I'm the problem"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I hear you taking responsibility for so much pain, Hannah. It sounds like you're carrying this heavy belief that you're somehow fundamentally flawed or that you're the cause of these losses. That must be an incredibly lonely and exhausting way to experience the world.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Well, what else am I supposed to think? Everything I touch turns to shit.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "They're trying to make me feel better but the evidence is right there"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You're looking at your life and seeing this pattern of loss and disappointment, and it makes sense that you'd draw that conclusion. When we're in that much pain, our minds naturally try to make sense of it. I'm wondering what it would be like to just sit with this pain without having to figure out who's to blame?",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I can't just sit with it. It doesn't stop. The same thoughts, over and over.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "They don't understand how stuck I am in my own head"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "Those thoughts seem to have such a strong grip on you - cycling around and around without relief. It sounds exhausting to have your mind constantly replaying these painful messages. You mentioned your photos earlier - was photography something that brought you joy before?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I thought it did. But I wasn't any good. Lost my job because I couldn't... I had to check everything so many times, make sure it was perfect.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Even when I tried my hardest, I still failed"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "It sounds like you were putting enormous pressure on yourself to be perfect, and when that became overwhelming, it affected your work. The need to check and recheck... that must have been incredibly stressful. What was it like trying to manage all of that pressure?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "It doesn't matter now. I already screwed it up. Just like I'll screw this up too.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "I'm wasting their time talking about this"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Even here, in this space, you're anticipating failure and disappointment. That expectation feels so strong and protective - like if you expect the worst, maybe it won't hurt as much when it happens. I want you to know that whatever happens here, you haven't screwed anything up just by being yourself.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "You say that now...",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "They'll change their mind once they really see how broken I am"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I hear that doubt in your voice - like you're waiting for me to change my mind about you or give up. That wariness makes so much sense given what you've experienced. As we wrap up today, I'm wondering what it was like for you to share some of these painful thoughts with me?",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I don't know. Same as always, I guess.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "Nothing's changed. Nothing ever changes."
+    }
+  ],
+  "persona_id": "P005",
+  "severity": "severe",
+  "therapist_orientation": "person_centered",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0369",
+  "method": "claude_generated"
+}

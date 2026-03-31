@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Jerome, it's good to see you today. How are you feeling as we begin?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I suppose that's something. Though I'm not really sure what I'm supposed to say or if this is even going to help anything. I keep thinking I should just handle this on my own like everyone else does.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "They probably think I'm wasting their time"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear some uncertainty about being here, and perhaps some pressure you're putting on yourself to handle things alone. That sounds really difficult.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "It is difficult, but that's just life, isn't it? Ever since the diagnosis, I keep going over and over how everything's changed. The fatigue, the uncertainty about work, about being there for my kids. I just can't seem to stop thinking about all the ways this is going to make everything worse.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "They can't possibly understand what this is like"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "The diagnosis has brought so many concerns - about your energy, your work, your role as a father. It sounds like your mind keeps circling back to these worries.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Exactly. And the worst part is, I look around and see other people dealing with chronic illness just fine. They're positive, they're fighters. Meanwhile, I can barely get through a day without feeling completely drained. What kind of person does that make me?",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I'm such a failure compared to everyone else"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You're comparing yourself to others and finding yourself lacking. That must feel very isolating and painful.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "It is painful. Sometimes I just feel so overwhelmed by the sadness of it all. Like this disease has taken away the person I used to be - the father who could keep up with his kids, the librarian who never missed a day. Now I'm just... diminished.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "I shouldn't be sharing this much, they'll see how weak I really am"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "There's such grief in what you're sharing - mourning the loss of who you were before. That grief feels very real and valid.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I don't know if talking about grief really changes anything though. I mean, what's the point of dwelling on it? Maybe I should just focus on practical things instead of sitting here feeling sorry for myself.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 4
+      },
+      "internal_thought": "I'm getting too emotional, I need to shut this down"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "It sounds like there's a part of you that judges yourself for having these feelings, that maybe sees them as self-pity rather than a natural response to loss.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Well, aren't they? I keep going back to the same thoughts - how tired I am, how different everything is now, how I'm letting people down. My ex-wife probably thinks I'm using the illness as an excuse when I can't take the kids as much. Round and round the same depressing thoughts.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "See, even she probably thinks I'm pathetic"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You're caught in a cycle of these thoughts, and they seem to bring such harsh judgment with them. What would it be like to just sit with these feelings without the judgment?",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I... I don't know. That sounds nice in theory, but realistically, how does that help me function better or be a better father? I appreciate what you're trying to do, but I'm not sure this approach is really going to change my situation.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "They mean well but they don't understand the reality of my situation"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You're questioning whether this process can really make a difference in the concrete challenges you're facing. That skepticism makes sense given everything you're dealing with.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "It does make sense, doesn't it? I mean, I want to believe that talking helps, but at the end of the day I still have to go home to an empty apartment, still have to explain to my kids why daddy can't do certain things anymore. The talking doesn't change the reality.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Nothing is going to change, I'm just going through the motions"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "The practical realities feel so heavy and unchangeable. It sounds like you're carrying all of this largely alone.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I guess I could try to reach out more, but honestly, who wants to hear about someone else's problems? People have their own lives, their own challenges. I'd rather just... keep things to myself and not burden anyone.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I shouldn't be bothering people with my problems"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "There's something protective in keeping your struggles private, perhaps to shield others from what feels like a burden. I wonder what it's like to carry that weight alone.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "It's exhausting, if I'm being honest. But I suppose that's just how it is now. Maybe we can talk more about this next time, though I'm still not convinced it's going to change much. I guess we'll see.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "I'm willing to try but I don't expect much will change"
+    }
+  ],
+  "persona_id": "P030",
+  "severity": "moderate",
+  "therapist_orientation": "person_centered",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0399",
+  "method": "claude_generated"
+}

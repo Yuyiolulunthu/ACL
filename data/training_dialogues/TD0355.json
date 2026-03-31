@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Robert, thank you for coming in today. I know it takes courage to reach out for help, especially during difficult times. Can you tell me what's been on your mind lately?",
+      "therapist_move": "establishing rapport"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Well, everything's been falling apart, I guess. My wife moved out three weeks ago, and I've been thinking about how this always happens. I analyze it over and over, but I can't figure out why I keep screwing things up.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "I keep going over the same thoughts but nothing changes"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're caught in a painful cycle of trying to understand what went wrong. When you say 'this always happens,' it suggests there might be patterns in your relationships that feel familiar. What does that repetition feel like for you?",
+      "therapist_move": "exploring patterns across relationships"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "I don't know if talking about patterns will really help. I mean, I can see them - I get distant, I drink a bit more, people get frustrated with me. But knowing doesn't seem to change anything, does it?",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "What's the point of understanding if I can't fix it anyway?"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "I hear your skepticism about whether understanding can lead to change. That doubt itself might be worth exploring - it seems like part of you wants to engage while another part protects you from disappointment. What's it like to be in that internal struggle?",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "It's exhausting, honestly. I came here because some part of me thought maybe... but then I remember how many times I've tried to fix things before. My dad used to say I was too sensitive, that real men don't need all this emotional stuff.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Maybe I can trust them a little, but I shouldn't get my hopes up"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "Your father's voice seems to live inside you, telling you that seeking help or having emotional needs makes you weak. I wonder how that internalized message has shaped your relationships, particularly when you're struggling and need support from others.",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Yeah, I can see the connection intellectually. When things get tough, I withdraw instead of asking for help because I learned that needing people makes you vulnerable. But here I am, alone in my house, and all that self-reliance got me nowhere.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "This makes sense but I'm not sure it will actually help me feel better"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "There's something poignant about how you can see the intellectual connection but still feel stuck emotionally. It's as if part of you learned very early that depending on others leads to disappointment or rejection. How did that play out with your wife?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I keep going back to the same fights we had. She'd try to get me to open up, and I'd just... shut down. Then I'd have a few beers to numb out, and she'd get more frustrated. Round and round we went until she finally gave up on me.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "I can't stop replaying these same scenarios in my head"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "It sounds like you created the very thing you feared most - being abandoned. When she tried to get close, you protected yourself by withdrawing, which eventually pushed her away. This might be an unconscious way of controlling the inevitable disappointment.",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "That's a pretty theory, but it doesn't change the fact that I'm a 57-year-old man living alone in a house that smells like motor oil and loneliness. Understanding my defense mechanisms doesn't make me less pathetic.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "All this insight just makes me see how broken I really am"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I notice how quickly you move to attacking yourself when we get close to something vulnerable. 'Pathetic' is a harsh word - perhaps the same kind of harsh judgment your father might have used. What would it be like to have some compassion for that scared part of you?",
+      "therapist_move": "examining defense mechanisms"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Compassion? I suppose that sounds nice in theory, but let's be realistic here. Some people just aren't meant for happiness, and I'm probably one of them. Look at my track record - every relationship ends the same way.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Why should I be different from how I've always been?"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "There's something powerful about how convinced you are that you're destined for unhappiness. It's almost like a protective belief - if you expect nothing good, you can't be disappointed. But I wonder what it costs you to live with such certainty about your limitations.",
+      "therapist_move": "exploring unconscious motivations"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Maybe you're right about it being protective, but what's the alternative? Get my hopes up just to have them crushed again? At least this way I know what to expect. Though I'll admit, it gets pretty dark sometimes.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "They might have a point but I can't afford to hope again"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I'm struck by how you're experiencing our relationship right now. You're engaging with me, sharing vulnerable things, yet there's still this expectation that I'll eventually give up on you too. How does it feel to be here with me in this moment?",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Honestly? I keep waiting for you to get tired of my negativity and suggest I try someone else. People always start out patient, but eventually they realize I'm not going to magically transform into someone hopeful and inspiring.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "They'll give up on me like everyone else does"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "So even here, in this room, you're preparing for me to abandon you. It's remarkable how this pattern shows up everywhere - you push people away before they can leave, then use their leaving as proof that you were right all along. What would it mean if someone didn't give up on you?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I... I don't know. That's not something I really let myself think about. It feels too risky, like setting myself up for disappointment. Can we talk about something else? This is getting pretty heavy.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "This is getting too close to something that might hurt"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I notice you want to move away from that question, which makes sense - it touches something very tender. That's exactly the kind of moment where your protective patterns kick in. We don't have to stay there today, but I want you to know that these feelings and this work will be here when you're ready.",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I guess that's something. Though I can't promise I'll be any more optimistic next week. This is just who I am at this point - a tired old mechanic who's better with engines than people.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "At least they're not pushing me to be someone I'm not"
+    }
+  ],
+  "persona_id": "P022",
+  "severity": "moderate",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0355",
+  "method": "claude_generated"
+}

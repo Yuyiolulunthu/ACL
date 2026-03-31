@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Maria. I'm glad you're here today. How are you feeling right now, in this moment?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here. That's about all I can say.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "This is pointless but I promised my sister I'd try"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "That sounds like it took effort just to be here. I can hear that you're feeling quite low right now. Can you tell me a little about what brought you in today?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My kids... they both left for college last month. The house is empty now.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Even talking about it hurts"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That must be such a significant change for you. The house feeling empty after having your children there... I imagine that brings up a lot of feelings.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "It's what I deserve. I probably pushed them away anyway.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "I'm such a failure as a mother"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I hear you blaming yourself, Maria. It sounds like you're carrying a lot of pain about this transition. What makes you feel like you pushed them away?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I don't know... I just mess everything up eventually. That's what I do.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "Why am I even talking about this"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You're speaking about yourself with such harshness. I wonder if there's a part of you that's grieving this change, this new phase of life, rather than it being about something you did wrong.",
+      "therapist_move": "gentle challenge through empathy"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Grief is for people who had something worth losing.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "They don't understand how worthless I am"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "Maria, I can feel the deep pain in your words. It sounds like you don't feel worthy of having your feelings acknowledged, even your own grief. That must be so isolating.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I'm wasting your time. You could be helping someone who actually matters.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "This therapist will figure out I'm hopeless soon enough"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You matter, Maria. Your pain matters. The fact that you're here, even feeling this way, tells me something important about your strength. You mentioned your husband earlier - can you tell me about that loss?",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Don't want to talk about that.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "That's too much, I can't go there"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "That's okay. You don't have to talk about anything you're not ready for. I can sense that's a very tender place for you right now.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Everything is tender. Everything hurts all the time.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "At least that's honest"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Thank you for sharing that with me. The courage it takes to put words to that kind of pain... I want you to know I'm here with you in this.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "You won't be here forever though. Nobody stays.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Everyone leaves eventually, even therapists"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "It sounds like you've experienced a lot of loss, and now you're protecting yourself from more disappointment. That makes sense given what you've been through.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess. I don't know what the point is anymore.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "Nothing changes anyway"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I hear how exhausted and hopeless you feel right now. Our time is almost up for today, but I want you to know that I'd like to continue working with you if you're willing to come back.",
+      "therapist_move": "summarizing and planning"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I'll think about it.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "I probably won't come back but I'll say this to end the session"
+    }
+  ],
+  "persona_id": "P045",
+  "severity": "severe",
+  "therapist_orientation": "person_centered",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0034",
+  "method": "claude_generated"
+}

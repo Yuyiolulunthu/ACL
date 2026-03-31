@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Sofia, thank you for coming in today. I know it can be difficult to take that first step. How are you feeling right now, being here?",
+      "therapist_move": "empathic opening"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I guess. My husband said I should come, but honestly I don't think this is going to help anything. I feel like I'm just wasting your time.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "They're probably already thinking I'm hopeless"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like part of you has some doubts about therapy, which is completely normal. At the same time, you did take the step to come here today. Can you tell me what's been going on that led to this decision?",
+      "therapist_move": "normalizing and exploring motivation"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Everything's just falling apart. I had this huge fight with my family last month and it's like everything went downhill from there. I can't stop thinking about it, going over and over what I said wrong.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Here I go again, obsessing over the same stupid fight"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds really painful, to have that conflict weighing on your mind constantly. When you say everything went downhill, what kinds of changes have you noticed in yourself since then?",
+      "therapist_move": "empathic reflection and assessment"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I just feel exhausted all the time. I go to work, come home to the kids, but I feel like I'm failing at everything. My husband tries to help but he doesn't understand.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "At least someone is listening, but they can't really fix this"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You mentioned feeling like you're failing at everything. That's a pretty broad statement. Can you help me understand what specifically makes you feel that way?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I don't know, maybe I'm just being dramatic. But I mess up at work, I'm snappy with my kids, I can't even keep the house clean anymore. Everything I touch turns to disaster.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "See, even talking about it makes it sound worse than it is"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I notice you said 'maybe I'm being dramatic' and then listed several specific struggles. It sounds like there's a part of you that minimizes your pain. What would it be like to take your feelings seriously?",
+      "therapist_move": "identifying cognitive distortion"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I don't know. If I take it seriously, then I have to admit that maybe I really am as much of a mess as I think I am. And then what?",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "They're trying to make me face things I don't want to face"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "That's an interesting thought - that taking your feelings seriously would confirm you're 'a mess.' What evidence do you have for and against that belief about yourself?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Well, I guess I still show up to work every day, and my kids are fed and clothed. But that's just basic stuff anyone should be able to do. It doesn't prove I'm not failing.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Even when I try to find positives, they feel meaningless"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I'm hearing you dismiss the significance of showing up for work and caring for your children, especially during a difficult time. What do you think you would say to a friend who was managing those same responsibilities while struggling?",
+      "therapist_move": "perspective taking"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I'd probably tell them they're doing better than they think. But that's different - they would actually deserve encouragement. I'm just... I don't know, cursed or something.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I can be kind to others but not to myself - what's wrong with me?"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You mentioned feeling 'cursed.' That's a powerful word. Can you tell me more about what that means to you?",
+      "therapist_move": "exploring core beliefs"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "It just feels like no matter what I do, things go wrong. Like I'm destined to mess everything up. Maybe it's better if I just stop trying so hard.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "Why even bother fighting against fate?"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That sounds like a really heavy burden to carry - this belief that you're destined to fail. Before we wrap up today, I'm wondering if you'd be willing to keep track of one small thing that goes right each day this week?",
+      "therapist_move": "behavioral experiment suggestion"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I suppose I could try, but I don't think there will be much to write down. And even if there is, it probably won't change how I feel about everything.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Another homework assignment that won't work for someone like me"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I hear your skepticism, and that's okay. Sometimes the most helpful discoveries happen when we're not expecting them. We don't have to change how you feel right away - we're just gathering information.",
+      "therapist_move": "normalizing resistance and reframing"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Fine, I'll try to write something down. But don't expect miracles. I'll see you next week, I guess.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "At least this hour is over and I can stop pretending there's hope"
+    }
+  ],
+  "persona_id": "P031",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0274",
+  "method": "claude_generated"
+}

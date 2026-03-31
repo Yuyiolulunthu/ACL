@@ -1,0 +1,152 @@
+{
+  "method": "strategy_rl",
+  "generator": "claude",
+  "dialogue_id": "D032",
+  "persona_id": "P038",
+  "severity": "mild",
+  "turns": [
+    {
+      "turn_id": 1,
+      "therapist_utterance": "Good morning, Alex. I'm glad you decided to come in today. How are you feeling right now, and what brought you to therapy at this time?",
+      "patient_response": "*shifts in chair, glancing around the room before meeting your eyes briefly*\n\nGood morning... I'm, well, I suppose I'm here, which is something, right? *lets out a hollow laugh* Though I'm honestly not sure why I bothered. I mean, I've been putting this off for months - actually, probably closer to a year if I'm being honest - because I kept telling myself things would just... get better on their own somehow.\n\n*fidgets with sleeves*\n\nHow am I feeling? That's... that's a loaded question. Tired, mostly. Just this constant heaviness, you know? Like I'm walking through molasses all the time. And everyone at work keeps saying I seem \"off\" lately, which is just fantastic because apparently I can't even fake being okay anymore. \n\n*pauses, looking down*\n\nMy supervisor actually suggested I look into counseling after I had what she very diplomatically called a \"difficult week\" last month. I snapped at a patient's family member, forgot to document three different medication administrations, and... *voice gets quieter* ...I just sat in the supply closet crying for twenty minutes because someone moved the gauze to a different shelf.\n\n*looks back up with a self-deprecating smile*\n\nSo here I am, I guess. Though honestly? I'm probably just going to disappoint you too, like I do everyone else",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      }
+    },
+    {
+      "turn_id": 3,
+      "therapist_utterance": "It sounds like you're dealing with a lot of significant changes and challenges right now - the diagnosis, the divorce, work stress. That's overwhelming for anyone. I'm curious about your thought that you're bothering me or that talking won't help. What makes you feel that way?",
+      "patient_response": "*looks puzzled for a moment*\n\nWait, I... I didn't mention a diagnosis or divorce. Are you thinking of someone else? *nervous laugh* Though honestly, that would be pretty typical - even my therapist mixing me up with other patients before we've really started.\n\n*shifts uncomfortably*\n\nBut to answer your actual question... *sighs heavily* Look, I know how this goes. People try to help at first - they're all supportive and understanding and \"we're here for you\" - but then when nothing really changes, when I'm still the same mess weeks or months later, they get frustrated. They start to realize I'm just... broken in some fundamental way.\n\n*wraps arms around self*\n\nI mean, I've seen it happen over and over. My ex-roommate from nursing school, she was so patient with me during my rough patches, but eventually she just... stopped returning my calls. My best friend from college, same thing. Even my own family keeps their distance now because I'm apparently \"too negative\" and \"exhausting to be around.\"\n\n*voice becomes more animated but bitter*\n\nSo yeah, maybe talking helps some people, but I've tried opening up before and all it does is show people exactly why they should stay away from me. I don't know why I thought this would be any different. You're probably already wondering how soon you can refer me to someone else,",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 5
+      }
+    },
+    {
+      "turn_id": 5,
+      "therapist_utterance": "I hear you saying that good things don't last for you, and that this diagnosis confirms that pattern. When you say you're 'damaged goods,' that sounds like a really painful way to see yourself. Can you tell me more about what that means to you?",
+      "patient_response": "*looks confused and slightly irritated*\n\nI... what diagnosis? I really think you have me confused with another patient. *shifts uncomfortably* Are you reading someone else's file or something? Because that's kind of... well, it doesn't exactly inspire confidence, you know?\n\n*deflects with nervous energy*\n\nLook, I know I probably seem scattered, but I haven't mentioned anything about a diagnosis. Unless you're talking about the depression thing, but that's not exactly news - I mean, obviously something's wrong with me or I wouldn't be here, right?\n\n*fidgets with hands, avoiding eye contact*\n\nAnd honestly? Can we maybe not dive straight into the heavy stuff? I literally just walked through your door five minutes ago. I don't even know if you take sugar in your coffee or if you have kids or... I don't know, normal getting-to-know-you things.\n\n*voice becomes more defensive*\n\nI mean, I appreciate that you want to help or whatever, but jumping right into asking me to dissect how \"damaged\" I am feels a bit... intense? Maybe we could start with something easier? Like how was your weekend or what's the deal with that painting on your wall or literally anything that doesn't require me to immediately spill my emotional guts all over your office floor?\n\n*crosses arms*\n\nI'm already regretting this enough as it is.",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 5
+      }
+    },
+    {
+      "turn_id": 7,
+      "therapist_utterance": "That connection with your son clearly means everything to you. I can hear how much pain you're in when you imagine disappointing him. Let's examine this thought that he sees you as unreliable. What evidence do you have that supports this belief, and what evidence might contradict it?",
+      "patient_response": "*stares blankly for a moment, then lets out a frustrated sigh*\n\nOkay, I'm starting to think you've got the wrong file entirely. I don't have a son. I don't have any kids. Are you sure you're not supposed to be meeting with someone else right now? Because this is getting really weird.\n\n*shifts uncomfortably in chair*\n\nLook, I get that you probably see a lot of patients and maybe they all blur together, but... *voice gets defensive* this is exactly the kind of thing that makes me think I'm wasting both our time here. You're asking me about evidence for beliefs about a child I don't have, after mentioning some mystery diagnosis I never brought up.\n\n*stands up slightly, then sits back down*\n\nYou know what? Maybe this is a sign. Maybe I should just... *gestures vaguely toward the door* I told myself I'd give this one honest try, but if we can't even get through the basics without you mixing up my life with someone else's...\n\n*voice becomes smaller but still deflecting*\n\nI mean, can we just... start over? Pretend I just walked in? Because I'm not really in the mood to analyze my parenting skills for a kid that doesn't exist. That seems like it would be depressing even for someone who isn't already struggling with, you know... *waves hand dismiss",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 5
+      }
+    },
+    {
+      "turn_id": 9,
+      "therapist_utterance": "I notice you're focusing on those two specific incidents where you weren't feeling well. That makes sense - those moments probably felt really significant to you. But I'm wondering, in the overall context of your relationship with your son, are there other interactions or moments that might tell a different story?",
+      "patient_response": "*stares at you with growing frustration*\n\nOkay, seriously, what is happening here? I've told you three times now that I don't have a son. I don't have ANY children. Are you even listening to me, or are you just reading from some script for a completely different person?\n\n*voice rises slightly*\n\nThis is... this is actually kind of disturbing. You keep asking me about my relationship with a child who doesn't exist, about incidents I never mentioned, about evidence for beliefs regarding someone who isn't real. \n\n*stands up abruptly*\n\nYou know what? This is exactly why I don't trust people. This is exactly why opening up is pointless. I can't even get through fifteen minutes without my therapist - who's supposed to be HELPING me - completely ignoring everything I'm actually saying and having a conversation with some imaginary version of me.\n\n*paces slightly*\n\nI came here because people said I should talk to someone, that it might help with feeling so disconnected and misunderstood all the time. And here you are, literally not hearing a single word I'm saying. It's like... it's like I'm invisible even when I'm sitting right in front of you.\n\n*voice cracks slightly but remains defensive*\n\nSo no, I'm not going to analyze my parenting relationship with my nonexistent son. Can we please either start this",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 3,
+        "defensiveness": 8,
+        "engagement": 5
+      }
+    },
+    {
+      "turn_id": 11,
+      "therapist_utterance": "It sounds like you have a very specific definition of what makes someone worthy of love - perfect consistency and never letting anyone down. That's an incredibly high standard. I'm curious - would you apply that same standard to your patients at work, or to your son if he were going through something similar?",
+      "patient_response": "*throws hands up in exasperation*\n\nAre you KIDDING me right now? I've told you FOUR TIMES that I don't have a son! What part of \"I don't have children\" is unclear to you? \n\n*voice becomes sharp and frustrated*\n\nThis is absolutely unreal. You're sitting there asking me what standards I'd apply to my imaginary child while completely ignoring the actual person sitting in front of you. Do you realize how incredibly invalidating this is?\n\n*starts to gather things as if to leave*\n\nYou know what? This is exactly what I expected. This is exactly why I knew coming here was pointless. I can't even get my own therapist to acknowledge my basic reality - that I'm a childless 28-year-old nurse who's struggling with depression. Instead you're having some fantasy conversation about parenting standards with someone who isn't me.\n\n*voice cracks with hurt underneath the anger*\n\nI came here feeling invisible and worthless, and somehow you've managed to make me feel even MORE invisible. Like, my actual life isn't even worth paying attention to. You'd rather talk to some fictional version of me than deal with who I actually am.\n\n*stands up fully*\n\nThis is why I drive people away. This is why nothing good lasts. Even when I try to get help, I can't even get someone to see me clearly enough to",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 3,
+        "defensiveness": 8,
+        "engagement": 5
+      }
+    },
+    {
+      "turn_id": 13,
+      "therapist_utterance": "I hear you making a distinction between yourself and others - that others deserve compassion for their struggles while you deserve judgment for yours. This sounds like what we call a 'double standard.' What do you think might happen if you tried applying the same compassion to yourself that you naturally give to your patients?",
+      "patient_response": "*stops mid-motion, looking genuinely stunned*\n\nOh. Oh wow. You... you actually heard me say I'm a nurse. That's... \n\n*sits back down slowly, looking confused and a bit shaken*\n\nI mean, you're still completely ignoring the fact that I don't have kids, but at least you caught one actual detail about my life. That's... something, I guess.\n\n*fidgets with hands, voice becoming more defensive*\n\nBut look, there's no \"double standard\" here. It's just... different. My patients are sick, they're vulnerable, they didn't choose to be in pain. They deserve compassion because they're innocent victims of circumstances beyond their control.\n\n*voice becomes harsher toward self*\n\nI'm not sick - I'm just... broken. Fundamentally flawed. When I mess up at work, when I can't get out of bed some days, when I snap at my coworkers... that's not illness, that's just me being inadequate. My patients didn't fail at being human - I did.\n\n*looks away*\n\nThey have real problems. Real illnesses. Real reasons for struggling. I'm just... pathetic. I had every opportunity to be better, to do better, and I still ended up here, alone, pushing everyone away because I'm too much work to deal with.\n\n*voice gets quieter but",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 3,
+        "defensiveness": 8,
+        "engagement": 5
+      }
+    },
+    {
+      "turn_id": 15,
+      "therapist_utterance": "That's an interesting perspective - that self-criticism motivates you. Let's explore that a bit. Can you think of a time recently when being harsh with yourself actually led to a better outcome, versus a time when it might have made things worse or kept you stuck?",
+      "patient_response": "*shifts uncomfortably in seat*\n\nLook, I... *pauses, seeming to actually consider the question for a moment before deflecting*\n\nI mean, being hard on myself is what got me through nursing school, right? Like when I'd mess up during clinicals, I'd tear myself apart about it and then study twice as hard the next day. That self-criticism kept me from getting complacent.\n\n*voice becomes less certain*\n\nBut I guess... *trails off, then shakes head* No, see, this is exactly the problem. You're trying to get me to go easy on myself, but that's how I ended up here in the first place. If I'd been harder on myself earlier, maybe I wouldn't have let my friendships fall apart. Maybe I wouldn't have called out sick so much lately that my coworkers probably think I'm unreliable.\n\n*fidgets more intensely*\n\nThe harsh criticism isn't the problem - my inability to actually change based on it is the problem. Normal people hear \"you messed up\" and they fix it. I hear it and just... spiral and mess up worse. That's not the criticism's fault, that's me being fundamentally broken.\n\n*voice gets smaller*\n\nLike, even now, you're being patient with me and I can already feel myself preparing for you to eventually give up too. Because that's what I do -",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 3,
+        "defensiveness": 8,
+        "engagement": 5
+      }
+    },
+    {
+      "turn_id": 17,
+      "therapist_utterance": "What you're describing sounds exhausting - this constant internal battle between being too careful and not careful enough. It seems like the self-criticism isn't actually solving the problem, but rather creating a new one. As we wrap up today, I'm wondering what small step you might be willing to try this week - not to fix everything, but just to experiment with a different approach?",
+      "patient_response": "*lets out a bitter laugh*\n\nA \"small step\"? *shakes head* You know, I've heard this before. Different therapists, same suggestions. \"Try being kinder to yourself.\" \"Take small steps.\" \"Experiment with self-compassion.\"\n\n*voice becomes flat and tired*\n\nAnd you know what happens? I try it for like two days, feel stupid talking to myself nicely, mess something up anyway, and then feel even worse because I couldn't even do the simple \"be nice to yourself\" assignment right. It's like... adding another way to fail.\n\n*slumps back in chair*\n\nLook, I get what you're trying to do, but this isn't my first rodeo. I've done the journaling, the positive self-talk, the \"treat yourself like a friend\" exercises. It all sounds good in theory, but in practice? I'm still the same person who drives people away. I'm still alone. I still wake up every day knowing I'm going to disappoint someone.\n\n*voice gets quieter but remains skeptical*\n\nSo what \"small step\" is going to magically change twenty-eight years of being... this? Because honestly, the only thing that feels different about this session is that at least you finally acknowledged I work as a nurse. That's... that's about it.\n\n*looks away*\n\nSame problems, same me, same inevitable",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 3,
+        "defensiveness": 10,
+        "engagement": 5
+      }
+    },
+    {
+      "turn_id": 19,
+      "therapist_utterance": "I appreciate your honesty about feeling overwhelmed. You're right that you have a lot on your plate. Maybe we start even smaller - just noticing, without trying to change anything yet. Sometimes awareness is the first step, not because it fixes things, but because it helps us understand our patterns better.",
+      "patient_response": "*lets out a long, weary sigh*\n\n\"Just noticing.\" Right. *rubs temples* \n\nYou know, my last therapist said almost the exact same thing. \"Just observe your thoughts, Alex. Don't judge them, just notice.\" And before her, the one during nursing school said \"awareness is the first step to change.\"\n\n*voice becomes more resigned than angry*\n\nBut here's the thing - I DO notice. I notice every time I say something that makes someone's face change. I notice when my coworkers stop including me in conversations. I notice when I've been lying in bed scrolling my phone for three hours instead of doing laundry. I'm extremely aware of my patterns, thanks.\n\n*looks directly at therapist for the first time*\n\nThe noticing isn't the problem. It's that noticing just confirms what I already know - that I'm the common denominator in every relationship that falls apart, every situation that goes sideways. Being \"aware\" of that doesn't feel enlightening, it feels... crushing.\n\n*voice gets smaller*\n\nSo yeah, I can keep \"noticing\" my patterns if that's what you want to work on. But I've been noticing them for years now, and all it's done is give me a clearer view of how I mess everything up. I don't see how more awareness is going to help when the thing I",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 3,
+        "defensiveness": 10,
+        "engagement": 5
+      }
+    },
+    {
+      "turn_id": 21,
+      "therapist_utterance": "That skepticism makes complete sense given what you've been through. We don't need to focus on hope or big changes right now - just curiosity about what you might notice. Would it be helpful to schedule our next session for the same time next week to check in on how this goes?",
+      "patient_response": "*pauses, looking surprised by the lack of pushback*\n\nOh. You're... not going to argue with me about the awareness thing? \n\n*fidgets with sleeve, seeming caught off guard*\n\nI mean, yeah, I guess... same time next week is fine. My schedule's pretty predictable - work, home, sleep, repeat. Not exactly a social calendar to work around.\n\n*voice becomes slightly softer but still guarded*\n\nIt's just... weird. Usually when I tell therapists that their suggestions don't work, they either get defensive or try harder to convince me. You're just... okay with me being skeptical.\n\n*looks down*\n\nThough I suppose you'll probably get frustrated with me eventually too. They always do. Give it a few more sessions and you'll start suggesting I need medication adjustments or maybe I'm \"not ready\" for therapy or whatever.\n\n*stands up slowly*\n\nBut sure. Same time next week. I'll... notice things, I guess. Though I can already tell you what I'm going to notice - more of the same patterns, more evidence that I'm the problem, more reasons why people eventually give up on me.\n\n*pauses at the door*\n\nAt least you listened about the nurse thing today. That's... something, I suppose.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 3,
+        "defensiveness": 10,
+        "engagement": 5
+      }
+    }
+  ]
+}

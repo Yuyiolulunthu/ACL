@@ -1,0 +1,165 @@
+{
+  "method": "ablation_no_verifier",
+  "generator": "claude",
+  "dialogue_id": "D011",
+  "persona_id": "P036",
+  "severity": "severe",
+  "turns": [
+    {
+      "turn_id": 1,
+      "therapist_utterance": "Good morning, David. I'm glad you decided to come in today. How are you feeling right now?",
+      "patient_response": "*slouches in chair, avoiding eye contact*\n\nYeah, well... you're probably glad because it means you're getting paid, right? \n\n*shrugs* \n\nHow am I feeling? Like crap, same as always. Don't know why I bothered coming in. You're just gonna tell me to think positive or some garbage like that, and then I'll leave feeling even worse about myself.\n\n*stares at the floor*\n\nEveryone keeps saying I should \"get help\" but we both know this is just going through the motions until people can say they tried with me.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 3,
+      "therapist_utterance": "It sounds like you have some doubts about being here. That's completely understandable - starting therapy can feel uncertain. Can you tell me what prompted you to schedule this appointment?",
+      "patient_response": "*shifts uncomfortably, lets out a bitter laugh*\n\nDoubts? That's one way to put it. \n\n*rubs face with hands*\n\nMy... my ex-wife threatened to stop letting me see my kids if I didn't \"get my act together.\" Said I was scaring them with how I've been. And my foreman at work pulled me aside last week, said I need to deal with my \"attitude problem\" or I'm gonna be looking for another job.\n\n*voice gets quieter, more bitter*\n\nSo here I am, checking the box so everyone can say they tried to fix the broken guy. But we both know how this ends - I'll waste your time for a few sessions, nothing will change because nothing ever does, and then everyone will have their excuse to write me off completely.\n\n*finally looks up briefly with hollow eyes*\n\nAt least when I inevitably mess this up too, they can all say \"Well, we got him help and he couldn't even do that right.\"",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 5,
+      "therapist_utterance": "So your girlfriend is concerned about you. What do you think she's noticing that made her suggest therapy?",
+      "patient_response": "*jaw tightens, looks angry*\n\nGirlfriend? No... my *ex*-wife. We've been divorced for two years. \n\n*voice gets harder*\n\nSee? You're not even listening. Just proves my point - nobody actually gives a damn what I'm saying. You probably got a dozen other broken people to get through today.\n\n*clenches fists*\n\nAnd what's she noticing? That I'm a complete failure who can't even be around his own kids without screwing them up. That I come home from work and just... sit there. That I don't talk, don't laugh, don't do anything but exist and take up space.\n\n*voice cracks slightly but quickly hardens again*\n\nShe's noticing that I'm exactly what she was smart enough to leave. And now she's realizing she made a mistake letting a guy like me around her kids in the first place. Won't be long before those weekend visits stop altogether.\n\n*stares at wall*\n\nSo yeah, she's noticing that everyone would be better off if I just... wasn't around anymore.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 7,
+      "therapist_utterance": "When you say you can't function properly, what specific things have been difficult for you lately?",
+      "patient_response": "*stares blankly for a moment*\n\nCan't function properly? I didn't say that. You're putting words in my mouth now.\n\n*voice gets flat, defeated*\n\nBut since you're asking... everything's difficult. Getting out of bed feels like lifting concrete blocks. I show up to work late, forget what I'm supposed to be doing. Last week I nearly dropped a beam because I couldn't focus. Could've killed someone.\n\n*rubs temples*\n\nCan't sleep worth a damn, but when I finally do, I don't want to wake up. Food tastes like cardboard. Haven't paid bills in weeks - probably gonna lose the apartment soon anyway.\n\n*voice gets quieter, more bitter*\n\nAnd my kids... when I pick them up on weekends, I just sit there while they play. Can't even pretend to be interested in their stupid games anymore. They ask me what's wrong and I got nothing to say.\n\n*looks up with dead eyes*\n\nSee? This is what I mean. You ask these questions like there's some magic answer that's gonna fix everything. But there isn't. This is just who I am now - a guy who can't even fake being a decent father for two days a week.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 9,
+      "therapist_utterance": "That sounds overwhelming. Has there been anything specific that happened recently that might have triggered these feelings getting worse?",
+      "patient_response": "*lets out a harsh laugh*\n\nTriggered? Nothing triggered this. This is just... me. The real me that I was always gonna become.\n\n*voice gets bitter*\n\nYou want specifics? Fine. About six months ago, my youngest - Emma, she's eight - she made me this Father's Day card. Colored it all pretty, wrote \"Best Daddy Ever\" on it. And I just... looked at it and felt nothing. Absolutely nothing.\n\n*stares at hands*\n\nShe's standing there all proud, waiting for me to say something nice, and all I could think was how much of a liar she was. How she'd figure out eventually that her dad's a complete waste of space.\n\n*voice gets quieter, more self-loathing*\n\nThen last month at her soccer game, I watched all the other dads cheering and being normal, and I realized I was just... sitting there like a zombie. Emma kept looking over at me, probably wondering why her dad couldn't even pretend to care.\n\n*shakes head*\n\nBut see, that's not what \"triggered\" this. That's just when I finally stopped pretending I wasn't already broken. This has been building my whole life - I was just too stupid to see it before.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 11,
+      "therapist_utterance": "Losing a close friend like that must be really painful. Twenty years is a significant relationship. What has that loss meant to you?",
+      "patient_response": "*looks confused and irritated*\n\nWhat? I didn't... I never said anything about losing a friend. Are you even listening to me, or are you thinking about someone else's problems?\n\n*voice gets sharper*\n\nThis is exactly what I'm talking about. You can't even keep track of what I'm saying because I'm not worth paying attention to. You're probably mixing me up with some other pathetic case from earlier today.\n\n*slumps back in chair*\n\nJesus... I can't even get a therapist to focus on me for five minutes. How screwed up is that?\n\n*stares at the floor*\n\nYou know what? Forget it. This whole thing was a mistake. I'm wasting your time and mine. My ex was wrong - there's nothing here worth fixing. Can't even have a conversation without you zoning out.\n\n*voice gets quieter, more defeated*\n\nShould've known better than to think someone would actually... never mind. Story of my life right there.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 13,
+      "therapist_utterance": "I'm hearing you say that everyone leaves eventually. Can we examine that thought? Are there people in your life who haven't left?",
+      "patient_response": "*shifts uncomfortably, voice gets defensive*\n\nWhat people? You mean the ones who are stuck with me because they have to be?\n\n*counts on fingers bitterly*\n\nMy boss keeps me around because I show up and do the work, even if I do it poorly. My ex... she hasn't completely cut me off yet because the kids need their dad, but give it time. She's already looking for excuses to reduce my weekends.\n\n*voice gets harder*\n\nMy brother calls maybe once a month out of guilt. My mom stopped trying to \"fix\" me years ago - now she just sends those awkward texts asking if I'm \"doing okay\" because that's what mothers are supposed to do.\n\n*stares at wall*\n\nBut actually stick around because they want to? Because I add something good to their lives? \n\n*bitter laugh*\n\nCome on. Look at me. I'm 44, divorced, can barely function, and I drag down every room I walk into. The smart ones figure it out fast and bail. The ones who stick around just haven't realized yet how much better off they'd be without me.\n\n*voice gets quieter, more certain*\n\nIt's not a thought to examine - it's just math. Everyone has their breaking point with me. Some take longer to reach it, but they all get there eventually.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 15,
+      "therapist_utterance": "What evidence do you have that she thinks you're not worth it? Has she said or done anything specific that suggests she's planning to leave?",
+      "patient_response": "*looks irritated and confused again*\n\nShe? Who are you talking about now? My ex-wife? She already left - that was three years ago, remember? Or are you mixing me up with someone else again?\n\n*voice gets more agitated*\n\nThis is what I'm talking about. You can't even keep my mess of a life straight because there's nothing worth remembering. First you're asking about some dead friend I never mentioned, now you're asking about someone leaving who already left years ago.\n\n*rubs face roughly*\n\nLook, if you're asking about my ex-wife Sarah, she doesn't need to plan anything. She's already gone. Took the kids, took the house, took everything that mattered. And she was right to do it.\n\n*voice gets flat and bitter*\n\nShe said I was \"emotionally unavailable\" and \"impossible to live with.\" Said the kids deserved better than watching their dad mope around all the time. She wasn't wrong.\n\n*stares down*\n\nSo yeah, she already figured out I wasn't worth it. The evidence? She packed up and left. Pretty clear evidence if you ask me.\n\n*looks up with dead eyes*\n\nIs this how this works? You just throw random questions at me until something sticks?",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 17,
+      "therapist_utterance": "It sounds like you're making an assumption about how she feels without direct evidence. What if we tried a small experiment - maybe checking in with her about how she actually feels about your relationship?",
+      "patient_response": "*stares blankly for a moment, then lets out a short, harsh laugh*\n\nAn experiment? You want me to call up my ex-wife who divorced me three years ago and ask her how she \"feels about our relationship\"?\n\n*voice gets incredulous*\n\nWhat relationship? We don't have a relationship. We have a custody arrangement and awkward exchanges when I pick up the kids. That's it.\n\n*leans forward, agitated*\n\nAnd what am I supposed to say? \"Hey Sarah, my therapist thinks I should check in - do you still think I'm a worthless piece of garbage, or have you changed your mind?\" \n\n*voice gets bitter and self-loathing*\n\nI know exactly how she feels. She feels relieved that she doesn't have to deal with me dragging her down anymore. She feels grateful she got out before I made things even worse for her and the kids.\n\n*sits back, defeated*\n\nLook, I don't need to \"check in\" to know the truth. The woman couldn't get away from me fast enough. Filed the papers, moved out, started her whole new life without me in it. \n\n*stares at floor*\n\nThat's not an assumption - that's just reality. And calling her up to confirm what I already know would just be one more way for me to screw things up and make everyone's life harder.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 19,
+      "therapist_utterance": "I notice you seem certain about the outcome before trying. What makes you so sure she would lie rather than tell you the truth?",
+      "patient_response": "*looks up with a mix of confusion and irritation*\n\nLie? What are you even talking about? I never said anything about her lying.\n\n*voice gets sharper*\n\nYou're putting words in my mouth now. First you can't keep track of what I'm saying, now you're making up things I didn't say. Are you even qualified to do this?\n\n*shifts uncomfortably*\n\nSarah doesn't lie - that was never the problem. The problem is that the truth is exactly what I already know it is. She thinks I'm a drain on everyone around me because I AM a drain on everyone around me.\n\n*voice gets more agitated*\n\nYou want me to call her so she can tell me the truth? Fine. She'll tell me the truth about how much happier she is without me. How much easier it is to raise the kids without me bringing everyone down. How she wishes she'd left sooner.\n\n*stares at wall*\n\nThat's not lying - that's just her being honest about what a mistake I was. And you want me to subject myself to hearing it out loud? To make her feel uncomfortable having to say it to my face?\n\n*voice gets quiet and bitter*\n\nThat's your big therapeutic breakthrough? Making everyone involved feel worse so I can confirm what I already know?",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 21,
+      "therapist_utterance": "As we wrap up today, I'm wondering if you'd be willing to keep track of some of these thoughts we've discussed - when you notice yourself predicting that people will leave or let you down. Just observing them for now.",
+      "patient_response": "*looks tired and irritated*\n\nI don't know. Whatever.\n\n*rubs temples*\n\nFine.",
+      "strategy_selected": "minimal_response",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 23,
+      "therapist_utterance": "I appreciate your willingness to try, even with your doubts. That takes courage. Let's schedule another session for next week to see how things go.",
+      "patient_response": "*stares at the floor, barely reacting*\n\nYeah, okay.\n\n*doesn't look up or move to leave*\n\nSame time I guess.",
+      "strategy_selected": "minimal_response",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      }
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "method": "ablation_no_verifier",
+  "generator": "claude",
+  "dialogue_id": "D034",
+  "persona_id": "P036",
+  "severity": "severe",
+  "turns": [
+    {
+      "turn_id": 1,
+      "therapist_utterance": "Hi David, I'm glad you decided to come in today. I know it can feel difficult to take that first step. How are you feeling right now, being here?",
+      "patient_response": "*shifts uncomfortably in chair, avoiding eye contact*\n\nHow do you think I'm feeling? I'm here because my sister wouldn't stop nagging me about it. Said I had to \"get help\" or whatever. \n\n*stares at floor*\n\nThis is just... another thing I'm gonna fail at. Another person I'm gonna disappoint when nothing changes. You probably see dozens of people like me - broken, pathetic. Just going through the motions until I waste enough of your time and you give up too.\n\n*voice barely audible*\n\nSo no, I don't feel good about being here. I feel like I'm already letting you down just by walking through that door.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 3,
+      "therapist_utterance": "It sounds like you're feeling pretty skeptical about being here, and maybe like others have been encouraging you to come. That must feel frustrating, to be somewhere you're not sure you want to be.",
+      "patient_response": "*lets out a bitter laugh*\n\nEncouraging. Right. That's a nice way to put it. More like threatening. My sister said if I didn't come she'd... \n\n*trails off, shakes head*\n\nLook, you don't have to pretend like you actually care about my feelings. I know this is just your job. You probably went home last night thinking about your other clients - the ones who actually have a chance, who aren't completely hopeless.\n\n*clenches fists slightly*\n\nAnd \"frustrating\"? Yeah, everything's frustrating when you're a walking disaster. Being here, not being here, it doesn't matter. I'm just going to drag you down into my mess like I do with everyone else. \n\n*voice gets quieter, more defeated*\n\nMy sister thinks you can fix me. She's gonna be real disappointed when she figures out I'm beyond fixing. Just like everyone else eventually does.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 5,
+      "therapist_utterance": "So your girlfriend cares about you and wants to see you get some support, but for you right now, talking doesn't feel like it would make a difference. Can you tell me a bit about what's been going on that brought you to this point?",
+      "patient_response": "*looks up sharply, irritation flashing across face*\n\nGirlfriend? She's my *sister*. Can't you even listen properly? \n\n*slumps back in chair*\n\nJesus, if you can't get basic facts straight in the first five minutes, how are you supposed to help me with anything? This is exactly what I'm talking about. Everyone just... gets it wrong. Gets me wrong.\n\n*rubs face with hands*\n\nWhat brought me to this point? Life. Forty-four years of screwing up everything I touch. Lost my last job three months ago - they said \"downsizing\" but we all know it was because I couldn't keep up anymore. Can barely drag myself out of bed most days.\n\n*voice becomes more bitter*\n\nMy sister keeps saying I need to \"talk about it\" like words are gonna magically fix the fact that I'm a complete failure. That everyone who gets close to me ends up regretting it. \n\n*stares at wall*\n\nSo there you go. That's what brought me here. Being such a disappointment that even my own family can't stand watching me anymore.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 9,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 7,
+      "therapist_utterance": "That sounds like a really significant loss for you. Losing someone who's been such an important part of your life - that can shake everything up. What was your friendship like with them?",
+      "patient_response": "*stares blankly for a moment, confused*\n\nWhat friendship? What are you even talking about? \n\n*voice gets more agitated*\n\nAre you listening to anything I'm saying? I'm talking about losing my job. My *job*. Not a person. Though honestly, at this point I wouldn't be surprised if you think I made that up too.\n\n*shakes head in frustration*\n\nThis is perfect. Just perfect. Even my therapist can't follow a simple conversation. You're probably thinking \"great, another basket case who can't even communicate properly.\"\n\n*slumps deeper into chair*\n\nYou know what? This is exactly why I don't talk to people anymore. Because even when I try, even when I force myself to say the words, it just... doesn't work. I can't even explain what's wrong with me without confusing everyone around me.\n\n*voice drops to almost a whisper*\n\nMaybe my sister was wrong. Maybe some people really are just... broken beyond repair. Can't even have a basic conversation without screwing it up.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 9,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 9,
+      "therapist_utterance": "It sounds like he was more than just a friend - he was someone who really understood you, who you could be yourself with. And now that he's gone, you're feeling stuck and alone. That must be incredibly painful.",
+      "patient_response": "*looks up with a mix of confusion and growing frustration*\n\nWhat the hell are you talking about? Who's \"he\"? Who's gone? \n\n*voice gets sharper*\n\nAre you even in the same room as me right now? I haven't mentioned any guy, any friend who died or whatever story you're making up in your head. I'm talking about my job. My sister. Being a screw-up.\n\n*stands up abruptly, then sits back down*\n\nThis is... this is exactly what I expected. You're not listening to a word I'm saying. You've got some script in your head about what my problems are supposed to be, and you're just gonna keep pushing that no matter what I actually tell you.\n\n*voice becomes more defeated*\n\nYou know what? Forget it. This was a waste of time just like I knew it would be. My sister's gonna ask how it went and I'll have to tell her that even the professional couldn't figure out what I was trying to say.\n\n*stares at the floor*\n\nI should've stayed home. At least there I only disappoint myself.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 0,
+        "defensiveness": 9,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 11,
+      "therapist_utterance": "You're being really hard on yourself right now. It sounds like this experience with your friend leaving has confirmed something you already believed - that people eventually leave. But I hear you calling yourself stupid, and I wonder if that's really fair to you.",
+      "patient_response": "*looks up with pure exasperation*\n\nAre you having some kind of breakdown? There's no friend! Nobody left! Nobody died! What is wrong with you?\n\n*voice gets louder, more agitated*\n\nI keep telling you - I lost my JOB. My construction job. Because I'm too depressed to function properly. And you keep inventing some dead friend story that doesn't exist!\n\n*runs hands through hair frantically*\n\nThis is insane. This is actually insane. You're supposed to be the professional here and you can't even follow a basic conversation. You're making up entire people who don't exist!\n\n*stands up, pacing slightly*\n\nAnd yeah, I AM being hard on myself - because look at this! Even my therapist thinks I'm so forgettable that she has to make up a more interesting version of my problems. \n\n*stops pacing, voice becomes hollow*\n\nYou know what? This proves it. I really am that boring, that worthless, that you literally can't stay focused on my actual life for ten minutes. You'd rather talk to some imaginary version of me who has dead friends instead of the real me who just... has nothing.\n\n*slumps back down*\n\nMy sister wasted her money. I wasted everyone's time. Story of my life.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 0,
+        "defensiveness": 10,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 13,
+      "therapist_utterance": "I'm hearing you say that you see yourself as a burden, that people would be better off without you. Those are such heavy, painful thoughts to carry. When you think about your girlfriend specifically, what makes you feel like you're dragging her down?",
+      "patient_response": "*stares at therapist with complete disbelief*\n\nGIRLFRIEND?! Are you completely insane? I just told you AGAIN - it's my SISTER. My sister who made me come here. I don't HAVE a girlfriend. Haven't had one in over two years because who the hell would want to be with someone like me?\n\n*voice cracks with frustration*\n\nThis is... this is unbelievable. You literally cannot get a single basic fact right about my life. Not one. You've invented a dead friend, now you've invented a girlfriend... \n\n*stands up abruptly*\n\nYou know what? I'm done. This is exactly why I knew this wouldn't work. Even the so-called experts can't be bothered to actually listen to what I'm saying. You're too busy having your own conversation with some imaginary version of me.\n\n*heads toward door, then stops*\n\nAnd you wonder why I think I'm a burden? Because even when someone is PAID to listen to me, they can't do it. They'd rather talk to the made-up person in their head.\n\n*voice becomes bitter and defeated*\n\nMy sister's gonna ask what happened and I'll have to tell her that her brother is so forgettable that his own therapist forgot who he was talking to. Perfect. Just perfect.\n\n*reaches for door handle*\n\nThanks for nothing",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 0,
+        "defensiveness": 10,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 15,
+      "therapist_utterance": "I can respect that you don't want to go into detail about your relationship right now. It sounds like being around people has become really difficult, and you mentioned feeling like you might panic. That must make everything feel even more isolating.",
+      "patient_response": "*stops with hand on door handle, turns around slowly*\n\nWhat... what relationship? What panic? \n\n*voice is quieter now, but filled with exhaustion and defeat*\n\nYou're still doing it. You're still not hearing me at all. I never said anything about panicking. I never mentioned any relationship.\n\n*lets go of door handle, stands there looking lost*\n\nI don't... I don't understand what's happening here. Are you talking to someone else? Is there someone else in this room I can't see?\n\n*voice becomes very small*\n\nOr am I... am I so messed up that I can't even remember what I'm saying? Maybe I did say all those things and I just... forgot? \n\n*sits back down heavily*\n\nGod, maybe I really am losing it completely. Maybe that's why I lost my job - not just because I'm depressed, but because I can't even keep track of reality anymore.\n\n*puts head in hands*\n\nMy sister's going to find out I'm not just sad, I'm actually going crazy. She already thinks I'm a burden and now... now I'll be the crazy brother she has to take care of.\n\n*voice muffled through hands*\n\nI should just... I should just go home and stay there. Before I hurt anyone else with whatever's wrong with me.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 0,
+        "defensiveness": 10,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 17,
+      "therapist_utterance": "You keep coming back to that thought - that everyone leaves. It sounds like your friend's move, even though it was for work, felt like another confirmation of something you've experienced before. Like this pattern of loss feels very familiar to you.",
+      "patient_response": "*looks up from hands with a mixture of exhaustion and anger*\n\nThere. Is. No. Friend. Who. Moved.\n\n*speaks each word slowly, deliberately*\n\nI don't know how many times I have to say this. You keep making up people in my life that don't exist. There's no friend, there's no girlfriend, there's no one who moved or died or left me.\n\n*voice becomes hollow*\n\nYou want to know about people leaving? Fine. My dad walked out when I was twelve. Never looked back. My mom died when I was twenty-six. And every woman I've ever tried to date figured out pretty quick that I'm not worth the trouble.\n\n*stares at the wall*\n\nBut that's not some big revelation. That's just... that's just what happens when you're like me. Broken. Useless. People don't stick around for that.\n\n*looks back at therapist with bitter resignation*\n\nAnd now even my therapist can't stay focused on me long enough to remember what I actually said. You're having a whole conversation with someone who isn't here because the real me isn't interesting enough to pay attention to.\n\n*voice gets quieter*\n\nSo yeah, everyone leaves. Because I give them every reason to.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 0,
+        "defensiveness": 10,
+        "engagement": 2
+      }
+    },
+    {
+      "turn_id": 19,
+      "therapist_utterance": "It sounds like you're feeling resigned, like this pattern of people leaving is just an inevitable part of life for you. I want you to know that the pain you're feeling about losing your friend is completely understandable. As we wrap up today, I'm wondering how it felt to share some of this with me.",
+      "patient_response": "*stares at therapist for a long moment, then lets out a bitter laugh*\n\nYou're actually... you're actually not going to stop, are you? Even now, at the end, you're STILL talking about this imaginary friend.\n\n*shakes head slowly*\n\nHow did it feel to share? It felt like talking to a wall. Actually, worse than a wall - at least a wall doesn't pretend to listen and then repeat back completely different information.\n\n*stands up, voice flat and defeated*\n\nYou know what I learned today? That I'm even more alone than I thought. Because even when someone is literally paid to sit in a room with me for an hour, they can't actually... see me. Hear me. \n\n*picks up jacket*\n\nI shared that my dad abandoned me, that my mom died, that I can't keep a job, that my sister had to drag me here because I'm falling apart. And all you heard was some story about a friend who doesn't exist.\n\n*pauses at door*\n\nSo thanks, I guess. Now I know for sure that I'm invisible even when I'm right in front of someone. That's... that's actually helpful information.\n\n*voice becomes very quiet*\n\nI'll tell my sister it went great. She doesn't need to know she wasted her money on this.\n\n*opens door without looking back*",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 0,
+        "defensiveness": 9,
+        "engagement": 2
+      }
+    }
+  ]
+}

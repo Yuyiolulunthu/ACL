@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Yuki. Thank you for coming in today. I know it takes courage to be here. How are you feeling right now, sitting here with me?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know... tired, I guess. I shouldn't have come.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "This was a mistake. They'll see how broken I am."
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I can hear the exhaustion in your voice. When you say you shouldn't have come, what thoughts are going through your mind about being here?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "It's just... what's the point? I'm too old to change anything now. I've messed up everything already.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "They probably see clients who actually have hope. I'm wasting their time."
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're carrying a heavy burden of self-blame right now. You mentioned feeling like you've 'messed up everything' - can you tell me what's been happening in your life recently that's contributing to these feelings?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Well, I retired last month. And my husband... we separated. Thirty-five years and I couldn't even keep that together.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "Even talking about it makes it more real. I failed at everything that mattered."
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "Those are two very significant life changes happening close together - retirement and separation. That would be overwhelming for anyone. When you think about your marriage ending, what specific thoughts come up about your role in it?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I was always working, cleaning other people's messes. Maybe if I'd been a better wife... but I don't know how to be anything else.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "I keep going over the same things, but it doesn't change anything. I'm stuck."
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I notice you said 'I don't know how to be anything else' - that sounds like you see yourself only through the lens of work and caregiving. What would it mean to you to discover other parts of yourself?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I... I don't think there are other parts. I'm just the person who cleans up after everyone.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "They're trying to find something good in me, but there isn't anything there."
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "When you think about your work as a janitor, you describe it as 'cleaning up after everyone' with a tone that sounds dismissive. But what if we looked at it differently - you spent decades making spaces clean and safe for others. That takes dedication and care. Can you see that perspective?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Maybe... but anyone could do what I did. It's not special.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "They're being nice, but they don't understand. It really wasn't important work."
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I hear you pushing back on finding value in your work. Let me ask you this - when you think about the schools or offices you cleaned, did the people there depend on you showing up every day?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Well... yes, but that doesn't mean... I mean, if I hadn't done it, someone else would have.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "I don't want to think about this. It hurts to remember when things felt different."
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You're deflecting from acknowledging your contributions. I'm curious - what makes it so difficult for you to recognize the value you brought to your work and to others?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Because if I was valuable, my husband wouldn't have left. If I mattered, retiring wouldn't feel like disappearing.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I'm saying too much. But maybe they need to understand how empty everything feels."
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Thank you for sharing that with me - I can feel the pain in those words. You're connecting your sense of worth to whether others stay or go. But what if someone's decision to leave says more about them or the relationship dynamics than about your inherent value as a person?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I... I don't know. It's hard to see it that way.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Maybe there's something to what they're saying, but it feels too scary to hope."
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I understand it's difficult - these beliefs have been with you for a long time. As we wrap up today, I'm wondering what one small thing you might be willing to notice about yourself this week - not to change anything, just to observe.",
+      "therapist_move": "behavioral activation suggestions"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I don't think I'll notice anything good. But... maybe I can try.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Even if I try, it won't make a difference. But I said I'd try."
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "Even that willingness to try, despite feeling hopeless, shows something important about you. We'll continue exploring these patterns next week. How are you feeling about coming back?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Scared, I guess. But I'll come back.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "I'm not sure this will help, but I don't have anywhere else to go."
+    }
+  ],
+  "persona_id": "P033",
+  "severity": "severe",
+  "therapist_orientation": "cbt",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0122",
+  "method": "claude_generated"
+}

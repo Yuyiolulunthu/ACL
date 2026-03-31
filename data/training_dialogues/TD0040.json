@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hi Mei, thank you for coming in today. I know it can be difficult to take that first step. How are you feeling right now, being here?",
+      "therapist_move": "rapport building"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Fine, I guess. Just tired.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 9,
+        "engagement": 4
+      },
+      "internal_thought": "They're just going through the motions like everyone else"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I can see that you're feeling tired. Can you tell me a bit about what brought you here today? What's been going on in your life recently?",
+      "therapist_move": "assessment and exploration"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "I failed this exam. Important one. Now everything's falling apart again.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "Here I am explaining my failures to another stranger"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds really difficult, failing an exam that was important to you. When you say everything's falling apart again, what does that look like for you?",
+      "therapist_move": "empathic reflection and clarification"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "It's just... this always happens. I mess up, disappoint everyone. My ex was right about me.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "Why am I even bothering to explain this"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I'm hearing that this exam failure has brought up some really painful thoughts about yourself and your past relationship. When you think 'this always happens,' can you help me understand what specific pattern you're seeing?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I try something, think maybe this time will be different. Then I screw it up and prove I'm just... worthless. Same story every time.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "At least I'm being honest about what a failure I am"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "That sounds like an incredibly painful cycle you're describing - hoping for change, then interpreting setbacks as proof of worthlessness. I'm curious, when you failed this exam, what thoughts went through your mind in that moment?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "That I'm stupid. That I wasted everyone's time. That I should just stop pretending I can do anything right.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "These are just facts, not thoughts"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "Those are really harsh judgments you're making about yourself. Let's examine that thought 'I'm stupid' - what evidence do you have that supports this belief, and what evidence might contradict it?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I already know this won't help. You're going to try to convince me I'm not stupid, but I failed the exam, didn't I?",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "Here comes the fake positivity"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I understand you're skeptical about this process, and that makes sense given how much pain you're in. You're right that you failed this particular exam - that's a fact. But I'm wondering if failing one exam necessarily means someone is stupid overall?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Maybe not for other people. But for me it does. I have ADHD, I can't focus, I mess everything up anyway.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "They don't understand what it's like to be broken like me"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're making some connections between your ADHD, this exam, and your sense of self-worth. Can you tell me about other areas of your life - your work as a mechanic, for instance? How do you manage there?",
+      "therapist_move": "behavioral activation and evidence gathering"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Work is... different I guess. But that doesn't count. Anyone can fix cars if they do it long enough.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "They're trying to make me feel better with meaningless examples"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I hear you dismissing your mechanical skills, but I'm curious - do you think your customers and coworkers would agree that 'anyone' can do what you do? What feedback have you received about your work?",
+      "therapist_move": "challenging cognitive distortions"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "They say I'm good at it, but... they probably just feel sorry for me. A divorced woman trying to make it in a man's field.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "Everything good is just pity or luck"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "It seems like no matter what positive evidence comes up, you find a way to discount it - either it doesn't count, or people are just being nice. I'd like to explore this pattern more in our future sessions. For now, what would be most helpful for you as you leave here today?",
+      "therapist_move": "summarizing patterns and planning"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I don't know. Nothing really helps. I'll just keep going through the motions, I guess.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "Same as always - nothing changes, nothing helps"
+    }
+  ],
+  "persona_id": "P049",
+  "severity": "severe",
+  "therapist_orientation": "cbt",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0040",
+  "method": "claude_generated"
+}

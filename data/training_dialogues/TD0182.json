@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Yuki. Thank you for coming in today. I know it can be difficult to take that first step. How are you feeling right now, being here?",
+      "therapist_move": "opening and assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know why I'm here. My fianc\u00e9 made me come.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "This is pointless. She doesn't understand what it's like to be completely empty inside."
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like coming here wasn't entirely your choice. That can feel uncomfortable. Can you tell me a little about what's been going on that led your fianc\u00e9 to suggest therapy?",
+      "therapist_move": "empathic reflection and exploration"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Everything's just... wrong. Since the kids left for college, I can't... I don't see the point in anything anymore.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Why am I even saying this? She probably thinks I'm pathetic for falling apart over something so normal."
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds incredibly difficult. When our children leave home, it can create a significant shift in our daily life and sense of purpose. You mentioned not seeing the point in anything - can you help me understand what that feels like for you day to day?",
+      "therapist_move": "validation and Socratic questioning"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I just... I stay in bed mostly. There's nothing to get up for.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "She's going to tell me I need to force myself to get up, like everyone else does. As if it's that simple."
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "When you say there's nothing to get up for, I'm hearing that you're struggling to find meaning or motivation in your daily activities. Before your children left, what were some things that gave you a sense of purpose or fulfillment?",
+      "therapist_move": "cognitive exploration"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Taking care of them, I suppose. Making sure they had everything they needed. But I wasn't even good at that - they probably couldn't wait to get away from me.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I was such a failure as a mother. No wonder they never call."
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I notice you said you 'weren't even good at that' and suggested they 'couldn't wait to get away.' What evidence do you have that supports that belief about your parenting?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "They don't call much. And when they do, they seem... distant. Like they're just being polite. I must have done something wrong for them to be so eager to leave and never look back.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "I'm just making excuses. The truth is I failed them completely."
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're interpreting their independence and busy college lives as evidence that you failed as a mother. Are there any other possible explanations for why college students might not call home frequently?",
+      "therapist_move": "challenging cognitive distortions"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I guess they're busy. But still... if I had been a better mother, they would want to stay in touch more. They would miss me.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "She doesn't understand. Good mothers raise children who want to come home."
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I can hear how much pain you're in about this. Let's explore this thought that 'good mothers raise children who want to come home.' Can you think of any examples of good parents whose children became independent and moved away?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I suppose... but that's different. Those parents probably did everything right. I keep thinking about all the times I lost my temper, all the ways I let them down. I can't stop going over it in my head.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Every mistake I made is proof that I was terrible. I can't escape these thoughts."
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're spending a lot of mental energy reviewing past mistakes and coming to harsh conclusions about yourself. When you find yourself going over these memories repeatedly, how does it affect your mood and energy?",
+      "therapist_move": "psychoeducation about rumination"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "It makes everything worse. But I can't help it. It's like my brain won't let me stop.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Even my own mind is against me. I can't control my own thoughts."
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That feeling of being trapped in repetitive, painful thoughts is very common in depression. There are techniques we can work on to help interrupt these cycles. Would you be willing to try a simple exercise with me right now?",
+      "therapist_move": "behavioral activation suggestion"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I guess. But nothing's going to work. I've tried to stop thinking about it before.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "She's going to give me some useless technique that won't change anything."
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I understand your skepticism - it makes sense given how stuck these thoughts feel. Let's start small. Between now and next week, could you try writing down one ruminating thought when you notice it, without trying to stop it or change it? Just observing it?",
+      "therapist_move": "homework assignment"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I suppose I could try. But I don't think it'll help.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I'll probably mess this up too, just like everything else."
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "Thank you for being willing to try, even with your doubts. That takes courage. We're coming to the end of our time today. How are you feeling about what we've discussed?",
+      "therapist_move": "session summary and validation"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Tired. It doesn't feel like anything's changed. I still feel just as empty.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Nothing will ever change. I'm stuck like this forever."
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "Change often takes time, and feeling tired after discussing difficult emotions is completely understandable. Would you like to schedule another appointment for next week to continue working on this together?",
+      "therapist_move": "scheduling and hope instillation"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I guess. My fianc\u00e9 will probably make me come back anyway.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "This is just going to be another thing I fail at. But I don't have the energy to argue."
+    }
+  ],
+  "persona_id": "P003",
+  "severity": "severe",
+  "therapist_orientation": "cbt",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0182",
+  "method": "claude_generated"
+}

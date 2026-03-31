@@ -1,0 +1,139 @@
+{
+  "method": "strategy_rl",
+  "generator": "claude",
+  "dialogue_id": "D047",
+  "persona_id": "P027",
+  "severity": "severe",
+  "turns": [
+    {
+      "turn_id": 1,
+      "therapist_utterance": "Hi Olivia, thank you for coming in today. I know it can feel difficult to be here. How are you feeling right now in this moment?",
+      "patient_response": "*shifts uncomfortably in chair, avoiding eye contact*\n\nI'm... I don't know. Tired, I guess. *glances up briefly then looks away* \n\nLook, I'm only here because my sister kept nagging me about it. Said I had to \"get help\" or whatever. *voice has a slight edge* I don't really see how sitting here talking is supposed to change anything, but... \n\n*pauses, fidgets with sleeves*\n\nI mean, maybe... maybe there's something. I don't know. *quickly defensive again* Probably not though. Nothing's worked before, so why would this be any different?\n\n*looks toward the window*\n\nI feel like crap, if you want the honest answer. Same as always.",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 3,
+      "therapist_utterance": "Tired... that sounds like it's been a heavy feeling for you. I can see that just being here takes energy. What's been weighing on you lately?",
+      "patient_response": "*lets out a bitter laugh*\n\nWhat hasn't been weighing on me? *rubs forehead roughly*\n\nWork's... work's been hell. They keep piling more stuff on me because they know I won't say no. And why would I? Not like I'm good for much else. *voice gets quieter* Been there fifteen years and I'm still just... nobody.\n\n*shifts again, arms crossed*\n\nMy sister thinks I should \"put myself out there more.\" Make friends or whatever. But what's the point? People don't actually want to be around me. They just... they feel sorry for me or something. \n\n*glances at you briefly*\n\nI guess... *hesitates* I guess I keep thinking maybe if I could just figure out what's wrong with me, maybe things would... *trails off, shakes head* \n\nNo, that's stupid. I'm 52 years old. This is just who I am now. *voice hardens again* Broken.\n\n*looks down at hands*\n\nBut you probably hear this sob story from everyone, right? Nothing special about it.",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 5,
+      "therapist_utterance": "The same stuff... it sounds like you're carrying things that feel familiar and persistent. I'm here with you, and there's no pressure to share more than what feels right for you.",
+      "patient_response": "*stiffens slightly, looking uncomfortable with the gentle approach*\n\nYeah, well... *trails off, then suddenly straightens up*\n\nYou know what, I'm starving. I didn't eat anything before coming here. *glances at the clock* How long are these sessions supposed to be anyway? \n\n*fidgets with her phone*\n\nAnd it's so hot in here. Is the air conditioning even working? *tugs at her shirt collar*\n\n*avoids eye contact, speaking faster*\n\nI should probably mention I might have to leave early. There's this... thing I need to take care of. Work stuff. They're always calling about something, even on my days off. Can't even get a break to... to do whatever this is supposed to be.\n\n*finally looks at you briefly, then away*\n\nSorry, I just... I'm not really good at this talking thing. Maybe we could just... I don't know. Talk about something else? Like how this whole therapy process works or whatever?",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 7,
+      "therapist_utterance": "Money problems and bills that keep coming... that sounds overwhelming and relentless. It makes sense that you'd feel tired carrying that weight. What's that like for you day to day?",
+      "patient_response": "*looks confused for a moment*\n\nWhat? I didn't... I wasn't talking about money problems. *frowns, defensive*\n\nI mean, yeah, bills are bills, whatever. Everyone has bills. *waves hand dismissively* That's not... that's just normal life stuff.\n\n*shifts uncomfortably, clearly wanting to avoid wherever this was heading*\n\nLook, I don't really want to get into all the boring details about budgets and rent and... *trails off* It's just... it's fine. I handle it.\n\n*gets more agitated*\n\nCan we maybe talk about something that actually matters? Like... like how long I'm supposed to do this therapy thing? My sister acts like it's some magic fix, but I bet most people just come here and complain for an hour and nothing changes, right?\n\n*crosses arms tighter*\n\nI mean, what's the success rate on this stuff anyway? Because I'm not really the type of person who... who things work out for. So maybe we should just manage expectations or whatever.\n\n*glances at the door*\n\nAnd seriously, is it supposed to be this warm in here?",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 9,
+      "therapist_utterance": "You're right, that was a question that might have felt obvious. Your pain is real, and it sounds like it's consuming your thoughts and affecting your sleep. That must be exhausting.",
+      "patient_response": "*freezes for a moment, then looks away sharply*\n\nDon't... don't do that. *voice gets tight*\n\nDon't act like you... like you get it or something. You don't know anything about me. *fidgets aggressively with sleeve*\n\n*longer pause, voice gets quieter but still guarded*\n\nYeah, okay, fine. I don't sleep great. So what? Half the world doesn't sleep great. *bitter laugh* At least when I'm awake I can't have those stupid dreams where everything's... different.\n\n*rubs eyes roughly*\n\nBut it's not... it's not some big tragedy or whatever. It's just... *struggles for words* It's just how things are when you're... when you mess everything up all the time.\n\n*looks at you with irritation*\n\nAnd stop looking at me like that. Like I'm some wounded animal or something. I hate that look. Everyone does it - my sister, people at work when they think I can't see. That \"poor Olivia\" look.\n\n*voice cracks slightly*\n\nI don't need your pity. I don't deserve it anyway. This is all... everything that's wrong is because I can't handle simple stuff that normal people do just fine.\n\n*looks back toward the window*\n\nSo yeah. I'm tired. Big revelation.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 11,
+      "therapist_utterance": "I hear you saying that others manage fine and calling yourself weak. That sounds like a really harsh judgment you're placing on yourself. What would it be like to consider that maybe you're dealing with something genuinely difficult?",
+      "patient_response": "*face hardens, pulls back*\n\nOh, come on. *voice dripping with disdain* \n\nAre you seriously going to sit there and tell me I'm some kind of... victim? That this isn't my fault? *bitter laugh* That's rich.\n\n*stands up abruptly, paces a few steps*\n\nYou know what's \"genuinely difficult\"? Being a single mom working two jobs. Having cancer. Losing your house. Real problems. Not... not whatever this pathetic mess is.\n\n*gestures at herself*\n\nI have a job. I have a roof over my head. I'm not dying. So what's my excuse? *voice gets louder* What's my excuse for being such a complete failure at basic human stuff?\n\n*stops pacing, faces you directly*\n\nYou want to know what's harsh? Watching everyone else figure out how to be happy, how to have friends, how to not screw up every single thing they touch, while I just... *voice breaks slightly* while I just keep making the same mistakes over and over.\n\n*voice gets quieter but more venomous*\n\nSo don't you dare try to make me feel better about being broken. Some people just are. Some people just... we're just not built right. And pretending otherwise is just... it's insulting.\n\n*sits back down heavily*\n\nI know what",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 13,
+      "therapist_utterance": "It sounds like you're feeling stuck and hopeless, like no matter what you do, things will stay the same. That's a heavy place to be sitting in. I'm wondering what it's like to carry that feeling every day.",
+      "patient_response": "*slumps forward, elbows on knees, staring at the floor*\n\nWhat's it like? *voice flat, defeated*\n\nIt's like... it's like waking up every morning already knowing you're going to disappoint everyone. Including yourself. *rubs face with both hands*\n\n*long pause*\n\nYou know what the worst part is? Sometimes I'll have like... five minutes where I think maybe today will be different. Maybe I won't mess up. Maybe I'll actually do something right for once.\n\n*looks up briefly with hollow eyes*\n\nAnd then reality kicks in. Because that's what I do - I screw things up. It's like my specialty or something.\n\n*voice gets more bitter*\n\nMy sister keeps saying I should \"try harder\" or \"think positive.\" Like it's that simple. Like I haven't been trying for years to just... to just be normal. To not be this burden that everyone has to deal with.\n\n*stands up again, agitated*\n\nBut you can't fix broken, can you? You can't just... pretend your way out of being fundamentally messed up. And everyone knows it. They just put up with me because... because they have to. Because I'm family or whatever.\n\n*voice cracks*\n\nSo yeah, it's heavy. It's like carrying around this weight that proves what I already know - that I",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 15,
+      "therapist_utterance": "Thank you for sharing that with me. It takes courage to say 'I can't handle it anymore' - that's such an honest and vulnerable thing to express. You feel like you have to keep going even when it feels impossible.",
+      "patient_response": "*jerks back like you've slapped me*\n\nCourage? *voice sharp with disbelief* Are you kidding me right now?\n\n*stands up again, more agitated*\n\nThere's nothing courageous about... about whining and falling apart. That's literally the opposite of courage. Courage is what normal people do - they handle their problems without breaking down in some stranger's office.\n\n*paces, voice getting more heated*\n\nAnd don't call it \"vulnerable\" like it's some kind of... of strength or something. It's pathetic. It's me proving once again that I can't handle basic adult life without having a meltdown.\n\n*stops, faces you with anger and pain*\n\nYou want to know what vulnerable really looks like? It's my coworkers having to cover for me when I can barely drag myself in. It's my sister having to check on me because she's worried I'll... *stops abruptly*\n\n*voice drops, bitter*\n\nIt's being so useless that even admitting how useless you are gets called \"brave.\" That's not courage. That's just... that's just confirmation that I'm as broken as I thought.\n\n*sits back down heavily*\n\nSo please don't... don't try to make this into something noble. I'm not being honest and vulnerable. I'm just... I'm just proving I can't cope.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 17,
+      "therapist_utterance": "It sounds like you're trying to protect your husband from your pain, maybe feeling like your struggles would be a burden to him. What would it mean to you if he knew how much you're hurting right now?",
+      "patient_response": "*looks up sharply, confused and irritated*\n\nHusband? *voice has an edge* What husband? \n\n*shakes head with bitter laugh*\n\nOh right, because someone like me would obviously have someone who... *trails off, voice getting more bitter*\n\nThere is no husband. There's nobody. And you know what? That's probably for the best because anyone stupid enough to get involved with me would just end up miserable too.\n\n*crosses arms defensively*\n\nYou think I haven't thought about that? About how much easier it would be if there was someone who actually... *stops herself* But there isn't. And there shouldn't be.\n\n*voice gets quieter, more defeated*\n\nBecause this is what I do - I drag people down. I make everything worse just by existing in it. So yeah, I'm \"protecting\" people by staying away from them. By not inflicting myself on anyone who doesn't absolutely have to deal with me.\n\n*looks back at floor*\n\nAt least this way I'm only ruining my own life instead of destroying someone else's too. That's probably the one smart thing I've managed to do - staying alone.\n\n*bitter laugh*\n\nSo no, there's no husband to burden. Just me, being exactly what everyone expects me to be. Nothing.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 19,
+      "therapist_utterance": "You're trying to spare him from worry, even while you're carrying all of this alone. That shows how much you care about him. I'm wondering if there's a part of you that feels like you don't deserve support, even from someone who loves you.",
+      "patient_response": "*stares at you with growing frustration*\n\nAre you even listening to me? *voice rising* \n\nI just told you - there IS no husband. There's no \"him.\" There's nobody who loves me because why would there be?\n\n*stands up abruptly, clearly agitated*\n\nThis is exactly what I'm talking about! You're not even hearing what I'm saying. You're so busy trying to... to find some hidden meaning or whatever that you're not paying attention to the actual words coming out of my mouth.\n\n*paces, voice getting sharper*\n\nThere's no one to spare from worry. There's no one who cares enough to worry in the first place. And you know what? Good. Because at least that means I'm not disappointing anyone who actually matters.\n\n*stops, faces you directly*\n\nYou want to know what I don't deserve? I don't deserve to waste your time sitting here making up fairy tales about some imaginary support system. \n\n*voice cracks slightly*\n\nThe reality is I'm alone because that's what I am - alone. That's what happens when you're... when you're like me. People don't stick around. They don't love broken things.\n\n*sits back down heavily*\n\nSo stop trying to find the love story in this mess. There isn't one.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      }
+    }
+  ]
+}

@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Erik, please have a seat wherever you feel comfortable. I'm glad you decided to come in today. How are you feeling about being here?",
+      "therapist_move": "establishing rapport"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know, honestly. My fianc\u00e9e said I should try this, but I'm not really sure what the point is. I mean, talking about my problems isn't going to make them go away, right?",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Here we go, another person who's going to pretend they can fix me"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like there's some skepticism about whether this will be helpful, and that makes sense - you don't know me yet. Can you tell me what's been going on that led your fianc\u00e9e to suggest you come here?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "There's this situation at my graduate program. Some of the other students have been... well, they make me feel like I don't belong there. Like I'm some kind of fraud who somehow tricked my way in.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Maybe if I just tell them the basics they'll see how pathetic this all is"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds really painful, feeling like you don't belong in a place where you're investing so much of yourself. When you say they make you feel like a fraud, I'm curious about what that experience is like for you internally.",
+      "therapist_move": "exploring internal experience"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "It's like... I already know I'm not as smart as everyone else, and they just confirm it. When they exclude me from study groups or make little comments, it's like they can see right through me. Maybe they're right.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "At least I'm being honest about how worthless I am"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I notice how quickly you moved to agreeing with their perspective about you. It seems like there's a part of you that was already convinced of your inadequacy before they even said anything. Where do you think that voice comes from?",
+      "therapist_move": "identifying patterns"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I don't know, I've always been like this I guess. Even as a kid, I never felt like I was good enough. My parents were always comparing me to other kids, and I could never measure up.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "Great, now we're going to dig into my childhood like that's going to change anything"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "So this feeling of not measuring up has deep roots. It sounds like you learned early on to see yourself through the lens of comparison and criticism. How do you think that childhood experience connects to what's happening now with your classmates?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I guess... I mean, it's the same thing happening all over again, isn't it? Nothing ever changes no matter where I go or what I do. I'm still the kid who doesn't fit in.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "See? Even the therapist can see the pattern - I'm just destined to be an outsider forever"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "There's something powerful about that phrase - 'nothing ever changes.' It sounds like you've organized your whole sense of self around this expectation of being left out. What do you think would happen if you challenged that belief?",
+      "therapist_move": "examining defense mechanisms"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Challenge it how? By pretending I'm someone I'm not? Look, I've tried being more confident, I've tried putting myself out there, and it always ends the same way. People see through the act eventually.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "They want me to fake being confident when I know I'll just get hurt again"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I hear your frustration with what feels like putting on an act. But I'm wondering if there's another way to look at this - not as pretending to be someone else, but as questioning whether your harsh view of yourself is actually accurate. What evidence do you have that you're a fraud?",
+      "therapist_move": "challenging cognitive distortions"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Evidence? I mean, I'm here talking to a therapist because I can't handle basic social situations. My classmates figured out pretty quickly that I don't belong there. What more evidence do you need?",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "They're trying to get me to see things differently but the facts speak for themselves"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I notice how you're interpreting being here as evidence of failure, rather than evidence of courage or self-awareness. That's a very harsh lens. What would it mean about you if you could see seeking help as a strength rather than a weakness?",
+      "therapist_move": "reframing perspective"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I... I don't know. I never thought about it that way. But it still doesn't change the fact that I'm struggling with things other people handle easily. Maybe I'm just not cut out for graduate school, or relationships, or... anything really.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "They have a point but I still feel like I'm fundamentally broken somehow"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You just demonstrated something important - you were able to consider a different perspective, even briefly. Yet you immediately pulled back to familiar territory of self-doubt. I wonder if this push-and-pull between hope and despair is something you've experienced before, perhaps in your relationship with your fianc\u00e9e?",
+      "therapist_move": "exploring transference patterns"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Yeah, actually... sometimes she'll tell me she loves me or that I'm doing well, and for a moment I almost believe her. But then I think she's just being nice, or she doesn't really know who I am yet. Eventually she'll see the real me and leave.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Even with someone who claims to love me, I can't trust that it's real"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "So even in your closest relationship, you're waiting for the other shoe to drop. It sounds exhausting to live with that constant expectation of abandonment. What would it be like to consider that maybe she sees something in you that you can't see in yourself yet?",
+      "therapist_move": "exploring unconscious motivations"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I want to believe that, but what if I'm wrong? What if I let myself hope and then she does leave? I don't think I could handle that kind of disappointment again.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "It's safer to expect the worst than to get my hopes up and be crushed"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "That fear of disappointment is so strong that it's become a prison. You're choosing certain misery over uncertain hope. As we wrap up today, I'm curious about what it was like to share these feelings with me - someone you just met.",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Honestly? Part of me is waiting for you to tell me that my problems aren't that serious, or that I should just get over it. But you haven't done that yet, so... I don't know, maybe this isn't completely pointless.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "They seem different but I'm still not convinced this will actually help"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "I appreciate your honesty about your expectations. It seems like you're testing whether I'll validate your pain or dismiss it, much like you might test your fianc\u00e9e's love. We've touched on some important patterns today. How are you feeling about continuing this work?",
+      "therapist_move": "summarizing and planning"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I guess I'll keep coming. I mean, my fianc\u00e9e will ask how it went, and I don't want to disappoint her. But I'm still not convinced anything will actually change. These patterns you're talking about... they feel pretty set in stone.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I'll go through the motions but deep down I know I'm stuck like this forever"
+    }
+  ],
+  "persona_id": "P028",
+  "severity": "moderate",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0037",
+  "method": "claude_generated"
+}

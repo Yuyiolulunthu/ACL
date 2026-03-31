@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Jennifer, I'm glad you decided to come in today. I know it's been three months since your breakup, and I imagine that's been quite difficult. How are you feeling right now, being here?",
+      "therapist_move": "establishing rapport"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know why I'm here. My sister made the appointment.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "I shouldn't have come here today"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like your sister is concerned about you. Sometimes people in our lives can see things that are harder for us to see ourselves. What do you think she's noticing that prompted her to arrange this?",
+      "therapist_move": "exploring external perspective"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "She thinks I'm falling apart. Maybe she's right, I don't know... I've been staying in bed a lot.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "I am a burden to everyone around me"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "Staying in bed sounds like your body and mind might be telling you something important. This breakup happened three months ago - can you tell me a bit about what that relationship meant to you?",
+      "therapist_move": "exploring attachment significance"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "It doesn't matter now. It's over, like they all are.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "I drive everyone away eventually"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I'm hearing something in that phrase - 'like they all are.' It sounds like this isn't the first time you've experienced a relationship ending. I wonder if there's a pattern here that feels familiar to you?",
+      "therapist_move": "identifying relationship patterns"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Of course there's a pattern. I mess everything up. Always have.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Everyone else handles this fine, what's wrong with me"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "That's a very harsh way to talk about yourself, Jennifer. When you say you 'mess everything up,' I'm curious about when you first learned to see yourself this way. Where does that voice come from?",
+      "therapist_move": "exploring origins of self-criticism"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I don't want to talk about my childhood. That's not going to fix anything.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "I already know this won't help"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I notice you're pushing back against exploring the past, and that makes sense - it can feel overwhelming. But I'm wondering if that resistance itself might be telling us something. Maybe protecting yourself from painful memories has become a way of surviving?",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Maybe. I just... I'm tired of thinking about it all the time.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "I'm too tired to even think about this"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "That exhaustion sounds profound. You're carrying so much, Jennifer. I'm wondering - in your relationships, do you find yourself working very hard to keep people from seeing how tired and overwhelmed you really are?",
+      "therapist_move": "exploring interpersonal patterns"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "What's the point? They leave anyway when they figure out who I really am.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "If I let people get close, they'll discover I'm unlovable"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "It sounds like you believe there's something fundamentally unacceptable about who you are. That must be incredibly lonely - to feel like you have to hide your true self from the people you care about. Where do you think that belief came from?",
+      "therapist_move": "connecting present to past origins"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Look, talking about this isn't going to change anything. I am who I am.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "Here we go again, I'm going to mess this up"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I can feel you pulling away right now, Jennifer. It's like you're showing me exactly what you do in relationships - when things get close or vulnerable, you retreat. I wonder if you're doing with me what you've learned to do with others?",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Maybe I do that because it hurts less than being abandoned.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "If I show weakness, people will abandon me"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That's a profound insight, Jennifer. You've learned to abandon first to protect yourself from the pain of being abandoned. It's a survival strategy that makes complete sense, even though it keeps you isolated. We have more to explore here in our work together.",
+      "therapist_move": "validating insight and planning continuation"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess... but I don't know if I can do this.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "I can't handle life on my own"
+    }
+  ],
+  "persona_id": "P019",
+  "severity": "severe",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0009",
+  "method": "claude_generated"
+}

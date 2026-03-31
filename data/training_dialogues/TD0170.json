@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, James. I'm glad you decided to come in today. How are you feeling about being here?",
+      "therapist_move": "establishing rapport"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Honestly, I'm not sure this is going to do anything. My wife insisted I come, said I needed to 'talk to someone.' I guess I'm here, but I don't really see how talking about my problems is going to fix them.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "She's just going to ask me to open up and then judge me like everyone else does"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like there's a part of you that's skeptical about therapy, and that's completely understandable. Many people feel that way initially. Can you tell me what's been happening at home that led your wife to suggest this?",
+      "therapist_move": "normalizing resistance"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "We've been fighting a lot lately. More than usual. I know it's mostly my fault - I get irritable over stupid things, snap at the kids. I'm just... I don't know what's wrong with me. I used to be able to handle things better.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I'm failing at the most basic thing - being a decent husband and father"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "You mention that you 'used to be able to handle things better.' That suggests something has shifted for you recently. When did you first notice these changes in yourself?",
+      "therapist_move": "exploring timeline"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Maybe six months ago? It's hard to pinpoint exactly. Everything just feels harder now, like I'm walking through thick mud all the time. Even simple things at work feel overwhelming, and I'm just a janitor - it's not like I'm performing brain surgery.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "Even the most basic job feels impossible for me now"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "The way you describe feeling like you're 'walking through thick mud' - that's a very vivid image. It sounds exhausting. I'm also noticing how you minimize your work, calling yourself 'just a janitor.' I wonder if that reflects how you see yourself more broadly?",
+      "therapist_move": "interpreting self-deprecation"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Well, it's true isn't it? I clean toilets and empty trash cans while other people do important work. My wife's a nurse - she actually helps people. My kids are smart, probably going to college. And then there's me, the guy who couldn't even finish community college.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "She's trying to make me feel better about being a failure, but facts are facts"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It strikes me that you're very quick to diminish your own worth and contributions. You mention your family's accomplishments with pride, but when it comes to yourself, there's this harsh inner critic. Where do you think that voice comes from?",
+      "therapist_move": "exploring internal critic"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I don't know... maybe it's just realistic? Growing up, my dad always said I was the one who wouldn't amount to much. My brother became an engineer, my sister's a teacher. I guess he was right. Sometimes I think my family would be better off without me dragging them down.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe dad was right all along - I really am the disappointment he said I'd be"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "James, when you say your family would be better off without you, that's a very painful place to be. It sounds like your father's voice has become internalized as your own. Can you tell me more about your relationship with him when you were growing up?",
+      "therapist_move": "exploring childhood dynamics"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "He wasn't mean or anything, just... disappointed, I guess. He worked two jobs to support us, and he expected us to make something of ourselves. I was never good at school like my siblings. He'd just shake his head when I brought home bad grades, like he'd given up on me. Maybe he was just being practical.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I shouldn't criticize dad - he did his best with what he had"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I notice you're protective of your father, even as you describe experiences that sound quite hurtful. Sometimes when we're children, we adapt to disappointment by deciding we're the problem rather than questioning the treatment we received. What would it mean if your father's assessment of you wasn't the whole truth?",
+      "therapist_move": "challenging cognitive distortions"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I don't know... it feels dangerous to even think that way. Like I'm making excuses or something. Besides, even if he was wrong back then, look at where I am now. Forty-five years old, cleaning up after other people, can't even keep my own family happy. The evidence speaks for itself, doesn't it?",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "She's trying to get me to blame dad, but that won't change the fact that I'm a failure"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You keep returning to this idea that the 'evidence' proves your worthlessness. But I'm wondering if you might be the prosecutor, judge, and jury in your own case. What would happen if someone else - someone who cared about you - looked at that same evidence?",
+      "therapist_move": "reframing perspective"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "My wife says things like that sometimes. That I'm being too hard on myself. But she has to say that, doesn't she? She's stuck with me. And honestly, even when she tries to be supportive, I just think she's settling. She could have done better than me.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Even when people try to help, I know they're just being nice or they're trapped"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "It's interesting how you interpret your wife's support as obligation rather than genuine care. That must feel very lonely - to have people trying to reach you but not being able to let their care in. What do you think makes it so difficult to accept that someone might truly value you?",
+      "therapist_move": "exploring intimacy fears"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Because if I let myself believe it and then I'm wrong... that would hurt more than just accepting the truth from the start. At least this way I'm not surprised when people get tired of me. It's happened before with friends, and I just don't want to set myself up for that again.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "It's safer to expect nothing than to hope and be crushed again"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That makes so much sense, James. You've developed a way of protecting yourself from disappointment, but it's also keeping you isolated from the connection you long for. The pattern we're seeing - expecting rejection, interpreting care as obligation - it's like building walls to keep hurt out, but it also keeps love out.",
+      "therapist_move": "connecting patterns"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Yeah, I can see that intellectually. But knowing it doesn't make it feel any different. I still wake up every day feeling like I'm just going through the motions, like I'm disappointing everyone just by existing. How do you change something that feels so... permanent?",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "Understanding why I do this doesn't make the feelings go away"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "Change often feels impossible when we're in the middle of these patterns - they've been with you for so long that they feel like truth rather than learned responses. The fact that you're here, asking these questions, is itself a form of courage, even if it doesn't feel that way right now.",
+      "therapist_move": "validating struggle"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I don't feel courageous. I feel like I'm just talking in circles, rehashing the same complaints. My wife probably thinks this is a waste of time too, that I'll just come home and be the same grumpy, inadequate person I was before. Maybe she's right.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "This is just another thing I'll fail at, another way I'll let everyone down"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "Even now, you're anticipating your wife's disappointment, preparing for your own failure. These patterns run deep, James, and they won't shift overnight. But recognizing them is the beginning. I'd like to continue exploring this with you. How do you feel about meeting again next week?",
+      "therapist_move": "planning continuation"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I suppose I could try coming back. Though I'm not convinced it'll make any real difference. But my wife will ask how it went, and at least I can say I'm trying. Maybe that's something, even if it's not much.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "At least I can tell her I went through the motions of trying"
+    }
+  ],
+  "persona_id": "P021",
+  "severity": "moderate",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0170",
+  "method": "claude_generated"
+}

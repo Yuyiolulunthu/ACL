@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Nadia. Thank you for coming in today. How are you feeling right now, in this moment?",
+      "therapist_move": "open-ended assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Honestly, I'm not sure why I'm here. I mean, I know why - things have been really rough since Marcus and I broke up three months ago. But sitting here now, I feel like I'm just wasting your time with problems that probably aren't even that serious. Everyone goes through breakups, right? I should be able to handle this better at my age.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 5,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I shouldn't be taking up space with my trivial problems"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear you minimizing your pain, but the fact that you're here tells me this breakup has had a significant impact on you. There's no 'right' way to handle a breakup, and your feelings are valid regardless of your age. Can you tell me more about what's been most difficult for you these past three months?",
+      "therapist_move": "empathic validation and exploration"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Well, I guess I've been trying to engage with the process, even though part of me thinks nothing will really change. The hardest part is that I keep replaying everything, wondering what I did wrong. Marcus said I was 'too much' - too scattered with my ADHD, too demanding of his time when I was struggling. Maybe he was right. I've been a single mom for so long, and I thought I finally found someone who could handle all of me, but apparently I was wrong about that too.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 4,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "I want to try but I don't think this will actually help"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're carrying a lot of blame for the relationship ending. When Marcus said you were 'too much,' what thoughts went through your mind? And what evidence do you have that supports or challenges his assessment?",
+      "therapist_move": "Socratic questioning about automatic thoughts"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "My immediate thought was 'of course, here we go again.' It's like I have this curse where anyone who gets close enough to really see me eventually realizes I'm just... broken. The evidence? Well, I've been single for eight years before Marcus. My ADHD makes me forgetful, I interrupt people, I get overwhelmed easily. When I was going through a particularly bad patch with work stress, I probably did lean on him too much. So maybe he wasn't wrong - maybe I really am too much for anyone to handle long-term.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 2,
+        "engagement": 6
+      },
+      "internal_thought": "This is just confirming what I already know about myself"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I notice you're interpreting his words as definitive truth about who you are. Let's examine this 'curse' belief more closely. You mentioned being single for eight years - were there other factors involved in those situations, or was it always about you being 'too much'? And what about the relationships in your life that have lasted - your child, friends, colleagues?",
+      "therapist_move": "cognitive restructuring and examining evidence"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I try to share what I'm really feeling, but it's hard when the emotions are so heavy. The thing is, even my good relationships feel... conditional somehow. My daughter loves me, but she's seventeen now and pulling away, which is normal but still hurts. My coworkers respect my technical skills, but I don't think they'd want to deal with my personal mess. Even my closest friends have their own lives and problems. When I really think about it, everyone who sticks around does so despite who I am, not because of it. They tolerate me, but Marcus was the first person I thought might actually want all of me - and look how that ended.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "Even when I open up, it just confirms how alone I really am"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You're expressing some very painful feelings, and I can hear how isolated you feel. But I'm curious about this idea that people only tolerate you. What would it look like if someone genuinely cared about you - not despite who you are, but including your ADHD, your needs, your struggles? Have you ever experienced that kind of acceptance?",
+      "therapist_move": "empathic reflection and exploring alternative perspectives"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I keep going back to the same thoughts over and over, and I know it's not helpful, but I can't seem to stop. That kind of acceptance... I thought maybe my ex-husband had that when we first got together, but he left when our daughter was two. Then I thought Marcus might be different, but clearly I was projecting what I wanted to see. The truth is, I don't think I've ever experienced unconditional acceptance from a romantic partner. Even thinking about it now, I realize I've always been performing, trying to be the 'right' version of myself. But my real self - the scattered, needy, intense version - that's apparently too much for anyone to love long-term.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 2,
+        "engagement": 6
+      },
+      "internal_thought": "I just keep circling back to the same painful realizations"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I hear you getting caught in that cycle of rumination. Let's try something different. You mentioned 'performing' to be the right version of yourself. What if we considered that your ADHD, your intensity, your emotional needs aren't flaws to hide, but parts of who you are that deserve acceptance? Can you think of any specific examples where these traits have been strengths or have contributed positively to your life or relationships?",
+      "therapist_move": "cognitive restructuring and strength-based reframing"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I appreciate what you're trying to do, but I'm not sure I can see it that way. I mean, I guess my ADHD hyperfocus helps me solve complex coding problems at work, and maybe my emotional intensity means I care deeply about the people in my life. But honestly, those feel like consolation prizes. The bottom line is that in romantic relationships, these traits have consistently driven people away. Even if there are some positives, they don't seem to outweigh the negatives when it comes to long-term partnership. I just don't think I'm built for lasting love, and at fifty-seven, I'm probably too old to change that now.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "She's trying to help but she doesn't understand how fundamentally flawed I am"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I notice you acknowledged some strengths but then immediately dismissed them as 'consolation prizes.' That's a pattern I'm seeing - you seem to have a rule that says romantic rejection cancels out all other evidence of your worth. What if we tested that rule? What would happen if you treated yourself with the same compassion you'd show a friend going through this situation?",
+      "therapist_move": "identifying cognitive distortions and suggesting self-compassion"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "You're right, I do minimize the good things about myself constantly. It's like I can't help it - every positive gets filtered through this lens of 'but it wasn't enough to keep him.' If a friend came to me with this situation, I'd probably tell her that she deserves someone who appreciates all of her, not someone who makes her feel like she needs to shrink herself to be lovable. I'd tell her that Marcus's inability to handle her complexity says more about him than about her. But somehow I can't apply that same logic to myself. It feels different when it's me - like I really am the problem, and everyone else can see it except me.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "I can see the logic but I can't feel it apply to me"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "That's a really important insight - you can see clearly for others but not for yourself. This double standard is very common in depression. Between now and our next session, I'd like you to try an experiment: when you catch yourself in that self-critical voice, ask yourself 'What would I tell my best friend in this situation?' and write down both responses. Are you willing to try that?",
+      "therapist_move": "homework assignment and behavioral experiment"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I guess I can try it, though I'm not sure it will make much difference. My brain seems pretty set in these patterns, and I've been thinking this way for so long that it feels like truth rather than just thoughts. But maybe there's a small chance it could help me see things differently, even if I don't really believe it will work. I keep switching between wanting to try and feeling hopeless about changing anything fundamental about how I see myself. It's exhausting to constantly battle these thoughts, but I suppose writing them down can't hurt.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I'll try but I don't expect it to change anything"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I hear both your willingness to try and your skepticism, and both are completely valid. Change is hard, and it makes sense that part of you would resist it. The fact that you're willing to experiment despite your doubts actually shows a lot of courage. What's one small step you could take this week to treat yourself with just a little more kindness?",
+      "therapist_move": "validation and behavioral activation"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I don't know... maybe I could try not calling myself an idiot when I forget something or make a mistake. I do that constantly - like when I lose my keys or interrupt someone in a meeting. Usually I immediately think 'God, Nadia, you're such a disaster' or 'No wonder people get frustrated with you.' Maybe I could try to just... not add that extra layer of self-attack. Though honestly, it feels weird to even consider being gentler with myself. Like I don't deserve it, or like I'm making excuses for behavior that really is problematic.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "This feels foreign and undeserved but maybe I could try"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That's a very concrete and achievable goal - noticing that inner critic and choosing not to pile on extra judgment. The fact that it feels weird makes perfect sense; you've been practicing self-criticism for a long time. As we wrap up today, what's one thing you want to remember from our conversation?",
+      "therapist_move": "summarizing and checking for key takeaways"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess the thing that stuck with me is this idea that I have a double standard - that I can be compassionate toward others but not toward myself. It's not like that realization suddenly makes everything better or gives me hope that things will change, but it does make me wonder why I hold myself to such a different standard. Maybe the homework exercise will help me see the gap more clearly, even if it doesn't actually change how I feel about myself. I still think I'm probably fundamentally flawed in ways that make lasting love impossible, but... maybe I don't have to be quite so cruel to myself while I figure that out.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I can see the concept but I don't feel any real hope for change"
+    }
+  ],
+  "persona_id": "P010",
+  "severity": "mild",
+  "therapist_orientation": "cbt",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0191",
+  "method": "claude_generated"
+}

@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Amara. I'm glad you decided to come in today. How are you feeling right now, being here?",
+      "therapist_move": "opening and assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Honestly, I'm not sure why I'm here. My mom kept pushing me to come, said it might help. But I don't really see how talking about everything is going to change anything. I guess I'm here because I ran out of excuses not to be.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "I'm only here because I couldn't disappoint my mom again"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like there's a part of you that's skeptical about whether this can help, and another part that's here anyway. That ambivalence makes sense. Can you tell me what's been happening that led your mom to encourage you to come?",
+      "therapist_move": "exploring ambivalence"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Well, my younger siblings both left for college this fall, and I guess I've been... struggling since then. I thought I'd be happy to have more space, but instead I just feel empty. Like the house is too quiet and I don't know what to do with myself. I've been sleeping too much and my work has been suffering because I can't focus.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "At least I can admit what's happening, even if it won't help"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "The house feeling empty when your siblings left - that sounds like a significant loss for you. What was your relationship like with them before they left?",
+      "therapist_move": "exploring relationships and loss"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "They were... they were basically my world, I guess. Which is probably pathetic for someone my age. But we were always close, and I helped take care of them when they were younger. Now they're off living their lives and I'm still here, stuck in the same place I've always been. It's like everyone moves forward except me.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I sound so pathetic saying this out loud"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You describe feeling stuck while others move forward. I'm curious about this pattern - have there been other times in your life where you've felt left behind while people important to you moved on?",
+      "therapist_move": "identifying patterns across time"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "God, yes. It's like the story of my life. In high school, my best friends all went to college while I stayed local. Then they graduated and got real jobs while I'm still freelancing from my childhood bedroom. Even my siblings, who are younger than me, seem to have their lives more together. I always end up being the one who gets left behind.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "See? I knew there was a pattern. I'm always the failure."
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "This pattern of feeling left behind seems to carry a lot of pain for you. When you were younger, taking care of your siblings, what do you think that role meant to you?",
+      "therapist_move": "exploring childhood experiences and roles"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Taking care of them made me feel needed, I guess. Important. My parents both worked a lot, so I was like a second mom sometimes. It felt good to be the one they came to when they were hurt or scared. But maybe I held on too tight because I knew eventually they wouldn't need me anymore. And now that's exactly what happened.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "I created my own abandonment by being too clingy"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "It sounds like being needed gave you a sense of worth and identity. I wonder if there's a connection between needing to be needed and your fear of being left behind. What comes up for you when I say that?",
+      "therapist_move": "making interpretive connections"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "That makes sense, but it also makes me feel worse somehow. Like, if I only feel valuable when people need me, what does that say about who I am as a person? And now that my siblings don't need me the same way, I'm back to being nobody special. Just another mediocre person who can't figure out her life.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Great, now I understand why I'm pathetic but I still am"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You're being quite harsh with yourself right now. I notice how quickly you move from understanding something about yourself to attacking yourself for it. What do you think would happen if you showed yourself the same compassion you showed your siblings?",
+      "therapist_move": "challenging self-criticism"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I don't know how to do that. With my siblings, it was easy because they deserved kindness and care. But me? I feel like I should have figured this out by now. I should be independent and successful, not still living at home feeling sorry for myself. The compassion thing sounds nice in theory, but I don't think I've earned it.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "They don't understand - I actually don't deserve compassion"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "The idea that you need to earn compassion is interesting. Where do you think you learned that love and care had to be earned through being useful to others?",
+      "therapist_move": "exploring origins of beliefs"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Probably from my parents, though I don't think they meant to teach me that. They were always so busy, and the times they seemed most proud of me were when I was helping with my siblings or doing well in school. I guess I learned that being good at taking care of things was how I got attention and approval. But even that wasn't enough to make them really see me.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Even when I was useful, it wasn't enough to matter"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "It sounds like you felt invisible to your parents unless you were being helpful. That must have been lonely for you as a child. I'm wondering if you're experiencing some of that same invisibility now that your caretaking role with your siblings has changed?",
+      "therapist_move": "connecting past to present patterns"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Yes, exactly. It's like I'm invisible again. Without my siblings needing me, I don't know who I am or what my purpose is. And the worst part is, I can see the pattern you're talking about, but knowing it doesn't make it hurt less. I still feel worthless and empty, just now I have a psychological explanation for why.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Understanding doesn't fix anything, I'm still broken"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "You're right that insight alone doesn't immediately take away the pain. But I'm noticing something - even as you say you feel worthless, you've been very thoughtful and articulate about your experiences today. What's it like for you to be seen and heard in this way?",
+      "therapist_move": "highlighting present-moment experience"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess it feels okay to talk about it, but I keep waiting for you to get bored or realize I'm not worth your time. That's what usually happens - people seem interested at first, but then they figure out I don't have much to offer and they move on. I'm probably just another depressed person complaining about the same old stuff you hear every day.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "They'll get tired of me like everyone else does"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I notice you're anticipating that I'll abandon you, just like you felt your siblings and parents did. It seems like you're protecting yourself from disappointment by assuming I'll lose interest. How does it feel to consider that maybe this relationship could be different?",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Terrifying, honestly. Because if I let myself hope that this could help or that you actually care, and then it turns out like everything else, I don't think I could handle another disappointment. It's safer to assume it won't work out. At least then I'm prepared when it inevitably falls apart.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "I can't risk hoping again only to be crushed"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "That protective stance makes complete sense given your history of feeling abandoned. As we end today, I want you to know that recognizing these patterns is actually the beginning of being able to change them, even though it doesn't feel that way right now. How are you feeling about coming back next week?",
+      "therapist_move": "summarizing and planning"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I'll probably come back, though I'm not convinced it will help. Part of me wants to believe that understanding these patterns could make a difference, but mostly I just feel drained from talking about all this. I guess we'll see if anything actually changes, though I'm not holding my breath. At least my mom will be happy that I'm trying.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Maybe I'll keep coming but I won't expect anything to actually improve"
+    }
+  ],
+  "persona_id": "P050",
+  "severity": "mild",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0347",
+  "method": "claude_generated"
+}

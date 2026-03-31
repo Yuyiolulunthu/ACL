@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Rachel, thank you for coming in today. I know you mentioned on the phone that you've been struggling since your move to the city. How are you feeling right now, being here?",
+      "therapist_move": "establishing rapport"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I guess I'm okay. I mean, I'm here, right? Though I'm not really sure what I'm supposed to say or if this will actually help. I've tried things before and they never really work out.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I should try to cooperate but I doubt this will be any different"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear some uncertainty in your voice about being here, and also perhaps some disappointment from past experiences. That makes sense - it takes courage to try again. Can you tell me a bit about what's been most difficult since your move?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Everything feels wrong here. I thought a fresh start would help, but it's just proven that the problem is me. I can't connect with my new colleagues, I spend most weekends alone, and even simple things like grocery shopping feel overwhelming. It's like I'm fundamentally broken.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "At least I'm being honest about how pathetic I am"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "When you say 'the problem is me' and that you're 'fundamentally broken,' those are very harsh judgments about yourself. I'm curious - have you always carried these feelings about yourself, or did they emerge more strongly with the move?",
+      "therapist_move": "exploring patterns"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I've always known I was different, but before I could at least pretend things were okay. I had routines, familiar faces, even if they weren't really close friends. Here, there's no hiding from the fact that I'm just not someone people want to be around. The move just stripped away all my defenses.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Now they're going to dig into my past and find even more proof of how messed up I am"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "It sounds like you've developed some very effective ways of managing difficult feelings - routines, familiar environments. But you're describing them as 'defenses' and 'pretending.' I wonder what it was like for you growing up - did you often feel like you had to hide parts of yourself?",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "My parents were... demanding. Nothing I did was ever quite good enough. I learned early that showing weakness or neediness just made things worse. So yes, I got very good at keeping things to myself. But what's the point of analyzing that? It doesn't change the fact that I'm still alone and miserable.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "Here we go with the childhood blame game - as if understanding why I'm broken will magically fix me"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I notice you're questioning whether exploring your past has value, and I can understand that frustration. But I'm struck by how you learned as a child that showing vulnerability 'made things worse.' That sounds like a very painful lesson for a young person to learn.",
+      "therapist_move": "working with resistance"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "It was just reality. My parents had their own problems and didn't need a needy kid on top of it. I learned to be self-sufficient, which should be a good thing, right? Except now I'm so good at it that I can't let anyone in even when I want to. It's like I'm trapped in this shell I built.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Why am I telling them this? They'll probably think I'm just making excuses"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "That's such a poignant way to describe it - trapped in a shell you built for protection. It makes me wonder if perhaps what you're experiencing with your colleagues and in your new city might be connected to this pattern of self-protection you developed so early.",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Maybe, but knowing that doesn't make it easier. If anything, it makes me feel more hopeless because it means this isn't just about the move or bad luck. This is who I am - someone who pushes people away without even meaning to. At least when I didn't understand it, I could hope it might change.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Great, now I have even more proof that I'm doomed to be alone"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I can hear how discovering these patterns feels like a death sentence to you - as if understanding them means you're stuck with them forever. But I'm curious about something you said - that you 'push people away without meaning to.' What do you think that looks like in practice?",
+      "therapist_move": "exploring defense mechanisms"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I don't know... I guess I don't return calls right away, I decline invitations because I assume they're just being polite, I don't share much about myself because I don't want to burden people. And then I wonder why no one gets close to me. It's pathetic really - I'm doing exactly what I'm afraid will happen anyway.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I'm just proving their point about how self-destructive I am"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You're describing a very painful cycle - protecting yourself from rejection by rejecting others first, but then feeling alone as a result. I wonder if you've noticed this pattern playing out here too, between us? Sometimes the very patterns we discuss can show up in the therapy relationship itself.",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "You mean like how I keep expecting you to give up on me or tell me I'm hopeless? Yeah, I guess I am waiting for that. Part of me almost wants to get it over with - just confirm what I already know instead of pretending there's hope. At least then I could stop trying.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "They're probably already planning how to refer me to someone else"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That's such an honest observation about what's happening between us. You're waiting for me to confirm your worst fears about yourself, and there's even a part of you that would find relief in that confirmation. It sounds exhausting to live with that constant anticipation of rejection.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "It really is exhausting. Sometimes I think it would be easier to just accept that I'm meant to be alone and stop fighting it. But then I have these moments where I see other people laughing together or supporting each other, and I feel this desperate longing. It's torture, honestly.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I shouldn't admit how much I want what I can't have"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That longing you describe - it tells me something important about you. Despite all the pain and disappointment, there's still a part of you that wants connection, that hasn't given up completely. We're going to need to end for today, but I'd like to continue exploring these patterns and that part of you that still hopes.",
+      "therapist_move": "summarizing and planning"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I suppose we can keep talking about it, though I'm not convinced anything will actually change. That part of me that wants connection feels more like a weakness than a strength - it's what keeps me stuck in this cycle of hoping and getting disappointed. But I'll come back next week, I guess.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Another week of digging into painful stuff with no real solutions in sight"
+    }
+  ],
+  "persona_id": "P016",
+  "severity": "mild",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "D016",
+  "method": "claude_generated"
+}

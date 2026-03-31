@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hi Jennifer, thank you for coming in today. I know it can be difficult to make that first step. How are you feeling right now, being here?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know... tired, I guess. My ex said I should come.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 1
+      },
+      "internal_thought": "I shouldn't have come here today"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like this wasn't entirely your decision to come in. That's actually pretty common. Can you tell me a bit about what's been going on that led to this suggestion?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "We broke up three months ago. He said I was... difficult to live with. Guess he was right about that too.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 0,
+        "defensiveness": 3,
+        "engagement": 2
+      },
+      "internal_thought": "I drive everyone away eventually"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That must have been really painful to hear. Breakups are hard enough without feeling like you're being blamed for the relationship ending. What's been the most challenging part of these past three months for you?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Everything, really. Work, the kids when I have them... I can barely get through the day.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 2
+      },
+      "internal_thought": "I can't handle life on my own"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "When you say you can barely get through the day, what does that look like? Can you walk me through what a typical day has been like for you lately?",
+      "therapist_move": "behavioral assessment"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I get up, drive my route, come home and sit on the couch. That's about it. The kids... they probably notice I'm not myself.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 0,
+        "defensiveness": 3,
+        "engagement": 3
+      },
+      "internal_thought": "I am a burden to everyone around me"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're really struggling with basic daily activities, and you're worried about how this is affecting your children. When you think about your kids noticing you're 'not yourself,' what thoughts go through your mind?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "That I'm failing them too. Everyone else seems to handle divorce fine, but here I am falling apart.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 2
+      },
+      "internal_thought": "Everyone else handles this fine, what's wrong with me"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I'm hearing a lot of self-criticism in what you're saying - that you're failing, that everyone else handles things better. Let's examine that thought about everyone else handling divorce fine. Is that really accurate based on what you know about other people's experiences?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I don't know... maybe not. But this feels different. This feels like proof that I just can't do relationships.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "I already know this won't help"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "So you're interpreting this breakup as evidence that you fundamentally can't do relationships. That's a pretty big conclusion to draw from one relationship ending. What evidence do you have that supports this belief, and what evidence might contradict it?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Well... I was married for fifteen years before this. But that ended too, so...",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Here we go again, I'm going to mess this up"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "So you had a fifteen-year marriage, and now a more recent relationship. Both ended, but fifteen years is a significant amount of time. What was different about those relationships? What worked during the good times?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I don't want to think about the good times. It just makes it worse.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "I'm too tired to even think about this"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I understand that can be painful. It sounds like you're protecting yourself from more hurt by not looking at those positive memories. That's understandable, but sometimes avoiding all the good can reinforce the belief that you're only capable of failure. What do you think?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Maybe... but what's the point? I just keep messing things up anyway. Same pattern every time.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 2
+      },
+      "internal_thought": "I drive everyone away eventually"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Jennifer, I can see how exhausted and discouraged you are. We've touched on some really important patterns today, and I think there's more work we can do together to understand them better. For now, would you be willing to just keep track of these thoughts when they come up? No changing them, just noticing them?",
+      "therapist_move": "homework assignment"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess I could try. Don't expect much though.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 2
+      },
+      "internal_thought": "I already know this won't help"
+    }
+  ],
+  "persona_id": "P019",
+  "severity": "severe",
+  "therapist_orientation": "cbt",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "D028",
+  "method": "claude_generated"
+}

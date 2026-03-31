@@ -1,0 +1,139 @@
+{
+  "method": "ablation_no_verifier",
+  "generator": "claude",
+  "dialogue_id": "D017",
+  "persona_id": "P026",
+  "severity": "mild",
+  "turns": [
+    {
+      "turn_id": 1,
+      "therapist_utterance": "Hi Carmen, thank you for coming in today. I know it took some courage to reach out and schedule this appointment. How are you feeling right now, being here?",
+      "patient_response": "*shifts uncomfortably in chair, avoiding eye contact*\n\nHonestly? I'm wondering if this was a mistake. I mean, you're just being polite saying it took courage - probably something you say to everyone. \n\n*fidgets with hands*\n\nI feel like... like I'm wasting your time. And mine, probably. Everyone keeps telling me I should \"get help\" but sitting here now, I just keep thinking about how this is just going to be another thing I fail at. Like, what if I can't even do therapy right? What if I'm too messed up to fix?\n\n*glances up briefly then looks away again*\n\nSorry, I know I'm supposed to be more... positive or whatever. I just can't shake the feeling that this is pointless. Other people get better from this stuff, but that's because they actually deserve to feel better, you know?",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 6,
+        "hopefulness": 4,
+        "defensiveness": 3,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 3,
+      "therapist_utterance": "I hear that you're feeling uncertain about whether therapy will be helpful, and that's completely understandable. Many people feel that way initially. Can you tell me what's been going on in your life that led your sister to encourage you to come here?",
+      "patient_response": "*lets out a bitter laugh*\n\nOh great, so my sister already told you about me. Of course she did. She probably gave you the whole rundown about how pathetic I am, right? \n\n*slumps further into chair*\n\nShe thinks I'm falling apart because I've been... I don't know, more tired lately. Missing some work. Not really talking to people much. But the thing is, she doesn't get it - this isn't me \"falling apart,\" this is just... me. This is who I am.\n\n*voice gets quieter*\n\nShe keeps saying I'm \"not myself\" but what if this IS myself? What if all those years when I seemed okay, that was just me pretending? And now I'm too exhausted to keep up the act.\n\n*picks at fingernails*\n\nShe probably told you I need to \"get my life together\" or whatever. But here's the thing - some people just aren't cut out for life, you know? Some people are meant to struggle. And trying to change that... it's just going to make it worse when I inevitably screw this up too.\n\n*glances up with a defeated expression*\n\nSo yeah, that's what led me here. My sister's disappointment in me.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 4,
+        "defensiveness": 2,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 5,
+      "therapist_utterance": "That sounds like a really significant transition, Carmen. Having your children leave for college can bring up a lot of different emotions. You mentioned feeling down and crying more - can you help me understand what thoughts tend to go through your mind during those quiet moments at home?",
+      "patient_response": "*looks confused for a moment*\n\nI... what? I think you might have me mixed up with someone else. I don't have kids. Never have. \n\n*voice gets even flatter*\n\nSee? This is exactly what I was talking about. I can't even show up to therapy without there being some kind of screw-up. You probably got my file mixed up with someone who actually matters, someone who has a real life with kids and responsibilities.\n\n*stares at the floor*\n\nI'm just... I'm just me. Single, living alone in a crappy apartment, going to a job where I move heavy things around all day. No kids, no husband, no real friends except my sister who feels sorry for me.\n\n*voice becomes bitter*\n\nMaybe that other person - the one with kids in college - maybe they actually deserve help. They probably built something, you know? Had a family, raised children. Me? I've got nothing to show for 28 years except callused hands and a lease I can barely afford.\n\n*looks up briefly with a hollow expression*\n\nThe quiet moments at home... they just remind me how empty everything is. How I never managed to build the kind of life that other people have. How I'm just... taking up space.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 4,
+        "defensiveness": 1,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 7,
+      "therapist_utterance": "I'm noticing several thoughts there that seem quite harsh toward yourself. When you think 'I can barely keep my own life together,' what evidence comes to mind that supports that belief? And what evidence might contradict it?",
+      "patient_response": "*shifts uncomfortably and looks irritated*\n\nEvidence? Really? You want me to like... make a list or something? \n\n*voice becomes defensive*\n\nFine. Evidence I can't keep my life together: I've called in sick to work three times this month because I couldn't drag myself out of bed. My apartment is a disaster - dishes piled up, laundry everywhere. I forgot to pay my electric bill last month. I haven't grocery shopped in two weeks so I'm basically living on cereal and whatever's in the vending machine at work.\n\n*pauses, looking more agitated*\n\nAnd you want evidence that contradicts it? What, like... I still have a job? Barely. I still have a place to live? For now. That's not evidence I'm doing well - that's evidence I haven't hit rock bottom YET.\n\n*voice gets sharper*\n\nThis feels like one of those therapy tricks where you're trying to get me to say something positive about myself so I'll magically feel better. But that's not how this works for people like me. Other people can look at their lives and find good things. When I look at mine, I see someone who's just... barely functioning.\n\n*looks away*\n\nThe only reason I haven't completely fallen apart is because falling apart takes energy I don't have. That's not the same thing as keeping it together.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 4,
+        "defensiveness": 1,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 9,
+      "therapist_utterance": "I want to pause on something you just said - that keeping your job and paying bills is 'just basic survival stuff that anyone can do.' Is that really true? And you mentioned your kids are in college - can you tell me more about their path there?",
+      "patient_response": "*stops and stares at you with a mix of confusion and frustration*\n\nYou're doing it again. I literally just told you I don't have kids. Like, five minutes ago. Are you even listening to me or are you just... going through some script?\n\n*voice becomes more agitated*\n\nThis is exactly what I mean about everything being screwed up. I can't even get a therapist who remembers basic facts about me from one sentence to the next. Of course this would happen to me.\n\n*slumps back in chair*\n\nAnd yeah, keeping a job and paying bills - that IS just basic survival stuff. It's the absolute minimum. It's what functional adults do without even thinking about it. The fact that it feels hard for me just proves how broken I am.\n\n*voice gets quieter and more bitter*\n\nYou know what? Maybe this whole mix-up is actually perfect. Maybe you should be talking to that other person - the one with kids in college who actually accomplished something with their life. They probably deserve your attention way more than I do.\n\n*looks directly at you with hurt in their eyes*\n\nI came here feeling like garbage about myself, and now I can't even get my own therapist to remember who I am. That's just... that's just my luck, isn't it?",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 4,
+        "defensiveness": 1,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 11,
+      "therapist_utterance": "Carmen, I'm curious about this pattern I'm noticing. When we talk about positive things - your kids' scholarships, maintaining your job, paying bills - you seem to minimize your role or dismiss these as unimportant. What would happen if you allowed yourself to acknowledge your contributions to these successes?",
+      "patient_response": "*face flushes with frustration and hurt*\n\nAre you serious right now? I've told you THREE TIMES that I don't have kids! There are no scholarships! There are no kids! What is wrong with you?\n\n*voice becomes strained and upset*\n\nThis is... this is actually making me feel worse. I came here already feeling like I'm nobody, like I don't matter, and now you can't even be bothered to listen to what I'm actually saying. You keep talking about some life that isn't mine.\n\n*voice breaks slightly*\n\nDo you know how that feels? To already think you're worthless and then have someone literally not see you? You're looking right through me at someone else - someone who apparently has kids and accomplishments and things to be proud of.\n\n*wipes at eyes angrily*\n\nAnd you want me to \"acknowledge my contributions\"? To what? To nothing? I have no kids to put through college. I have no scholarships to celebrate. I have nothing. \n\n*voice becomes bitter and defeated*\n\nMaybe this is just the universe telling me the truth - that I'm so forgettable, so meaningless, that even when I'm sitting right here trying to get help, I might as well be invisible. Even my own therapist would rather talk to someone else.\n\n*stares at the floor*\n\nThis was a mistake. Everything is",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 4,
+        "defensiveness": 3,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 13,
+      "therapist_utterance": "That makes a lot of sense - you're trying to protect yourself from disappointment by keeping your expectations low. Let's explore this a bit more. Can you think of a time recently when you did expect something good to happen? What was that experience like?",
+      "patient_response": "*looks up with a mix of disbelief and exhaustion*\n\nYou're... you're still not listening to me, are you? I just told you how hurt I am that you keep talking about someone else's life, and now you're just... moving on to the next question like nothing happened.\n\n*voice becomes flat and defeated*\n\nYou want to know about expecting something good? Fine. Last week I thought maybe, just maybe, this therapy thing might help. I actually let myself think that someone might actually listen to me for once. That maybe I could figure out why I feel so empty all the time.\n\n*laughs bitterly*\n\nAnd look how that's going. I can't even get my own therapist to remember I don't have kids. You keep talking about \"protecting myself from disappointment\" - but the disappointment finds me anyway, doesn't it?\n\n*voice gets quieter*\n\nI expected that maybe coming here would be different. That someone would actually see me, hear what I'm saying. But instead I'm sitting here invisible, talking to someone who'd rather discuss some other person's success story.\n\n*looks directly at you with pain in her eyes*\n\nThis is exactly why I don't expect good things. Because even when I try, even when I show up and ask for help, I still end up feeling more alone than when I started. At least when I expect nothing, I can't",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 4,
+        "defensiveness": 3,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 15,
+      "therapist_utterance": "It sounds like your mind has developed a very efficient system for scanning for potential problems and threats. While this might feel protective, I wonder how it affects your ability to experience joy or satisfaction. What do you think would happen if we practiced noticing positive moments without immediately jumping to the potential negatives?",
+      "patient_response": "*stares at you with growing frustration and disbelief*\n\nAre you... are you even in the same room as me right now? I just poured my heart out about how hurt I am that you won't listen to me, and you're talking about \"scanning for threats\" and \"practicing positivity\"?\n\n*voice becomes sharper*\n\nYou want to know what would happen if I tried to notice positive moments? I'd get my hopes up just like I did coming here today, and then reality would slap me in the face. Again.\n\n*stands up abruptly, then sits back down*\n\nThis is exactly what I mean! You're sitting there acting like my problem is that I'm too negative, when the actual problem is that I'm literally being ignored by the one person who's supposed to help me. But sure, let's pretend it's all in my head.\n\n*voice becomes bitter and hurt*\n\nYou know what this feels like? It feels like you've already decided I'm just some depressed person who complains too much, so you're not even bothering to actually engage with what I'm saying. You're just running through your therapy checklist.\n\n*looks away*\n\nAnd you wonder why I expect the worst? Because even when I'm begging someone to just... see me... to acknowledge that I exist... I get treated like I'm not even here. So yeah, maybe",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 4,
+        "defensiveness": 3,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 17,
+      "therapist_utterance": "I understand that this feels like a core part of who you are, and changing thought patterns that have been with you for a long time can feel daunting. What I'd like to suggest is starting small - perhaps keeping track of one positive moment each day this week, without trying to change how you think about it yet. Just noticing. Would you be willing to try that?",
+      "patient_response": "*stares at you with a mixture of exhaustion and bewilderment*\n\nI... I can't... are you actually hearing yourself right now? I've been sitting here for the past ten minutes telling you that you're not listening to me, that you keep talking about someone else's life, and your response is to give me homework?\n\n*voice becomes strained*\n\nYou want me to track positive moments? The positive moment I was hoping for was having a therapist who could remember that I don't have kids and actually respond to what I'm saying. But apparently that's too much to ask for.\n\n*pauses, looking conflicted*\n\nI mean... I guess... maybe... look, I don't know. Part of me wants to try because I'm desperate enough to try anything at this point. But what's the point of writing down \"good\" things when they're just going to get overshadowed by stuff like this?\n\n*voice becomes quieter, more defeated*\n\nLike, today I could write down \"went to therapy\" as something positive I did for myself. But then I'd have to write next to it \"therapist didn't listen to a word I said and made me feel invisible.\"\n\n*looks at you with tired resignation*\n\nBut fine. I'll try it. I doubt it'll work, and I'll probably forget half the time, but... what else am I gonna do? It's not",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 4,
+        "defensiveness": 2,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 19,
+      "therapist_utterance": "I appreciate your willingness to try, even with your doubts. That takes courage. Let's plan to meet again next week and you can share what you noticed, if anything. There's no pressure to find anything earth-shattering - sometimes the smallest observations can be meaningful. How does next Wednesday at the same time work for you?",
+      "patient_response": "*looks at you with tired, hollow eyes*\n\nYeah. Whatever. Same time.\n\n*sits back in chair, clearly drained and defeated*\n\nI'll try the stupid journal thing. Don't expect much.",
+      "strategy_selected": "minimal_response",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 4,
+        "defensiveness": 2,
+        "engagement": 4
+      }
+    }
+  ]
+}

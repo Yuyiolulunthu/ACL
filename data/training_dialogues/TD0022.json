@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Erik. Thank you for coming in today. How have things been for you since our last session?",
+      "therapist_move": "check-in and assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Same as always, honestly. Work's been hell, and I keep screwing things up with my research project. My advisor probably thinks I'm an idiot by now.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Here I go again, complaining about the same stuff. She's probably tired of hearing this."
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're dealing with a lot of stress at work and having some harsh thoughts about your performance. Can you tell me more about what happened with your research project?",
+      "therapist_move": "empathic reflection and exploration"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "I missed a deadline last week and had to present incomplete data. Everyone else in the lab seems to have their shit together, but I'm just falling behind constantly. I felt so humiliated standing there with nothing substantial to show.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I can feel that shame washing over me again just talking about it."
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds like a really painful experience, feeling exposed and unprepared in front of your colleagues. What thoughts were going through your mind during that presentation?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "The usual stuff - 'here we go again, Erik's screwing up.' I kept thinking everyone could see right through me, that they all knew I didn't belong there. My advisor barely made eye contact afterward.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "She's going to tell me I'm overthinking it, but I know what I saw."
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "Those thoughts about not belonging and everyone seeing through you sound really distressing. Let's examine that thought about your advisor not making eye contact. What are some other possible explanations for that behavior?",
+      "therapist_move": "Socratic questioning and examining evidence"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I mean, I guess he could have been busy or distracted, but come on. It's pretty obvious when someone's disappointed in you. Maybe he was just being polite by not saying anything.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "She's trying to make me feel better but it doesn't change what actually happened."
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I can hear that you're really convinced your advisor was disappointed. What evidence do you have that supports this interpretation, and what evidence might contradict it?",
+      "therapist_move": "examining evidence for and against beliefs"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Well, he didn't say anything encouraging, and he usually gives feedback right away. But I guess... he did schedule another meeting with me for next week. I just assumed that was to tell me I'm not cut out for this.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe there's a tiny chance I'm wrong, but I doubt it."
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "That's interesting - he scheduled another meeting despite what you perceived as disappointment. What might it mean that he's willing to invest more time in working with you?",
+      "therapist_move": "cognitive restructuring and alternative perspectives"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I don't know, maybe he feels obligated since he's stuck with me as an advisee. Or maybe he wants to let me down easy. I can't imagine he actually thinks I have potential.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "There has to be some other explanation because people don't usually see good things in me."
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I notice you keep finding ways to interpret neutral or even potentially positive situations negatively. This pattern of thinking is called 'mind reading' - assuming we know what others are thinking. How do you think this affects your mood and behavior?",
+      "therapist_move": "psychoeducation about cognitive distortions"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "It makes me feel like shit, obviously. But I'm not just making this up - I've been rejected and criticized my whole life. This is just pattern recognition at this point.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "She thinks I'm just being negative, but she doesn't know my history."
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "Your past experiences with rejection are real and painful, Erik. And it makes sense that they would influence how you interpret current situations. But what if we could test some of these assumptions? What would happen if you asked your advisor directly for feedback about your progress?",
+      "therapist_move": "behavioral experiment suggestion"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "That sounds terrifying, honestly. What if he confirms everything I'm thinking? At least right now I can tell myself there's some uncertainty. If he actually says I'm not good enough, then what?",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "I can't handle hearing the truth right now."
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I understand that fear - it feels safer to avoid potentially painful information. But living with that uncertainty is also causing you distress. What's the worst that could realistically happen if you had that conversation?",
+      "therapist_move": "exploring catastrophic thinking"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "He could tell me I should consider switching programs, or that I'm not meeting expectations. Then I'd have to face the fact that I've wasted two years of my life and I'm just not smart enough for this. My fianc\u00e9e would probably lose respect for me too.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "This is exactly why I avoid these conversations - it all spirals out of control."
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Those are some pretty catastrophic outcomes you're imagining. Let's break this down - even if your advisor had concerns, does that automatically mean you're not smart enough or that your relationship would suffer?",
+      "therapist_move": "challenging catastrophic thinking"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Maybe not automatically, but that's usually how these things go for me. When people see who I really am, they lose interest or patience. It happened with friends in undergrad, and it'll happen again.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "This is just my reality - I always end up disappointing people."
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're carrying a lot of pain from past relationships. For next week, would you be willing to keep track of situations where you predict rejection, and then note what actually happens? We can start small.",
+      "therapist_move": "homework assignment and behavioral activation"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I guess I could try, but I already know what I'll find. Nothing ever really changes, no matter what techniques we try. But fine, I'll write some stuff down if it makes you feel better.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "Another homework assignment that won't change anything, but at least it shows I'm trying."
+    }
+  ],
+  "persona_id": "P028",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0022",
+  "method": "claude_generated"
+}

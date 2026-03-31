@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Kevin. How are you feeling today? I know last week we talked about the exam results and how that's been affecting you.",
+      "therapist_move": "check-in and assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm... well, not great, honestly. I keep thinking about that exam and how I completely screwed it up. It's been over a week now and I can't stop replaying every mistake I made. I feel like such an idiot for even thinking I could pass something that important.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Here I am complaining again, they probably think I'm pathetic"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like that exam has really been weighing heavily on your mind. When you say you 'completely screwed it up,' what specifically happened? Can you walk me through what went wrong?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Well, I studied for months, but when I got there, my mind just went blank on the most basic questions. Questions I could have answered in my sleep just a few days before. I rushed through the sections and made careless errors. Even now, thinking about it, I can see exactly where I went wrong, but of course that doesn't help now. It's just proof that when it really matters, I always choke.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 6,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "They're going to tell me it's not that bad, but they don't understand how this pattern keeps repeating"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "I hear you saying that this feels like a pattern - that you 'always choke' when things really matter. That must be incredibly frustrating. Can you help me understand what this exam meant to you?",
+      "therapist_move": "empathic reflection and exploration"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "This certification was supposed to be my chance to finally move up in my career, maybe get some recognition for once. After Sarah died, work became one of the few things that still felt like it had any purpose. But now I've blown that too. I can't even succeed at the one thing I'm supposedly good at anymore.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "I shouldn't burden them with all this, but it hurts so much"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "Kevin, I can hear how much pain you're in, especially connecting this to losing Sarah and feeling like work was one of your anchors. When you say you 'can't even succeed at the one thing you're supposedly good at,' I'm noticing some very absolute language. What evidence do you have that you're not good at your work?",
+      "therapist_move": "examining evidence and challenging cognitive distortions"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I mean, I guess my performance reviews have been decent, and my boss did say she was proud of me for pursuing the certification. But that just makes it worse, doesn't it? Everyone expected me to pass, and I let them down. They probably regret encouraging me now. One exam failure just proves that all those good reviews were probably just pity anyway.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Even when I try to think of positives, they don't really count"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I notice you took those positive facts - good performance reviews, your boss's encouragement - and immediately reinterpreted them negatively. What if we considered an alternative explanation? Could there be other reasons why your boss and colleagues have consistently given you positive feedback?",
+      "therapist_move": "cognitive restructuring and alternative perspectives"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I suppose they could genuinely think I do good work, but that just means I'm even more of a disappointment now. If I was actually as competent as they thought, I wouldn't have failed. Maybe I've just been fooling everyone, including myself. The exam was like a reality check - showing who I really am underneath all the pretending.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "No matter how they try to spin it, the failure speaks for itself"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "Kevin, I want to explore this idea of 'fooling everyone.' Can you think of a time when you successfully completed a challenging project at work? What did that involve, and how did you accomplish it?",
+      "therapist_move": "behavioral evidence gathering"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Well, last year I did lead that market analysis project that helped secure that big client. It took months of research and I had to present to the board. I guess that went well - they used my recommendations and we got the contract. But that feels like a lifetime ago now. And honestly, I probably just got lucky with that one. This exam failure is more representative of my actual abilities.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "One success doesn't erase a pattern of mediocrity"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "So you led a months-long analysis, presented to the board, and helped secure a major client - but you're calling that 'luck'? What specific skills and efforts did you use in that project that contributed to its success?",
+      "therapist_move": "challenging minimization and identifying strengths"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I did spend a lot of time researching market trends, analyzing competitor data, and I guess I was thorough with the financial projections. The presentation took weeks to perfect. But see, that's exactly my problem - I can do all that preparation and still fail when it counts. The exam was my chance to prove I deserved that success, and instead I proved the opposite.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 7
+      },
+      "internal_thought": "They're trying to help but they don't see that the exam revealed the truth"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I'm hearing you acknowledge significant skills - thorough research, analysis, attention to detail, presentation abilities - but then dismiss them because of one exam. What would you tell a colleague who had your track record but failed one certification exam?",
+      "therapist_move": "perspective-taking exercise"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I'd probably tell them that one test doesn't define their worth and they could retake it. But that's different - they wouldn't have my history of disappointing people when they need me most. Like with Sarah... I couldn't even help her when she was dying. At least with a colleague, they'd have other people who believe in them.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "They mean well but they don't know about all my failures"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Kevin, you've connected this exam to losing Sarah, and I can see how much pain that brings up. Grief can make us very harsh judges of ourselves. As we wrap up today, what's one small step you might consider taking this week regarding your career situation?",
+      "therapist_move": "empathic validation and behavioral activation"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I suppose I could look into when the next exam date is, but honestly, I'm not sure I have it in me to go through that disappointment again. Maybe I should just accept that this is as far as I'll get. At least then I won't let anyone else down with false hope. I don't want to waste more of their time and energy on something I'll probably just mess up again.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Why set myself up for another failure when everyone can see I'm not capable?"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I hear your fear of disappointing others again, and that's understandable given how much pain you're carrying. Even just looking up the exam date would be information gathering, not a commitment. We'll continue exploring these patterns of self-criticism next week. How does that sound?",
+      "therapist_move": "normalizing fears and planning next steps"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess that makes sense. Looking up a date isn't the same as signing up for more failure. I'll try to do that, though I'm not promising anything will come of it. I appreciate you listening to me complain again. I know this isn't easy to sit through week after week. I'll see you next Tuesday.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "At least they haven't given up on me yet, though I'm sure they will eventually"
+    }
+  ],
+  "persona_id": "P024",
+  "severity": "mild",
+  "therapist_orientation": "cbt",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0257",
+  "method": "claude_generated"
+}

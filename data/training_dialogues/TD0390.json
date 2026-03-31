@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Jerome. I'm glad you made it in today. How are you feeling right now, and what would you like to focus on in our session?",
+      "therapist_move": "opening assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I suppose that's something. Though honestly, I'm not sure what the point is anymore. I keep thinking about how everything changed after the diagnosis, and I can't shake the feeling that I'm just... broken now.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "Why am I even bothering with this? She probably thinks I'm just another whining patient"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like receiving your diagnosis has really shifted how you see yourself. When you say you feel 'broken,' what specific thoughts go through your mind about yourself and your future?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Well, the obvious ones I guess. That I'm damaged goods now. My ex-wife probably sees it as validation for leaving me - she always said I was weak. And my kids... they deserve better than a sick father who can barely keep up with normal life.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 6
+      },
+      "internal_thought": "She's going to tell me I'm being too hard on myself, but she doesn't know what it's like"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "I hear you connecting your diagnosis to your sense of worth as a father and as a person. Let's explore this idea of being 'weak' - what evidence do you have that supports this belief about yourself?",
+      "therapist_move": "examining evidence for beliefs"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Evidence? I mean, look at me. I can barely get through a work day without being exhausted. Other people with my condition seem to handle it fine - I see them posting on social media, living their lives. Meanwhile, I'm struggling to organize a simple library display.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "She's going to say I'm comparing myself to others, but the facts are the facts"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You're comparing yourself to others and using that as evidence of weakness. But I'm curious - are you getting a complete picture of how others are managing? What might you not be seeing in those social media posts?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I suppose people don't post their bad days, but that's not really the point. The point is that I used to be competent, reliable. Now I feel like I'm letting everyone down - my boss, my kids when I'm too tired for their weekend activities. I shouldn't have to struggle this much with basic things.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "She's trying to minimize how bad things really are"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're holding yourself to the same standards you had before your diagnosis. What would you tell a friend who was going through exactly what you're experiencing right now?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "That's different though. If it was someone else, I'd probably say they need to be patient with themselves, that chronic illness is a real challenge. But when it's me... I don't know, I just feel like I should be stronger than this. Like I'm making excuses.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 4,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I can see what she's getting at, but it doesn't change how I feel about myself"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I notice you can extend compassion to others but struggle to give yourself that same understanding. What do you think makes it so much harder to be kind to yourself?",
+      "therapist_move": "exploring self-compassion barriers"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I keep going back to what my ex-wife said during our worst fights - that I was always looking for sympathy, that I couldn't handle real pressure. Maybe she was right. Maybe this diagnosis just proves what was already true about me. I was never as strong as I pretended to be.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 5
+      },
+      "internal_thought": "These thoughts just keep circling back to the same place - that I'm fundamentally flawed"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You're giving a lot of weight to your ex-wife's words from your most difficult moments together. How reliable do you think someone's judgment is when they're angry and hurting?",
+      "therapist_move": "examining evidence quality"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Maybe not reliable, but... sometimes people say what they really think when they're angry, right? The filters come off. And besides, it doesn't matter if she was being unfair - I still feel like I'm proving her right every day. Every time I cancel plans or need to rest, it's like she's there saying 'I told you so.'",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 7
+      },
+      "internal_thought": "This is painful to talk about, but maybe she needs to understand how deep this goes"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "It sounds like your ex-wife's voice has become an internal critic that's constantly evaluating your actions. What would it be like to challenge that voice instead of automatically accepting its judgment?",
+      "therapist_move": "identifying internal critic"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I don't know how to do that. It feels too risky, like if I stop being hard on myself, I'll just become lazy or self-pitying. At least this way I'm aware of my failings. What if accepting this illness is just another form of giving up?",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "She's asking me to let go of the only thing keeping me accountable"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I hear your fear that self-compassion might lead to giving up. What if we could find a middle ground - acknowledging your illness and its real impacts while still maintaining your values and goals?",
+      "therapist_move": "behavioral activation planning"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "That sounds reasonable in theory, but I'm not sure I trust myself to find that balance. I've been thinking about this for months, and I keep coming back to the same conclusion - that I'm just not the person I thought I was. Maybe I need to accept that I'm simply less capable now.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "We're just going in circles here, and nothing is really changing"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I can see you're feeling stuck in these thoughts. For our next session, would you be willing to keep a thought record when you notice yourself thinking 'I'm less capable'? Just observe what triggers it and how it affects you?",
+      "therapist_move": "homework assignment"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I suppose I could try that, though I'm not optimistic it will change anything. These thoughts feel pretty solidly based in reality to me. But sure, I'll write them down if you think it might help.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "I'll go through the motions, but I doubt this will make me see things differently"
+    }
+  ],
+  "persona_id": "P030",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0390",
+  "method": "claude_generated"
+}

@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hi Michael, thank you for coming in today. I know it can be difficult to take that first step. How are you feeling right now, being here?",
+      "therapist_move": "rapport building"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Honestly, I'm not sure this is going to help. I keep thinking you probably have better things to do than listen to me complain about my problems.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "They're just being polite, they don't really want to hear about my mess of a life"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I appreciate you sharing that concern with me. It sounds like you're having some doubts about whether this will be helpful, and maybe wondering about my investment in our work together. Those thoughts are completely understandable. What brought you to decide to schedule this appointment?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My wife basically made me come. She says I've been different since I failed my certification exam last month. I guess she's right, but I don't see how talking about it changes anything.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "She doesn't understand that some things can't be fixed with conversation"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like failing that exam has had a significant impact on you, and your wife has noticed changes in how you're doing. Can you tell me more about what's been different for you since then?",
+      "therapist_move": "gathering information"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I just feel like... what's the point? I work as a nurse, I'm supposed to be competent, and I can't even pass a simple certification. My back pain makes everything harder, and I feel like I'm letting everyone down.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I'm supposed to take care of people but I can't even take care of myself"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You're dealing with both the disappointment of not passing the exam and the ongoing challenge of chronic pain. That sounds incredibly difficult. When you say you're letting everyone down, who specifically comes to mind?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "My wife, my kids, my colleagues. They all expect me to have it together, but I'm just... I'm not the person they think I am. The pain makes me irritable, and now this failure just confirms what I already knew about myself.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "They all see me as capable but they don't know how much I'm struggling inside"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I'm hearing that you feel like there's a disconnect between how others see you and how you see yourself. You mentioned this failure 'confirms what you already knew' - what did it confirm for you?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "That I'm not as smart or capable as people think. That I'm just fooling everyone, including myself. Other people in my position would have passed that exam without breaking a sweat, but I couldn't handle it.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I'm living a lie and eventually everyone will see through it"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're telling yourself that other people would find this exam easy, while you struggled with it. I'm curious - do you have evidence that others in your position passed it easily, or is this more of an assumption?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Well, I mean... I don't actually know how others did. But logically, if I'm competent, I should have passed. The fact that I didn't means something is wrong with me, right?",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 7
+      },
+      "internal_thought": "Maybe they have a point, but it still feels like I'm making excuses"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I notice you're using the word 'logically' there. Let's examine that logic together. If someone fails a test, does that automatically mean something is fundamentally wrong with them as a person? What other factors might influence test performance?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I suppose there could be other factors... my back was particularly bad that week, I hadn't been sleeping well. But still, everyone else manages to function despite their problems. I should be able to do the same.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "They're trying to make me feel better but the facts are the facts"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You mentioned some concrete factors - your back pain flaring up, sleep difficulties. These are real challenges that can absolutely impact cognitive performance. When you say 'everyone else manages to function despite their problems,' how do you actually know what others are dealing with or how they're managing?",
+      "therapist_move": "challenging assumptions"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I... I guess I don't really know. But it feels like I'm the only one struggling. When I'm at work, everyone seems to have their act together while I'm barely keeping my head above water.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe I don't see their struggles, but mine feel so overwhelming"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That feeling of being the only one struggling while everyone else seems fine is really isolating and painful. It's actually quite common for people to hide their difficulties. For this week, would you be willing to try a small experiment - just noticing if you can observe any signs that your colleagues might have their own challenges?",
+      "therapist_move": "behavioral experiment suggestion"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I suppose I could try that, though I doubt it will change how I feel about my own situation. Even if others are struggling, I still failed that exam. That's still on me.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I'll go along with this but it won't change the fact that I'm a failure"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I hear that you're willing to try the observation exercise, even while maintaining that the exam failure reflects something fundamental about you. That willingness to try something new, even when you're skeptical, actually shows some resilience. What would it mean to you if you could retake the exam?",
+      "therapist_move": "reframing"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I can retake it in three months. But what if I fail again? That would just prove that the first time wasn't a fluke. I'm not sure I can handle that kind of confirmation.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "A second failure would destroy any remaining doubt about my incompetence"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're already predicting failure and what that would mean before you've even started preparing. That's a lot of pressure to carry. As we wrap up today, I'm wondering what you found most helpful or challenging about our conversation, and what you'd like to focus on when we meet next week?",
+      "therapist_move": "session summary and planning"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I guess it was somewhat helpful to talk about it, even though I'm not convinced anything will really change. Maybe we could work on... I don't know, managing the anxiety about the retake? Though honestly, I'm still not sure this therapy thing is for me.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "I don't want to get my hopes up that this will actually help"
+    }
+  ],
+  "persona_id": "P039",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0116",
+  "method": "claude_generated"
+}

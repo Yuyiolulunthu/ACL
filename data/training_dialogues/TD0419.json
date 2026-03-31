@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good afternoon, Victor. I'm glad you could make it today. How are you feeling about being here?",
+      "therapist_move": "establishing rapport"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I guess. My wife said I should come, so here I am. I don't really know what to expect from this. I mean, I'll try to be a good patient or whatever, but I'm not sure talking is going to fix anything.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 4,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I should at least try since Sarah wants me to, but this feels pointless"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear that you're here because your wife encouraged you to come, and there's some uncertainty about whether this will help. That's completely understandable. Can you tell me what's been going on that led to this conversation with your wife?",
+      "therapist_move": "exploring motivations"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Well, we moved here about six months ago for her job, and I guess I haven't been handling it well. I've been pretty down, sleeping a lot, not really doing much of anything. She says I'm not myself anymore, but honestly, I think this might just be who I really am when I'm not pretending to be okay. The move just stripped away all the distractions I had back home.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "She's seeing the real me now and probably regretting marrying me"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like this move has been quite difficult for you, and you're wondering if what you're experiencing now is revealing something fundamental about yourself. When you mention 'pretending to be okay' back home, what was that like for you?",
+      "therapist_move": "exploring defense mechanisms"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I don't know, I just kept busy, you know? Had routines, familiar places, people I knew from work. But even then, I always felt like I was just going through the motions, like I was playing a role. Now that all that's gone, I can't even pretend anymore. Sarah deserves better than someone who can barely get out of bed most days.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "I'm just dragging her down with me"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You speak about yourself quite harshly, Victor. I'm curious about this pattern of 'playing a role' that you mentioned. Has this feeling of going through the motions been present in other areas of your life, perhaps even before the move?",
+      "therapist_move": "identifying patterns across relationships"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Yeah, probably. I mean, at work I just do what I'm supposed to do, keep my head down, don't cause problems. With friends, I was always the one listening to their problems, never really talking about my own stuff. I guess I've always felt like if people knew the real me, they'd realize I'm not worth their time. The move just made it impossible to keep up the act.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "Even my therapist will probably get tired of me eventually"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "This idea that people would find you 'not worth their time' if they knew the real you - that's a powerful belief. I wonder where this might have originated. Can you think back to earlier relationships where you might have learned that showing your authentic self wasn't safe or welcome?",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "My dad was... he had his own problems. Drank a lot, had a temper. The house was always walking on eggshells, you know? My mom would tell me and my sister to just be good, don't set him off. I learned pretty early that the safest thing was to just blend into the background and not need anything from anyone. I guess that's just become my default setting.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 8
+      },
+      "internal_thought": "Great, now I'm blaming my problems on my childhood like a cliche"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "That sounds like it was a very frightening environment for a child. Learning to make yourself small and not have needs was a survival strategy. I'm wondering how this might connect to what you mentioned earlier about PTSD - has there been trauma beyond your childhood experiences?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Yeah, I was deployed twice in my twenties. Saw some things, lost some good people. When I came back, everyone expected me to just readjust, get on with life. But I felt like I was broken somehow, like I couldn't connect with people the same way anymore. Sarah tries to understand, but how can she? She's never had to deal with any of this mess that's in my head.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 7
+      },
+      "internal_thought": "I'm just dumping all my baggage on people again"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You've carried a tremendous burden, Victor - from childhood trauma to military experiences. I notice how you seem to protect others from your pain, perhaps the same way you protected your family from your father's anger. But in doing so, you may also be protecting yourself from truly connecting. What might it feel like to let Sarah see more of your struggles?",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Terrifying, honestly. I mean, she's already dealing with her new job, trying to settle in here. The last thing she needs is me falling apart on her. And what if she realizes that this is just who I am now? What if she decides she can't handle it? I'd rather keep some distance than risk her leaving me because I'm too much to deal with.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 6
+      },
+      "internal_thought": "They're trying to get me to open up more but that's exactly what I can't do"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "So there's this protective wall you've built - it keeps you safe from rejection, but it also keeps you isolated. I'm curious about what's happening between us right now. You're sharing quite openly with me, yet you seem convinced that showing yourself authentically will drive people away. What do you make of this contradiction?",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I don't know, maybe it's different because you're paid to listen to me? Like, this is your job, so you're not going to just walk away when I'm being a downer. But with Sarah, with real relationships, there's no guarantee they'll stick around when things get hard. You'll probably get tired of me too, eventually, once you realize I'm not really getting better.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 7
+      },
+      "internal_thought": "Even they'll probably refer me to someone else when I don't improve fast enough"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You're anticipating that I'll abandon you when you don't meet some expectation of progress. This sounds very similar to what you experienced as a child - having to be 'good' to avoid your father's anger, and what you fear with Sarah now. Do you see this pattern of expecting abandonment when you're not performing well enough?",
+      "therapist_move": "identifying patterns across relationships"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I mean, yeah, I guess that makes sense. But knowing that doesn't really change how it feels, you know? It's like, even if I can see the pattern, I still can't shake the feeling that I'm just... defective somehow. Like there's something fundamentally wrong with me that therapy can't fix. I've been this way for so long, maybe this is just who I am.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Understanding the pattern doesn't make me feel any less broken"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I hear you saying that insight alone doesn't heal the deep wounds you carry. That makes complete sense - these patterns developed over years of necessary survival. The fact that you can recognize them is actually significant, even if it doesn't feel like enough right now. How has it been for you to share these things today?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "It's... I don't know, weird I guess? Part of me feels a little relief talking about it, but mostly I just feel like I'm complaining and making excuses for being such a mess. Sarah keeps saying I should give myself credit for trying, but I can't shake the feeling that I'm just wasting everyone's time, including yours. Nothing really changes, you know?",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe there was a tiny bit of relief, but I'm probably just imagining it"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "You mentioned feeling some relief, even if it's mixed with self-criticism. That small opening matters, Victor. As we wrap up today, I'm thinking about how we might continue exploring these patterns while being mindful of your fear of being too much for people. What would you like to focus on when we meet next week?",
+      "therapist_move": "planning next steps"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I guess we could keep talking about this stuff, though I'm not sure it'll make much difference. Maybe we could talk about how to not be such a burden on Sarah? I mean, I know you probably can't fix me, but maybe you could help me figure out how to at least not drag her down with me. That would be something, I suppose.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "At least if I can protect Sarah from my problems, maybe this won't be a complete waste"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "I appreciate your care for Sarah, though I also notice how you frame helping yourself primarily in terms of not burdening others. We'll definitely explore your relationship dynamics, and perhaps also look at what it might mean to value your own healing, not just for others but for yourself. I'll see you next week, Victor.",
+      "therapist_move": "summarizing and reframing"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "Yeah, okay. I'll be here next week. I mean, Sarah will ask how it went, so I should probably keep coming for a while. Maybe something will eventually click, though I'm not holding my breath. Thanks for listening today, I guess. I know this is your job, but... thanks anyway.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "At least I got through the session without completely falling apart"
+    }
+  ],
+  "persona_id": "P044",
+  "severity": "mild",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0419",
+  "method": "claude_generated"
+}

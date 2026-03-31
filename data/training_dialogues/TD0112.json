@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Rachel. I'm glad you're here today. How are you feeling right now, in this moment?",
+      "therapist_move": "opening check-in"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I guess. Though I'm not really sure what good this is going to do. I mean, I've tried talking to people before and it never really changes anything. But my doctor said I should give it a shot, so here I am.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I don't want to be rude, but I doubt this will help me any more than the last time"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear that you're willing to be here despite having some doubts about whether therapy will help. That takes courage. Can you tell me what's been going on that led your doctor to suggest therapy?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Well, I moved here about six months ago for this teaching job, and it's been... rough. I thought a fresh start would be good for me, but it's just made everything worse. I don't know anyone, I'm terrible at making friends, and I spend most nights alone grading papers and wondering what the hell I'm doing with my life.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Great, now I sound pathetic. They probably think I'm just another lonely teacher who can't handle life"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "Moving to a new place can be really challenging, especially when you're dealing with it alone. You mentioned you're 'terrible at making friends' - what makes you feel that way?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Because it's true. I mean, look at my track record. I had a few friends back home, but we barely talk anymore. And here, I try to connect with my coworkers but I just come across as awkward or needy. People are polite, but they don't actually want to spend time with me outside of work. There's obviously something wrong with me that pushes people away.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "See, even saying this out loud just confirms how pathetic I am"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I notice you're making some pretty strong conclusions about yourself - that there's 'something wrong' with you and that you 'push people away.' Can we examine that a bit? What specific evidence do you have that your coworkers don't want to spend time with you?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Well, they don't invite me to things. Like, they'll talk about going out for drinks or having weekend plans, and they never ask if I want to join. And when I do try to join conversations, they seem to lose interest quickly. Plus, I've lived here six months and haven't made a single real friend - that's not normal for someone my age. Most people would have found their group by now.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "The therapist is trying to make me feel better, but the facts speak for themselves"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're comparing yourself to what you think 'most people' would do. But let's focus on your actual experiences. Have you initiated any invitations or social plans with your coworkers?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "A few times, yeah. I asked a couple of them if they wanted to grab coffee after school, and they said they were busy. I suggested we could all go out for happy hour once, and people seemed interested but then nothing ever came of it. I guess I could have pushed harder, but I didn't want to seem desperate. And honestly, after getting those responses, I kind of figured they weren't really interested anyway.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I did try, but their lukewarm responses just proved my point about not being wanted"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I'm hearing that when people said they were busy or when the happy hour didn't materialize, you interpreted that as them not being interested in you personally. Are there any other possible explanations for those responses?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I mean, I suppose they could have actually been busy. Teachers do have a lot going on. But come on, if someone really wanted to spend time with you, they'd make it happen, right? They'd suggest another time or follow up about the happy hour. The fact that they didn't tells me everything I need to know about where I stand with them. I'm just the new person they have to be polite to, not someone they actually want as a friend.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "The therapist is trying to make excuses, but I know what rejection looks like"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You're holding onto the belief pretty strongly that if they were truly interested, they would have followed up. Let's test this out - when you're genuinely busy or overwhelmed, have you ever failed to follow up on social plans that you were actually interested in?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Well... yeah, I guess I have. Back home, I sometimes got so caught up in work or just feeling drained that I'd forget to respond to texts or follow up on plans. But that's different - I was dealing with depression and anxiety. These people seem normal and functional. They probably have their social lives all figured out and I'm just not part of the equation. I doubt they even think about me outside of work.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Even when I try to give them the benefit of the doubt, it just highlights how broken I am compared to them"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I notice you're assuming these coworkers are 'normal and functional' while viewing yourself as broken. But you just acknowledged that even you, when you were struggling, sometimes didn't follow up on things you wanted to do. What if some of them are also dealing with their own challenges or busy lives?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Maybe, but that still doesn't change the fact that I'm alone here. Even if they have their own stuff going on, I'm still spending every weekend by myself, still eating dinner alone every night, still going to bed wondering if anyone would even notice if I disappeared. Whether it's because they're busy or because they don't like me, the end result is the same - I'm isolated and miserable.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "No matter how we analyze it, I'm still fundamentally alone and that's not going to change"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "The loneliness you're describing sounds really painful, Rachel. I can hear how much you're hurting. For our next session, would you be willing to try keeping track of your social interactions for a week - not judging them, just noting what happens?",
+      "therapist_move": "homework assignment"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I guess I could try that, though I'm not sure what it's going to prove. It'll probably just be a written record of all the ways I fail to connect with people. But fine, I'll keep track. Maybe seeing it all laid out will finally convince me to just accept that this is who I am - someone who ends up alone. At least then I can stop hoping for something different.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 4
+      },
+      "internal_thought": "I'll do the assignment, but it's just going to confirm what I already know about myself"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I hear your skepticism about the exercise, and that's okay. Sometimes the most helpful insights come from simply observing without judgment. We'll look at whatever you discover together, without any pressure to change your perspective right away.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Okay. I appreciate that you're not trying to force me to be optimistic about it. I'm tired of people telling me to just think positively when everything in my life points to the opposite. I'll do the tracking thing and we'll see what happens. Though honestly, I'm not holding my breath for any great revelations. Some people just aren't meant to be happy, and I'm probably one of them.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "At least this therapist isn't pushing toxic positivity on me, but I still don't think this will change anything fundamental about my situation"
+    }
+  ],
+  "persona_id": "P016",
+  "severity": "mild",
+  "therapist_orientation": "cbt",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0112",
+  "method": "claude_generated"
+}

@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good afternoon, Hiroshi. I understand you're going through a difficult time with your recent separation and your friend moving away. How are you feeling today?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I guess. Don't really know what else to say about it.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 4,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "This feels pointless but I promised myself I'd try"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like it's hard to even find words for what you're experiencing. That sense of being lost or empty can be overwhelming. What brings you here today - what made you decide to reach out?",
+      "therapist_move": "exploring unconscious motivations"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My wife said I should talk to someone before she'd consider working things out. But honestly, I don't think talking is going to fix what's broken in me. Some people just aren't built to handle life properly.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "She's probably right that I'm the problem, but how do you fix being fundamentally flawed?"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "You speak about yourself as if you're fundamentally damaged. That's a heavy burden to carry. I'm curious about when you first started seeing yourself this way - was it always like this, or did something shift?",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I don't know, maybe I've always been this way. My dad used to say I was too sensitive, couldn't handle things like other boys. Guess he was right. When things get tough, I just... shut down.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Why am I telling him this? It just proves how weak I am"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "Your father's words seem to have stayed with you. It sounds like you learned early on that showing emotion or struggling meant you were weak. How do you think that belief has shaped your relationships as an adult?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Well, look where it got me. My wife's leaving, my best friend moved across the country without even a real goodbye. I keep people at arm's length because I know they'll figure out I'm not worth the effort eventually anyway.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Everyone leaves in the end, so what's the point of getting attached?"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You're describing a pattern where you expect rejection, so you protect yourself by pulling away first. It's a understandable defense, but I wonder if it sometimes becomes a self-fulfilling prophecy. What was your relationship like with your friend before he moved?",
+      "therapist_move": "examining defense mechanisms"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "We'd been friends since high school, worked on cars together, grabbed beers. But even with him, I never really talked about serious stuff. Now I keep thinking about all the times he probably wanted to share something important and I just changed the subject to work or sports.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I ruined that friendship too by being emotionally unavailable"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You're recognizing a pattern of avoiding emotional intimacy, even with someone you cared about deeply. That takes courage to acknowledge. What do you imagine would have happened if you had opened up more with him?",
+      "therapist_move": "exploring unconscious motivations"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "He probably would have seen what a mess I really am and left sooner. At least this way I got to keep the friendship longer, even if it wasn't real. But now I'm wondering if that's why he didn't fight harder to stay in touch when he moved.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Maybe if I'd been a better friend, he wouldn't have been so ready to leave"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I notice how you're taking responsibility for his move, as if your emotional distance caused it. But people move for many reasons. What if his leaving had nothing to do with you, and everything to do with his own life circumstances?",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Maybe, but that doesn't change the fact that I'm sitting here alone while other people seem to maintain friendships just fine. I see guys at work talking about hanging out with their buddies from decades back. I can't even keep one close friend.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "He's trying to make me feel better but the facts speak for themselves"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You're comparing your inner experience to what others appear to have on the surface. I'm struck by how harshly you judge yourself. In here, with me, you're actually being quite open about your struggles. What's that like for you right now?",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Terrifying, honestly. Part of me wants to just walk out because I'm probably boring you with all this self-pity. But I'm also tired of carrying this alone. Though I doubt anything will really change.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I want help but I don't believe it's possible for someone like me"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That conflict you're describing - wanting connection but expecting rejection - seems to be playing out right here between us. You're worried I'll find you boring or pathetic, yet you're still here sharing difficult truths. What does that tell you?",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I guess it means I'm desperate enough to risk it. But let's not pretend this is some breakthrough. I'll probably go home and convince myself you were just being polite, that you've heard worse cases and mine isn't worth much attention.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Don't get your hopes up, this is just his job"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Even now, you're preparing for disappointment, protecting yourself from hoping this might help. That's been your survival strategy for a long time. As we wrap up today, what's one small thing you noticed about yourself in our conversation?",
+      "therapist_move": "identifying patterns across relationships"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I noticed I keep expecting the worst outcome in every situation. But knowing it doesn't make it stop. I still think my wife will probably file the papers while I'm wasting time here talking about my feelings.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Awareness doesn't equal change - I'm still the same broken person"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "That pattern of catastrophic thinking is strong, and it makes sense given what you learned about relationships early on. Change doesn't happen overnight, but recognizing these patterns is where it begins. How do you feel about continuing to explore this next week?",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I'll probably come back, though I can't promise I'll be any different. Maybe talking about it helps a little, but I've been this way for so long. Sometimes I think people like me are just meant to be alone.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Part of me wants to believe this could help, but that feels dangerous"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "That belief that you're meant to be alone feels very real to you, and I can hear how much pain it causes. The fact that you're willing to return despite your doubts suggests something in you hasn't given up completely. We'll continue exploring these patterns together.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "Yeah, well, I guess there's nowhere else to go but up, right? Though knowing me, I'll find a way to mess this up too. See you next week, I suppose.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "Maybe there's a tiny chance this could help, but I won't hold my breath"
+    }
+  ],
+  "persona_id": "P015",
+  "severity": "moderate",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0375",
+  "method": "claude_generated"
+}

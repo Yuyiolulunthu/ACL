@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Keiko, thank you for coming in today. I know it can take some courage to be here. How are you feeling about being in this space right now?",
+      "therapist_move": "establishing rapport"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Honestly, I'm not sure why I'm here. My parents keep pushing me to get help, but I don't really see the point. I've tried therapy before and it never seems to stick. I guess I'm just going through the motions to get them off my back.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 4,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Another therapist who thinks they can fix me when I'm clearly broken beyond repair"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like there's a lot of pressure from your family, and perhaps some skepticism about whether this process will be meaningful for you. That feeling of going through the motions - I wonder if that's familiar in other areas of your life as well?",
+      "therapist_move": "exploring patterns"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Yeah, pretty much everything feels like going through the motions lately. Since I got diagnosed with this chronic back pain, it's like I'm just existing day to day. I lost my job because I couldn't perform like I used to, and now I'm back living with my parents at 29. It's pathetic really. I feel like such a failure.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "See, I'm already complaining and making myself sound pathetic"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "You're describing some significant losses - your job, your independence, your physical comfort. When you use the word 'pathetic' to describe yourself, I notice how harsh that judgment is. What do you imagine would happen if you showed yourself some of the compassion you might show a friend going through similar struggles?",
+      "therapist_move": "challenging self-criticism"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "A friend wouldn't have made the same stupid mistakes I did though. I should have taken better care of my back, should have spoken up at work instead of just pushing through the pain until I couldn't anymore. Now look where it got me - dependent on my parents again like some kind of child. My friends don't even call anymore because I'm such a downer to be around.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Everything I touch turns to disaster, including my relationships"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I'm hearing this pattern of taking responsibility for things that may have been beyond your control, and then using that as evidence against yourself. Tell me about these friendships - what was it like when they began to distance themselves?",
+      "therapist_move": "exploring relationship patterns"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "It wasn't sudden or anything. It's more like... I started canceling plans because of the pain, or because I was too exhausted from job hunting. Then when I did see them, all I could talk about was how miserable I was. I could see it in their faces - that look of 'here she goes again.' I don't blame them really. Who wants to be around someone who's constantly negative? I drove them away just like I always do.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "I'm poison to everyone around me, it's better they stay away"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "That phrase 'just like I always do' suggests this isn't the first time you've experienced relationships ending this way. Can you think back to earlier times in your life when you felt you drove people away? What patterns do you notice?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "God, where do I even start? In high school, I had this best friend Sarah. I was going through a rough patch with my parents' divorce, and I guess I leaned on her too much. She started hanging out with other people and eventually just stopped returning my calls. Same thing happened in college with my roommate, and then again with my ex-boyfriend two years ago. I get too needy, too clingy, and people get tired of dealing with me.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "There's clearly something fundamentally wrong with me that makes people leave"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I notice how you're describing yourself as 'needy' and 'clingy' when what I'm hearing is someone who was going through difficult times and reached out for support. What was it like growing up during your parents' divorce? How did the adults in your life respond to your emotional needs then?",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "My parents were so wrapped up in their own drama that I basically became invisible. My mom would cry to me about my dad, and my dad would complain about my mom, but nobody ever asked how I was doing with it all. When I tried to express that I was scared or sad, they'd either dismiss it or tell me I needed to be strong for the family. I learned pretty quickly that my feelings were just another burden for people to carry.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 2,
+        "engagement": 8
+      },
+      "internal_thought": "Even my own parents couldn't handle my emotions, why would anyone else?"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "So at a time when you needed comfort and stability, you found yourself carrying everyone else's emotional weight while your own needs went unmet. It makes sense that you might have learned to see your emotional needs as burdensome. How does it feel to make that connection between then and now?",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I mean, it makes logical sense I guess, but it doesn't change anything. Knowing why I'm messed up doesn't make me less messed up. I still drive people away, I'm still living with my parents, I'm still in pain every day. Understanding the 'why' behind it all just feels like another way to intellectualize my problems without actually fixing them. I'm still the same broken person I was when I walked in here.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "Great, now I have reasons for being a mess, but I'm still a mess"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I can hear your frustration with insight that feels purely intellectual. But I'm wondering if dismissing this understanding so quickly might be another way of protecting yourself from hope - because hoping and then being disappointed has been so painful before. What would it mean if you allowed yourself to consider that change might be possible?",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "That's exactly the problem though - hope has always been dangerous for me. Every time I've gotten my hopes up about something, it's fallen apart. The job I thought would be perfect, the relationship I thought would last, even this stupid idea that moving back home would give me time to figure things out. Hope just sets me up for bigger disappointments. It's easier to expect nothing and avoid the crash when reality hits.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "She's trying to give me hope but that's just cruel at this point"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "So hope has become associated with inevitable disappointment and pain. It's understandable that you've developed this protective stance. But I'm curious - in avoiding hope to prevent disappointment, what else might you be avoiding? What possibilities might be getting shut out along with the risk?",
+      "therapist_move": "examining unconscious motivations"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I don't know... maybe connection? Maybe the chance that someone could actually stick around? But honestly, that feels too scary to even consider. What if I open up and they leave anyway? At least now I know what to expect. The loneliness is familiar, it's predictable. I know how to survive it. I don't know if I could survive getting close to someone and having them decide I'm too much to handle again.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 7
+      },
+      "internal_thought": "The devil I know is better than the devil I don't"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "The loneliness is painful, but it's a pain you know how to bear. That makes sense given your history. As we wrap up today, I'm wondering what it's been like to share these deeper feelings here, in this space, with me?",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Terrifying, honestly. I keep waiting for you to look at me the way everyone else does - like I'm too much, like I'm exhausting. Part of me expects you to tell me that our time is up and maybe I should try a different therapist who's better equipped to deal with someone like me. I'm probably the most depressing patient you've had all week.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 6
+      },
+      "internal_thought": "I'm probably driving her away right now just like everyone else"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterist": "I notice that even here, you're anticipating rejection and preparing for me to find you too much to handle. That anticipation itself might be part of how these patterns continue. What would it be like to stay present with the fact that I'm still here, still engaged, still interested in understanding your experience?",
+      "therapist_move": "working with transference"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I want to believe that, but it's only been one session. Give it a few more weeks and you'll probably start seeing what everyone else sees. I'll become that patient you dread seeing on your schedule. It always happens eventually. But I guess... for right now, in this moment, you haven't run away yet. Though there's still time.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe she'll be different, but probably not"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "That small acknowledgment - that for right now, I haven't run away - feels significant given how certain you are that rejection is inevitable. I'd like us to continue meeting and exploring these patterns together. How does that sit with you?",
+      "therapist_move": "planning next steps"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I guess I can try coming back. My parents will be happy to hear I'm not giving up after one session. But I'm not expecting any miracles or anything. I'll probably be sitting here in six months complaining about the same things, wondering why I'm wasting both of our time. But sure, I'll schedule another appointment. What's the worst that could happen, right?",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Here I go again, setting myself up for another disappointment"
+    }
+  ],
+  "persona_id": "P013",
+  "severity": "mild",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0097",
+  "method": "claude_generated"
+}

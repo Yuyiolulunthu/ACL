@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Wei, I'm glad you came in today. I know this might feel difficult. Can you tell me what's been going on for you lately?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know. Things are just... bad.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 9,
+        "engagement": 3
+      },
+      "internal_thought": "I shouldn't be here. This won't help anything."
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I can hear that things feel overwhelming right now. When you say 'bad,' what comes to mind first? What's weighing on you the most?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Everything. My friend left. I lost my job. I can't even take care of my kid properly.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 4
+      },
+      "internal_thought": "I'm failing at everything that matters."
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're experiencing multiple losses at once - your friend moving away, losing your job, and feeling like you're struggling as a parent. That's an enormous amount to carry. Tell me about your friend leaving - what was that relationship like for you?",
+      "therapist_move": "exploring past relationships"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "He was... the only person who got me. Now he's gone and I'm stuck here.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "Why am I even talking about this? It won't bring him back."
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "When you say he was the only person who 'got you,' that suggests this friendship held something very special and unique. I'm curious about what it means to feel understood by someone. What did that feel like when you had it?",
+      "therapist_move": "exploring unconscious motivations"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I don't know. Safe, I guess. Like I didn't have to pretend to be okay all the time.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "I shouldn't have said that. Now I sound pathetic."
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "That's a profound loss then - losing someone with whom you could drop the mask and just be yourself. It makes me wonder about other relationships in your life. Growing up, were there people who made you feel you had to 'pretend to be okay'?",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Everyone. My parents, teachers... if you showed you were struggling, you were weak.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "And here I am being weak again, talking to a stranger about my problems."
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "So you learned early that vulnerability was dangerous - that showing struggle meant being seen as weak. Your friend offered you something rare: a place where you could be real without judgment. I can see why losing that feels so devastating. How does it feel to be here with me right now, talking about these things?",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Like I'm wasting your time. You probably think I'm pathetic too.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 9,
+        "engagement": 3
+      },
+      "internal_thought": "I shouldn't have come here. This is exactly what I was afraid of."
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I notice you're anticipating rejection from me, just like you learned to expect growing up. That's a protective pattern - if you assume I'll see you as pathetic, you can guard against disappointment. But I wonder if that same protection might also keep you from experiencing genuine connection.",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Connection doesn't last anyway. People always leave.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "Why would this be any different? Everyone abandons me eventually."
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "That belief - that people always leave - makes complete sense given your experience. Your friend leaving probably confirmed something you've feared for a long time. But I'm struck by how you're protecting yourself even here, with me. What would it be like to risk being seen, even knowing I might disappoint you?",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I can't. I'm too tired for any of this.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "This is too much. I just want to disappear."
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "The exhaustion you're feeling - it makes sense. You've been carrying so much pain and working so hard to protect yourself from more hurt. Even being here today took tremendous courage, even if it doesn't feel that way to you.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "It doesn't feel like courage. It feels like desperation.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "I'm only here because I'm falling apart and have nowhere else to go."
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Sometimes desperation and courage can look very similar. The fact that you're here, even feeling this way, suggests something in you is still fighting. We're going to need to take this slowly, at your pace. Can we meet again next week?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess. But I don't see the point.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "Nothing's going to change. I'll still be broken next week."
+    }
+  ],
+  "persona_id": "P047",
+  "severity": "severe",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0446",
+  "method": "claude_generated"
+}

@@ -1,0 +1,152 @@
+{
+  "method": "ablation_random",
+  "generator": "claude",
+  "dialogue_id": "D004",
+  "persona_id": "P020",
+  "severity": "severe",
+  "turns": [
+    {
+      "turn_id": 1,
+      "therapist_utterance": "Hello Nadia, thank you for coming in today. I know it's not always easy to take that first step. How are you feeling right now, in this moment?",
+      "patient_response": "I don't know. I'm here, I guess.",
+      "strategy_selected": "minimal_response",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 3,
+      "therapist_utterance": "It sounds like there's some uncertainty about being here, and that's completely understandable. Sometimes we find ourselves in places without fully knowing why. What's been going on for you lately?",
+      "patient_response": "Nothing's going on. Same as always.",
+      "strategy_selected": "minimal_response",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 5,
+      "therapist_utterance": "That sounds like an enormous amount of loss and disappointment happening all at once. When you say 'same old story,' it feels like you might be experiencing this as part of a pattern?",
+      "patient_response": "Look, I don't really want to get into all that right now. Can we just... I don't know, talk about something else? Like what am I supposed to do about work or whatever. That's more practical.",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 7,
+      "therapist_utterance": "I'm hearing such deep pain in what you're sharing, Nadia. It sounds like you're carrying a heavy burden of self-blame. Can you tell me more about what happened with the exam?",
+      "patient_response": "*shifts uncomfortably* \n\nWhat exam? I didn't mention any exam. Are you even listening to me, or are you just filling in some template about depressed people failing at things? \n\n*looks away*\n\nThis is exactly what I expected. You're already making assumptions about my life, putting words in my mouth. Probably got me mixed up with someone else on your schedule. Why would this be any different than everything else that goes wrong?",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 9,
+      "therapist_utterance": "Months of studying shows such dedication and effort on your part. It must have been devastating when the results didn't reflect all that work you put in. How did you feel when you found out?",
+      "patient_response": "*stares blankly*\n\nI... what are you talking about? I never said anything about studying or results. Are you having some kind of conversation with someone else in your head? \n\n*voice gets quieter, more withdrawn*\n\nThis is exactly why I don't bother talking to people. You're not even here with me. You're just... making up some story about exams and studying. I work in marketing. I analyze data and write reports that no one reads.\n\n*long pause*\n\nMaybe I should just leave. This isn't going anywhere.",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 11,
+      "therapist_utterance": "There's something so painful in what you just said - this sense that disappointment is what you should expect, that trying itself feels futile. That must be an incredibly lonely place to be.",
+      "patient_response": "*long silence, fidgets with hands*\n\nYeah. Well. That's just... that's how it is.\n\n*voice barely above a whisper*\n\nI keep thinking about last Tuesday. At the team meeting. I had this presentation ready - spent the whole weekend on it. Charts, analysis, recommendations. Thought maybe this time... \n\n*trails off, shakes head*\n\nBut when I got up to present, I just... froze. Completely blanked. Everyone staring at me. And I keep replaying it. Over and over. What I should have said. How I should have prepared differently. Maybe if I'd practiced out loud more. Or started earlier. Or...\n\n*stops, looks down*\n\nIt doesn't matter. I just keep going in circles about it. Same thoughts, same... I should have done this, I should have done that. But I didn't. And now everyone thinks I'm incompetent. Which I probably am.\n\n*voice gets even quieter*\n\nI can't stop thinking about it. Every night. The same loop.",
+      "strategy_selected": "rumination",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 13,
+      "therapist_utterance": "That sounds like such a deep fear - that people will leave, that you'll be abandoned. With your separation happening around the same time as the exam, that must feel like confirmation of something you've been afraid of.",
+      "patient_response": "*looks up with confusion and irritation*\n\nWhat separation? What exam? You keep talking about things I never said. There's no separation, there's no exam. Are you even in the same room as me right now?\n\n*voice gets sharper*\n\nI told you about the presentation. The work thing. And you're just... making up this whole other story about separations and exams. This is exactly what I'm talking about - no one actually listens. Everyone just hears what they want to hear.\n\n*slumps back*\n\nAnd now I'm sitting here wondering if I'm the crazy one. Did I say something about an exam? Did I mention a separation? Maybe I can't even keep track of what I'm saying anymore. Maybe I really am losing it.\n\n*shakes head repeatedly*\n\nThis is pointless. I can't even have a conversation without everything getting twisted around. No wonder nothing works out.",
+      "strategy_selected": "rumination",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 15,
+      "therapist_utterance": "Those words must have cut so deeply, especially coming from someone whose love and acceptance mattered so much to you. It sounds like they confirmed your worst fears about yourself.",
+      "patient_response": "*stares at you with growing frustration*\n\nWho said what words? What are you even talking about? You're doing it again - having some completely different conversation in your head. \n\n*voice gets flat and tired*\n\nI told you about the presentation at work. That's it. There's no mysterious person saying cutting words to me. There's no love story gone wrong. It's just me, failing at my job, like I fail at everything else.\n\n*rubs temples*\n\nThis is exactly why I hate talking to people. You don't listen to what I actually say. You just... project whatever drama you think should be happening in my life. \n\n*looks directly at you*\n\nDo you even remember what I told you five minutes ago? About the meeting? About standing there like an idiot in front of my coworkers? Or are you going to keep making up stories about exams and breakups and mysterious hurtful words?\n\n*voice drops to almost a whisper*\n\nI can't even trust my own therapist to hear me. What's the point?",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 17,
+      "therapist_utterance": "Nadia, I want you to know that sitting here with you, sharing your pain - you're not too much work. You're a person in tremendous pain, and that pain makes complete sense given what you've been through.",
+      "patient_response": "*stops fidgeting, looks up with surprise and vulnerability*\n\nI... \n\n*voice breaks slightly*\n\nI don't know why you'd say that. You don't even know me. You keep getting things mixed up and...\n\n*long pause, staring at hands*\n\nBut... no one's ever said that to me before. That I'm not too much work.\n\n*voice gets very quiet and shaky*\n\nI feel so... empty. Like there's this huge black hole where my chest should be. And I wake up every morning and it's the first thing I feel - this crushing weight. Like I'm drowning before I even get out of bed.\n\n*wipes eyes quickly*\n\nMy sister stopped calling last month. Said I was \"bringing her down\" with all my negativity. My coworkers avoid me now after that presentation disaster. And I just... I sit in my apartment most nights eating cereal for dinner, wondering what the point of any of this is.\n\n*voice barely audible*\n\nI can't remember the last time I felt... anything good. It's just gray. Everything's gray. And heavy. So heavy I can barely move some days.\n\n*looks away*\n\nSo no, I don't think I'm worth the work. I think I'm exactly what everyone realizes I am eventually.",
+      "strategy_selected": "emotional_expression",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 19,
+      "therapist_utterance": "I can understand why it might be hard to trust that what I'm saying is genuine. It sounds like you've learned to protect yourself by expecting the worst, by not believing in care or support.",
+      "patient_response": "*shifts uncomfortably, walls going back up*\n\nDon't... don't analyze me like that. You don't know what I've \"learned\" or how I protect myself.\n\n*voice gets defensive*\n\nAnd I wasn't asking for some deep psychological insight. I was just... I don't know why I said all that stuff. I shouldn't have.\n\n*looks away, fidgets with sleeve*\n\nCan we talk about something else? Like... I don't know. The weather. My work schedule. Anything but whatever this is supposed to be.\n\n*voice gets smaller*\n\nI have to go grocery shopping later. Need to pick up... things. Regular things. That's what normal people do, right? They go to stores and buy food and pretend their lives make sense.\n\n*glances at clock on wall*\n\nHow much time is left anyway? I have... things to do. Important things. Like... \n\n*trails off, clearly doesn't have anything important to do*\n\nJust other things. Not this.",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 21,
+      "therapist_utterance": "That makes so much sense - if you don't hope, if you don't trust, then you can't be hurt again. It's a way of trying to protect yourself from more pain. I wonder if we might explore this more in our next session?",
+      "patient_response": "*stiffens, then lets out a bitter laugh*\n\nNext session? You really think I'm coming back here?\n\n*fidgets with hands, voice conflicted*\n\nI mean... I guess I already paid for the whole month. My insurance requires it anyway. So I'd probably... have to show up.\n\n*long pause, staring at floor*\n\nBut exploring things... I don't know. Every time I've tried to \"explore\" anything with anyone, it just ends up being more proof that I'm broken. That there's something fundamentally wrong with me that can't be fixed.\n\n*voice gets very quiet*\n\nMaybe... maybe we could just sit here next time. Without you trying to fix me or figure me out. Because I don't think there's anything to figure out. I think this is just... who I am.\n\n*glances up briefly, then away*\n\nI don't know why I'm even considering it. It won't work. Nothing works. But I guess... I guess I don't have anywhere else I have to be on Tuesdays anyway.\n\n*voice barely audible*\n\nJust don't expect me to get better. Don't expect breakthroughs or progress or whatever. I'm not a success story waiting to happen.",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 1
+      }
+    }
+  ]
+}

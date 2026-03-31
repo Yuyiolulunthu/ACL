@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Wei. I'm glad you could make it today. How are you feeling right now, in this moment?",
+      "therapist_move": "opening assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Tired. I'm always tired.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 9,
+        "engagement": 3
+      },
+      "internal_thought": "Why do they even ask? It's not like they can fix anything"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "That exhaustion sounds overwhelming. When you say you're always tired, I wonder if there's something deeper than physical fatigue going on. Can you tell me what brings you here today?",
+      "therapist_move": "empathic reflection and exploration"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My friend... he left. Moved across the country. Now I'm stuck here with nothing.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 4
+      },
+      "internal_thought": "They probably think I'm pathetic for being this broken over a friend moving"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "Losing someone important to you can feel like losing a part of yourself. I'm curious about what this friend meant to you - it sounds like his departure has left quite a void.",
+      "therapist_move": "exploring relationship significance"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "He was the only one who... forget it. This is stupid.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 9,
+        "engagement": 3
+      },
+      "internal_thought": "I almost said too much. They don't need to know how pathetic I am"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I notice you stopped yourself there. That impulse to pull back, to call your feelings 'stupid' - that tells me something important. What would it mean if your feelings about your friend weren't stupid at all?",
+      "therapist_move": "interpreting defense mechanism"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "It doesn't matter what they mean. He's gone and I'm still here, screwing up my kid's life.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 8,
+        "engagement": 4
+      },
+      "internal_thought": "Now they'll see what a failure I really am as a parent"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You've brought up your child now, and there's such pain in how you describe yourself as a parent. I'm hearing a pattern - your friend leaves, and immediately you turn that loss into evidence of your own failure. Where did you first learn that when people leave, it must be because of something wrong with you?",
+      "therapist_move": "connecting past to present patterns"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I don't know. People just... they leave. That's what happens.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 9,
+        "engagement": 3
+      },
+      "internal_thought": "They're trying to make this about my childhood or something. It's not that deep"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "That resignation in your voice - 'that's what happens' - it sounds like you've built a wall around this pain. But walls that keep hurt out also keep connection out. I wonder if your friend leaving has activated some very old wounds about abandonment.",
+      "therapist_move": "exploring unconscious patterns"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Maybe everyone just figures out I'm not worth sticking around for.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "There it is. The truth I don't want to admit even to myself"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "There's the core belief - that you're not worth sticking around for. That's such a painful way to move through the world, Wei. When did you first decide that about yourself? Because I suspect this isn't really about your friend moving for work - this feels much older.",
+      "therapist_move": "exploring childhood origins"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I can't remember not feeling this way. What's the point of digging it all up?",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 4
+      },
+      "internal_thought": "This is just making me feel worse. Talking about it won't change anything"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I hear your resistance, and that makes sense - why excavate pain that feels permanent? But I notice something: right now, you're here. You showed up today despite feeling this hopeless. Part of you must believe there's a point, even if it's buried under all this despair.",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I'm only here because I have to be. For my kid. I can't even do this right.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "Even when I try to get help, I'm failing at it"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "So even in your despair, you're still fighting for your child. That doesn't sound like failure to me - that sounds like love persisting in the darkest places. But I wonder if you can only see yourself as worthy when you're sacrificing for others. What happens when you try to value Wei, just for being Wei?",
+      "therapist_move": "challenging cognitive distortions"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "There's nothing there. Just empty space where a person should be.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "That felt too honest. Too real. I shouldn't have said that"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That emptiness you describe - it sounds terrifying. Like looking into a void where your sense of self should be. But Wei, someone who feels empty doesn't usually fight so hard to show up for their child. The very fact that you experience this pain so deeply suggests there's much more inside you than empty space.",
+      "therapist_move": "reframing self-perception"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "You don't understand. I'm failing him every day. He deserves better.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 8,
+        "engagement": 4
+      },
+      "internal_thought": "They're trying to make me feel better but they don't see the damage I'm doing"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I hear how convinced you are of your inadequacy as a father. But I'm curious - when you look at your friend who moved away, do you see him as having abandoned you because you weren't worth staying for? Or might there be other reasons people make major life changes?",
+      "therapist_move": "examining transference patterns"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "He got a better job offer. But still... if I was really his friend, he would have found a way to stay.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "I keep going over it in my head. There must have been something I could have done"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "Our time is almost up, but I want to leave you with something to consider. You're carrying the weight of believing that when people make choices about their own lives, it's really a judgment about your worth. That's an exhausting burden, Wei. We'll continue exploring where this pattern began and how it's affecting your relationship with yourself and your child.",
+      "therapist_move": "summarizing and future planning"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I guess. Same time next week?",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 4
+      },
+      "internal_thought": "Nothing's going to change but I'll keep coming. It's what I'm supposed to do"
+    }
+  ],
+  "persona_id": "P047",
+  "severity": "severe",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0049",
+  "method": "claude_generated"
+}

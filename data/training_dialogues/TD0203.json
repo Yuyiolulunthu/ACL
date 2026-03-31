@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good afternoon, James. I'm glad you decided to come in today. How are you feeling right now, and what brought you here?",
+      "therapist_move": "open-ended assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I suppose I'm here because my wife thinks I need help, though I'm not really sure what anyone can do about it. Things at home have been... difficult lately, and I guess I've been harder to live with than usual.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "She probably just wants me out of the house for an hour"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're here partly because your wife is concerned about you, but also because you recognize things have been challenging at home. Can you tell me more about what's been difficult?",
+      "therapist_move": "clarifying question"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Well, I've been... I don't know how to explain it really. I come home from work and I just don't have anything left to give them. My kids want to play or talk about their day, and I just sit there like a useless lump. My wife tries to talk to me about things that need fixing around the house or family decisions, and I can't even form coherent thoughts anymore.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "I'm failing them every single day"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds exhausting, James. You're describing feeling drained and disconnected from your family, which must be really painful. When did you first start noticing these feelings?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "It's been building for months, maybe longer. But there was this argument we had a few weeks ago about my son's grades - he's struggling in school and my wife wanted us to get him a tutor. I just exploded at both of them, said things I shouldn't have said.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I destroyed everything that night"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "It sounds like that argument was a turning point for you. What were some of the thoughts going through your mind during that conflict with your family?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I kept thinking that they were looking at me like I was this failure who couldn't even provide for his family properly. A tutor costs money we don't really have, and here I am working as a janitor while other fathers are actually successful. I thought about how my son probably wishes he had a different dad, someone who could actually help him with his homework instead of just making things worse.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "They deserve so much better than what I can give them"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I hear you interpreting their concerns about the tutor as evidence that you're failing as a provider and father. Let's examine that thought - what evidence do you have that your son wishes he had a different dad?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Well, he doesn't really talk to me much anymore. He used to ask me to help with his homework when he was younger, but now he just goes straight to his mother. And when I try to engage with him, he gives these short answers like he's just being polite.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I've already lost him and it's my own fault"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I can see how those changes in your interactions with your son would be concerning. Are there any alternative explanations for why he might be going to his mother for homework help or giving shorter responses?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I suppose... maybe he's just getting older and that's normal? But honestly, even if that's part of it, I still feel like I'm failing him. I work all day cleaning up after other people, come home exhausted, and I have nothing meaningful to offer my own family. Even if there are other explanations, the core problem remains the same.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe they're right but it doesn't change how inadequate I am"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You acknowledged that your son's behavior might be developmentally normal, which shows you can consider alternative perspectives. But I notice you quickly returned to the belief that you're failing your family. What would it mean if you weren't failing them?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "That's... that's a strange question. I guess if I weren't failing them, it would mean I was actually contributing something positive to their lives. But that seems impossible right now. How could someone like me, in my position, actually be good enough for them?",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "This therapist doesn't understand the reality of my situation"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I hear that it feels impossible to see yourself as contributing positively right now. Let's try a small experiment - can you think of one specific thing you did for your family in the past week, no matter how small?",
+      "therapist_move": "behavioral experiment"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Well, I did fix the kitchen faucet that was dripping. My wife mentioned it was keeping her awake at night, so I picked up a new washer on my way home from work and installed it. But that's just basic maintenance, nothing special.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Anyone could have done that - it's not proof of anything meaningful"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You noticed your wife's discomfort, took action to address it, and solved the problem. That shows care, attentiveness, and practical skills. How do you think your wife felt when she could sleep better that night?",
+      "therapist_move": "reframing perspective"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "She did thank me for it, and she seemed relieved. I guess... I mean, she probably was grateful for a decent night's sleep. But I keep thinking that a better husband would have noticed and fixed it sooner, before she had to mention it at all.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Even when I do something right, I find a way to make it wrong"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I notice a pattern where you acknowledge positive actions but then immediately shift to criticism of yourself. For our next session, I'd like you to keep a simple log of one caring action you take for your family each day, without adding the 'but' or criticism. Would you be willing to try that?",
+      "therapist_move": "homework assignment"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I can try, though I'm not sure how much I'll actually find to write down. It feels like I'm just going through the motions most days. But I suppose if it might help somehow, I can give it a shot.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 4
+      },
+      "internal_thought": "This probably won't change anything, but I should at least try for their sake"
+    }
+  ],
+  "persona_id": "P021",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0203",
+  "method": "claude_generated"
+}

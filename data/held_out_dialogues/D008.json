@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Nadia. I'm glad you could make it in today. How are you feeling as we begin our session?",
+      "therapist_move": "opening rapport building"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here. That's about all I can say.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 1
+      },
+      "internal_thought": "I don't even know why I'm bothering with this"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I can hear that it took effort just to be here today. Sometimes showing up is the hardest part. Can you tell me what's been happening for you lately that brought you to seek therapy?",
+      "therapist_move": "empathic validation and gentle exploration"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My friend Sarah moved across the country last month. Everyone says I should just get over it, but...",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 2
+      },
+      "internal_thought": "I can't explain how empty everything feels without sounding pathetic"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like Sarah's move has left a significant void in your life. When you say everyone tells you to 'get over it,' I'm curious about what this friendship meant to you. What did Sarah represent in your world?",
+      "therapist_move": "exploring deeper meaning and significance"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "She was... she was the only person who really saw me. Now there's no one.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "I shouldn't have said that much, now I sound desperate"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "That phrase 'really saw me' feels very important. I'm wondering about your experience of being seen versus feeling invisible. Can you help me understand what it was like when Sarah saw you in ways that others don't?",
+      "therapist_move": "exploring core emotional experience"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I don't know. She just... accepted me. I didn't have to pretend with her.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "I'm saying too much and they'll think I'm needy"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "So with Sarah, you could be authentic - you didn't need to wear a mask. I'm noticing how you describe having to 'pretend' with others. This pattern of hiding your true self, when might that have begun in your life?",
+      "therapist_move": "connecting present to past patterns"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I've always been like this. Even as a kid, I knew I wasn't worth the trouble.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 2
+      },
+      "internal_thought": "There's nothing to figure out, I'm just broken"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "That's a powerful belief you formed so early - that you weren't worth the trouble. I'm curious about the little girl who came to believe that about herself. What was happening in your family that might have taught you this?",
+      "therapist_move": "exploring childhood origins"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "My parents were busy. Dad worked all the time, Mom was overwhelmed with my younger brother who had special needs.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "They're going to blame my parents and that's not fair"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "It sounds like your parents had their hands full, and perhaps there wasn't much emotional space left for you. I'm not suggesting they were bad people, but I wonder how it felt to be the child who had to be 'easy' while your brother got the attention he needed?",
+      "therapist_move": "interpreting childhood dynamics"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I learned not to need anything. It's easier that way.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "I don't want to think about this anymore"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "And now, when Sarah moved away, it's like you've lost the one person who made it safe to need something, to be seen. I wonder if her leaving has reactivated that old wound of not being worth someone's attention or care?",
+      "therapist_move": "connecting past trauma to present trigger"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Maybe. But knowing that doesn't change anything. She's still gone.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "Understanding doesn't fix anything, I'm still alone"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You're right - understanding doesn't bring Sarah back. But I'm wondering if it might help us understand why this loss feels so devastating, and perhaps open up possibilities for connection that don't depend on one person carrying all the weight of seeing you.",
+      "therapist_move": "reframing insight as possibility"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "There's no one else. I don't know how to let people in.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 2
+      },
+      "internal_thought": "I'm too damaged to form real connections with anyone else"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That makes sense - if you learned early that needing someone meant being a burden, of course letting people in would feel dangerous. Our time is almost up for today, but I want you to know that this work we're doing, slowly understanding these patterns, is important work.",
+      "therapist_move": "validating and preparing for closure"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess. Same time next week?",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 1
+      },
+      "internal_thought": "Nothing will change but I'll keep going through the motions"
+    }
+  ],
+  "persona_id": "P007",
+  "severity": "severe",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "D008",
+  "method": "claude_generated"
+}

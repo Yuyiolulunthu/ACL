@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, David. Thank you for coming in today. I know it can be difficult to take that first step. How are you feeling right now, being here?",
+      "therapist_move": "opening rapport building"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know why I'm here. This isn't going to help.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 8,
+        "engagement": 1
+      },
+      "internal_thought": "I shouldn't have wasted everyone's time coming here"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear that you're feeling skeptical about therapy right now. That's actually pretty common - many people feel uncertain when they first come in. Can you tell me what brought you here today, even if you're not sure it will help?",
+      "therapist_move": "normalizing and gentle exploration"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My girlfriend made me come. Said I've been... different.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "She probably just wants me to fix myself so I stop being such a burden"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like your girlfriend has noticed some changes in you and cares enough to encourage you to seek help. What kind of different has she noticed? What's been going on for you lately?",
+      "therapist_move": "reframing and exploration"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Everything's just... harder. My best friend moved across the country last month. Now I just feel like crap all the time.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "Great, now I'm just complaining like always"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "Losing a close friend to distance can be really painful. It makes sense that you'd be struggling with that. When you say everything feels harder, what specifically has changed in your day-to-day life?",
+      "therapist_move": "empathic validation and behavioral exploration"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Work's the same. I just... can't focus. Feel like I'm screwing everything up.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "I really am incompetent, even at the simple stuff"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "When you notice those thoughts about screwing things up, can you give me a specific example of something that happened at work recently where you felt that way?",
+      "therapist_move": "Socratic questioning for automatic thoughts"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Last week I measured wrong on a frame. Had to redo the whole thing. Cost the company time and money because I'm an idiot.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "See? I really am worthless at everything I do"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I notice you called yourself an idiot for making that mistake. In construction, how often do measurement errors typically happen? And when your coworkers make similar mistakes, what do you think about them?",
+      "therapist_move": "challenging cognitive distortion"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "It happens sometimes, I guess. But this is different. I should know better by now.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "They're trying to make me feel better but they don't understand how stupid I really am"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "It sounds like you hold yourself to a much higher standard than you might hold others. How long have you been in construction? Have there been times when you've helped fix other people's mistakes without judging them harshly?",
+      "therapist_move": "examining evidence and double standards"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Twenty years. Yeah, I help guys out when they mess up. But that's different.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Maybe it is a little different, but I still should be better than this"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "Help me understand how it's different when you make a mistake versus when your coworkers do. What makes your mistakes more significant or unforgivable?",
+      "therapist_move": "Socratic questioning to examine belief system"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I don't know. Maybe it's not. But I still feel like garbage about it.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Even if they're right, I still feel terrible and that's not going to change"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That feeling is very real and understandable, especially when you're already dealing with the loss of your friend. Sometimes our emotions can be like an alarm system that's gotten too sensitive. What would it be like to treat yourself with the same compassion you show your coworkers?",
+      "therapist_move": "psychoeducation and behavioral experiment suggestion"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I can't just flip a switch and feel different. This is who I am.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "They think it's so easy to just change how you think, but they don't get it"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "You're absolutely right - we can't just flip a switch. These patterns of thinking have been with you for a long time. But small changes are possible, and they can make a difference over time. Would you be willing to come back next week so we can continue working on this together?",
+      "therapist_move": "validating and planning next steps"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess. My girlfriend will want to know how it went anyway.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "I'll come back but nothing's really going to change"
+    }
+  ],
+  "persona_id": "P036",
+  "severity": "severe",
+  "therapist_orientation": "cbt",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0130",
+  "method": "claude_generated"
+}

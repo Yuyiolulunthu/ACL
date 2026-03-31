@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Ian. I'm glad you could make it in today. How are you feeling right now, being here?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I guess. My kid thinks I should be doing this, so here I am. Not really sure what I'm supposed to say or if this will help anything.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "This feels like a waste of time but I promised my kid I'd try"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're here because someone you care about suggested it, and you're feeling uncertain about the whole process. That's completely understandable - many people feel that way when they first come to therapy.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Yeah, my kid's been worried since we moved. Says I'm different, more withdrawn or something. I don't know what they expect me to do about it though.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "At least I can talk about my kid without sounding completely pathetic"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "Your child noticed some changes after the move and that concerned them enough to suggest you come here. It sounds like they really care about you. Can you tell me a bit about what this move has been like for you?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "The move... well, it was supposed to be a fresh start, you know? Better job opportunities. But I don't know anyone here, and everything feels foreign. I keep thinking maybe I made a huge mistake uprooting us like that.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I probably ruined my kid's life by moving us here"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "Moving to a new place, especially when you don't know anyone, can feel really isolating and overwhelming. You mentioned thinking you might have made a mistake - that sounds like you're carrying some heavy feelings about this decision.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Heavy feelings... yeah, that's one way to put it. I lie awake at night going over everything - should I have researched the area more, should I have waited longer, what if I can't make friends here. It just goes round and round in my head until I feel sick.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "This is exactly the kind of overthinking that makes me look weak"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "That circular thinking sounds exhausting, Ian. Those thoughts just spinning around and around, keeping you awake. It makes sense that you'd feel sick from all that mental energy being spent on worry and regret.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Yeah, exhausting is right. And the thing is, I should be handling this better. I'm 56 years old, I've been through plenty of changes before. But this time feels different somehow, like I'm failing at something basic that other people manage just fine.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Everyone else makes friends and adapts easily - what's wrong with me?"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You're being really hard on yourself, Ian. You say you should be handling this better, that you're failing at something basic. But moving to a completely new place at any age is a significant life change. There's no rule book that says you have to adapt on any particular timeline.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Maybe not, but I watch other people and they seem to just... fit in. They make it look easy. Meanwhile, I go to work, come home, and that's about it. My kid's making more of an effort to meet people than I am.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Even my kid is better at this social stuff than I am"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're comparing yourself to others and feeling like you're coming up short. You mentioned that your child is making efforts to meet people - how does that feel for you as a parent, watching them navigate this transition?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Honestly? I'm proud of them, but also kind of... ashamed, I guess. Like I should be setting a better example, but instead I'm the one struggling while they're adapting. Sometimes I wonder if they'd be better off without having to worry about their old man's problems.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "I'm supposed to be the strong one but I'm dragging them down"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "Ian, I hear you saying that you feel ashamed and like you're not setting a good example. But I also hear how much you care about your child and how proud you are of them. That love and pride you feel - that's not something that comes from someone who's a burden.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I don't know... maybe you're right, but it doesn't feel that way. It feels like I'm this weight they have to carry around. And what happens if I never figure this out? What if I'm still stuck like this in six months, a year?",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "What if I never get better and just keep being a disappointment?"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You're projecting into the future and imagining worst-case scenarios. Right now, in this moment, you're here trying to work through these feelings. That's not the action of someone who's giving up - that's someone who cares enough to keep trying.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I suppose... but trying and actually getting anywhere are two different things. I mean, what am I even supposed to do with all this? Talking about it doesn't make the loneliness go away or suddenly give me friends.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "This is just talking in circles - nothing's actually changing"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "You're feeling frustrated because talking about it doesn't immediately solve the loneliness or create instant connections. That makes complete sense. Change often happens slowly, in ways we might not even notice at first. But your willingness to be here, to examine these feelings - that's already something.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess I just expected... I don't know what I expected. Maybe that moving would fix things, give us both a better life. Instead I feel more lost than before, and now I'm dragging you into it too.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Now I'm wasting this therapist's time too - typical"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "Ian, you're not dragging me into anything. I'm here because this is what I chose to do, and I'm grateful you trusted me enough to share what you're going through. As we wrap up today, I want you to know that these feelings you're experiencing - they're valid, and you don't have to carry them alone.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I... thank you for saying that. I'm not sure I believe it yet, but I appreciate you listening. I suppose I'll keep coming back, if nothing else than to keep my kid from worrying. Maybe that's enough for now.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "At least they don't seem to think I'm completely hopeless"
+    }
+  ],
+  "persona_id": "P004",
+  "severity": "moderate",
+  "therapist_orientation": "person_centered",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0088",
+  "method": "claude_generated"
+}

@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Mei. Thank you for coming in today. I know it can be difficult to take this step. How are you feeling right now, being here?",
+      "therapist_move": "empathic opening"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here. That's about all I can say.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 9,
+        "engagement": 4
+      },
+      "internal_thought": "They're going to ask me to talk about feelings and I just don't have the energy"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear that you're here, and that matters. Sometimes just showing up is the hardest part. Can you tell me what brought you to therapy at this point in your life?",
+      "therapist_move": "validation and gentle exploration"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Failed my ASE certification exam. Again. Third time now.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "Here I go again, telling someone else about how I can't do anything right"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds really disappointing and frustrating. Failing an important exam, especially multiple times, can feel overwhelming. What has this experience been like for you emotionally?",
+      "therapist_move": "empathic reflection and affect exploration"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Like everything else I touch. I mess it up eventually.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "Why am I even telling them this? They'll just think I'm making excuses"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I notice you said 'everything I touch, I mess up.' That sounds like a very painful way to see yourself. Can you help me understand what makes you feel that way about yourself?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "It's just true. My marriage fell apart, my kids barely want to see me, and now I can't even pass a stupid test.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "See? Even listing it out proves how much of a failure I am"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You're connecting several difficult experiences - your divorce, challenges with your children, and this exam. When you look at these situations, do you see any other possible explanations besides that you mess everything up?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I don't know what you mean. It all comes back to me not being good enough.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "They're trying to make me see it differently but the pattern is obvious"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I can see how painful that belief is for you. Let's focus on the exam for a moment. You mentioned you have ADHD - have you considered how that might impact studying and test-taking, separate from your worth as a person?",
+      "therapist_move": "psychoeducation and cognitive restructuring"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "That's just another excuse. Other people with ADHD pass tests.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 9,
+        "engagement": 3
+      },
+      "internal_thought": "They're trying to let me off the hook but I know better"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I hear you pushing back on that idea. It sounds like you're very hard on yourself. What would you say to a friend who had ADHD and failed an important exam three times?",
+      "therapist_move": "perspective-taking exercise"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I probably wouldn't have friends in that situation. People get tired of dealing with people like me.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "Even hypothetical friends would abandon me, just like everyone else does"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You said 'people get tired of dealing with people like me.' That suggests you see yourself as a burden. Can you think of any evidence that contradicts that belief?",
+      "therapist_move": "examining evidence against negative beliefs"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "My ex-husband left. My kids choose to stay with him most of the time. That's all the evidence I need.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 4
+      },
+      "internal_thought": "The facts speak for themselves - everyone leaves eventually"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Those are painful experiences. I'm wondering though - are there other possible reasons your children might choose to stay with their father more often? Practical reasons that aren't about you being a burden?",
+      "therapist_move": "exploring alternative explanations"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Maybe... but it still feels like they don't want to be around me.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "I guess there could be other reasons, but the hurt is still the same"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I notice you said 'it feels like they don't want to be around me.' That's an important distinction - between what you feel is happening and what might actually be happening. How do you think we could test whether that feeling matches reality?",
+      "therapist_move": "distinguishing thoughts from facts"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I don't know. Talking to them about it seems pointless.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "Why would I want to confirm what I already know will hurt?"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I understand the fear of having painful conversations. For now, let's think about small steps you might take this week to challenge some of these thoughts we've discussed. What feels manageable to you?",
+      "therapist_move": "behavioral activation planning"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Nothing feels manageable right now.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "They want me to do homework but I can barely get through each day"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "That's okay. Sometimes just getting through each day is enough. Let's plan to meet again next week and continue this conversation. You've shared some really important things with me today, and I appreciate your honesty about how difficult things feel right now.",
+      "therapist_move": "validation and session closure"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "Okay. Same time next week I guess.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Another week of the same thing, but I already committed to coming back"
+    }
+  ],
+  "persona_id": "P049",
+  "severity": "severe",
+  "therapist_orientation": "cbt",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0250",
+  "method": "claude_generated"
+}

@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hi Ian, thank you for coming in today. I'm glad you're here. How are you feeling right now, in this moment?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm... I don't know, honestly. I keep telling myself I should be fine, but I'm not. My wife keeps asking me what's wrong and I just can't explain it to her. It's like there's this weight on my chest that won't go away, and I feel guilty for even being here when I have a family to take care of.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 6,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I shouldn't be complaining when I have so much to be grateful for"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're carrying a lot right now - this weight you're describing, and then the added burden of feeling like you should be able to explain it or handle it differently. That guilt you mentioned about being here... can you tell me more about that?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Well, I have a good job, a wife who loves me, two beautiful kids. People would kill for what I have, you know? But instead of being grateful, I'm sitting here feeling sorry for myself. My friend Jake moved to Portland last month for a job opportunity, and ever since then it's like everything just... fell apart. I know that sounds stupid - grown men aren't supposed to fall apart because their friend moves away.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "I sound pathetic talking about missing my friend like this"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "Ian, I hear you minimizing your feelings, calling them stupid, saying grown men shouldn't feel this way. But losing someone important to us - even when they're not gone forever - that's a real loss. Your feelings about Jake moving away are valid and understandable.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I guess... but it's more than just missing him. Jake was the one person I could really talk to, you know? With my wife, I have to be strong for her and the kids. At work, I have to put on this professional face all day. But with Jake, I could just be myself. Now I feel like I'm just pretending all the time, and I'm not even good at that anymore.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "Even with Jake gone, I was probably just bothering him with my problems anyway"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "So Jake represented something really important - a place where you could be authentic, where you didn't have to perform or be strong for anyone else. And now without that space, you're feeling like you're wearing masks everywhere you go.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Exactly, but here's the thing - I keep thinking maybe I was just fooling myself about our friendship too. Maybe he was just being polite all those years, and now that he's moved away, he's probably relieved he doesn't have to deal with me anymore. I mean, we've texted a few times since he left, but it's not the same. I can tell he's busy building his new life, and I'm just this reminder of what he left behind.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "He's probably happier without me dragging him down with my problems"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I notice how quickly you moved from describing this meaningful friendship to questioning whether it was real at all. What would it mean if Jake genuinely cared about you and your friendship was as important to him as it was to you?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I... I don't know. That's scary to think about, honestly. Because if it was real, then I've lost something really important, and I don't know how to get that back. And if I reach out too much, I'll just be clingy and pathetic. I've already sent him a few texts that he didn't respond to right away, and I kept overthinking it, wondering if I said something wrong.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "I'm already being too needy and pushing him away"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're caught in a really painful place - grieving the loss of this important connection, but also afraid that reaching out will somehow make things worse or confirm your fears about being a burden to people.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "That's it exactly. And it's not just with Jake - I do this with everyone. At work, I'm afraid to speak up in meetings because what if my ideas are stupid? With my wife, I pretend everything's fine because what if she realizes she married someone weak? I keep thinking that if people really knew me, they'd see that I'm not worth their time.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I'm proving their point by even being here - I really am pathetic"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "Ian, I hear how harsh you're being with yourself right now. You're describing yourself as weak, stupid, not worth people's time. I'm wondering - where do you think those thoughts about yourself come from?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I don't know, maybe they're just true? I mean, look at the evidence - I'm 22 years old, married with kids, and I'm falling apart because my friend moved away. That's not normal adult behavior. My dad would never have acted like this. He just handled things, you know? But maybe I'm just not built the same way. Maybe some people are just naturally stronger, and I'm not one of them.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Dad was right - I am too sensitive for the real world"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You mentioned your dad - it sounds like you have some ideas about how he would have handled this differently. Can you tell me more about what you learned from him about dealing with difficult emotions?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Dad was... he was a good man, but he didn't really do emotions, you know? When I was a kid and I'd get upset about something, he'd tell me to toughen up, that life was hard and I needed to learn to deal with it. He meant well, I think, but I learned pretty early that crying or being sad wasn't acceptable. So I got good at stuffing it down, but apparently I'm not good enough at it because here I am, falling apart anyway.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "Even after all these years of trying to be tough, I'm still failing at it"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "It sounds like you learned very early that your feelings weren't welcome or acceptable, and you've been carrying that message with you ever since. And now you're being really hard on yourself for having very human responses to loss and change.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Maybe, but what's the alternative? If I start falling apart every time something goes wrong, how am I supposed to take care of my family? My wife needs me to be stable, my kids need a father they can count on. I can't just... I can't just be a mess. There has to be a way to just push through this and get back to normal, right?",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "There has to be a quick fix - I can't keep feeling like this"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I hear your fear about not being able to take care of your family, and your desire to get back to feeling normal. At the same time, I'm curious about this idea that acknowledging your feelings means you're falling apart or that you can't be dependable.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess... I mean, logically I know that makes sense, but it doesn't feel true. When I'm sitting at home feeling this heavy sadness, watching my wife take care of the kids while I'm zoned out, it feels like I'm already failing them. And the worst part is, I don't even know what I want from this. I can't bring Jake back, I can't change the fact that I'm apparently too sensitive for my own good.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Even talking about it doesn't make it better - nothing will"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "Ian, you've shared so much with me today about this pain you're carrying, and I want you to know that your willingness to be here and talk about these difficult feelings shows a lot of courage. As we wrap up today, I'm wondering what it's been like to put words to some of these experiences.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Honestly? It's been... I don't know, maybe a little helpful to say it out loud, but I still feel just as stuck as when I walked in here. I keep hoping someone will just tell me how to fix this, but I guess it doesn't work that way. I'll probably come back next week because my wife thinks it's a good idea, but I'm not really expecting anything to change. This just feels like who I am now.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Talking doesn't fix anything - I'm just going through the motions"
+    }
+  ],
+  "persona_id": "P008",
+  "severity": "mild",
+  "therapist_orientation": "person_centered",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0244",
+  "method": "claude_generated"
+}

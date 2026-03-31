@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Nadia. I'm glad you decided to come in today. How are you feeling right now?",
+      "therapist_move": "opening assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Tired. Don't know why I'm here.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 1
+      },
+      "internal_thought": "This feels pointless already"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're feeling pretty drained right now, and maybe uncertain about therapy. That's completely understandable. Can you tell me what's been going on recently that brought you here?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Failed my certification exam. Lost my husband. Everything's falling apart.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "Why am I even bothering to explain this"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds like you've been dealing with some really significant losses recently - both professionally and personally. Those are major life changes that would be difficult for anyone. How long ago did these things happen?",
+      "therapist_move": "normalizing and gathering information"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Exam was three months ago. He moved out last month. It's all my fault anyway.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "I ruined everything like I always do"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I notice you said it's all your fault. That sounds like you're placing the entire responsibility for these events on yourself. Can we explore what makes you feel that way about the exam and your separation?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I didn't study hard enough. I was too stressed, couldn't focus. He got sick of dealing with me being... like this.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "See, even I can't stand myself"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're connecting your emotional state to both the exam failure and your relationship ending. When you say 'like this,' what specifically are you referring to? What was going on for you during that time?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Depressed. Barely sleeping. Crying all the time. Who wants to be around that?",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "I'm just a burden to everyone"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "So you were experiencing depression symptoms - sleep problems, frequent crying, difficulty concentrating. These are real symptoms that affect functioning. I'm wondering, do you think it's fair to expect someone with depression to perform at their usual level without support or treatment?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Other people manage. I should be stronger.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "They're trying to make excuses for me but I know better"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "It sounds like you have a belief that you should be able to handle depression without it affecting your performance. Let's examine that - if a friend came to you with the same situation, struggling with depression, failing an exam, and having relationship problems, what would you tell them?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "That's different. They wouldn't be as pathetic as me.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "I'm uniquely broken"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I hear you using the word 'pathetic' to describe yourself. That's a very harsh judgment. What evidence do you have that you're pathetic, and what evidence might contradict that belief?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I can't do anything right. Can't pass a simple exam, can't keep my husband... What's the point?",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 2
+      },
+      "internal_thought": "Everything I touch turns to failure"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Nadia, I can hear how much pain you're in right now. These thoughts about being a failure seem to be cycling through your mind repeatedly. For this week, would you be willing to try keeping a simple thought record when these thoughts come up - just writing down what you're thinking and feeling in those moments?",
+      "therapist_move": "homework assignment"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I guess. Won't change anything though.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Just another thing I'll probably fail at"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I understand you're feeling skeptical about whether anything will help right now. That's actually very common with depression - it makes it hard to believe that change is possible. We'll take this one small step at a time. How does it feel to have talked about some of this today?",
+      "therapist_move": "psychoeducation about depression"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Exhausting. Same problems, just talked about them.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "Nothing's different, I'm still broken"
+    }
+  ],
+  "persona_id": "P020",
+  "severity": "severe",
+  "therapist_orientation": "cbt",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0286",
+  "method": "claude_generated"
+}

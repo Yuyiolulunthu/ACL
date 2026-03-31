@@ -1,0 +1,165 @@
+{
+  "method": "ablation_no_verifier",
+  "generator": "claude",
+  "dialogue_id": "D040",
+  "persona_id": "P037",
+  "severity": "moderate",
+  "turns": [
+    {
+      "turn_id": 1,
+      "therapist_utterance": "Hi Lisa, thank you for coming in today. I know it takes courage to be here. How are you feeling right now, in this moment?",
+      "patient_response": "*looks down at hands, fidgets with sleeves*\n\nCourage? I guess... \n\n*long pause*\n\nI feel like this is pointless. You're just going to ask me how I feel and then tell me things will get better when they won't. Everyone says it takes courage but really I'm just here because my manager said I had to do something about my \"attitude\" or I'd lose my job.\n\n*glances up briefly then looks away*\n\nSo I'm here. But I already know how this goes - you'll pretend to care for an hour then I'll leave and nothing will be different.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 3,
+      "therapist_utterance": "There's no right or wrong thing to say. I'm curious about what brought you here today - what's been happening in your life that made you decide to seek therapy?",
+      "patient_response": "*shifts uncomfortably in chair*\n\nI just told you. My manager basically forced me to come here because apparently I'm bringing down the whole restaurant with my \"negative energy.\" \n\n*voice gets quieter, more bitter*\n\nCustomers have been complaining that I'm rude or whatever. I'm not rude, I just... I don't fake being happy like everyone else. And now they're threatening to fire me if I don't \"get help.\"\n\n*long pause, stares at floor*\n\nSo here I am. Getting help. Because losing my job would just prove what I already know - that I mess up everything I touch. But coming here probably won't save my job anyway. Nothing ever works out.\n\n*mutters*\n\nYou're probably already thinking I'm just another difficult case who doesn't want to be helped.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 5,
+      "therapist_utterance": "It sounds like these financial pressures are weighing heavily on you, and you're also carrying some difficult feelings about being a burden. Can you tell me more about what it's like to feel that way with your boyfriend?",
+      "patient_response": "*looks confused for a moment*\n\nMy boyfriend? I... I didn't mention a boyfriend.\n\n*shifts uncomfortably, voice becomes more defensive*\n\nBut since you brought it up - yeah, I have one. Jake. And you're right, I am a burden to him. He's always trying to cheer me up or fix me, and I just... I can't be what he wants me to be.\n\n*voice gets smaller*\n\nHe deserves someone who isn't broken. Someone who can actually be happy when he does nice things for me. Instead he gets me - this mess who can't even keep customers happy at work.\n\n*picks at fingernails*\n\nHe says he loves me but... he doesn't really know me. The real me. If he did, he'd leave. Everyone does eventually when they figure out how screwed up I really am.\n\n*barely audible*\n\nSometimes I think he'd be better off without me dragging him down.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 7,
+      "therapist_utterance": "I notice you seem very certain about what he's thinking and feeling, even though he's told you otherwise. This pattern of assuming others see you negatively - I wonder if this is something you've experienced before, perhaps earlier in your life?",
+      "patient_response": "*tenses up, crosses arms defensively*\n\nGreat. So now you're saying I'm making it all up? That I'm just... what, imagining things?\n\n*voice gets sharper*\n\nI'm not stupid. I can see it in his eyes when I can't get out of bed, or when I don't laugh at his jokes. He tries to hide it but I know he's getting tired of me. \n\n*looks away*\n\nAnd of course you want to dig into my childhood now. That's what therapists do, right? Blame everything on your parents. Well congratulations - yeah, my dad left when I was twelve and my mom spent most of high school telling me I was just like him. Selfish and difficult.\n\n*voice becomes bitter*\n\nBut that doesn't change the fact that Jake IS getting sick of me. You don't know him. You don't see how he looks at other girls - normal, happy girls who don't ruin everything.\n\n*mutters*\n\nI bet you think if I just \"reframe my thoughts\" everything will magically be better. That's not how real life works.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 9,
+      "therapist_utterance": "So as a child, you learned that needing things made you a burden to people you loved. That must have been a lonely way to grow up - having to suppress your own needs to protect others from what you saw as your impact on them.",
+      "patient_response": "*freezes, eyes well up slightly but quickly looks away*\n\nDon't... don't do that.\n\n*voice shakes with anger and hurt*\n\nDon't act like you understand or feel sorry for me. That just makes it worse.\n\n*wraps arms tighter around self*\n\nYeah, fine. I learned not to need things. Because when I did need things, people left. But you saying it like that - like I'm some tragic victim - that's not helping. It just makes me feel more pathetic.\n\n*voice gets harder*\n\nAnd it doesn't change anything. Knowing WHY I'm screwed up doesn't magically fix me. I'm still going to mess up my relationship. I'm still going to lose my job. Understanding where it comes from just gives me more reasons to hate myself.\n\n*looks directly at therapist for a moment with pain in eyes*\n\nYou think pointing this out is supposed to make me feel better? Now I get to feel bad about ruining Jake's life AND feel bad about being damaged goods from childhood. Great. Two for one special.\n\n*voice drops to whisper*\n\nSome things can't be fixed.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 11,
+      "therapist_utterance": "I'm struck by how quickly you moved to minimize your childhood experience and then turned the criticism back on yourself. It seems like there's a part of you that works very hard to protect others from any negative feelings, even at the cost of your own emotional truth.",
+      "patient_response": "*stiffens, jaw clenches*\n\nStop. Just... stop analyzing me like I'm some kind of lab rat.\n\n*voice becomes cold and distant*\n\nYou're doing exactly what everyone does. You're making this about me being \"selfless\" or whatever, like I'm some kind of martyr. I'm not protecting anyone. I'm just realistic about what I am.\n\n*stands up abruptly, then sits back down, agitated*\n\nAnd don't call it my \"emotional truth.\" That's therapist garbage. The truth is I'm poison to the people around me. That's not me \"minimizing\" - that's just fact.\n\n*voice gets more frantic*\n\nYou want to know what's really happening here? You're trying to make me think I'm some wounded bird who just needs to learn to love herself, right? But what happens when I start believing that crap and then Jake leaves anyway? What happens when I get fired anyway? \n\n*looks directly at therapist with anger*\n\nThen I'll be even more destroyed because I'll have hoped for something better. At least now I know what I am. Your way just sets me up for bigger disappointment.\n\n*voice drops, defeated*\n\nI can't afford to believe I'm worth more than this. It'll kill me when reality proves me wrong again.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 13,
+      "therapist_utterance": "There's something powerful happening right now - you're dismissing your own emotional experience while simultaneously attacking yourself for not measuring up to some standard. What would it be like to just sit with the sadness about feeling like a burden, without having to fix it or judge it?",
+      "patient_response": "*immediately shakes head, looking panicked*\n\nNo. No, I can't... I can't just sit with it. That's not... \n\n*voice becomes tight, almost desperate*\n\nYou don't get it. If I let myself feel how sad I really am about all this, I'll fall apart completely. I'll be even more useless than I already am.\n\n*starts picking at skin around fingernails, drawing a little blood*\n\nAnd what's the point anyway? Feeling sad about being a burden doesn't change the fact that I AM one. It just makes me a self-pitying burden on top of everything else.\n\n*voice cracks slightly*\n\nI have to keep it together. I have to get through my shifts, I have to not completely destroy my relationship... if I just sit there wallowing in how pathetic I am, then what? Jake comes home to me crying on the couch again? My manager has to cover for me because I can't handle taking orders?\n\n*wraps arms around stomach*\n\nThe sadness is... it's too big. It would swallow me whole. At least when I'm angry at myself I'm doing something. When I'm just sad I'm... nothing.\n\n*whispers*\n\nI don't deserve to feel sorry for myself. Other people have real problems.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 15,
+      "therapist_utterance": "That exhaustion you're describing - it sounds like you've been carrying this weight for a very long time. The part of you that says 'just keep pushing through' might be the same part that learned as a child that your needs were too much for others to handle.",
+      "patient_response": "*face crumples for just a second before hardening again*\n\nStop. You're... you're making me feel things I can't handle right now.\n\n*voice becomes shaky but defensive*\n\nYeah, I'm exhausted. So what? Everyone's exhausted. At least other people have something to show for it. I'm exhausted from just... existing badly.\n\n*hunches over, staring at hands*\n\nAnd you keep talking about this \"part of me\" like there's some innocent little kid in here that just needs a hug. There isn't. There's just... this broken thing that ruins everything it touches.\n\n*voice gets more raw*\n\nYou want to know what's really sick? Sometimes I miss being twelve, right after my dad left. Because at least then my mom still thought there was something worth saving. Now even she's given up on me.\n\n*immediately straightens up, angry at herself*\n\nSee? This is exactly what I'm talking about. Now I'm sitting here whining about my childhood like some pathetic... You're making me weak. You're making me think I deserve sympathy when I don't.\n\n*voice drops to whisper*\n\nThe part of me that learned to keep pushing through - that's the only part worth anything. Without that, I'm just... nothing but need and sadness. And nobody wants that.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 17,
+      "therapist_utterance": "I hear your fear that without constantly pushing, you'll become even more of what you most dread - a burden. But I'm wondering if this relentless self-criticism is actually keeping you stuck in the very patterns that make you feel so worthless.",
+      "patient_response": "*face goes white, then red with anger*\n\nOh, so now it's MY fault I'm stuck? Great. Just... perfect.\n\n*voice becomes bitter and sarcastic*\n\nLet me get this straight - I hate myself too much, and THAT'S what's keeping me worthless? So not only am I a burden, but I'm also doing it wrong when I try to fix myself?\n\n*starts rocking slightly*\n\nYou think I CHOOSE to criticize myself? You think I wake up every morning and decide, \"Hey, let me make my life worse by being mean to myself\"? \n\n*voice cracks with frustration*\n\nI criticize myself because it's TRUE. Because someone has to be realistic about what I am. If I don't say it first, everyone else will just think it louder.\n\n*grabs at hair*\n\nAnd now you're telling me that the one thing I thought might help - trying to be better, trying to push myself - that's actually making it worse? So what am I supposed to do? Just... give up completely? Stop trying at all?\n\n*voice becomes panicked*\n\nBecause if pushing through is wrong, and being sad is wrong, and criticizing myself is wrong, then there's literally nothing left. You're basically telling me that everything I do to survive is actually killing me.\n\n*whispers, devastated*\n\nSo I can",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 9,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 19,
+      "therapist_utterance": "You're analyzing that pause like a detective looking for evidence of your own unworthiness. What if that pause had nothing to do with you being a burden? What if he was just thinking about logistics, or his own day, or any number of other things?",
+      "patient_response": "*looks up sharply, eyes flashing with hurt and anger*\n\nAre you serious right now? You think I'm just... making this up? Imagining things?\n\n*voice becomes defensive and raw*\n\nI KNOW what that pause meant. I've heard it a thousand times. It's the pause people make when they realize they're trapped with me and they have to figure out how to get out of it without being mean.\n\n*starts speaking faster, more agitated*\n\nAnd logistics? Really? It takes two seconds to say \"sure, see you at home.\" But it took him ten seconds of dead silence while he figured out how to deal with being stuck with me for another evening.\n\n*voice cracks*\n\nYou're gaslighting me. You're telling me I can't even trust my own perception anymore. Like I'm so broken that I imagine rejection everywhere, right? \n\n*stands up, pacing*\n\nThis is what everyone does. They make me feel crazy for noticing things that are actually happening. \"Oh Lisa, you're being too sensitive.\" \"Oh Lisa, you're reading too much into it.\"\n\n*voice becomes desperate*\n\nI'm not stupid. I know when someone doesn't want to be around me. I've gotten really good at reading it because I HAVE to. It's survival.\n\n*stops pacing, voice drops to a whisper*\n\nBut sure. Let me",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 9,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 21,
+      "therapist_utterance": "Even here, in this space that's meant for you, you're trying to minimize your own needs and make room for imaginary others who deserve it more. This self-erasure you've mastered - it's both a survival strategy and a prison.",
+      "patient_response": "*freezes completely, face going completely blank*\n\nStop it. Just... stop.\n\n*voice becomes very quiet and dangerous*\n\nYou think you're being profound, but you're just... you're just picking me apart. Making me sound like some tragic case study.\n\n*sits back down heavily, staring at the floor*\n\n\"Self-erasure.\" \"Survival strategy.\" You're turning my whole life into therapy speak, like I'm just a collection of symptoms you can diagnose and fix.\n\n*voice gets more bitter*\n\nAnd yeah, maybe I do make room for people who deserve it more. Because they DO deserve it more. That's not some... psychological prison, that's just reality. Other people contribute something. Other people matter.\n\n*looks up with hollow eyes*\n\nYou want to know what's really sick? For like two seconds there, you almost had me believing that maybe... maybe I deserved to take up space. But that's just cruel. Because tomorrow I'm still going to be the same useless person who can't even handle taking dinner orders without falling apart.\n\n*voice becomes flat*\n\nThis whole hour is just going to make it worse. Now I'll go home knowing that even my coping mechanisms are wrong. Even the way I try to stay small and not bother people - that's wrong too.\n\n*whispers*\n\nThere's literally nothing I do right. Even my attempts to",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 9,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 23,
+      "therapist_utterance": "We're coming to the end of our time today. I want you to know that this struggle you're carrying - this deep belief that you're too much and not enough at the same time - it makes sense given what you learned so early about your place in the world. Would you be willing to continue exploring this together?",
+      "patient_response": "*sits in silence for a long moment, staring at the floor*\n\n*voice comes out flat and exhausted*\n\nOf course it \"makes sense\" to you. Everything makes sense when you can just... pathologize it and put it in a neat little box.\n\n*looks up briefly, then away*\n\nYou keep saying things like they're revelations, but they're not. Yeah, I learned early that I was too much. So what? Knowing WHY I'm broken doesn't make me less broken.\n\n*voice gets quieter, more defeated*\n\nAnd you're asking if I want to keep... what? Keep coming here so you can keep pointing out all the ways I'm damaged? Keep getting my hopes up that maybe there's something fixable about me?\n\n*long pause, fidgets with sleeves*\n\nI don't know what you want me to say. That I'll magically start believing I deserve help? That talking about my daddy issues is going to make me stop being a burden on everyone?\n\n*voice becomes barely audible*\n\nBut I... I guess I don't have anything better to do. And maybe... maybe it's better than sitting alone thinking about how tonight Jake's going to realize what a mistake he made.\n\n*stands up abruptly*\n\nSame time next week, right? So you can watch me fall apart some more.\n\n*pauses at the door, doesn't",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 9,
+        "engagement": 4
+      }
+    }
+  ]
+}

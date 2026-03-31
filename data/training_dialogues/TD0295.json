@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, David. Thank you for coming in today. I know it's not always easy to make that first step. How are you feeling right now, being here?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know. Probably shouldn't be here.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 8,
+        "engagement": 1
+      },
+      "internal_thought": "This is pointless and I'm just wasting everyone's time"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like part of you has doubts about being here. That's completely understandable - it takes courage to sit in this chair. What brought you to make the appointment in the first place?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My girlfriend made me. Said I needed help or something.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "Even she thinks there's something wrong with me"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "So your girlfriend cares enough about you to encourage you to seek support. That speaks to how much you matter to her. What do you think she's been noticing that concerns her?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I've been... different lately. More tired. Don't talk much.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "She probably just wants me to get fixed so I stop being such a burden"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You've been feeling more tired and withdrawn. That sounds exhausting to carry. Can you help me understand what 'different' has looked like for you day to day?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Everything feels harder. Work, home, everything. Like I'm dragging weights around.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I shouldn't complain - other people have real problems"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "That image of dragging weights around - that really captures how heavy everything feels right now. When did you first start noticing this weight settling in?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Maybe a few months ago. My buddy Mike moved across the country. We worked together for fifteen years.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "He was probably tired of dealing with me anyway"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "Fifteen years - that's a significant relationship. Losing someone who's been such a constant presence in your daily life, that's a real loss. What did Mike's friendship mean to you?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "He was... the only person who got me. Now he's gone and I'm just... alone again.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 3,
+        "engagement": 4
+      },
+      "internal_thought": "I always end up alone - that's just how it is for people like me"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You're feeling alone again - that word 'again' tells me this isn't the first time you've experienced this kind of loss. It sounds like Mike was someone who truly saw and understood you.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Yeah, well, that's over now. People leave. That's what they do.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Why should I expect anything different - I'm not worth staying for"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "It sounds like losing Mike has reinforced this belief that people inevitably leave. That must feel like confirmation of something painful you've learned before. What does it feel like to carry that expectation?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Safer, I guess. Can't be disappointed if you already know how it ends.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "Better to keep people at distance than get hurt again"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "There's wisdom in protecting yourself from pain. And yet, that protection comes at a cost - it keeps you isolated from the very connections that could bring meaning. That sounds like a lonely place to be.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I'm used to it. Been this way most of my life.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 2
+      },
+      "internal_thought": "This is just who I am - there's no point trying to change it"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "You've learned to survive this way, to get by with this protection. And yet your girlfriend saw something in your pain that moved her to encourage you to seek help. What do you make of her caring?",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "She'll figure out eventually that I'm not worth the trouble. They always do.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "I'm just dragging her down with me - she deserves better"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "You speak about yourself with such harshness, David. As if you've already decided your worth and found yourself lacking. I hear someone who's been hurt deeply and is trying to protect himself from more pain.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Maybe. But talking about it doesn't change anything.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "This is just making me feel worse and nothing's going to be different"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "You're right that talking alone doesn't magically change things. But you showed up today despite believing it won't help. That takes something - even if you can't see it right now. We have more time to explore this together.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I guess I can come back. Not sure what good it'll do though.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "I'll probably just end up disappointing everyone again"
+    }
+  ],
+  "persona_id": "P036",
+  "severity": "severe",
+  "therapist_orientation": "person_centered",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0295",
+  "method": "claude_generated"
+}

@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Keiko. Thank you for coming in today. I'm wondering how you're feeling right now, in this moment, as we begin our session together.",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Honestly? I feel like I'm wasting your time being here. I don't even know why I bothered showing up. My back is killing me, I couldn't sleep last night, and I just feel completely useless. I'm sure you have better things to do than listen to me complain about the same problems over and over again.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 4,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "Why did I even come here? This is just going to be another disappointment"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear you expressing that you feel useless and that you're concerned about wasting my time. It sounds like you're carrying a lot of pain right now - both physical pain in your back and emotional pain. I want you to know that your time here isn't wasted, and I'm genuinely here to listen to whatever you need to share.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "That's what everyone says though, isn't it? 'I'm here to listen.' But then when things get really bad, when I actually need someone, they disappear. My friends stopped calling after I lost my job. My ex couldn't handle my health problems. Even my parents, they try to be supportive but I can see it in their eyes - they're tired of dealing with me too.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Here I go again, opening up to someone who will eventually abandon me"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like you've experienced a lot of disappointment and abandonment from people who were important to you. That must feel incredibly isolating and painful. When you say you can see it in your parents' eyes that they're tired of dealing with you, what do you notice happening inside yourself?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I just... I shut down, you know? I stop talking about how I'm feeling because what's the point? They're already overwhelmed by my problems, and if I keep burdening them with more, they'll just pull away faster. So I pretend everything's fine, but inside I'm drowning. I feel like this huge weight that everyone has to carry, and eventually they're going to drop me.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "Why am I telling her this? She's going to think I'm pathetic"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You're describing this really painful cycle - feeling like a burden, then shutting down to protect others, but ending up feeling even more isolated and like you're drowning inside. That sounds exhausting and so lonely. You mentioned that you pretend everything's fine - what is it like to carry all of that pain by yourself?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "It's suffocating. Every day feels like I'm wearing this mask, pretending to be okay when really I can barely function. The chronic pain makes everything harder - simple tasks feel impossible some days. I used to be capable, I used to manage an entire office, and now I can't even manage my own life. I look at other people my age and they're building careers, getting married, having kids, and I'm... I'm nothing.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "Look at me, comparing myself to everyone else again like a pathetic loser"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You're painting a picture of someone who is struggling tremendously with loss - loss of your physical health, your job, your sense of capability. And when you compare yourself to others and say 'I'm nothing,' I can hear how much pain that brings you. What was it like for you when you were managing that office? What did that role mean to you?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I was good at it, you know? I actually felt useful, like I mattered. People depended on me, and I could handle it all. I felt... competent. Valuable. But then my back got worse and I couldn't sit at a desk for eight hours anymore. I started missing work, making mistakes because I was in so much pain I couldn't focus. Eventually they had to let me go, and I don't blame them. I became unreliable, just like I am with everything else in my life.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "Even when I try to remember the good times, I just end up focusing on how I ruined everything"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I notice something important in what you shared - you described feeling competent and valuable in that role, that people depended on you and you could handle it. Those feelings and that capacity were real. And then chronic pain entered your life and changed everything. It sounds like you're holding yourself responsible for something that was largely beyond your control.",
+      "therapist_move": "gentle reframe"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "But I should have found a way to make it work, shouldn't I? Other people deal with chronic pain and still manage to keep their lives together. I just... gave up too easily. I let everyone down - my boss, my coworkers, my parents who are now supporting me again like I'm some kind of failure who can't take care of herself. I'm 29 years old and I'm living in my childhood bedroom because I can't even support myself anymore.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "She's trying to make me feel better but she doesn't understand how badly I've screwed everything up"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I hear you being incredibly hard on yourself, Keiko. You're comparing yourself to others and concluding that you 'gave up too easily' and that you're a 'failure.' I'm wondering - if a close friend of yours was dealing with chronic pain and lost their job because of it, would you tell them they were a failure? How would you see their situation?",
+      "therapist_move": "gentle challenge"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I... well, I'd probably try to be understanding with them. I'd tell them it wasn't their fault and that chronic pain is really hard to deal with. But that's different - they would deserve compassion. I should be stronger than this. I should be able to push through and figure something out. Instead I just curl up in bed most days and feel sorry for myself while my parents worry about me and probably regret having such a disappointing daughter.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "I can see what she's trying to do but it doesn't apply to me - I really am different, I really am worse"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You would offer compassion to a friend in the same situation, but you feel that you don't deserve that same compassion. You mentioned that they would 'deserve' understanding, but you don't. I'm curious about that word 'deserve' - what makes someone deserving of compassion in your mind?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I don't know... I guess people who try hard, who don't give up, who don't burden everyone around them. People who have something to offer the world. I used to think I had something to offer, but now I'm just this drain on everyone's energy and resources. My parents have to support me, my few remaining friends have to listen to me complain, and what do I give back? Nothing. I'm just taking and taking without contributing anything meaningful.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "The more I talk about this, the more obvious it becomes how worthless I really am"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Keiko, I'm struck by how you see yourself as only taking and not giving anything back. Yet here you are, showing up to this session, being open and honest about your pain, working to understand yourself. That takes courage. And the way you described your compassion for a hypothetical friend - that compassion is something you have to offer, even if you can't see it right now.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "You're being kind, but showing up here and talking isn't really contributing anything meaningful to the world. It's just... more talking about my problems. I keep going in circles with the same thoughts, the same complaints. My back hurts, I'm unemployed, I feel worthless - round and round it goes. I'm not getting better, I'm not making progress. I'm just stuck in this miserable loop and dragging everyone else down with me.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "She's trying to help but I'm beyond help - this is just who I am now"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "You're describing feeling stuck in a loop of the same painful thoughts and feelings. That sense of going in circles can feel so hopeless and exhausting. I want to acknowledge that you're here, in this moment, sharing these deep feelings with me. Even in your pain, you're still reaching out. What would it be like to sit with that for a moment - that despite everything, some part of you is still trying?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess... I guess there is some tiny part of me that keeps dragging me to these appointments, even when I don't want to come. But honestly, I think it's just desperation more than hope. Like when you're drowning and you grab onto anything, even if you know it probably won't save you. I don't really believe things can get better for me. Too much has gone wrong, and I've proven over and over that I can't handle life when it gets difficult.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe she has a point about some part of me trying, but it doesn't matter because I'm fundamentally broken"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "Even if it feels like desperation rather than hope, that part of you that keeps bringing you here is significant. You say you can't handle life when it gets difficult, yet you're here, still breathing, still trying in whatever way you can. As we wrap up today, I'm wondering what it's been like to share these feelings with me today?",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "It's been... I don't know, maybe a little less lonely for an hour? But I'll probably leave here and feel just as hopeless as when I came in. That's how it always goes - I talk about things, maybe feel slightly better for a moment, and then reality sets in again. The pain is still there, I'm still unemployed, I'm still a burden on everyone I care about. Nothing really changes, does it?",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "At least I was honest about how pointless this all feels"
+    }
+  ],
+  "persona_id": "P013",
+  "severity": "mild",
+  "therapist_orientation": "person_centered",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0348",
+  "method": "claude_generated"
+}

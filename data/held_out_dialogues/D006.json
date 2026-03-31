@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Robert. Thank you for coming in today. I know it took some courage to be here. How are you feeling right now, in this moment?",
+      "therapist_move": "establishing rapport"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I guess I'm here because my sister said I should talk to someone. Don't really know what good it'll do though. I've tried talking before and nothing changes.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Here we go again, another person who's going to tell me to just think positive"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you've had some disappointing experiences with trying to get help before. That skepticism makes sense - it's actually quite common for people to feel uncertain about whether therapy will be different. Can you tell me what's been happening that led your sister to suggest you come here?",
+      "therapist_move": "exploring resistance"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My wife left three months ago. Said she couldn't handle my drinking anymore, that I was becoming someone she didn't recognize. The whole family's been treating me like I'm some kind of failure ever since.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "They all see me as the problem, just like Sarah did"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds incredibly painful - losing your marriage and feeling like your family has turned away from you. When you say you were becoming someone your wife didn't recognize, what do you think she was seeing?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I don't know, maybe she was right. Maybe I am just weak. I mean, what kind of man can't handle his problems without drowning them in a bottle? I keep thinking about it over and over, how I let everyone down.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I can't stop replaying every fight, every disappointed look on her face"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I notice you're very hard on yourself, calling yourself weak. These thoughts about letting everyone down seem to play on repeat in your mind. What was it like growing up in your family when someone struggled or made mistakes?",
+      "therapist_move": "exploring childhood patterns"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "My dad wasn't exactly the forgiving type. If you screwed up, you heard about it. Mom would try to smooth things over, but dad always said weakness was something you had to fix yourself or you weren't much of a man.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I can see where this is going - blame it all on my childhood. But knowing why doesn't change anything"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "So you learned early that struggling meant you were weak, and that weakness was something shameful that you had to handle alone. I'm wondering if that voice - your father's voice - might be part of what's making this separation so devastating. Not just losing Sarah, but hearing that old message about your worth.",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I suppose that makes sense in theory. But knowing where it comes from doesn't change the fact that I did mess up. I did drive her away. Sarah didn't leave because of my father - she left because I couldn't get my act together.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "They want to make excuses for me, but I know what I did wrong"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You're holding yourself completely responsible, and I hear how much pain that brings you. It's interesting though - you say you 'couldn't get your act together,' using almost the same language your father might have used. What would it mean to you if some of this wasn't entirely your fault?",
+      "therapist_move": "examining defense mechanisms"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I don't know. It would be nice to think that, I guess, but it feels like making excuses. If I start believing it's not all my fault, what if I just keep making the same mistakes? What if I hurt someone else the way I hurt Sarah?",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "I can't risk hurting anyone else like I hurt her"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "So there's a part of you that believes the self-blame actually protects you - and others - from future harm. That carrying all this guilt and shame is somehow necessary for you to be a good person. Does that capture what you're feeling?",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Yeah, that's exactly it. If I stop beating myself up, if I stop feeling terrible about what I did, then what's to stop me from doing it again? The guilt is the only thing keeping me honest.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 7
+      },
+      "internal_thought": "At least someone understands why I can't just let myself off the hook"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "That makes so much sense, Robert. The guilt feels like your moral compass, the thing that makes you different from someone who would hurt others without caring. But I'm curious - how well is this strategy working for you? Is the constant self-punishment actually helping you become the person you want to be?",
+      "therapist_move": "working with resistance"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Well, no, I guess it's not working. I'm still drinking, still avoiding my family, still alone. But I don't know what else to do. If I'm not supposed to feel guilty, then what am I supposed to feel? How do I know I'm not just becoming one of those people who doesn't care about anyone?",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I'm scared of what I might become if I stop hating myself"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That fear of becoming someone who doesn't care - that tells me how much you actually do care. The fact that you're terrified of hurting others shows your conscience is very much alive. What if there was a way to care deeply about not hurting others without destroying yourself in the process?",
+      "therapist_move": "exploring unconscious motivations"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I want to believe that's possible, but it sounds too good to be true. People like me don't get second chances. Sarah's not coming back, my kids barely talk to me, and I can't blame them. Some things you just can't undo.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Why would anyone give me another chance when I wouldn't give myself one?"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "You're right that some things can't be undone. The pain you've caused, the trust that's been broken - those are real. But I'm hearing something else too. You keep saying 'people like me' don't deserve second chances. I'm wondering who taught you that some people are beyond redemption.",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "My dad, probably. He never got a second chance with us kids after mom died. Just kept drinking and pushing everyone away until he died alone. Maybe that's just how it goes for men in my family.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I'm following the same path he did, and I can't seem to stop myself"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "So there's this family legacy you're carrying - that men like your father, like you, are destined to end up alone. That's a heavy burden to bear, Robert. But you're here today, which is something your father never did. That might be small, but it's different. What do you make of that?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I don't know if it matters much. Being here doesn't change what I've already done, and I'm not sure it'll change what I do next. But I guess... I guess at least I'm trying something he never tried. Even if it probably won't work.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "Maybe there's a tiny chance this could help, but I don't want to get my hopes up"
+    }
+  ],
+  "persona_id": "P022",
+  "severity": "moderate",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "D006",
+  "method": "claude_generated"
+}

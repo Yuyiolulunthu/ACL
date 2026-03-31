@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hi Nadia, thank you for coming in today. I'm glad you're here. How are you feeling right now, in this moment?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here. That's about it.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 1
+      },
+      "internal_thought": "I shouldn't have come. This won't help anything."
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like just being here took some effort today. I can hear that things feel really difficult right now.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Everything's difficult. I don't know why I'm bothering you with this.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 2
+      },
+      "internal_thought": "They probably think I'm pathetic. I'm wasting their time."
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "You're not bothering me at all, Nadia. This is exactly what I'm here for. Can you tell me a little about what's been making everything feel so difficult lately?",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "My friend... she moved. But that's stupid to be upset about.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "Adults shouldn't fall apart over a friend moving. I'm being ridiculous."
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "It doesn't sound stupid at all. Losing someone important to us can be incredibly painful. It sounds like this friend meant a lot to you.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "She was... she was the only one who really knew me. Now she's gone and I'm just... empty.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 4
+      },
+      "internal_thought": "I shouldn't be saying this. They'll think I'm pathetic for having only one real friend."
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "That emptiness you're describing... that sounds so painful. When someone who truly knows us isn't there anymore, it can feel like we've lost a part of ourselves.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I don't know how to... I can't talk to my husband about this. He wouldn't understand.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "He'd just tell me to get over it. He doesn't get why I need friends when I have family."
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "It sounds like you feel pretty alone in this grief. Like there's no one else who would understand what you're going through right now.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Yeah. And maybe that's how it should be. I'm too needy anyway.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "Normal people don't need friends this much. There's something wrong with me."
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "Nadia, needing connection and friendship isn't being too needy - it's being human. We all need people who truly see and understand us.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "That's what everyone says, but... I don't think that's true for me. I just mess things up.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "They're just being nice. If they really knew me, they'd understand why people leave."
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I hear you saying that you mess things up. That sounds like such a heavy burden to carry - this belief about yourself.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "It's not a belief, it's just... true. People always leave eventually. Even Sarah left.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "I drove her away somehow. I always do this. I'm too much for people."
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Sarah moved away for reasons that had nothing to do with you, but it sounds like her leaving feels like proof of something you already believed about yourself.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I keep thinking... if I was a better friend, maybe she would have stayed. Or at least tried harder to keep in touch.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "I go over this same thought pattern every day. What did I do wrong? What could I have done differently?"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're going over and over this, trying to find what you did wrong. That must be exhausting, carrying that weight of responsibility for her decision to move.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I am tired. But I can't stop thinking about it.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 2
+      },
+      "internal_thought": "My brain won't shut up about this. I'm so tired but I can't stop the thoughts."
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "That exhaustion from your mind constantly working through this... I can really feel that. As we wrap up today, what feels most important for you to remember from our conversation?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I don't know. Nothing really changes, does it?",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 1
+      },
+      "internal_thought": "This is pointless. I'll just go home and feel the same way. Nothing helps."
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "Right now it feels like nothing can change, and I hear how hopeless that feels. Would you be willing to come back next week? Even if it doesn't feel like it helps right now?",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I guess. I don't have anything else to do anyway.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 1
+      },
+      "internal_thought": "Why not? It's not like my schedule matters. Nothing I do matters."
+    }
+  ],
+  "persona_id": "P007",
+  "severity": "severe",
+  "therapist_orientation": "person_centered",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0240",
+  "method": "claude_generated"
+}

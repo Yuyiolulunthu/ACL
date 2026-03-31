@@ -1,0 +1,165 @@
+{
+  "method": "ablation_random",
+  "generator": "claude",
+  "dialogue_id": "D019",
+  "persona_id": "P044",
+  "severity": "mild",
+  "turns": [
+    {
+      "turn_id": 1,
+      "therapist_utterance": "Good afternoon, Victor. I'm glad you could make it today. How are you feeling about being here?",
+      "patient_response": "I don't know. I'm here, I guess.",
+      "strategy_selected": "minimal_response",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 4,
+        "defensiveness": 5,
+        "engagement": 6
+      }
+    },
+    {
+      "turn_id": 3,
+      "therapist_utterance": "I hear that you're here because your wife encouraged you to come, and there's some uncertainty about whether this will help. That's completely understandable. Can you tell me what's been going on that led to this conversation with your wife?",
+      "patient_response": "*shifts uncomfortably in chair*\n\nShe says I've been... different lately. More withdrawn, I guess. Not talking much when I get home from work. *pauses* She thinks talking to someone will fix it, but... I don't know. I've tried stuff before and nothing really changes. I just end up disappointing people.\n\n*looks down*\n\nShe's probably just tired of dealing with me being like this. Can't really blame her for that.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 4,
+        "defensiveness": 4,
+        "engagement": 6
+      }
+    },
+    {
+      "turn_id": 5,
+      "therapist_utterance": "It sounds like this move has been quite difficult for you, and you're wondering if what you're experiencing now is revealing something fundamental about yourself. When you mention 'pretending to be okay' back home, what was that like for you?",
+      "patient_response": "*fidgets with hands, looks away*\n\nI... I don't really want to get into all that. It's not that important anyway.\n\n*shifts topic defensively*\n\nLook, the move was just stressful for everyone, you know? New job, new place... that's normal stuff. People deal with way worse than that all the time. I should probably just... I don't know, maybe I need more sleep or something. \n\n*glances at the clock*\n\nMy wife thinks talking helps, but I've never been much of a talker. Even back home I was pretty quiet most of the time.",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 4,
+        "defensiveness": 4,
+        "engagement": 6
+      }
+    },
+    {
+      "turn_id": 7,
+      "therapist_utterance": "You speak about yourself quite harshly, Victor. I'm curious about this pattern of 'playing a role' that you mentioned. Has this feeling of going through the motions been present in other areas of your life, perhaps even before the move?",
+      "patient_response": "*stares at hands, voice gets quieter*\n\nI keep thinking about this thing that happened at work last week. This customer got really upset about something - wasn't even my fault, but I just... I froze up. Couldn't handle it. Had to get my manager to deal with it.\n\n*shakes head*\n\nI keep going over it in my head. What I should have said. How I should have handled it better. A normal person would have just... dealt with it, you know? But I just stood there like an idiot.\n\n*pauses, then continues in the same defeated tone*\n\nAnd then I think about how disappointed my manager looked. How the other employees probably think I can't do my job. I should have been stronger. Should have known what to say. I keep playing it over and over... what I could have done differently.\n\n*looks up briefly, then back down*\n\nBut even if I figure out what I should have said, it doesn't matter now, does it? It's done. And next time something like that happens, I'll probably freeze up again anyway.",
+      "strategy_selected": "rumination",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 4,
+        "defensiveness": 4,
+        "engagement": 6
+      }
+    },
+    {
+      "turn_id": 9,
+      "therapist_utterance": "This idea that people would find you 'not worth their time' if they knew the real you - that's a powerful belief. I wonder where this might have originated. Can you think back to earlier relationships where you might have learned that showing your authentic self wasn't safe or welcome?",
+      "patient_response": "*shifts uncomfortably, wraps arms around self*\n\nI... I don't really know. I mean, my family was fine. Normal, I guess.\n\n*pauses, then voice gets more strained*\n\nBut I keep thinking about this one time in high school. There was this group project, and I was supposed to present our findings. I'd practiced it over and over at home, knew exactly what I was going to say. But when I got up there, I just... couldn't get the words out right. Started stumbling over everything.\n\n*rubs forehead*\n\nThe whole class was just staring at me. Some kids started laughing. And I keep thinking - if I had just practiced more, if I had been better prepared, if I hadn't been so weak... maybe they wouldn't have looked at me like I was pathetic.\n\n*voice gets quieter*\n\nI should have been stronger. Should have handled it better. I replay that moment all the time - what I should have said, how I should have stood, how I could have saved face. But I just stood there and made a fool of myself instead.\n\n*looks down*\n\nAnd now I'm doing the same thing at work. Same pattern. I never learn, do I? Just keep making the same mistakes, being the same disappointment...",
+      "strategy_selected": "rumination",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 4,
+        "defensiveness": 4,
+        "engagement": 6
+      }
+    },
+    {
+      "turn_id": 11,
+      "therapist_utterance": "That sounds like it was a very frightening environment for a child. Learning to make yourself small and not have needs was a survival strategy. I'm wondering how this might connect to what you mentioned earlier about PTSD - has there been trauma beyond your childhood experiences?",
+      "patient_response": "*tenses up, shakes head quickly*\n\nI... I don't think I mentioned PTSD. You must be thinking of someone else.\n\n*fidgets nervously*\n\nAnd it wasn't... it wasn't that bad. I mean, everyone has embarrassing moments in school, right? I'm probably just making it sound worse than it was.\n\n*falls back into the repetitive pattern*\n\nBut I keep thinking about that presentation. How red my face got. How my voice cracked. If I had just been more confident, if I had prepared better... maybe things would be different now. Maybe I wouldn't freeze up at work all the time.\n\n*rubs temples*\n\nI go over it again and again - what I should have done, how I should have handled it. But it doesn't matter because I can't go back and fix it. And even if I could, I'd probably mess it up again anyway. That's just who I am.\n\n*looks down*\n\nI shouldn't be complaining about this stuff. Other people have real problems. I'm just... weak. Can't handle normal life things that everyone else manages just fine.",
+      "strategy_selected": "rumination",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 4,
+        "defensiveness": 4,
+        "engagement": 6
+      }
+    },
+    {
+      "turn_id": 13,
+      "therapist_utterance": "You've carried a tremendous burden, Victor - from childhood trauma to military experiences. I notice how you seem to protect others from your pain, perhaps the same way you protected your family from your father's anger. But in doing so, you may also be protecting yourself from truly connecting. What might it feel like to let Sarah see more of your struggles?",
+      "patient_response": "*stiffens, looks alarmed*\n\nWait, what? I... I never said anything about the military or my father. You're... you're mixing me up with someone else.\n\n*voice gets defensive and shaky*\n\nI don't know what you're talking about. My dad was fine. We were a normal family. And I never served anywhere.\n\n*starts to panic slightly*\n\nAre you... are you even listening to me? Or are you just seeing what you want to see? Maybe Sarah was right - maybe therapists just have these... these templates they try to fit everyone into.\n\n*wraps arms tighter around self*\n\nAnd about Sarah... if she saw more of my struggles, she'd realize what I already know. That I'm just... broken. That I can't handle simple things that everyone else manages fine. She already has to deal with enough - new job, new city, everything being different.\n\n*voice gets quieter and more defeated*\n\nShe'd see how pathetic I really am. How I freeze up at work, how I replay the same stupid moments over and over in my head. She'd realize she deserves better than someone who falls apart over a customer complaint.\n\n*looks up with worry*\n\nAre you sure you have the right file? Because I think there's been some kind of mistake...",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 4,
+        "defensiveness": 6,
+        "engagement": 6
+      }
+    },
+    {
+      "turn_id": 15,
+      "therapist_utterance": "So there's this protective wall you've built - it keeps you safe from rejection, but it also keeps you isolated. I'm curious about what's happening between us right now. You're sharing quite openly with me, yet you seem convinced that showing yourself authentically will drive people away. What do you make of this contradiction?",
+      "patient_response": "*looks confused and a bit defensive*\n\nI... what do you mean contradiction? I'm not really sharing that much. Just complaining about stupid work stuff and old embarrassing memories. That's not... that's not really being open, is it?\n\n*shifts uncomfortably*\n\nAnd you're paid to listen to this. It's your job. That's different than... than real relationships where people actually have a choice about whether they want to deal with someone's problems.\n\n*voice gets quieter, more uncertain*\n\nI mean... I guess maybe I am talking more than I usually do. But that's probably just because you keep asking questions. I don't really know what else to do except answer them.\n\n*pauses, looks troubled*\n\nSarah doesn't ask these kinds of questions. She just... she talks about her day, her work, normal stuff. And I listen. That's safer. If I started dumping all this... this pathetic stuff on her like I'm doing with you, she'd get tired of it real quick.\n\n*looks down*\n\nYou're probably already tired of it too, honestly. Just too professional to show it. But at least you're getting paid to pretend to care. Sarah wouldn't even have that reason to stick around.\n\n*voice becomes more defeated*\n\nMaybe... maybe I should try to talk to her more? But I already know how that ends. I'll just burden",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 4,
+        "defensiveness": 8,
+        "engagement": 6
+      }
+    },
+    {
+      "turn_id": 17,
+      "therapist_utterance": "You're anticipating that I'll abandon you when you don't meet some expectation of progress. This sounds very similar to what you experienced as a child - having to be 'good' to avoid your father's anger, and what you fear with Sarah now. Do you see this pattern of expecting abandonment when you're not performing well enough?",
+      "patient_response": "*looks up sharply, confusion mixed with frustration*\n\nMy father wasn't... I keep telling you, you have me confused with someone else. My dad was fine. We didn't have those kinds of problems.\n\n*voice gets tighter*\n\nAnd I'm not expecting you to abandon me. I just... I know how these things work. Eventually people get tired of hearing the same complaints over and over. It's not about performing or being good enough, it's just... reality.\n\n*fidgets with hands*\n\nAt work, when I mess up, my manager gets frustrated. That's normal. When I can't handle simple customer interactions, of course people notice. That's not some... some pattern from childhood, that's just me failing at basic adult responsibilities.\n\n*voice becomes more strained*\n\nAnd with Sarah... I'm not worried about her leaving because I'm not \"performing well.\" I'm worried because I'm genuinely not good enough for her. She's smart, ambitious, has her whole life figured out. And I'm just... this.\n\n*gestures vaguely at self*\n\nI can't even handle a retail job without falling apart. That's not about expecting abandonment, that's about recognizing reality. People leave when the other person becomes too much work. And I'm definitely too much work.\n\n*looks down*\n\nSo no, I don't see some pattern. I just see...",
+      "strategy_selected": "emotional_expression",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 4,
+        "defensiveness": 8,
+        "engagement": 6
+      }
+    },
+    {
+      "turn_id": 19,
+      "therapist_utterance": "I hear you saying that insight alone doesn't heal the deep wounds you carry. That makes complete sense - these patterns developed over years of necessary survival. The fact that you can recognize them is actually significant, even if it doesn't feel like enough right now. How has it been for you to share these things today?",
+      "patient_response": "*looks up with a mix of exhaustion and confusion*\n\nI... I don't know what you mean about wounds or patterns. I keep telling you, you have the wrong person or file or something.\n\n*voice gets quieter, more tired*\n\nBut sharing this stuff... it's just... it's exhausting. And kind of pointless? Like, what's the point of talking about how I mess up at work or replay embarrassing moments? It doesn't change anything. I'm still going to go home and lie awake thinking about that customer who got annoyed with me yesterday.\n\n*rubs face with hands*\n\nAnd now I feel... I don't know. Guilty? Like I've just dumped all this negativity on you for an hour. You probably have other patients who actually have real problems, and here I am whining about presentation anxiety from years ago.\n\n*voice becomes more defeated*\n\nSarah's going to ask how therapy went, and what am I supposed to say? That I spent an hour complaining about the same stupid things that go through my head every day anyway? She's going to think this is a waste of money.\n\n*looks down*\n\nMaybe it is. Maybe I should just... try harder to handle things on my own. Other people don't need therapy to deal with work stress and social anxiety. They just... cope.\n\n*sits back in chair, looking drained*\n\nI",
+      "strategy_selected": "emotional_expression",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 4,
+        "defensiveness": 8,
+        "engagement": 6
+      }
+    },
+    {
+      "turn_id": 21,
+      "therapist_utterance": "You mentioned feeling some relief, even if it's mixed with self-criticism. That small opening matters, Victor. As we wrap up today, I'm thinking about how we might continue exploring these patterns while being mindful of your fear of being too much for people. What would you like to focus on when we meet next week?",
+      "patient_response": "*looks confused and slightly frustrated*\n\nRelief? I... I don't think I said that. I said it was exhausting and pointless. That's not really the same thing, is it?\n\n*shifts uncomfortably*\n\nAnd I still don't understand what you mean about patterns. You keep saying that like there's some bigger picture here, but I just... I just have problems handling normal adult stuff. That's not a pattern, that's just... inadequacy.\n\n*voice gets quieter, more uncertain*\n\nNext week... I don't know. I mean, Sarah already paid for these sessions, so I guess I should come back. But I don't really know what there is to focus on. More complaining about work? More ways I disappoint people?\n\n*looks down*\n\nMaybe... maybe we could talk about how to just... get through things better? Like, how do normal people handle criticism at work without replaying it for days? How do they not freeze up during simple conversations?\n\n*voice becomes more defeated*\n\nThough I guess if there were easy answers to that, everyone would know them already. And I'd probably just mess up trying to implement them anyway.\n\n*pauses, then looks up briefly*\n\nYou really think there's a point to continuing this? Because I don't want to waste your time if I'm just going to be... well, this... every week.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 4,
+        "defensiveness": 8,
+        "engagement": 6
+      }
+    },
+    {
+      "turn_id": 23,
+      "therapist_utterance": "I appreciate your care for Sarah, though I also notice how you frame helping yourself primarily in terms of not burdening others. We'll definitely explore your relationship dynamics, and perhaps also look at what it might mean to value your own healing, not just for others but for yourself. I'll see you next week, Victor.",
+      "patient_response": "*looks down, voice quiet and tired*\n\nI don't know.\n\n*pause*\n\nFine.",
+      "strategy_selected": "minimal_response",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 4,
+        "defensiveness": 10,
+        "engagement": 6
+      }
+    }
+  ]
+}

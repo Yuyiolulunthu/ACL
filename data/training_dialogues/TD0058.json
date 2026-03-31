@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hi Erik, I'm glad you could make it today. How are you feeling right now as we start our session?",
+      "therapist_move": "opening check-in"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm okay, I guess. Just tired, like always.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I shouldn't have come here today"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I notice you mentioned being tired - that seems to be something you're experiencing a lot. Can you tell me more about what your energy has been like lately?",
+      "therapist_move": "exploring symptoms"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "It's just constant exhaustion. Even when I sleep, I wake up feeling drained. I keep thinking it's because I'm just weak - other people handle stress better than I do. My parents are always commenting on how I sleep too much.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "I'm too weak to cope with basic life"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds really difficult to feel that exhausted and then also have the added burden of judging yourself as weak. Depression often affects our energy levels in significant ways. What's been going through your mind about your situation lately?",
+      "therapist_move": "normalizing and identifying automatic thoughts"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I keep thinking about how pointless everything feels. Like, why am I even in graduate school? Even if I finish, it's not like I'll amount to anything meaningful. I just keep going through the motions because that's what's expected.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "Nothing ever changes no matter what I do"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "That sense of pointlessness sounds overwhelming. When you think 'I won't amount to anything meaningful,' what evidence comes to mind that supports that belief? And what evidence might contradict it?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I don't know, I mean, look at me. I'm 22 and still living with my parents, barely keeping up with my classes. Everyone else seems to have their life together. I guess... I don't know, maybe getting into graduate school was something, but that was probably just luck or they felt sorry for me.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "People only tolerate me out of obligation"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I'm hearing you discount your achievement of getting into graduate school as luck or pity. What would you say to a friend who got accepted to graduate school - would you tell them it was just luck?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "That's different though. If it were someone else, they probably actually deserved it. But therapy questions like this... I've heard them before, and honestly, they don't really change how I feel about myself. It's like you're trying to trick me into thinking differently, but the reality is still the same.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "They don't really understand what I'm going through"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I appreciate your honesty about feeling resistant to these questions. It's not about tricking you - it's about exploring whether the way you're interpreting situations might be contributing to your distress. What would it mean if you considered that your thoughts about yourself might not be completely accurate?",
+      "therapist_move": "addressing resistance and cognitive restructuring"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I guess it would be nice if that were true, but it feels scary too. If I let myself believe I might be worth something and then I'm wrong... that would hurt even more. Sometimes I feel like maybe there's a tiny chance things could be different, but then reality hits and I remember how things always go for me.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 4,
+        "defensiveness": 6,
+        "engagement": 7
+      },
+      "internal_thought": "If something good happens, it won't last"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "That fear of hoping and being disappointed makes a lot of sense. It sounds like you've learned to protect yourself by expecting the worst. Can we explore what 'how things always go' means for you? What patterns are you noticing?",
+      "therapist_move": "exploring behavioral patterns"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Well, like with relationships. I had this girlfriend last year, and I kept waiting for her to realize she could do better. I was always analyzing every text, every interaction, looking for signs she was losing interest. And eventually she did break up with me, so I was right. It just proves that when I care about something, it gets taken away.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I don't deserve good things"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "It sounds like you were in a lot of distress during that relationship, constantly watching for signs of rejection. I wonder if that anxiety and those behaviors might have affected the relationship dynamics. What do you think she might have experienced with you checking and analyzing everything?",
+      "therapist_move": "exploring behavioral consequences"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I... she did say I was being clingy and insecure near the end. But that's just because I could sense something was wrong. I mean, maybe I was being too much, but that just proves my point - I am too much, I am unlovable. I can't even bring up my needs without pushing people away.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 5
+      },
+      "internal_thought": "If I express my needs, I'll be rejected"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I can hear how much pain you're in about this. Let's think about this differently - what if your behaviors came from anxiety rather than being evidence of your worth? Many people struggle with relationship anxiety. What might be some small steps to test out different ways of connecting with others?",
+      "therapist_move": "behavioral activation suggestions"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I don't know if I want to risk it again. What's the point of trying different approaches when the outcome will probably be the same? I'd rather just avoid getting close to anyone. At least then I won't get hurt again.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "I should just keep quiet and not bother anyone"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That protective strategy of avoiding closeness makes sense given how much pain you've experienced. As we wrap up today, I'm wondering if you might be willing to just notice when those 'what's the point' thoughts come up this week, without having to change them yet. Just observing them as thoughts rather than facts. How does that feel as a starting place?",
+      "therapist_move": "homework assignment and closing"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I suppose I could try to notice them, but I don't think it will make much difference. These thoughts feel pretty accurate to me. I guess I can come back next week and tell you that nothing changed, if that's what you want to hear.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Nothing ever changes no matter what I do"
+    }
+  ],
+  "persona_id": "P018",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0058",
+  "method": "claude_generated"
+}

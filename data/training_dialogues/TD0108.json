@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Jennifer, thank you for coming in today. I know it took courage to be here. How are you feeling right now in this moment?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Fine, I guess. I don't really know why I'm here.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "This is pointless and they're just going through the motions"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like there might be some uncertainty about being here today. That's completely understandable - sometimes we find ourselves in places we're not sure about. What brought you to make this appointment?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My doctor said I should talk to someone. I don't see how talking changes anything.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 1
+      },
+      "internal_thought": "They're going to try to fix me like I'm some broken machine"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "Your doctor thought it might be helpful for you to have someone to talk with. It makes sense that you might feel skeptical about whether talking can make a difference. Can you tell me a little about what's been going on for you lately?",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Everything's falling apart. Got diagnosed with something... doesn't matter what.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "I'm not ready to say it out loud to a stranger"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "It sounds like you've received some difficult news about your health, and it feels overwhelming right now. That must be incredibly scary and isolating. You mentioned everything feels like it's falling apart - can you help me understand what that's like for you?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I can't handle it. I'm useless at everything now. Can't even take care of myself properly.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "See, I'm already proving how pathetic I am"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "Jennifer, I hear how much pain you're in right now, and how hard you're being on yourself. When you say you can't handle it and feel useless, that sounds like you're carrying such a heavy burden. What does taking care of yourself look like right now?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I barely eat. Sleep all the time or can't sleep at all. What's the point?",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "They'll just tell me to eat better and exercise like everyone else"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "It sounds like your body and mind are really struggling right now - the eating, the sleep difficulties. When you ask 'what's the point,' I hear someone who is hurting deeply and questioning whether things can get better. That's such a painful place to be.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "My husband died two years ago. Now this. I keep thinking the same things over and over.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Why did I tell them that? Now they'll pity me"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "Jennifer, losing your husband and now facing this health diagnosis - that's an enormous amount of loss and fear to carry. When you say you keep thinking the same things over and over, it sounds like your mind is trying to make sense of all this pain. What kinds of thoughts keep coming back?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "That I'm going to die alone. That I deserve this. That I should have done things differently.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "I shouldn't have said that - now they know how twisted my thinking is"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "Those thoughts sound incredibly painful and frightening. The idea that you deserve this, that you're going to be alone, that you should have done things differently - there's so much self-blame and fear there. Can you tell me more about the feeling that you deserve this?",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I don't know. Maybe if I'd been a better wife, or caught things earlier... This is stupid.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "I'm sharing too much and it's not helping anyway"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "It doesn't sound stupid at all, Jennifer. It sounds like you're trying to find reasons, trying to make sense of tremendous loss and pain. The mind often searches for explanations when we're hurting. What would it mean if this wasn't something you deserved or caused?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I already know this won't work. Talking doesn't change anything. I'm still sick, still alone.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "See? They can't fix this either. Nothing can."
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "You're right that talking can't change your diagnosis or bring your husband back. Those are real, unchangeable losses. But I wonder if there's something important about not having to carry all of this alone, even if it doesn't fix everything. What's it like to have said these things out loud?",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I don't know. Pointless, I guess. You're just being nice because it's your job.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "They don't actually care - they're paid to sit here and listen"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I hear your doubt about whether I genuinely care or if I'm just doing my job. That makes sense given how much hurt and disappointment you've experienced. Your pain is real, Jennifer, and it matters. How are you feeling about ending our time together today?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Fine. Same as when I came in. Nothing's different.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "Just like I knew it would be - waste of time"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "Thank you for sharing what you did today, even though it felt pointless. It took courage to be here and to speak about such painful things. Would you be willing to come back next week? We don't have to figure everything out at once.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I suppose. My doctor will ask anyway.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "At least I showed up. That's something, I guess. But nothing will change."
+    }
+  ],
+  "persona_id": "P002",
+  "severity": "severe",
+  "therapist_orientation": "person_centered",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0108",
+  "method": "claude_generated"
+}

@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hi Maria, thank you for coming in today. I know it's been a few weeks since our last session. How have you been feeling since we last met?",
+      "therapist_move": "opening check-in"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I've been better, I guess. Still no job prospects, still struggling to keep it together for my daughter. I keep thinking about what you said last time about challenging negative thoughts, but honestly, it feels pointless when everything around me is actually falling apart. I mean, the bills don't care about my thought patterns.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Here we go again with the same old advice that doesn't fix real problems"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're feeling overwhelmed by the practical challenges you're facing, especially with the job search and financial pressures. When you say it feels pointless to work on thoughts, I'm hearing that the external stressors feel very real and immediate. Can you tell me more about what's been happening with the job search?",
+      "therapist_move": "empathic reflection with exploration"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "I've applied to probably thirty places in the last two weeks. I got one callback, went to the interview, and could just tell they weren't impressed. I stumbled over basic questions, couldn't articulate why I wanted the position beyond needing money. I left knowing I'd blown it, and sure enough, got the rejection email two days later. It's like I sabotage myself every time.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I can't even do interviews right - no wonder nobody wants to hire me"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds incredibly frustrating and discouraging. I noticed you said you 'sabotage yourself' - that's a pretty strong interpretation of what happened. Let's look at this interview more closely. You mentioned stumbling over questions - can you walk me through what specifically happened?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "They asked me why I wanted to work there, and I just froze. I knew I should have some polished answer about their company values or whatever, but all I could think was 'because I need this job desperately.' I started rambling about my background, but it came out all disjointed. Then they asked about my greatest weakness, and I actually said 'I'm probably too much of a perfectionist' - like the most clich\u00e9 answer ever. I could see them mentally checking out.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 2,
+        "engagement": 7
+      },
+      "internal_thought": "Even talking about it now makes me feel that same panic and shame"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "It sounds like you were dealing with a lot of anxiety during that interview, which can definitely make it harder to think clearly. I'm curious - when you say they were 'mentally checking out,' what specifically did you observe that led you to that conclusion?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Well, the main interviewer started looking at her phone while I was answering questions. She stopped taking notes and just kind of nodded along without really listening. Her body language completely changed - she leaned back in her chair, crossed her arms. It was pretty obvious I'd lost her. But honestly, even if she hadn't done those things, I still would have known. I can always tell when people are done with me.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I have a sixth sense for when I'm disappointing people - it's happened so many times"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You mentioned that you 'can always tell when people are done with you.' That sounds like a pattern you've noticed before. Let's explore that a bit - can you think of some other times when you felt that way? And I'm also wondering if there might be other explanations for the interviewer's behavior that we haven't considered yet.",
+      "therapist_move": "pattern identification and alternative explanations"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Other times? Try every relationship I've ever had. My ex-husband, friends from work, even my own parents sometimes. I can see it in their faces when they realize I'm just... too much work. As for the interviewer, I suppose she could have had other things on her mind, but come on - I was there for twenty minutes and couldn't string together one coherent response. Even if she was distracted, my performance was still terrible.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I'll consider other possibilities but they don't change the fact that I failed"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I hear you acknowledging that there could be other explanations, which is important. At the same time, you're still holding onto the conclusion that your performance was terrible. Let's look at this more objectively - you said you rambled about your background. What background information did you actually share? Sometimes what feels disjointed to us comes across differently to others.",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I talked about my five years as an office manager, how I handled scheduling for multiple departments, managed budgets, dealt with client communications. I mentioned specific software I'm proficient in and some process improvements I implemented. But the way I said it was all wrong - I kept second-guessing myself mid-sentence, adding qualifiers like 'I think I was pretty good at' instead of being confident. Who wants to hire someone who sounds unsure about their own abilities?",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "Even when I have good experience, I manage to make it sound pathetic"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "Maria, I want you to listen to what you just told me. You have five years of management experience, you handled complex responsibilities like budgets and multi-department scheduling, you implemented process improvements, and you have specific technical skills. Those are significant accomplishments. The fact that you felt nervous and used qualifying language doesn't erase the substance of your experience.",
+      "therapist_move": "reframing and highlighting strengths"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I mean, I guess those things sound okay on paper, but it doesn't matter if I can't present them properly. And honestly, even when I was working, I always felt like I was barely keeping up. My boss would praise my work sometimes, but I was convinced he was just being nice or that he hadn't noticed my mistakes yet. Now I've been unemployed for three months - what does that say about how valuable I really am?",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "They're trying to make me feel better but the evidence is pretty clear - I'm unemployable"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I notice a pattern here, Maria. When I point out your actual accomplishments and skills, you immediately find ways to discount them or minimize their importance. You mentioned your boss praising your work - have you considered that maybe he meant it? What would it mean if those compliments were genuine rather than just politeness?",
+      "therapist_move": "challenging cognitive distortions"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I don't know, it would mean... that maybe I wasn't as terrible at my job as I thought? But that just makes losing it even worse, doesn't it? If I was actually decent at what I did, then getting laid off feels even more unfair and random. At least if I was bad at my job, there would be a reason. This way it's just proof that nothing I do matters in the end - you can work hard and still lose everything.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "Even when things go well, they fall apart eventually - that's just how my life works"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You've identified something really important - that losing your job felt unfair and random, which can be incredibly difficult to process. But I'm hearing you say that 'nothing you do matters in the end.' That's a pretty absolute statement. Can you think of anything you've done that has had a lasting positive impact, even if it's small?",
+      "therapist_move": "examining absolutes and seeking exceptions"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "My daughter, I guess. She's doing well in school, she's happy most of the time. I try to be there for her, make sure she feels loved and supported even when I'm struggling. But lately I worry that my depression is affecting her too. She asks me why I'm sad so often, and I don't know what to tell her. Maybe the one thing I thought I was doing right is something I'm actually messing up too.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 2,
+        "engagement": 7
+      },
+      "internal_thought": "My daughter is the most important thing in my life but I'm probably damaging her too"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Maria, you just described your daughter as happy and doing well in school, and you talked about actively working to make her feel loved and supported. That sounds like evidence of something very important that you're doing well. Children are perceptive, and it's natural for her to notice when you're struggling. How do you typically respond when she asks about your sadness?",
+      "therapist_move": "highlighting positive evidence and exploration"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I try to keep it age-appropriate, tell her that sometimes adults have sad feelings but it's not her fault and she's the best part of my day. I make sure she knows I love her no matter what. But I can see her watching me sometimes, like she's worried about me. What kind of mother makes her seven-year-old worry about her? I should be the one taking care of her, not the other way around.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I'm supposed to protect her from problems, not be one of them"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're giving her very thoughtful, loving responses that prioritize her emotional security. The fact that she's happy and doing well in school suggests you're meeting her needs as a mother. As we wrap up today, I'd like us to work on some concrete strategies for the job search anxiety and these self-critical thought patterns. Would you be willing to try keeping a thought record this week?",
+      "therapist_move": "summarizing progress and homework assignment"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I suppose I could try it, though I'm not sure it'll help much. The last time we did thought records, I just ended up with pages of negative thoughts and couldn't really come up with convincing alternatives. But I guess it's worth trying again. Maybe this time will be different, though honestly, I doubt it. Things don't really change for me.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "I'll go through the motions but deep down I know nothing will really change"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "I appreciate your willingness to try, even with your doubts. That takes courage. Let's also plan to spend time next session practicing some interview responses, so you feel more prepared and confident. I'll see you same time next week. Take care of yourself, Maria.",
+      "therapist_move": "session closing with encouragement and planning"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "Thanks, I'll try to do the homework. Interview practice sounds useful, I guess, assuming I get any more interviews. I'll see you next week. Hopefully I'll have something more positive to report, but I'm not holding my breath. Same problems, different week - that's pretty much how it goes for me.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 4
+      },
+      "internal_thought": "Another session where we talked about the same issues and I still feel stuck in the same place"
+    }
+  ],
+  "persona_id": "P041",
+  "severity": "mild",
+  "therapist_orientation": "cbt",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0186",
+  "method": "claude_generated"
+}

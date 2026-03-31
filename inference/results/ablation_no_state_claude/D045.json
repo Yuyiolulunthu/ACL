@@ -1,0 +1,152 @@
+{
+  "method": "ablation_no_state",
+  "generator": "claude",
+  "dialogue_id": "D045",
+  "persona_id": "P020",
+  "severity": "severe",
+  "turns": [
+    {
+      "turn_id": 1,
+      "therapist_utterance": "Hello Nadia, thank you for coming in today. I can see this might feel difficult right now. How are you doing in this moment?",
+      "patient_response": "*looks down, fidgets with hands*\n\nHow do you think I'm doing? I'm here, aren't I? That should tell you everything.\n\n*long pause*\n\nThis is just... another thing I have to get through. Another hour where someone pretends they can fix what's broken. You're probably already thinking about how hopeless this is going to be.\n\n*barely audible*\n\nI'm doing terrible. But you already knew that.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 3,
+      "therapist_utterance": "It sounds like just being here took effort today. I appreciate you making that choice to come. What's been weighing on you lately?",
+      "patient_response": "*shifts uncomfortably, voice flat*\n\n\"Appreciate me coming\"... right. Like I had a choice. Everyone keeps saying I need to \"get help\" so here I am, going through the motions.\n\n*stares at the floor*\n\nWhat's weighing on me? Everything. Work is falling apart because I can barely function. My relationships are nonexistent because who wants to be around this? \n\n*bitter laugh*\n\nBut you're just asking because it's your job to ask, aren't you? Probably already planning what textbook response you'll give me about how things can get better. They don't get better. They just... stay broken.\n\n*voice drops to almost a whisper*\n\nNothing I do matters anyway.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 5,
+      "therapist_utterance": "That sounds overwhelming - having multiple significant losses happening at once. It makes sense you'd question whether talking helps when everything feels like it's crumbling.",
+      "patient_response": "*tenses up, looks away*\n\n\"Makes sense\"? Don't... don't try to normalize this. You're just saying that because it's what you're supposed to say.\n\n*voice gets sharper*\n\nAnd they're not \"losses\" - it's me. I'm the problem. Work is falling apart because I'm useless at it. People avoid me because I'm toxic. This isn't stuff happening TO me, it's me destroying everything I touch.\n\n*long silence, then quietly*\n\nYou sitting there acting like this is some normal response to \"overwhelming circumstances\"... that's just you being polite before you realize how broken I actually am. Give it a few sessions and you'll see what everyone else sees.\n\n*wraps arms around self*\n\nThere's no fixing this. There's no fixing me.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 7,
+      "therapist_utterance": "When you think about the exam and your separation, what feels most painful right now? I'm here to listen to whatever you're experiencing.",
+      "patient_response": "*looks confused, then frustrated*\n\nWhat exam? What separation? I... what are you talking about?\n\n*shifts in chair, voice getting more agitated*\n\nAre you even paying attention? Or are you mixing me up with someone else? God, I can't even get basic human attention right. Even my therapist can't be bothered to remember who I am.\n\n*voice cracks slightly*\n\nThis is exactly what I mean. I'm so forgettable, so worthless that you're literally thinking about someone else while I'm sitting here pouring out how pathetic I am.\n\n*stares at hands*\n\nI should just leave. This is pointless. You don't even know who you're talking to.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 9,
+      "therapist_utterance": "I hear you carrying a lot of blame and pain right now. It sounds like you're seeing yourself as the cause of these losses. That must feel incredibly heavy.",
+      "patient_response": "*eyes flash with anger*\n\nStop doing that. Stop... reflecting back what I'm saying like it means something. Like there's some deep insight there.\n\n*voice becomes harsher*\n\nOf course I'm the cause. That's not some profound observation - that's just reality. But you sitting there going \"that must feel heavy\"... what's the point? You think acknowledging it somehow helps?\n\n*laughs bitterly*\n\nIt IS heavy. It's crushing me. And you pointing that out just makes it worse because now I have to sit here and pretend like your validation matters when we both know you're just... going through the motions.\n\n*slumps back*\n\nYou probably think if you just keep saying the right therapeutic things, I'll have some breakthrough. But there's nothing TO break through to. This is it. This is who I am.\n\n*quietly, with resignation*\n\nHeavy doesn't even begin to cover it.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 11,
+      "therapist_utterance": "Thank you for sharing that with me. It takes courage to put words to that kind of pain. You mentioned barely being able to function - what does that look like for you day to day?",
+      "patient_response": "*scoffs*\n\nCourage? You think this is courage? This is just... verbal vomit. There's nothing brave about sitting here complaining.\n\n*fidgets with sleeves*\n\nDay to day? I drag myself out of bed around noon if I'm lucky. Stare at my laptop screen pretending to work while my brain feels like static. Miss deadlines. Avoid phone calls. Eat whatever garbage is easiest or just... don't eat.\n\n*voice gets quieter, more bitter*\n\nSome days I can't even shower. Just sit there knowing I should but... what's the point? I'll just get dirty again. Everything just piles up - dishes, laundry, bills I can't bring myself to open.\n\n*looks up briefly, then away*\n\nAnd you asking about it like documenting my failures somehow matters... like there's some treatment plan that's going to magically make me functional again. You're probably already thinking about how \"severe\" my depression is, planning to up my medication or something.\n\n*voice drops to barely audible*\n\nBut this isn't depression. This is just... me. Without all the pretending.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 13,
+      "therapist_utterance": "I can hear the doubt in your voice about whether I care. Right now it might be hard to believe that someone could genuinely want to understand your experience. The sleep and concentration issues sound like your body and mind are trying to cope with this pain.",
+      "patient_response": "*shakes head slowly*\n\nThere you go again. \"Trying to cope\"... like my body is doing something smart or adaptive. Like there's some biological wisdom in sleeping half the day away and letting everything rot around me.\n\n*voice gets flat, emotionless*\n\nYou don't get it. This isn't coping. This is shutting down. This is my brain finally giving up the exhausting pretense that I'm worth the effort of basic human maintenance.\n\n*stares at the floor*\n\nAnd yeah, I doubt you care. Because why would you? I'm just another broken person in your schedule between lunch and your next appointment. You asking these questions isn't because you \"genuinely want to understand\" - it's your job.\n\n*long pause*\n\nWhen this session ends, you'll go home to your life, maybe mention to someone how you had a \"difficult client\" today. And I'll still be here, exactly the same, except now I've wasted an hour pretending like talking about it changes anything.\n\n*voice becomes almost whisper*\n\nMy mind isn't trying to cope. It's trying to shut me down completely. And maybe... maybe it should.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 15,
+      "therapist_utterance": "It sounds like you're recognizing that your body is responding to tremendous stress and loss. That's actually your system trying to protect you, even if it doesn't feel helpful right now.",
+      "patient_response": "*lets out a harsh laugh*\n\nProtect me? You think this is... protection?\n\n*voice becomes sharper*\n\nMy \"system\" isn't protecting anything. It's breaking down because I'm fundamentally broken. There's a difference.\n\n*sits forward, agitated*\n\nYou keep trying to reframe this like there's some hidden wisdom in falling apart. Like my brain shutting down is some noble survival mechanism instead of what it actually is - complete failure.\n\n*voice cracks with frustration*\n\nI can't hold a conversation without snapping at people. I can't do my job. I can't maintain basic hygiene. That's not protection - that's proof that I'm defective. \n\n*slumps back, voice getting quieter but more bitter*\n\nOther people go through bad things and they... they bounce back. They find meaning. They heal. But me? This is just who I am underneath all the masks I used to wear.\n\n*stares at hands*\n\nStop trying to make this sound like anything other than what it is. I'm not stressed. I'm not responding to loss. I'm just... broken. And no amount of therapeutic reframing is going to fix something that was never right to begin with.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 17,
+      "therapist_utterance": "I hear you rejecting that idea - it doesn't match how broken you feel inside. You know your experience better than anyone. What does 'broken' mean to you?",
+      "patient_response": "*sits in silence for a long moment, then speaks very quietly*\n\nBroken means... \n\n*pauses, struggling*\n\nIt means there's something fundamentally wrong with how I'm wired. Like everyone else got the instruction manual for being human and I got... nothing.\n\n*voice becomes more strained*\n\nI watch other people and they just... know how to exist. How to want things. How to believe they deserve good things. How to connect with people without pushing them away.\n\n*looks up briefly, eyes vacant*\n\nBut me? I'm like a machine with missing parts. I can pretend for a while, follow the motions, but eventually the facade breaks down and people see what's really there. Which is... nothing useful.\n\n*voice gets barely audible*\n\nBroken means I ruin everything I touch. Every relationship, every opportunity, every chance at something good. Not because I try to, but because that's just what happens when something defective tries to function normally.\n\n*long pause*\n\nAnd the worst part? You sitting there asking me to define it like there's some therapeutic value in naming it. Like once I say it out loud, we can work on \"fixing\" it. But you can't fix something that was never right to begin with.\n\n*whispers*\n\nThat's what broken means. Unfixable.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 19,
+      "therapist_utterance": "That sounds like such a lonely and hopeless place to be - feeling like you're beyond help or healing. I can sit with you in that feeling, Nadia. You don't have to be anywhere else right now.",
+      "patient_response": "*stiffens visibly*\n\nDon't... don't do that.\n\n*voice becomes sharp and defensive*\n\n\"Sit with me\"? What does that even mean? You're paid to sit there. It's not some profound act of compassion - it's your job description.\n\n*shifts uncomfortably*\n\nAnd stop using my name like we're... like this means something. Like you saying \"Nadia\" makes this personal somehow when we both know it's not.\n\n*voice gets quieter but more bitter*\n\nYou think you can handle sitting with this? With me? Everyone says that at first. \"I'm here for you.\" \"I can handle whatever you're going through.\" \n\n*looks directly at therapist for first time, eyes cold*\n\nBut you haven't seen me on my worst days. When I can't speak for hours. When I lash out at people trying to help. When I make everything about everyone else's life worse just by existing in it.\n\n*looks away again*\n\nThis... what you're offering... it's temporary. Professional. You'll sit with me for fifty minutes, then I'll walk out that door and you'll move on to your next client, your next life, your next everything.\n\n*voice drops to whisper*\n\nAnd I'll still be exactly this broken. Except now I'll know what it feels like to pretend someone could actually tol",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 21,
+      "therapist_utterance": "I notice you wanting to leave when we touched on that really painful place. That makes complete sense. If you do choose to stay, we can take this at whatever pace feels manageable for you.",
+      "patient_response": "*goes completely rigid, then stands up abruptly*\n\nThere you go. Analyzing my every move like I'm some case study.\n\n*voice shaking with anger*\n\n\"I notice you wanting to leave\" - like you've cracked some code. Like me wanting to run from this... this performance... means something profound about my \"process.\"\n\n*starts pacing, agitated*\n\nAnd then you dangle it like bait. \"If you choose to stay.\" Making it sound like staying is brave or healing or whatever other therapeutic bullshit you're peddling today.\n\n*stops pacing, voice becoming venomous*\n\nYou know what's really happening here? You're getting off on this. On being the calm, understanding therapist with the \"difficult\" client. You get to go home tonight feeling like you really \"reached\" someone today.\n\n*sits back down heavily*\n\nBut I'm not reaching back. I'm not choosing to stay because I want to heal or because I trust you or any of that garbage. I'm staying because I have nowhere else to go for the next... \n\n*checks clock*\n\n...twenty-three minutes.\n\n*voice drops to bitter whisper*\n\nSo don't mistake my presence for progress. Don't mistake my words for trust. I'm not \"taking this at my own pace\" - I'm just trapped here with you, bleeding all over your nice clean",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 1
+      }
+    }
+  ]
+}

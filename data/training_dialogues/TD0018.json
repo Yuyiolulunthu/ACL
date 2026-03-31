@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Ian. Thank you for coming in today. I know it's been a few weeks since our last session. How have things been going for you since the move to the new city?",
+      "therapist_move": "check-in and assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "It's been... fine, I guess. Same as always really. The new place doesn't feel much different from the old one. Still just me and my kid trying to figure things out.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "Why am I even here? Nothing's really changed."
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear you saying things feel 'the same as always.' That sounds like it might be frustrating. Can you tell me more about what that looks like day to day? What's been occupying your thoughts lately?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "I keep thinking about how I uprooted my kid for this job opportunity, and for what? We're in a new place where we don't know anyone, and I'm still the same mess I was before. My kid deserves better than having to start over because their dad can't get his act together.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I've ruined everything for both of us"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're carrying a heavy burden of responsibility and self-blame about the move. I'm curious about this thought that you're 'the same mess' - what evidence do you have that supports that belief?",
+      "therapist_move": "examining evidence for beliefs"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Well, look at me. I'm 56 years old, sitting in therapy because I can't handle a simple life change. Most people my age have their lives figured out, but here I am complaining about moving cities like some teenager. The evidence is pretty clear.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "They're going to realize I'm just making excuses"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I notice you're comparing yourself to 'most people' and making assumptions about what others have figured out. Let's explore this a bit more. What would it mean to you if other people your age also struggled with major life transitions?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I suppose... I mean, logically I know that's probably true. But it doesn't change how I feel about myself. Even if other people struggle, they probably don't make the same stupid decisions I do. They probably don't drag their kids into their mess.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 7,
+        "engagement": 6
+      },
+      "internal_thought": "Nice try, but you can't logic me out of being a failure"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I can see you're really struggling with this idea that you've made 'stupid decisions' and hurt your child. Let's look at the move specifically - what were the factors that went into that decision? What were you hoping to achieve?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "The job pays better, and I thought maybe a fresh start would be good for both of us. But now I just keep thinking about how I pulled my kid away from their friends, their school, everything familiar. What if I made everything worse? What if this was just me being selfish and wanting to run away from my problems?",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 7
+      },
+      "internal_thought": "I can't stop going over this same question - did I ruin everything?"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I hear you cycling through these 'what if' questions about the move. It sounds exhausting to have your mind constantly questioning your decisions. Have you been able to talk with your child about how they're adjusting to the move?",
+      "therapist_move": "behavioral activation suggestion"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Not really. I mean, I ask how school is going and stuff like that, but I don't want to burden them with my doubts about the move. They're handling it better than I am, honestly. They're more resilient than their old man.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 4,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I can't let them see how much I'm struggling with this"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're trying to protect your child from your own struggles, which shows you care deeply about them. But I wonder if avoiding these conversations might actually be based on some assumptions about what would happen if you were more open. What do you imagine would occur if you did share some of your concerns?",
+      "therapist_move": "examining intermediate beliefs"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "They'd probably lose respect for me, realize their dad doesn't have it all together like they thought. Kids need to feel secure, and if I'm falling apart, how can I provide that? It's better if they think I'm confident about our decisions, even if I'm not.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "If they knew how lost I feel, they'd stop looking up to me"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "That's an interesting assumption - that showing uncertainty would make you lose your child's respect. Have you ever had experiences where someone you respected showed vulnerability or uncertainty? How did that affect your view of them?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Well... I guess when my own father showed me he was struggling when I was young, it didn't make me respect him less. Maybe it made me understand him more. But that's different - this is about me being a good parent. I can't afford to mess this up.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 4,
+        "defensiveness": 5,
+        "engagement": 7
+      },
+      "internal_thought": "Maybe they have a point, but I can't risk being wrong about this"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I notice you were able to recognize that your father's vulnerability actually helped you understand him better, but then you quickly shifted to 'this is different.' What makes your situation different from your father's?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Because I've already made so many mistakes. My kid has had to deal with the divorce, moving around, my work schedule. They've been through enough without having to worry about whether their dad is falling apart. I need to be the stable one.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "I keep coming back to all the ways I've already failed them"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I can hear how much pain you're in about feeling like you've let your child down. It sounds like you're holding yourself to an impossibly high standard - being the 'stable one' all the time. What would you tell another single parent who was struggling with similar feelings?",
+      "therapist_move": "empathic reflection and perspective taking"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I'd probably tell them they're being too hard on themselves, that nobody's perfect. But somehow when it comes to my own situation, that doesn't seem to apply. I know I'm probably being unrealistic, but knowing that doesn't make it feel any different.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "Why can I see this clearly for others but not for myself?"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "That's a really important insight - that you can extend compassion to others but struggle to give it to yourself. As we wrap up today, I'd like to suggest a small experiment for this week. Would you be willing to try having one honest conversation with your child about the move - not about your doubts necessarily, but asking how they're really feeling about it?",
+      "therapist_move": "homework assignment"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I... I guess I could try that. Though I'm not sure what I'll do if they tell me they hate it here. Part of me thinks it might be better not to know. But yeah, I suppose I could ask them how they're really doing.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "What if they confirm all my worst fears about this move?"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "I appreciate your willingness to try, even with those concerns about what you might hear. Remember, getting more information - even if it's difficult to hear - often helps us make better decisions than operating on assumptions. Let's plan to discuss how that conversation goes when we meet next week.",
+      "therapist_move": "psychoeducation and scheduling"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "Alright, I'll give it a shot. Though honestly, I'm not feeling particularly optimistic about any of this. It feels like I'm just going through the motions here. But I'll try the conversation thing and we can talk about it next time.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "Nothing's really going to change, but I might as well go through the motions"
+    }
+  ],
+  "persona_id": "P004",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0018",
+  "method": "claude_generated"
+}

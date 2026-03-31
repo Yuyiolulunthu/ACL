@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Nadia. I'm glad you made it in today. How are you feeling right now?",
+      "therapist_move": "opening and assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Tired. Same as always.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 1
+      },
+      "internal_thought": "Why are they asking? Nothing's changed since last time"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I can see that you're feeling exhausted. Can you tell me a bit about what this past week has been like for you?",
+      "therapist_move": "empathic reflection and exploration"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "It's been... hard. Everything feels pointless.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "I don't even know why I bother getting up anymore"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds really difficult. When you say everything feels pointless, what specifically comes to mind? What areas of your life feel that way?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Work, relationships... everything I touch turns to garbage. Like that exam I failed.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "I ruin everything I try to do"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I hear you connecting the exam failure to this sense that everything you touch goes wrong. That must feel overwhelming. Can we look at that thought a bit more closely? Is it really true that everything you touch turns to garbage?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Maybe not everything, but... the important stuff. The stuff that matters.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "They're trying to make me see it differently but they don't understand"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "So you're saying that while maybe not literally everything goes wrong, the things that feel most important to you seem to fail. That's a really painful experience. What makes something 'important' or matter to you?",
+      "therapist_move": "validation and exploration"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I don't know anymore. Used to think my career mattered, my marriage... but look how that turned out.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I can't even figure out what should matter to me"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "It sounds like these setbacks have really shaken your sense of what's meaningful. When you think about failing that exam, what thoughts went through your mind right after it happened?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "That I'm stupid. That I'll never amount to anything. Same thoughts I always have.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "These thoughts feel so true, so obvious"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "Those are really harsh thoughts to have about yourself. Let's examine the evidence for and against the thought 'I'm stupid.' What evidence do you have that supports this belief?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I failed the exam. My marriage fell apart. I can't even... I don't know, this feels stupid.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "I don't want to dig into this, it just makes me feel worse"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I notice you started to give examples but then said this exercise feels stupid. That's actually important information - sometimes our minds try to protect us from looking too closely at painful thoughts. What makes this feel stupid to you?",
+      "therapist_move": "psychoeducation and exploration"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Because it won't change anything. I'll still be the same failure I was before we started talking.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "This is just words, it doesn't fix what's broken about me"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I can hear how hopeless this all feels right now. The belief that nothing can change is really powerful and painful. For our remaining time today, I'd like to give you one small thing to try this week - just noticing when that 'I'm a failure' thought comes up, without trying to change it yet. Would you be willing to try that?",
+      "therapist_move": "behavioral activation suggestion"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I guess. But I don't see the point.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "I'll agree just to get through this, but it won't help"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I understand you don't see the point right now, and that's okay. Sometimes we start with very small steps when everything feels overwhelming. We'll check in about this next week. Is there anything else you need before we end today?",
+      "therapist_move": "validation and session closing"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "No. I just want to go home.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 1
+      },
+      "internal_thought": "This was exhausting and I don't feel any different"
+    }
+  ],
+  "persona_id": "P020",
+  "severity": "severe",
+  "therapist_orientation": "cbt",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0351",
+  "method": "claude_generated"
+}

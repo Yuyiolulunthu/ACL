@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Erik. I'm glad you're here today. How are you feeling about being in this space right now?",
+      "therapist_move": "opening rapport building"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I guess I'm here, though I'm not really sure what the point is. My fianc\u00e9e keeps saying I need to talk to someone, but honestly, I don't think this is going to change anything.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Another person who's going to pretend they can fix me"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like there's a part of you that doubts therapy will be helpful, yet you're here anyway. That suggests something in you might be hoping for change, even if it feels distant right now.",
+      "therapist_move": "exploring ambivalence"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Maybe there's a tiny part that hopes, but mostly I just feel broken. Like there's something fundamentally wrong with me that can't be fixed.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Why would I be any different from all the other failures in my life"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That feeling of being fundamentally broken - when do you remember first experiencing that sense about yourself?",
+      "therapist_move": "exploring origins"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I don't know, maybe always? But it's gotten so much worse since everything happened at my lab. The way they treated me there just confirmed what I already knew about myself.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "They saw right through me and realized I don't belong there"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "Tell me more about what happened in the lab. It seems like those experiences connected with something deeper you already believed about yourself.",
+      "therapist_move": "exploring triggering event"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "They would exclude me from meetings, make jokes about my work in front of everyone, act like I was invisible. I kept thinking maybe if I just worked harder, proved myself more, but nothing I did mattered.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "I can still feel the humiliation burning in my chest"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "The pain in your voice is palpable. It sounds like their treatment of you felt like a confirmation of unworthiness rather than a reflection of their behavior. Have you experienced similar patterns of feeling excluded or invisible before?",
+      "therapist_move": "identifying patterns across relationships"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Yeah, pretty much everywhere. High school, undergrad, even with friends sometimes. I always end up being the one on the outside looking in.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "It's the same story over and over, nothing ever changes"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "This pattern of feeling on the outside - I'm curious about your earliest memories of feeling this way. What was it like in your family growing up?",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "My parents were always busy with work, and my older brother was the golden child who could do no wrong. I learned early that the best way to avoid disappointment was to just stay quiet and not ask for much.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "Even talking about this makes me feel like that lonely kid again"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "So you developed a strategy of staying small and quiet to protect yourself from disappointment. But I wonder if that same strategy that once protected you might now be keeping you from the connections you actually crave.",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Maybe, but when I do try to speak up or put myself out there, it always backfires. Like at the lab - I thought if I just worked harder and proved myself, they'd accept me. Instead, they just had more reasons to tear me down.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Every time I try, I just give them more ammunition against me"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "It seems like you're caught in a painful bind - staying quiet feels safe but lonely, while speaking up feels dangerous and leads to rejection. What do you think would happen if you approached relationships differently?",
+      "therapist_move": "exploring unconscious motivations"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I don't know how to approach them differently. This is just who I am, isn't it? Some people are naturally confident and likeable, and others are just... not.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Why am I even trying to pretend I could be different"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I notice how quickly you move to 'this is just who I am' when we explore the possibility of change. That certainty about your limitations - does it feel protective in some way?",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I guess... if I don't hope for anything different, then I can't be disappointed when nothing changes. It's easier than getting my hopes up just to have them crushed again.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "At least when I expect nothing, I'm not surprised by the pain"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That makes complete sense - hopelessness as a shield against disappointment. But I'm curious about what it costs you to live behind that shield. How does it affect your relationship with your fianc\u00e9e?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "She says she loves me, but I keep waiting for her to realize she made a mistake. Sometimes I push her away because it feels inevitable that she'll leave anyway.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "She'll figure out eventually that she deserves better than me"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "So even in your closest relationship, you find yourself preparing for abandonment. It sounds like that scared child who learned to stay quiet is still very much present, trying to protect you from hurt.",
+      "therapist_move": "interpreting transference dynamics"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Yeah, maybe. But knowing that doesn't make it stop. I still wake up every day feeling like I'm not good enough, like I'm just pretending to be someone worth loving.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "Understanding why I'm broken doesn't make me less broken"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "The awareness is a beginning, Erik, though I hear how frustrating it is that insight alone doesn't immediately change how you feel. This work takes time - these patterns developed over many years to protect you.",
+      "therapist_move": "normalizing therapeutic process"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I guess we can keep trying, but I'm not holding my breath for some miraculous transformation. Maybe next week will be different, but probably not.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Another week, another hour of talking about how messed up I am"
+    }
+  ],
+  "persona_id": "P028",
+  "severity": "moderate",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0269",
+  "method": "claude_generated"
+}

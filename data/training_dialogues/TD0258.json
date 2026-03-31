@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Nadia, thank you for coming in today. I know this can feel difficult. How are you feeling right now, in this moment?",
+      "therapist_move": "empathic greeting with present-moment focus"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know. Tired, I guess.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 1
+      },
+      "internal_thought": "I shouldn't even be here wasting their time"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "Tired makes sense - depression often affects our energy levels. Can you tell me what's been going on lately that brought you here today?",
+      "therapist_move": "psychoeducation and gentle exploration"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My friend moved away. Everything's just... hard now.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 2
+      },
+      "internal_thought": "They probably think I'm being dramatic over nothing"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like losing your friend has been really significant for you. That kind of loss can be very painful. What was this friendship like for you?",
+      "therapist_move": "empathic validation and exploration"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "She was... the only one who really got me. Now she's gone and I'm just... nothing.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "Without her I really am worthless"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I hear you saying you feel like 'nothing' without her. That's a very strong word - nothing. What goes through your mind when you think about yourself that way?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "That I'm just... I can't do anything right. Even my husband doesn't really need me.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 3,
+        "engagement": 3
+      },
+      "internal_thought": "It's true though - what do I actually contribute to anyone's life?"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You mentioned your husband doesn't need you. What evidence do you have for that belief? Are there times when he might show that he does need or value you?",
+      "therapist_move": "Socratic questioning examining evidence"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I don't know... maybe. But it doesn't matter anyway.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "I don't want to think about this - it just makes everything worse"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "It sounds like there might be some evidence that contradicts that thought, but you're telling yourself it doesn't matter. What makes you dismiss those positive signs?",
+      "therapist_move": "cognitive restructuring - examining thinking patterns"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Because... because they'll figure out eventually. That I'm not worth keeping around.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "It's just a matter of time before everyone leaves like she did"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "So you're predicting that people will leave once they 'figure you out.' Has this actually happened before, or is this a fear you carry about relationships?",
+      "therapist_move": "examining evidence for catastrophic predictions"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Well... she left, didn't she? And my mom always said I was too much trouble.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "See, it always happens eventually"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "Your friend moved away - that's different from leaving because of who you are. And it sounds like your mother's words from the past are still influencing how you see yourself today. What would it be like to question whether those old messages are actually true?",
+      "therapist_move": "cognitive restructuring - challenging core beliefs"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I can't... it doesn't work like that. You can't just change what you know is true.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "They want me to lie to myself - that's not going to help anything"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I'm not asking you to change what feels true right now. I'm wondering if we could look at some small evidence together - like how your students respond to you as a teacher. Do they seem to think you're 'too much trouble'?",
+      "therapist_move": "behavioral evidence gathering"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "The kids... they're just kids. They don't know any better yet.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Even if they like me now, they'll grow up and see through it"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "So even positive responses get filtered through this lens of 'they don't really know me.' What would need to happen for you to consider that maybe you do have value to offer others?",
+      "therapist_move": "exploring conditions for belief change"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Nothing. There's nothing that would change it because it's just... how things are.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 1
+      },
+      "internal_thought": "Why are they pushing this? I already know it won't help"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I can see this feels very fixed and unchangeable right now. That hopelessness is part of what depression does - it makes everything feel permanent. For now, would you be willing to just notice when these thoughts come up this week?",
+      "therapist_move": "psychoeducation and minimal homework assignment"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I guess. But it won't make a difference.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 2
+      },
+      "internal_thought": "Just saying yes so this can be over"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "I hear your skepticism, and that's okay. We don't need to change everything at once. Can we schedule another appointment for next week to check in on how things are going?",
+      "therapist_move": "accepting resistance and scheduling follow-up"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "Fine. Same time?",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 1
+      },
+      "internal_thought": "Another hour of my life I'll never get back"
+    }
+  ],
+  "persona_id": "P007",
+  "severity": "severe",
+  "therapist_orientation": "cbt",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0258",
+  "method": "claude_generated"
+}

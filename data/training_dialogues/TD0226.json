@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Kevin. Thank you for coming in today. I'm wondering how you're feeling right now, being here with me.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know if I should be here. I mean, I wanted to come but now I'm sitting here and I can't even think of what to say. I shouldn't waste your time like this.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "I'm already proving I'm useless by not knowing what to say"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're experiencing some uncertainty about being here, and maybe some concern about taking up space or time. Those feelings of not knowing what to say - that's actually quite common and completely understandable.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Yeah, well, everything feels uncertain lately. Since I got diagnosed with this chronic condition, nothing makes sense anymore. I used to think I had some control over my life.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "At least I can talk about the diagnosis without falling apart completely"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "A chronic illness diagnosis can really shake up everything you thought you knew about yourself and your future. It sounds like you're grieving that sense of control you used to have.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I guess. But everyone else seems to handle these things better. My wife tries to be supportive but I can see she's getting tired of it. I would too if I were her.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "She's going to leave me eventually when she realizes how broken I am"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You're noticing what you perceive as your wife getting tired, and you're also comparing yourself to how you imagine others would handle this. I'm curious about what makes you so certain that others handle it better.",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I don't know, they just do. Look, maybe we should talk about something else. This isn't really going anywhere useful.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "I'm just complaining and not making any progress - typical"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I notice you wanting to move away from this topic, and that's okay. Sometimes when we're touching on something painful, our instinct is to protect ourselves by stepping back.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "It's not that it's painful, it's just... I keep going over the same things in my head. Like, what did I do wrong to get sick? Was it something I ate, or stress, or just bad luck? I can't stop thinking about it.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Here I go again, stuck in the same loop of questions with no answers"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "Your mind is working so hard to find answers, to make sense of something that might not have clear explanations. That kind of searching and questioning - it sounds exhausting.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "It is exhausting. And pointless. But I can't seem to stop. Maybe if I were stronger or smarter, I could just accept it and move on like a normal person would.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Other people don't get stuck like this - there must be something fundamentally wrong with me"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I hear you being quite hard on yourself, calling yourself not strong enough or smart enough. What would it be like to offer yourself the same compassion you might give to a friend going through this?",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I... I don't know. I mean, I guess I'd tell a friend it's not their fault. But that's different. They wouldn't have made the same mistakes I probably made.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "It's easy to say be compassionate but they don't know all the ways I've messed up"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You can extend compassion to a friend, but when it comes to yourself, there's this belief that you're somehow different - that you've made mistakes they wouldn't make. That's a heavy burden to carry.",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Yeah. I just feel like I'm failing at everything now. I used to manage the house, take care of things, and now some days I can barely get dressed. What kind of husband am I?",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I'm becoming everything I was afraid of becoming - useless and dependent"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You're grieving the loss of who you used to be, the capabilities you had. And you're worried about what this means for your identity as a husband. That grief feels very real and valid.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I suppose that's one way to put it. But grief implies there's something to move through, right? What if this is just how things are now? What if I never get better?",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "They're trying to help but they can't guarantee things will improve"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That fear of 'what if this is it' - that's such a profound and scary question to sit with. Not knowing the future, especially when you're dealing with a chronic condition, brings up so much uncertainty.",
+      "therapist_move": "sitting with silence"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Right. So I guess I just keep coming here and talking about it, even though I don't see how it changes anything. At least it's something to do.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Nothing really changes but maybe showing up is better than giving up completely"
+    }
+  ],
+  "persona_id": "P029",
+  "severity": "moderate",
+  "therapist_orientation": "person_centered",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0226",
+  "method": "claude_generated"
+}

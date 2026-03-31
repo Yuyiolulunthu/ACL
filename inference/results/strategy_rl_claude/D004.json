@@ -1,0 +1,152 @@
+{
+  "method": "strategy_rl",
+  "generator": "claude",
+  "dialogue_id": "D004",
+  "persona_id": "P020",
+  "severity": "severe",
+  "turns": [
+    {
+      "turn_id": 1,
+      "therapist_utterance": "Hello Nadia, thank you for coming in today. I know it's not always easy to take that first step. How are you feeling right now, in this moment?",
+      "patient_response": "*shifts uncomfortably in chair, avoiding direct eye contact*\n\nI'm... here. That's about all I can manage right now. \n\n*pauses, glances up briefly then looks away*\n\nI guess... I don't know why I came. My sister kept pushing me to try therapy again. Said maybe this time would be different, but... \n\n*shrugs slightly*\n\nI mean, I'll try to answer your questions or whatever. But I'm not really feeling much of anything right now. Just... empty, I guess. And tired. Always tired.\n\n*fidgets with sleeves*\n\nIs that what you wanted to know?",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 3,
+      "therapist_utterance": "It sounds like there's some uncertainty about being here, and that's completely understandable. Sometimes we find ourselves in places without fully knowing why. What's been going on for you lately?",
+      "patient_response": "*lets out a quiet, humorless laugh*\n\nWhat's been going on? Same as always. Work, sleep, repeat. Sometimes I skip the sleep part.\n\n*stares at hands*\n\nI lost another client account last week. Third one this quarter. My boss says I'm \"not bringing the same energy\" to my presentations. No shit.\n\n*voice gets quieter*\n\nI keep telling myself I should care more. That I should fight for these accounts, but... everything feels like I'm moving through mud. Even getting dressed in the morning is... \n\n*trails off, then looks up briefly*\n\nMy sister thinks talking will help. Maybe she's right, maybe not. I used to be good at my job. Used to care about things. Now I can barely... \n\n*shakes head*\n\nI don't know what you want me to say. That I'm broken? That nothing feels worth it anymore? Because that's pretty much where I'm at.",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 5,
+      "therapist_utterance": "That sounds like an enormous amount of loss and disappointment happening all at once. When you say 'same old story,' it feels like you might be experiencing this as part of a pattern?",
+      "patient_response": "*stiffens slightly, pulls back into the chair*\n\nPattern? I... I don't really want to get into all that. \n\n*waves hand dismissively*\n\nLook, can we just focus on the work stuff? That's concrete. That's... manageable. The other stuff is just... it's too much right now.\n\n*shifts topic abruptly*\n\nMy sister said you specialize in helping people get back on track professionally. Maybe we could start there? I mean, if I can't even do my job anymore, what's the point of digging into... other things.\n\n*crosses arms defensively*\n\nI just need to figure out how to care about work again. How to not feel like I'm failing at everything. The rest of it... we don't need to go there today.\n\n*glances toward the window*\n\nHow long are these sessions supposed to be anyway?",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 7,
+      "therapist_utterance": "I'm hearing such deep pain in what you're sharing, Nadia. It sounds like you're carrying a heavy burden of self-blame. Can you tell me more about what happened with the exam?",
+      "patient_response": "*looks startled, then confused*\n\nExam? What exam? I... I didn't mention any exam.\n\n*shifts uncomfortably, voice becoming more guarded*\n\nI think you might have me confused with someone else. I was talking about work accounts, not... whatever exam you're thinking of.\n\n*fidgets with sleeves again, looking away*\n\nLook, I really don't want to get into my past right now. Can we just... stick to the present? The work stuff? That's hard enough without dragging up old... things.\n\n*voice gets quieter, more withdrawn*\n\nI'm already barely holding it together talking about losing clients. I can't... I don't want to go backwards. Not today.\n\n*glances at the door*\n\nMaybe this was a mistake. My sister said you were supposed to help with moving forward, not... digging up whatever you think happened before.",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 9,
+      "therapist_utterance": "Months of studying shows such dedication and effort on your part. It must have been devastating when the results didn't reflect all that work you put in. How did you feel when you found out?",
+      "patient_response": "*looks increasingly confused and agitated*\n\nI... what are you talking about? I never said anything about studying or results or... \n\n*voice rises slightly, more defensive*\n\nAre you even listening to me? I'm talking about losing marketing accounts at work. Client presentations. Not some exam from... whenever.\n\n*stands up abruptly, then sits back down*\n\nThis is exactly why I hate therapy. You're not hearing what I'm actually saying. You're just... making up stories about things I never even mentioned.\n\n*wraps arms around self*\n\nI came here to talk about work. About not being able to function. Not to have you put words in my mouth about studying and exams and... whatever this is.\n\n*voice becomes flat, withdrawn*\n\nIf you can't even keep track of what I'm telling you, then what's the point? This is just... this is waste of time.\n\n*looks toward the door again*\n\nMy sister was wrong. This isn't going to help anything.",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 11,
+      "therapist_utterance": "There's something so painful in what you just said - this sense that disappointment is what you should expect, that trying itself feels futile. That must be an incredibly lonely place to be.",
+      "patient_response": "*stops mid-motion toward the door, shoulders sagging*\n\n*sits back down heavily, voice barely above a whisper*\n\nIt is. It's... God, it's so lonely.\n\n*stares at the floor*\n\nYou want to know the truth? I stopped trying years ago. Really trying. Because every time I do, every time I put myself out there or care about something... it just falls apart. And it's always my fault somehow.\n\n*voice gets smaller*\n\nThe work accounts? I know why I'm losing them. I can see it in my clients' faces when I'm presenting. They can tell I'm... broken. That I don't even believe in what I'm selling anymore.\n\n*finally looks up briefly*\n\nMy sister keeps saying I need to \"fight for my life\" or whatever. But what if this is just who I am now? What if I'm just... not worth fighting for?\n\n*voice cracks slightly*\n\nEveryone leaves eventually anyway. My ex saw it first - said I was \"emotionally unavailable.\" My friends stopped calling. Even my own brain turned against me.\n\n*wraps arms tighter around herself*\n\nSo yeah. It's lonely. But at least when you expect nothing, you can't be disappointed, right?",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 13,
+      "therapist_utterance": "That sounds like such a deep fear - that people will leave, that you'll be abandoned. With your separation happening around the same time as the exam, that must feel like confirmation of something you've been afraid of.",
+      "patient_response": "*looks up sharply, confusion and frustration flashing across face*\n\nWhat exam? I keep telling you - there was no exam. Are you even in the right session? Do you have my file mixed up with someone else's?\n\n*voice becomes strained*\n\nMy separation happened because I'm impossible to be around. Because I can't... I can't give anyone what they need. Because I'm just... empty inside.\n\n*stands up again, more agitated*\n\nThis is exactly what I'm talking about. You're not listening. You're making up some story about an exam that never happened, and now you're trying to connect it to my marriage falling apart?\n\n*voice gets louder*\n\nMy husband left because I'm broken. Because I stopped being the person he married. Because everything I touch turns to shit, and he finally figured that out.\n\n*starts pacing*\n\nI don't need you to invent some exam trauma to explain why I'm a failure. I'm perfectly capable of ruining my own life without external help.\n\n*stops, looks directly at therapist*\n\nCan you please just focus on what I'm actually telling you? Or should I find someone who can keep track of basic facts?",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 15,
+      "therapist_utterance": "Those words must have cut so deeply, especially coming from someone whose love and acceptance mattered so much to you. It sounds like they confirmed your worst fears about yourself.",
+      "patient_response": "*stops pacing, face crumpling slightly*\n\n*sits down heavily, voice becoming quieter and more raw*\n\nHe... he didn't say it like that. He was actually... he tried to be kind about it.\n\n*stares at hands*\n\nHe said he felt like he was \"living with a ghost.\" That I'd become someone he couldn't reach anymore. That he was tired of trying to pull me out of this... darkness.\n\n*voice breaks a little*\n\nAnd the worst part? He was right. I knew he was right even as he was saying it.\n\n*looks up briefly, eyes watery*\n\nI used to be... I used to laugh. I used to care about things. About him. But somewhere along the way I just... disappeared. And he stayed longer than anyone else would have.\n\n*voice becomes bitter, self-directed*\n\nFive years he tried. Five years of coming home to someone who could barely get out of bed some days. Who stopped cooking, stopped caring about anything, stopped being a real partner.\n\n*wraps arms around herself*\n\nHe deserves someone who's actually alive inside. Someone who can love him back properly. Not whatever hollow shell I became.\n\n*whispers*\n\nEveryone leaves eventually. But with him... I think I left first. I just... checked out. He was just finally honest about it.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 17,
+      "therapist_utterance": "Nadia, I want you to know that sitting here with you, sharing your pain - you're not too much work. You're a person in tremendous pain, and that pain makes complete sense given what you've been through.",
+      "patient_response": "*shifts uncomfortably, avoiding eye contact*\n\n*shakes head slightly*\n\nYou don't know me. You've been here for what, twenty minutes? And half the time you've been talking about some exam that doesn't exist.\n\n*voice becomes flat, defensive*\n\nThat's what therapists are supposed to say, right? \"You're not too much work.\" It's probably in some manual somewhere.\n\n*looks toward the window*\n\nMy husband lived with me for five years. My sister has watched me drag everyone down for months. My friends... well, I don't really have those anymore. But you sit here for one session and suddenly you know I'm worth the effort?\n\n*voice gets quieter, more bitter*\n\nI appreciate what you're trying to do, but... words are easy. Living with someone like me? That's different. That's exhausting.\n\n*finally glances at therapist briefly*\n\nBesides, even if you mean it now, you'll get tired of it too. They always do. People have their limits, and I'm... I'm past most people's limits.\n\n*wraps arms tighter around herself*\n\nSo thanks, I guess. But let's not pretend this is going to be different.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 19,
+      "therapist_utterance": "I can understand why it might be hard to trust that what I'm saying is genuine. It sounds like you've learned to protect yourself by expecting the worst, by not believing in care or support.",
+      "patient_response": "*lets out a short, humorless laugh*\n\nProtect myself? Is that what you think this is?\n\n*shakes head, voice becoming more tired than defensive*\n\nI'm not \"protecting\" myself. I'm just... realistic. I've tried the hope thing before. Multiple times. Therapy, medication, self-help books, whatever.\n\n*stares at the floor*\n\nYou know what happens when you keep believing people will stick around? When you keep thinking \"this time will be different\"? You just fall harder when they leave.\n\n*voice becomes quieter, more defeated*\n\nMy last therapist seemed really invested too. For about six months. Then she started suggesting I might be \"more comfortable\" with someone who specialized in \"severe cases.\" \n\n*looks up briefly*\n\nEven my own mother tells people I'm \"going through a hard time\" like this is temporary. Like if I just try harder or think more positively, I'll snap out of it.\n\n*voice cracks slightly*\n\nSo no, this isn't protection. This is just... learning. Learning that when people say they care, they mean they care until it gets too difficult. Until you become more work than you're worth.\n\n*wraps arms around herself*\n\nI stopped expecting anything because expecting hurts more than being alone.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 21,
+      "therapist_utterance": "That makes so much sense - if you don't hope, if you don't trust, then you can't be hurt again. It's a way of trying to protect yourself from more pain. I wonder if we might explore this more in our next session?",
+      "patient_response": "*stares at therapist for a long moment, expression unreadable*\n\n*sighs heavily*\n\nYou're doing it again. Making it sound like some... strategy. Like I chose this.\n\n*voice becomes flat*\n\nI didn't decide to stop hoping. Hope just... died. After enough times of it not mattering.\n\n*shifts in chair, looking uncomfortable*\n\nAnd you're already talking about \"next session\" like this is going somewhere. Like we're going to have some breakthrough moment where I suddenly see things differently.\n\n*shakes head*\n\nI've been in this chair before. Different office, different therapist, same promises about \"exploring\" things. Nothing changes. I just get better at talking about why nothing changes.\n\n*voice becomes quieter, more resigned*\n\nLook, I'll probably come back because my sister will ask if I went, and it's easier than dealing with her worry. But let's not pretend this is going to fix anything.\n\n*glances toward the door*\n\nSome people are just... broken. And all the exploring and understanding in the world doesn't change that.\n\n*meets therapist's eyes briefly*\n\nI appreciate that you're trying, but... I've heard it all before.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 1
+      }
+    }
+  ]
+}

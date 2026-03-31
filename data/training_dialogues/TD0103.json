@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Kevin. I'm glad you decided to come in today. How are you feeling about being here?",
+      "therapist_move": "opening and assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm not really sure this is going to help. I probably shouldn't have come, but my wife insisted. I don't even know where to start with everything that's going on.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "This feels like a waste of time but I'm here now"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like there's some ambivalence about being here - part of you that your wife encouraged, and part of you that has doubts. That's completely understandable. What's been weighing on you lately?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Everything feels overwhelming since I got diagnosed with this chronic condition last year. I can't work anymore, I feel useless at home. I'm supposed to be taking care of things but I can barely take care of myself.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I'm just a burden on everyone now"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That diagnosis must have been a significant shock to your system. You mention feeling useless - I wonder if we can explore what that role meant to you before, being the provider and caretaker.",
+      "therapist_move": "exploring past relationships and roles"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I was always the one who had everything together, you know? Now I can't even manage basic tasks some days. My wife tries to be supportive but I see the frustration in her eyes when I have bad days.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "She's going to leave me eventually, I know it"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "It sounds like being 'the one who had everything together' was a central part of your identity. I'm curious about where that pattern might have originated - perhaps in your family growing up?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "My dad left when I was twelve. Mom always said I was the man of the house after that, that she was counting on me. I guess I've been trying to prove I'm reliable ever since, but now I can't even do that.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I'm failing just like my dad did"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "That's a tremendous responsibility to place on a twelve-year-old child. It sounds like you learned early that your worth was tied to being reliable and taking care of others. What happens inside when you can't meet those expectations now?",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I just shut down completely. Some days I can't even get out of bed because what's the point? Everything I try to do just reminds me how broken I am now.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I'm completely falling apart and there's no way back"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "When you say 'broken,' I hear echoes of that young boy who felt he had to be perfect to avoid being abandoned like his father was. Perhaps your illness has triggered those same fears of not being enough.",
+      "therapist_move": "identifying patterns across relationships"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Maybe, but knowing that doesn't change anything. I still can't work, I still feel like dead weight. My wife would probably be better off without me dragging her down.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Understanding doesn't fix anything, I'm still broken"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I notice how quickly you moved away from that insight to dismissing it. There seems to be a part of you that's fighting against any possibility of seeing yourself differently. What do you think that's about?",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I don't know, maybe because every time I start to feel a little hope, something reminds me of what I've lost. It's easier to just accept that this is how things are now.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Hope just leads to more disappointment"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "So hope feels dangerous - like it might set you up for more pain. That makes sense given how much loss you've experienced. What would it mean if you allowed yourself to hope again?",
+      "therapist_move": "exploring unconscious motivations"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "It would mean risking everything again. What if I start believing things could get better and then they don't? What if my wife realizes she deserves someone who isn't damaged goods?",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "I can't handle another disappointment, it would destroy me"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I'm hearing that voice again - the one that tells you that you're only worthy of love if you're perfect and taking care of everyone else. That's a very lonely way to live, Kevin.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "It is lonely. But at least when I expect the worst, I'm not surprised when it happens. I just don't know how to be any different at this point.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Maybe they understand a little, but I still don't see a way out"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That acknowledgment of loneliness feels important. We're going to need to explore this pattern more - how you learned to protect yourself by expecting abandonment. This is work we can continue together.",
+      "therapist_move": "planning future work"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess we can try, though I'm not optimistic anything will really change. But maybe it's worth exploring, even if I don't believe it will help.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I'll go through the motions but nothing ever really changes for me"
+    }
+  ],
+  "persona_id": "P029",
+  "severity": "moderate",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0103",
+  "method": "claude_generated"
+}

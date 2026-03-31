@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good afternoon, Rachel. Thank you for coming in today. I know we discussed over the phone that you've been struggling since your move to the city. How are you feeling right now, being here?",
+      "therapist_move": "opening and assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I guess I'm okay. I mean, I'm here, aren't I? Though I'm not really sure what good this is going to do. I've tried talking to people before and it never really changes anything. But my sister keeps insisting I need to 'get help' so here I am.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I'm only here because everyone thinks I should be, but they don't understand that talking won't fix me"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I appreciate you being honest about your skepticism - that takes courage. It sounds like you're here partly for your sister, but also maybe a small part of you is hoping this might help. Can you tell me a bit about what's been most difficult since the move?",
+      "therapist_move": "empathic reflection and exploration"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Everything's been difficult, honestly. The new job, trying to make friends, just... existing here. I thought a fresh start would help, but it's like I brought all my problems with me. Actually, it's worse because now I don't even have the few people who used to tolerate me back home. I'm starting to think I'm just meant to be alone.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "See? I can't escape myself no matter where I go"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds incredibly isolating and overwhelming. Moving to a new place is already challenging, and it sounds like you're being pretty hard on yourself about the adjustment process. When you say people 'tolerated' you back home, what makes you think that's how they felt?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Well, I mean, look at the evidence. When I told people I was moving, nobody really fought for me to stay. A few people said 'oh, we'll miss you' but it felt hollow, you know? And since I've been here, maybe three people have reached out, and that was just polite check-ins. If I really mattered to them, wouldn't they try harder to keep in touch?",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "The facts speak for themselves - I'm forgettable"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I can see how those experiences would feel really painful and seem to confirm difficult thoughts about yourself. Let's explore this a bit more - when you moved, did you reach out to maintain those connections, or were you waiting for others to initiate contact?",
+      "therapist_move": "Socratic questioning and behavioral exploration"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I... well, I didn't really reach out much. But that's because I figured if they wanted to talk to me, they would, right? I didn't want to be that needy person who's constantly bothering people. Plus, what would I even say? 'Hey, remember me, the person who moved away and left you behind?' It just feels pathetic.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Even thinking about reaching out makes me feel desperate and clingy"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It sounds like there's a belief underneath this that reaching out would make you 'needy' or 'pathetic.' But I'm wondering - when friends have moved away from you in the past, how did you feel when they reached out to you?",
+      "therapist_move": "cognitive restructuring through perspective-taking"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I mean, when friends reached out, I was usually happy to hear from them. But that's different - they were actually worth staying in touch with. I guess I just assume that I'm the exception, like people are relieved when I don't contact them. It's probably better for everyone if I just fade into the background. That way nobody has to deal with disappointing me or pretending to care.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I'm protecting everyone by staying away, including myself"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "Rachel, I notice you applied a very different standard to yourself than to your friends. You said when friends reached out, you were happy - but when you consider reaching out, you assume people would be relieved not to hear from you. What do you think about that difference?",
+      "therapist_move": "identifying cognitive distortion"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I guess... I don't know, maybe I do that. But it feels true, you know? Like, I can think of specific times when I could tell people were just being polite with me. At work back home, conversations would die when I joined them. People would make plans and somehow forget to include me. I'm not imagining that stuff - it really happened.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "They're trying to tell me it's all in my head, but I know what I experienced"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I believe those experiences happened and that they were painful. I'm not suggesting you imagined them. What I'm curious about is whether there might be other explanations for some of those situations, beyond the conclusion that people don't want you around. What else could explain why conversations died or plans weren't shared?",
+      "therapist_move": "examining evidence and alternative explanations"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I suppose there could be other reasons, but honestly, the simplest explanation is usually the right one, isn't it? Maybe they were just busy or distracted, but when it happens over and over, you start to see the pattern. I think I just have this effect on people where I drain their energy or make things awkward. It's like I'm socially defective somehow.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Even when I try to consider other explanations, they don't feel as true as what I know about myself"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "That's a really harsh way to describe yourself - 'socially defective.' I'm wondering, do you have any evidence of positive social interactions, times when people seemed to genuinely enjoy your company or seek you out?",
+      "therapist_move": "examining evidence for positive experiences"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I mean, there have been some moments, I guess. A few students seem to like my classes, and there was this one colleague back home who would sometimes ask me to lunch. But that stuff feels different, like maybe they were just being nice or needed something from me. The students have to be there anyway, and my colleague probably just felt sorry for me eating alone all the time.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Even the good things aren't really about me being likeable - there's always another explanation"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I notice you're quick to dismiss the positive interactions by finding alternative explanations - students 'have to be there,' your colleague 'felt sorry for you.' But earlier you were certain that negative interactions proved people don't like you. What if we applied the same skepticism to the negative experiences?",
+      "therapist_move": "pointing out double standards in thinking"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "That's... that's actually a fair point, I guess. I never really thought about it that way. But it still feels different somehow, like the negative stuff carries more weight because it confirms what I already know about myself. The positive things feel like exceptions or mistakes, like people haven't figured out yet that I'm not worth their time.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "Maybe they have a point, but it's hard to believe the good things are real"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That's a really insightful observation, Rachel - that the negative experiences feel more 'real' or 'true' to you. This is actually very common in depression. Our minds can develop a filter that lets negative information in easily while dismissing positive information. What would it be like to experiment with giving positive interactions the same weight as negative ones?",
+      "therapist_move": "psychoeducation and behavioral experiment suggestion"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I don't know... it seems risky, honestly. Like, what if I start believing people actually like me and then I get disappointed when they inevitably pull away? At least when I expect the worst, I'm prepared for it. If I start hoping for better and it doesn't happen, that might hurt even more than this does.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "Hope feels dangerous - it's safer to expect nothing"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "That makes sense - hope can feel scary when you've been hurt before. You're essentially saying that expecting the worst protects you from disappointment. But I'm curious, how is that protection working for you right now? Is it helping you feel better or connect with others?",
+      "therapist_move": "examining costs and benefits of current coping strategy"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "No, I mean, obviously it's not making me feel better - that's why I'm here, right? I'm miserable and lonely, and I know that. But at least I'm not getting my hopes up just to have them crushed. I guess it's like choosing between being consistently sad or being occasionally hopeful and then devastated. The consistent sadness feels more manageable, even if it sucks.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "At least I know what to expect from sadness - hope is unpredictable and scary"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "I really appreciate your honesty about how you're managing right now. It sounds like you've found a way to cope that feels predictable, even though it keeps you stuck in sadness. As we continue working together, we might explore small, safe ways to test whether that protection is still serving you. For now, what feels most important for you to focus on between now and our next session?",
+      "therapist_move": "summarizing and planning next steps"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I guess... maybe just trying to notice when I'm automatically assuming the worst about social situations. I'm not ready to change how I think about it yet, but maybe I can at least catch myself doing it. Though honestly, I'm still not convinced this is going to help in the long run. I feel like I'm just going to end up disappointing you too, eventually.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Even this small step feels overwhelming, and I'm already imagining how I'll let them down"
+    }
+  ],
+  "persona_id": "P016",
+  "severity": "mild",
+  "therapist_orientation": "cbt",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0418",
+  "method": "claude_generated"
+}

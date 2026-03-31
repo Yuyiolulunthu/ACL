@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Lisa. Thank you for coming in today. I know it can be difficult to make that first step. How are you feeling right now, being here?",
+      "therapist_move": "rapport building"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know... tired, I guess. My boyfriend made me come. I'm not sure this is going to help anything.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "I shouldn't be taking up their time when there are people with real problems"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're feeling some doubt about therapy, and that's completely understandable. Many people feel that way initially. Can you tell me what's been going on that led your boyfriend to encourage you to come?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Everything's just... falling apart. We can barely afford rent, I'm working double shifts at this crappy restaurant job, and I still feel like I'm failing at everything. He says I've been different lately, more withdrawn.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "He's probably getting tired of dealing with me being such a mess"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds incredibly overwhelming - working so hard and still struggling financially, plus feeling like you're not meeting your own expectations. When you say you feel like you're failing at everything, what specific thoughts go through your mind?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I just think... everyone else my age has their life together. They're in college or have real careers, and here I am serving tables and can't even pay my bills on time. I'm such a disappointment.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "They're probably thinking the same thing - that I'm just making excuses"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I hear you comparing yourself to others a lot. When you look at your friends who seem to 'have it together,' are you seeing the full picture of their lives, or mainly what they choose to show?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I mean, I guess I don't know everything about their lives, but it's pretty obvious they're doing better than me. Look, maybe some people just aren't meant to succeed. Maybe I'm one of those people.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "They're going to try to convince me I'm wrong, but I know what I see"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "That's a pretty harsh conclusion about yourself. Let's examine that thought - 'some people just aren't meant to succeed.' What evidence do you have that supports this belief about yourself?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Well, I dropped out of community college because I couldn't handle the workload with my job. I've been at this restaurant for two years and I'm still just a server. I can't even manage my own finances properly.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "See? The evidence is right there - I really am a failure"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "Those are certainly challenges you've faced. Now let me ask - what evidence might contradict the idea that you're 'not meant to succeed'? For instance, you've held a job for two years during difficult financial times.",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I guess... but that's just survival, not success. Anyone can flip burgers and take orders. It doesn't mean anything. I'm still behind everyone else my age.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "They're trying to make me feel better about being mediocre"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I notice how quickly you dismiss your accomplishments. What would you say to a friend who was working as hard as you are, trying to support themselves during tough economic times?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I'd probably tell them they're doing their best in a hard situation. But that's different - they would actually deserve encouragement. I should be doing better by now.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I don't deserve the same kindness I'd give others"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "That's interesting - you'd show compassion to a friend in the same situation, but you hold yourself to a different standard. What makes you less deserving of that same understanding?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I don't know how to answer that. Can we talk about something else? This is making me feel worse, not better. Maybe my boyfriend was wrong about this helping.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "This is too uncomfortable - I need to get away from this topic"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I understand this feels uncomfortable, and that's actually normal when we're examining deeply held beliefs. The discomfort often signals we're touching on something important. What specifically felt most difficult about what we were discussing?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "It's just... when you ask me those questions, it makes me think about things I try not to think about. Like how I treat myself compared to other people. But thinking about it doesn't change anything.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Maybe they have a point, but what's the use if I can't actually change?"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "You're right that just thinking about these patterns doesn't automatically change them. Change takes time and practice. For now, I'd like you to try something small - when you catch yourself having those harsh self-critical thoughts, just notice them. Don't try to change them yet, just observe.",
+      "therapist_move": "homework assignments"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I can try, I guess. But I have those thoughts constantly. It's like... they never stop running through my head. I keep thinking about all the ways I'm screwing up my life.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Even if I notice the thoughts, they'll still be true"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "That repetitive, critical inner voice sounds exhausting. The fact that these thoughts are so constant and automatic suggests they've become a well-worn mental habit. We can work on creating new pathways, but it starts with awareness.",
+      "therapist_move": "psychoeducation about depression"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Maybe. I just don't see how noticing is going to help when the thoughts are probably right anyway. I really am behind in life compared to other people my age.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "They keep trying to convince me I'm wrong, but I know what I see"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "I hear your skepticism, and that's okay. You don't have to believe this will work right now. For this week, just try the noticing exercise - no pressure to change the thoughts. We'll meet again next week to see how it went.",
+      "therapist_move": "homework assignments"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "Okay, I'll try. But I'm not expecting much to change. I've been thinking this way for so long, I'm not sure I even know how to think differently anymore.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "At least they're not pushing me to be optimistic about it"
+    }
+  ],
+  "persona_id": "P037",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0190",
+  "method": "claude_generated"
+}

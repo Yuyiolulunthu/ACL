@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Maria, I'm glad you could make it today. How are you feeling right now, being here?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here. That's about it.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "This is already feeling like too much effort"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear that just being here took effort today. That's something. Can you tell me a bit about what brought you in to see me?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My daughter said I should come. She's worried about me since... since the kids left for college.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "I don't want to get into this with a stranger"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like your daughter cares about you deeply. The transition when children leave for college can be really difficult. What has that been like for you?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Hard. The house is just... empty now. I don't know what I'm supposed to do with myself.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Why did I just say that? I don't want to seem pathetic"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "That emptiness sounds really painful. For so many years, your identity was wrapped up in being their mom, and now that daily routine has completely changed.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I was never good at it anyway. They're probably better off without me hovering around.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "At least now they can see I was right about being a failure"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I hear you being really hard on yourself right now. When you say you weren't good at being their mom, what makes you feel that way?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I don't know. I just... I made mistakes. Lost my husband when they were young. Couldn't give them what they needed.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "There it is - I'm bringing up my failures again"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You lost your husband - that must have been incredibly difficult, trying to raise children while grieving such a profound loss. That takes tremendous strength.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I don't feel strong. I feel like I failed them every day.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "They're just being nice - they don't really know what I did wrong"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "It sounds like you carry a lot of pain about the past, a lot of self-blame. When you think about your children now, how do they treat you?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "They call sometimes. Check in. But they have their own lives now.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "They're probably just being dutiful - calling out of obligation"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "They call to check in on you. That suggests they care about your wellbeing, that you matter to them. What do those conversations feel like?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I try not to burden them. They don't need to hear about my problems.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "I can't let them know how bad things are - they'll just worry or pull away completely"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You're protecting them from your pain. That sounds like something a caring mother would do. But who takes care of you, Maria?",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "No one needs to. I'm fine on my own. I've always been on my own.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "I don't want their pity - I can handle this myself like I always have"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "You've had to be strong for so long, carrying everything alone. That must be exhausting. What would it be like to not have to carry it all by yourself?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I don't know. I can't imagine that.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "That sounds impossible - who would want to help someone like me anyway?"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "That's okay - it's hard to imagine something different when you've been in survival mode for so long. As we wrap up today, what feels most important for you to think about until we meet again?",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I don't know if I'll come back. This feels pointless.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "This isn't helping - I'm just wasting everyone's time like I always do"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "I hear that this feels difficult right now, maybe overwhelming. You showed courage by coming today, by sharing what you did. That matters, whether it feels like it or not.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "Maybe. I guess we'll see.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "I don't believe them but maybe... no, probably not"
+    }
+  ],
+  "persona_id": "P045",
+  "severity": "severe",
+  "therapist_orientation": "person_centered",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0389",
+  "method": "claude_generated"
+}

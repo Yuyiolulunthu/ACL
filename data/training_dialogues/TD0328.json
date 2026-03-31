@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good afternoon, Leo. I'm glad you could make it in today. How are you feeling as we start our session?",
+      "therapist_move": "opening check-in"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I guess that's something. Though I'm not really sure what the point is anymore. Been going through the motions lately.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Another hour of pretending this might help"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're feeling quite disconnected right now, just going through the motions. That takes a lot of energy even when it doesn't feel meaningful. What's that been like for you this week?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "It's like I'm watching someone else live my life, you know? I go to work, I smile at patients, I come home to Sarah, but it all feels hollow. Like I'm just this broken person pretending to function while everyone else actually knows how to be alive.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "At least I can articulate how empty I feel"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sense of being disconnected from your own life, feeling like you're pretending - that's a profound kind of pain. You mention feeling broken compared to everyone else. I'm curious about when that feeling of being fundamentally different first began to take hold.",
+      "therapist_move": "exploring origins"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I don't know, maybe it was always there. But since Mom died last year, it's like the mask finally slipped completely. She was the one person who actually saw me as worthwhile, and now... well, now I see myself more clearly, I suppose.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "Mom's death just revealed what was always true about me"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "Your mother's death seems to have been a profound loss, not just of her presence but of someone who helped you feel valued. You say she was the one person who saw you as worthwhile - what was that relationship like? How did she help you feel seen?",
+      "therapist_move": "exploring past relationships"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "She just... accepted me. Even when I messed up, even when I was difficult. But looking back, maybe she was just doing what mothers are supposed to do out of obligation. I mean, what choice did she have? I was her son.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "Even Mom's love was probably just duty"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I notice how quickly you moved from describing her acceptance to questioning whether it was genuine. It's as if there's a part of you that can't quite believe that love could be real, even from your mother. What do you make of that pattern?",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Maybe because deep down I know it wasn't real. I mean, rationally I understand that parents love their children, but emotionally... I just can't shake the feeling that if she really knew me, all of me, she wouldn't have been able to stand me either.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "There's something fundamentally unlovable about me"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "That's a deeply painful belief - that if people truly knew you, they wouldn't be able to love you. I'm wondering about your relationship with Sarah. How does this belief play out there? Do you find yourself holding back parts of yourself?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "All the time. Sarah thinks she knows me, but she only sees the version I let her see. The functional dental hygienist, the guy who says the right things. If she saw how broken I really am inside, how much I struggle just to get through each day... she'd realize she made a mistake getting engaged to me.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "I have to keep protecting her from who I really am"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "So you're protecting Sarah from parts of yourself that you believe are unacceptable, much like you wonder if your mother would have turned away if she had seen your 'true self.' It sounds exhausting to maintain that performance. What would it be like if Sarah did see your struggles?",
+      "therapist_move": "exploring unconscious motivations"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Terrifying. Because then I'd have to face the reality that I'm right about myself. She'd probably try to be kind about it, but I'd see it in her eyes - that moment when she realizes she's stuck with someone who's fundamentally damaged. Better to keep the illusion going as long as possible.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 6
+      },
+      "internal_thought": "At least this way I can delay the inevitable rejection"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You're so certain of that outcome - that seeing your struggles would lead to rejection. I'm struck by how you describe it as maintaining an 'illusion.' Is it possible that your struggles and vulnerability are actually part of who you are, not separate from your lovable self?",
+      "therapist_move": "challenging cognitive patterns"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "That's a nice therapeutic concept, but in the real world, people don't want to deal with someone who can barely function. I see it at work - patients want their dental hygienist to be competent and reassuring, not someone who has panic attacks in the supply closet. Sarah deserves better than someone who's this much work.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 9,
+        "engagement": 7
+      },
+      "internal_thought": "Therapy speak doesn't change the facts about me"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You're pushing back on the idea quite strongly, and I notice you've moved to very practical examples - work, what Sarah deserves. It feels safer to focus on external evidence than to consider the possibility that your internal narrative might not be the complete truth. What's it like to sit with that resistance right now?",
+      "therapist_move": "working with resistance"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Uncomfortable, I guess. Part of me wants to believe what you're saying, but it feels dangerous somehow. Like if I let myself hope that I might actually be worthy of love, and then it turns out I was right all along... that would be worse than just accepting the truth now.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 8
+      },
+      "internal_thought": "Maybe I could risk hoping, but it feels like setting myself up for worse pain"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That's such an important recognition - that hoping feels dangerous because disappointment might be unbearable. It sounds like you've learned to protect yourself by expecting the worst. As we start to wrap up today, I'm wondering what it was like for you to share some of these deeper fears with me?",
+      "therapist_move": "summarizing and processing"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Honestly? It felt both relieving and terrifying. Like maybe you get it, but also like I just handed you ammunition to confirm everything I already think about myself. I keep waiting for you to tell me I'm right, that I really am too broken to fix.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 8
+      },
+      "internal_thought": "I've shown too much of myself and now I'm vulnerable"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "The fact that you're waiting for me to confirm your worst fears says so much about how you've learned to relate to others. Even in this space, there's a part of you braced for rejection. I want you to know that sharing your pain with me doesn't make me see you as broken - it makes me see your courage in surviving such profound loneliness.",
+      "therapist_move": "empathic validation"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I want to believe that, but it's hard. My brain keeps telling me you're just saying what therapists are supposed to say. Though I have to admit, talking about this stuff... it's exhausting but also kind of a relief not to carry it all alone for fifty minutes.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 7
+      },
+      "internal_thought": "Maybe this tiny bit of connection is real, but I can't trust it completely"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "That skeptical voice is working hard to protect you, isn't it? And yet you also noticed a sense of relief in not carrying this alone. Both of those experiences can be true at the same time. I'd like us to continue exploring these patterns next week - particularly this tension between longing for connection and fearing it.",
+      "therapist_move": "planning next session"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "Yeah, okay. I guess it's worth continuing, even if I'm not convinced it'll change anything fundamental. At least it's an hour where I don't have to pretend everything's fine. I'll see you next week, assuming I don't talk myself out of it between now and then.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I'll probably keep coming but I won't let myself expect too much"
+    }
+  ],
+  "persona_id": "P017",
+  "severity": "moderate",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0328",
+  "method": "claude_generated"
+}

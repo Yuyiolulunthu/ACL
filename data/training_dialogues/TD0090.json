@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Kevin, thank you for coming in today. I'm wondering how you're feeling right now, in this moment, as we begin our session together.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Honestly, I'm not sure why I'm here. I mean, I know why - the exam failure has been eating at me - but I don't really deserve to take up your time when there are people with real problems. I feel like I'm just going through the motions because my sister insisted I come.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 6,
+        "hopefulness": 4,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I shouldn't be wasting their time with my pathetic problems"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear you saying that you don't feel deserving of this time and space, and that your sister encouraged you to come. It sounds like there's some pain around this exam that's been weighing on you. Your presence here matters, Kevin.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "The thing is, this wasn't just any exam. It was for a professional certification I've been working toward for two years. I studied constantly, gave up weekends, social events - what little social life I had anyway. And I still failed. It just confirms what I've always known deep down - that I'm not good enough, never have been.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Even talking about it makes me feel like such a failure"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "You put so much of yourself into preparing for this certification - two years of dedication, sacrificing things that were important to you. And when it didn't go as you hoped, it brought up some very deep feelings about yourself. That sounds incredibly painful.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "It is painful, but maybe that's what I deserve. I mean, if I was actually competent, I would have passed. Other people manage to balance their lives and still succeed. I couldn't even do that. My wife used to say I was too hard on myself, but she's not here anymore to tell me that.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Sarah always tried to build me up, but she was wrong about me"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You mentioned your wife - it sounds like she offered you a different perspective about yourself, one that was gentler than the voice you're hearing now. Can you tell me more about what it's like to carry these feelings without her support?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Sarah died three years ago, cancer. She always believed in me more than I believed in myself, but I think she was just being kind. Now that she's gone, I see things more clearly - I see myself as I really am. This exam failure is just the latest proof that I'm not the person she thought I was. I'm not the person anyone should believe in.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 7
+      },
+      "internal_thought": "Without Sarah's rose-colored glasses, the truth about me is obvious"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "Losing Sarah was an enormous loss, and it sounds like you lost not just her presence but also her way of seeing you - her belief in you. Without that support, you're left with a much harsher inner voice. That must feel very lonely.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "It is lonely, but maybe that's appropriate. I mean, who would want to be around someone who can't even pass a professional exam after two years of preparation? I've been avoiding my colleagues because I'm embarrassed. They all probably think I'm incompetent now. Hell, maybe I am incompetent.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Everyone at work must be talking about what a failure I am"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You're isolating yourself because you're convinced that others see you as incompetent, just as you see yourself right now. It sounds like this exam result has become evidence for a story you tell yourself about your worth. I'm curious about how long you've carried this story.",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Honestly? As long as I can remember. Even as a kid, I felt like I had to work twice as hard as everyone else just to be average. My parents weren't cruel or anything, but I always felt like I was disappointing them somehow. Sarah was the first person who made me feel like maybe I wasn't completely worthless, but now I think she was just being protective of my feelings.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "Even Sarah's love feels fake now that I think about it clearly"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "So this feeling of not being good enough, of being somehow deficient - it's been with you for most of your life. Sarah offered you a reprieve from that harsh self-judgment, but now without her, that old familiar voice has returned even stronger. What's it like to live with that voice every day?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Exhausting. Every task feels monumental because I'm always expecting to fail. Even when I do succeed at something, I tell myself it was just luck or that the standards were too low. This exam was supposed to be different - I prepared so thoroughly, I thought maybe this time I could prove to myself that I'm capable. But I couldn't even do that right.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 8
+      },
+      "internal_thought": "I can't even succeed when I give it everything I have"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You put so much hope into this exam - it was going to be the proof you needed that you are capable and worthy. When it didn't happen that way, it felt like confirmation of your deepest fears about yourself. That disappointment must be crushing.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "It really is crushing. And the worst part is, I know people will try to encourage me to retake it, but what's the point? I'll probably just fail again, and then I'll have wasted even more time and energy. At my age, shouldn't I accept that this is who I am? Maybe it's time to stop pretending I can be more than I am.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 7
+      },
+      "internal_thought": "Why keep setting myself up for more disappointment?"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I hear you saying that you feel defeated, like trying again would just lead to more pain. There's a part of you that wants to protect yourself from further disappointment by giving up. That makes complete sense given how much this failure has hurt.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Exactly. I mean, what if I'm just not cut out for advancement in my career? What if I'm meant to stay in my current role forever, being mediocre? At least then I won't keep disappointing myself and others. Sarah used to say I was selling myself short, but maybe she just couldn't see my limitations clearly.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe accepting my mediocrity is actually realistic, not pessimistic"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "You're wrestling with whether Sarah's faith in you was misplaced, whether accepting limitations might actually be wisdom rather than giving up. It sounds like you're trying to find a way to live with less pain, even if it means closing off possibilities.",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Yes, that's it exactly. I'm tired of hoping for things that don't happen. I'm tired of feeling like a failure every time reality doesn't match my expectations. Maybe if I just accept that I'm average, or below average, I can finally have some peace. Though honestly, I'm not even sure I deserve peace.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Even the idea of peace feels like too much to ask for"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "Even in imagining relief from this struggle, you question whether you deserve it. That voice that tells you you're not worthy seems to follow you everywhere, even into your hopes for peace. What would it mean to you if that voice wasn't always there?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I honestly can't imagine it. That voice has been my companion for so long, I don't know who I'd be without it. Maybe it's actually protecting me from making bigger mistakes or having unrealistic expectations. Without it constantly reminding me of my limitations, I might set myself up for even bigger failures.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "This self-criticism might actually be keeping me safe from worse disappointments"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "That voice feels familiar and safe, even though it's painful - it's been with you for so long that it feels like protection rather than punishment. As we wrap up today, I'm wondering what it was like to share these feelings and thoughts with me in this space.",
+      "therapist_move": "sitting with silence"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "It was... strange, I guess. I don't usually talk about these things out loud. Part of me feels like I've just confirmed how pathetic I really am by laying it all out like this. But there's a tiny part of me that feels slightly less alone, even though I know that probably won't last. I don't want to get my hopes up about feeling better.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I felt a moment of connection, but I shouldn't trust it to continue"
+    }
+  ],
+  "persona_id": "P024",
+  "severity": "mild",
+  "therapist_orientation": "person_centered",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0090",
+  "method": "claude_generated"
+}

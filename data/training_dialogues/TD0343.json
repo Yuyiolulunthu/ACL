@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Robert. I'm glad you decided to come in today. How are you feeling right now, in this moment?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Well, I'm here, aren't I? Though I'm not sure what good it'll do. Been thinking about this whole mess with my family all week, and it just keeps going in circles in my head.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Another person who's going to tell me what I already know - that I screwed up"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like those thoughts about your family have been really persistent and weighing heavily on you. You mentioned it keeps going in circles - that must be exhausting.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Yeah, exhausting is one word for it. I keep replaying the same arguments, the same disappointments. Sometimes I think maybe I should just accept that I'm not cut out for relationships. My wife certainly figured that out.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Why am I even bothering to explain this? She probably thinks I'm just making excuses"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds like such a painful place to be, Robert - feeling like you're not cut out for something that's so important to human connection. When you say your wife 'figured that out,' what does that mean to you?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "She left, didn't she? After twenty-three years, she just... gave up. Said she couldn't deal with my drinking and my 'negativity' anymore. Guess she finally saw what everyone else sees - that I'm just too much work.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "Here we go, now I'm going to get the lecture about how it's not my fault"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "Twenty-three years is a long time together, and losing that relationship must feel devastating. I hear you saying that you see yourself as 'too much work' - I wonder what it's like to carry that belief about yourself.",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "It's not really a belief, is it? It's just reality. Look at the evidence - my kids barely call, my wife left, even my brother doesn't want to deal with me anymore after that fight we had. When everyone keeps their distance, maybe the problem is me.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 5
+      },
+      "internal_thought": "She's going to try to convince me I'm wrong, but the facts are the facts"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You're looking at all these relationships and seeing a pattern that feels very real to you. That must be incredibly lonely and painful. Can you tell me more about what happened with your brother?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Same old story. I was going through a rough patch, drinking more than usual, and I asked him for some help - just temporary, you know? But I got defensive when he started lecturing me about my choices. We ended up screaming at each other, and now he won't return my calls.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "At least I'm being honest about what happened, even if it makes me look bad"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "It sounds like you were in a vulnerable place, reaching out for help, and then things escalated when you felt criticized. That must have been really hard - needing support and then ending up in conflict instead.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "That's the thing though - maybe he was right to lecture me. Maybe I do make terrible choices. I mean, here I am, fifty-seven years old, separated from my wife, drinking too much, and alienating the few people who still care. What kind of man does that?",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "She's being nice, but she must see what a mess I am"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "Robert, I can hear how much pain you're in, and how harshly you're judging yourself. When you ask 'what kind of man does that,' it sounds like you're carrying a lot of shame. What would it be like to show yourself even a fraction of the compassion you'd show a friend going through this?",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "A friend? I don't really have those anymore. But even if I did... I don't know, maybe I'd tell them to get their act together, stop feeling sorry for themselves. That's probably what I need to hear too, isn't it?",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "She's trying to get me to be soft on myself, but that's not going to fix anything"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I'm curious about that response - that telling someone to 'get their act together' is what you think they'd need to hear. Has that approach worked for you in the past? How does it feel when you talk to yourself that way?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Honestly? It doesn't work. It just makes me feel worse, more like a failure. But what's the alternative? Sitting around making excuses for why my life is falling apart? At least when I'm hard on myself, I'm being honest about who I am.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe she has a point, but I can't just pretend everything is fine when it's not"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You're recognizing that being harsh with yourself isn't helping, which takes real insight. And you're also worried that without that harsh voice, you might not be facing reality. That sounds like a really difficult place to be - caught between two painful options.",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Yeah, that's exactly it. I keep thinking there has to be some middle ground, some way to be realistic without being cruel to myself. But every time something good happens, even something small, I just wait for it to fall apart. And it usually does.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I want to believe things can get better, but my experience tells me otherwise"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That waiting for things to fall apart sounds exhausting - like you can't even enjoy the good moments because you're bracing for disappointment. What would it be like to just sit with this struggle you're having, without needing to solve it right now?",
+      "therapist_move": "sitting with silence"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I don't know if I can do that. Sitting with it just feels like giving up. And maybe part of me is already there - giving up. Sometimes I think about just... existing. Not trying to fix anything, not hoping for anything. Just getting through each day.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I'm being too honest - she's going to think I'm suicidal or something"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "Robert, thank you for sharing something so raw and honest with me. That feeling of just wanting to exist, just get through each day - that tells me how much you're struggling right now. You're still here, though. You came to therapy today. That matters.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I guess. Though honestly, I'm not sure why I came. Part of me wants to believe this could help, but another part of me thinks I'm just wasting both our time. I've tried so many things before - AA meetings, self-help books, promising my wife I'd change. Nothing stuck.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "She's being kind, but kindness doesn't fix broken people"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "It makes sense that you'd feel uncertain about therapy given those past experiences. And yet here you are, still trying, still reaching out. As we wrap up today, I'm wondering what it was like for you to share these feelings - the pain, the doubts, the struggle with hope.",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "It was... I don't know, maybe a little relieving to say it out loud? But I still don't feel any different. I'll probably go home and start thinking in circles again, wondering if I should come back next week or if I should just save us both the trouble.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "At least I got through the session, even if nothing really changed"
+    }
+  ],
+  "persona_id": "P022",
+  "severity": "moderate",
+  "therapist_orientation": "person_centered",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0343",
+  "method": "claude_generated"
+}

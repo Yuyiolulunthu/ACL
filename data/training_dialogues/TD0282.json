@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Sarah. Thank you for coming in today. I know it can be difficult to take that first step. How are you feeling right now, being here?",
+      "therapist_move": "opening engagement"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Honestly, I'm not sure why I'm here. I mean, I know why - the money situation has been eating me alive and my partner insisted I try therapy. But sitting here now, I just keep thinking about all the things I should be doing instead, like looking for more work or figuring out how to fix this mess I've created. I guess I'm here because I'm supposed to be, but I can't shake the feeling that this is just another thing I'll fail at.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 6,
+        "hopefulness": 4,
+        "defensiveness": 3,
+        "engagement": 4
+      },
+      "internal_thought": "This is probably just going to be another disappointment, but I have to try something"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear that you're feeling conflicted about being here, and that the financial stress has been really weighing on you. It sounds like you're carrying a lot of pressure right now. Can you tell me more about what's been happening with the financial difficulties?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Well, construction work has been slow, and at my age, I'm not getting the calls I used to get. The younger guys are faster, stronger, and honestly, probably better workers than me at this point. We've been burning through our savings, and I can see the worry in my partner's eyes even though they try to hide it. I keep telling myself I should have planned better, saved more, been smarter about money. Now we're behind on bills and I feel like I'm drowning everyone around me along with myself.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Even talking about this makes me feel like such a failure"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds incredibly overwhelming, Sarah. Facing job uncertainty and financial pressure while also questioning your own worth and capabilities - that's a heavy burden. I noticed you mentioned feeling like you're 'drowning everyone around you.' What does that look like in your relationship?",
+      "therapist_move": "exploring automatic thoughts"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "My partner has been so patient, almost too patient, you know? They keep saying everything will work out, that we'll figure it out together. But I can see them checking the bank account more often, being more careful about spending. They haven't said anything directly, but I know they're starting to wonder if they'd be better off without me dragging them down. I mean, who wants to be with someone who can't even provide basic financial stability? Sometimes I think they're just staying out of pity or obligation at this point.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "They're going to realize I'm not worth the trouble soon enough"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I'm hearing some really painful thoughts about how your partner sees you. You mentioned they're staying out of 'pity or obligation' - what evidence do you have that supports this belief versus evidence that might contradict it?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Well, I guess they still tell me they love me, and they did encourage me to come here instead of just leaving. But actions speak louder than words, right? The way they've been quiet lately, more distant. And honestly, even if they say they love me now, how long can that really last when I keep disappointing them? Love isn't unconditional in the real world - eventually everyone reaches their breaking point. I've seen it happen to other people, and I'm not special enough to be the exception.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "I'm just setting myself up for more pain by believing they really care"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You're making some assumptions about your partner's thoughts and feelings based on their behavior. What if we looked at this differently - could there be other explanations for why they might seem quieter or more distant lately?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I suppose they could be stressed about money too, or worried about me. Maybe they're trying to give me space to figure things out. But even if that's true, it doesn't change the fact that I'm the one causing all this stress in the first place. If I were a better partner, a more successful person, they wouldn't have to worry about any of this. They could be with someone who adds to their life instead of constantly taking away from it. I just feel so tired of being a burden to everyone around me.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Even when I try to see it differently, it all comes back to me being the problem"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "Sarah, I notice this pattern where you're taking full responsibility for all the stress and problems in the relationship. You mentioned being 'a burden' - where do you think this belief about yourself comes from?",
+      "therapist_move": "identifying core beliefs"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I don't know, I guess I've always felt like I had to prove my worth somehow. Growing up, my parents were always struggling financially, and I swore I'd never put anyone through that. But here I am, doing exactly what I promised myself I'd never do. Maybe it's because I've always felt like I had to earn love and acceptance - like it wasn't something that just came naturally to me like it does for other people. When things are going well, I can almost convince myself that I'm worthy of good things, but as soon as something goes wrong, it feels like proof that I was fooling myself all along.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "This is probably too much information, but it feels strangely relieving to say it out loud"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "That's a really important insight, Sarah. This idea that love needs to be earned rather than something you're inherently worthy of. Let's examine this thought: 'When something goes wrong, it's proof I was fooling myself about being worthy.' Is this thought helpful to you? Does it motivate you or does it tend to make things worse?",
+      "therapist_move": "examining thought helpfulness"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "It definitely doesn't help - it just makes me feel more hopeless and like I should give up trying. But at the same time, it feels true, you know? Like I'm just being realistic about who I am rather than living in some fantasy. When I try to think more positively, it feels fake, like I'm lying to myself. And then when reality hits again, it hurts even more because I let myself believe things could be different. Sometimes I think it's easier to just accept that this is how things are for me rather than keep setting myself up for disappointment.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 6
+      },
+      "internal_thought": "They want me to think differently but they don't understand how painful hope can be"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I understand that trying to think differently feels risky and potentially painful. What if, instead of trying to think positively right now, we just started by noticing when these 'unworthy' thoughts show up? Not changing them, just observing them. What do you think about that approach?",
+      "therapist_move": "mindful observation technique"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I guess that sounds less threatening than trying to force myself to believe things that don't feel true. I mean, I already notice these thoughts pretty much constantly, but maybe paying attention to when they get stronger or weaker could be interesting. Though honestly, I'm not sure what good it would do - it's not like noticing them is going to make them go away. They'll probably just be there whether I'm paying attention to them or not. But I suppose it can't hurt to try, even if nothing changes.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "At least this doesn't feel like they're asking me to pretend everything is fine"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That's exactly the right attitude - just observing without pressure to change anything. Sometimes awareness alone can shift our relationship with our thoughts. Now, thinking practically about your current situation, what small steps might help with the immediate financial stress?",
+      "therapist_move": "behavioral activation"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Well, I've been applying to jobs, but at my age in construction, it's tough. I could maybe look into other types of work, but starting over somewhere new feels overwhelming. I keep thinking I should have developed other skills years ago, but here I am at 66 trying to figure out what else I can do. Every job posting I look at makes me feel more inadequate. Maybe I could ask around about smaller handyman jobs, but even that feels like admitting defeat somehow. I just feel so behind compared to where I should be at this stage of life.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Even talking about solutions just reminds me of how limited my options are"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I hear you comparing yourself to where you think you 'should' be. What if we focused just on what's possible now, rather than what you wish had happened before? Small handyman jobs actually sound like they could use your existing skills. What would it look like to explore that option?",
+      "therapist_move": "refocusing on present action"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess I could start by making a list of people I know who might need small repairs or projects done. Maybe put up some flyers in the neighborhood or ask at the local hardware store if they know anyone looking for help. It would be something, even if it's not enough to solve everything. But part of me worries that even if I get some work, it's just a temporary band-aid on a bigger problem. What happens when I get too old to do physical work at all? I feel like I'm just delaying the inevitable instead of actually fixing anything.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "These might be good ideas but they feel like such small steps against such big problems"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "Those are concrete, practical steps you've identified. I notice you're also jumping ahead to future problems - 'what happens when I get too old?' Right now, though, you have skills and the ability to work. How might taking these small steps this week affect how you're feeling day to day?",
+      "therapist_move": "addressing catastrophic thinking"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "You're right, I do tend to spiral into worst-case scenarios. Maybe having something concrete to do would help me feel less helpless, at least temporarily. It might give me something to focus on besides how much of a mess everything is. Though I can't help but think that even if I get some work, it won't be enough to really change our situation. But I guess doing something is better than doing nothing, even if it doesn't solve the bigger picture. I just wish I felt more confident that any of this would actually make a meaningful difference.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe taking action would help, but I can't let myself get too hopeful about it"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're willing to try these steps while also protecting yourself from disappointment. That's understandable given what you've been through. For our next session, would you be willing to keep track of those self-worth thoughts we talked about and maybe take one small step toward finding handyman work?",
+      "therapist_move": "homework assignment"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "Yeah, I can try to do that. The thought tracking thing might be depressing - I have a feeling I'm going to realize just how often I tear myself down. And I'll try to make that list of potential contacts, even though I'm not sure anything will come of it. I appreciate you listening today, even though I probably sound like a broken record of negativity. I know I'm not the easiest person to help, and I'm sorry if I seem resistant to everything. I guess we'll see what happens between now and next week.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "At least they're trying to help, even if I don't think it will change much"
+    }
+  ],
+  "persona_id": "P001",
+  "severity": "mild",
+  "therapist_orientation": "cbt",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0282",
+  "method": "claude_generated"
+}

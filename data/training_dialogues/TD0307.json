@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good afternoon, James. Thank you for coming in today. I know it can be difficult to take that first step. How are you feeling right now, being here?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I guess I'm okay. My ex-wife said I should come, so here I am. Not really sure what good it's going to do though.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "This feels pointless but I promised I'd try"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're here partly because someone who cares about you encouraged you to come, but you're also feeling skeptical about whether therapy can help. That's completely understandable. Can you tell me what's been going on that led to this suggestion?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "I retired a few months ago and it's been... rough. I worked construction for thirty years and now I just sit around all day. My ex says I'm more depressed than usual, which is saying something.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "At least I can admit something's wrong"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That's a huge life transition, James. Going from thirty years of structured work to retirement can leave anyone feeling lost. When you say you're 'more depressed than usual,' it sounds like this has been something you've struggled with for a while?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Yeah, pretty much my whole life. Some days are better than others, but mostly it's just... gray. Everything feels gray and pointless.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Why am I even bothering to explain this"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "That gray, pointless feeling sounds really heavy to carry. You mentioned your ex-wife - are you still in contact because of your children? How has your relationship with them been affected by all this?",
+      "therapist_move": "exploring relationships"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "We have shared custody of our daughter. She's eight. I see her every other weekend, but honestly, I feel like I'm failing her too. I just don't have the energy to be the dad she deserves.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "She'd be better off without me dragging her down"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're being really hard on yourself about your parenting. When you say you don't have the energy to be the dad she deserves, what does that look like practically? What happens during your weekends together?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "We just sit around mostly. I put on movies for her while I zone out on the couch. Other dads take their kids to parks and games and stuff. I can't even get myself to go to the grocery store half the time.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Everyone else handles this fine, what's wrong with me"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I'm hearing you compare yourself to 'other dads' and conclude that you're failing. But I'm curious - does your daughter complain about the movie weekends? How does she seem when she's with you?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "She seems... fine, I guess. She cuddles up with me during the movies. But that's not enough, is it? I should be doing more. I keep thinking about how I'm messing her up just like my dad messed me up.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "Here we go again, I'm going to mess this up"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You mentioned your father - it sounds like that relationship has influenced how you see yourself as a parent. But let's focus on the evidence for a moment. Your daughter cuddles with you during movies. What might that tell us about how she feels when she's with you?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I mean, maybe she feels safe or something. But that's just basic, isn't it? Any parent should be able to provide that. It doesn't make up for all the things I'm not doing.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "They're trying to make me feel better but it's not that simple"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I notice you're quick to dismiss the positive - that she feels safe with you - and focus on what you're not doing. This sounds like what we call 'all-or-nothing thinking.' What if we tried a small behavioral experiment? What's one small activity you could try with your daughter next weekend?",
+      "therapist_move": "behavioral activation suggestions"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I don't know... maybe we could walk to the corner store for ice cream? But knowing me, I'll probably talk myself out of it or she'll ask for something else and I'll just give up.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Nothing ever changes no matter what I do"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You're already predicting failure before you've even tried. That's your depression talking, not reality. What evidence do you have that you always give up when your daughter asks for something different?",
+      "therapist_move": "challenging cognitive distortions"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Well... I guess I don't always give up. Last month she wanted to build a fort with blankets and we did that. But that was just one time. It doesn't mean I'm getting better or anything.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I don't want to get my hopes up just to be disappointed again"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "So you did follow through on building a fort with her. That's evidence against your belief that you always give up. I'd like to give you a thought record to help track these patterns between now and next week. How does that sound?",
+      "therapist_move": "homework assignments"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I can try, I guess. Though I'm not good at keeping up with things like that. I'll probably forget or just write down how terrible everything is.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "I don't deserve this attention"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "Even if you only fill it out once or twice, that's still valuable information. We're not aiming for perfection here, James. We're looking for small steps and patterns. What would make it easier for you to remember?",
+      "therapist_move": "collaborative problem-solving"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Maybe I could put it by my coffee maker. I do make coffee every morning, even on bad days. But I still think I'm going to mess it up somehow.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "I'm too tired to even think about this properly"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "That's a great practical solution - putting it by your coffee maker. We've covered a lot today, James. You've shared some really difficult feelings, and I can see this took effort. How are you feeling about coming back next week?",
+      "therapist_move": "session summary"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I'll come back, I said I would. But I don't feel any different than when I walked in. Maybe this just isn't going to work for me like it doesn't work for other people.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "Happiness is something other people get, not me"
+    }
+  ],
+  "persona_id": "P014",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0307",
+  "method": "claude_generated"
+}

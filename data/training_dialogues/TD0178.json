@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Ahmed, thank you for coming in today. I can see this might feel difficult for you right now. How are you doing at this moment?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm... fine, I guess. Just here because I said I would be.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 1
+      },
+      "internal_thought": "I don't even know why I bother showing up to these things"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear that you're here because you made a commitment, and that takes strength even when it doesn't feel meaningful right now. What's it been like for you this week?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Same as always. Work, home, sleep. Nothing changes.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "Every day is exactly the same meaningless routine"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're feeling stuck in a cycle that feels unchanging and heavy. That must be exhausting to carry.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I don't really get tired anymore. Just... empty.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "At least they're not trying to fix me right now"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "That emptiness... that sounds like such a profound and painful way to move through your days. Can you help me understand what that emptiness feels like for you?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Like there's supposed to be something there but it's just... gone. Has been since Dad died.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "Why did I mention Dad? Now they'll want to talk about that"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "Losing your father... that's such a significant loss, Ahmed. It makes sense that something fundamental would feel missing or changed since then.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Everyone says that. But it doesn't help anything.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Here we go with the grief talk again"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You're right - hearing that it makes sense doesn't take away the pain or fill that emptiness. I'm not trying to help in that way right now. I'm just trying to understand what this experience is like for you.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "It's like... I should be moving on by now. It's been a year. But I can't even function properly.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I'm such a failure, can't even grieve right"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're carrying some expectations about how grief should look or how long it should take. What do you think your father would say about the timeline you're holding yourself to?",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "He'd probably be disappointed in how I turned out. Can't even keep it together for Sarah.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "Dad would hate seeing me like this, dragging everyone down"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I notice how quickly you moved to what he might think about you, rather than what he might feel about your pain. What was your relationship with your father like?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "He was... he tried. But I always let him down too.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "Even now I can't do this right, can't even talk about him properly"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Ahmed, I'm hearing so much pain in how you see yourself, both now and in relationship to your father. That voice that says you let people down - it sounds very loud and very harsh.",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Because it's true. Sarah's going to figure it out soon enough.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "It's just a matter of time before she leaves too"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "As we near the end of our time today, I want you to know that I see someone who shows up, who keeps commitments even when it feels pointless, who cares deeply about the people in his life. Our time together matters, even when it doesn't feel like it changes anything.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I'll be here next week. Same time.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 2
+      },
+      "internal_thought": "They're just being nice because it's their job"
+    }
+  ],
+  "persona_id": "P042",
+  "severity": "severe",
+  "therapist_orientation": "person_centered",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0178",
+  "method": "claude_generated"
+}

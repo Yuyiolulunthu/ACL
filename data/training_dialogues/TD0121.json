@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Grace. I'm glad you decided to come in today. How are you feeling as we begin?",
+      "therapist_move": "opening and assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I guess. My sister keeps telling me I should talk to someone, so here I am. I'm not really sure this is going to help though. I've been feeling pretty low for a while now, and it just seems like everything I touch turns to dust.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "Another person I'll probably disappoint when this doesn't work"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like there's a part of you that's skeptical about therapy, yet you're here. That suggests some part of you might be hoping for something different. Can you tell me more about what 'everything turning to dust' feels like for you?",
+      "therapist_move": "exploring ambivalence and metaphors"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Well, I suppose I'm willing to try, even though it probably won't change anything. It's like... whenever something good starts happening in my life, I can already see how it's going to fall apart. My marriage, my job satisfaction, even small things like planning a vacation. I start organizing everything perfectly, making lists, checking them twice - you know, the usual - but then something always goes wrong.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 6,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "At least I'm talking, but she'll probably just tell me to think positive thoughts"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "I notice you mentioned organizing and making lists - that sounds like it might be connected to wanting some control when things feel uncertain. And this pattern of anticipating things falling apart... when do you remember first feeling this way?",
+      "therapist_move": "connecting present to past patterns"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I've always been a planner, even as a kid. But this feeling that good things don't last... I think it really solidified after the miscarriage three years ago. We'd tried for so long, and when I finally got pregnant, I was so careful about everything. I took my vitamins, I ate right, I made spreadsheets about baby preparations. But none of that mattered in the end.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 2,
+        "engagement": 6
+      },
+      "internal_thought": "Here comes the pain again, but maybe she needs to know"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "That sounds like an incredibly painful loss, Grace. You put so much care and preparation into that pregnancy, and when it ended, it seems like it confirmed something you may have feared - that even your best efforts can't protect what matters to you. How did that loss affect your sense of yourself?",
+      "therapist_move": "empathic reflection and exploring impact on self-concept"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "It made me realize I was fooling myself thinking I could control anything. My ex-husband tried to be supportive at first, but I could see him pulling away. I became obsessed with cleaning and organizing, like if I could just make everything perfect in our house, maybe somehow... but that just drove him further away. Eventually he said I was too much to handle, that I'd become someone he didn't recognize.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I really did become too much for him - maybe for anyone"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It sounds like in your grief and pain, you turned to the organizing and controlling behaviors that had always helped you feel safe, but your husband experienced that as you becoming 'too much.' I wonder if this connects to earlier experiences in your life - times when your way of coping might have been seen as overwhelming to others?",
+      "therapist_move": "exploring childhood patterns and defenses"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "My mother used to get frustrated with me when I was little because I would line up my toys just so, and if someone moved them, I'd get really upset. She'd say I was being difficult, that I needed to learn to go with the flow. But going with the flow never felt safe to me. I guess I learned that my way of handling things annoyed people, but I couldn't seem to stop doing it anyway.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Even as a child I was too much trouble"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "So there's this long history of feeling like your natural way of coping - seeking order and control - has been experienced by important people as 'too much' or 'difficult.' Yet these behaviors developed for good reasons, to help you feel safe in an unpredictable world. What do you think it was like for that little girl to be told she was being difficult when she was just trying to feel secure?",
+      "therapist_move": "empathic interpretation of childhood experience"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I think she probably felt like she was broken somehow. Like there was something wrong with her that made her need things to be perfect when everyone else could just be normal. And now I'm 53 and I still feel that way. Even here, talking to you, part of me is wondering if I'm saying the right things or if I'm being too much again.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "I'm probably boring her or taking too much time explaining things"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "Grace, I notice that even here, in this space that's meant for you to express yourself freely, you're worried about being 'too much.' That suggests this belief runs very deep. I'm curious about what it might be like to consider that perhaps the people in your life who couldn't handle your intensity were limited in their capacity, rather than you being fundamentally too much.",
+      "therapist_move": "challenging negative self-concept and exploring alternative perspectives"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I want to believe that, but it's hard when it seems to happen over and over again. My ex-husband, my mother, even some friends over the years. They all seemed to reach a point where they just... gave up on me. Maybe I'm just destined to be alone. At least when I'm alone, I can't disappoint anyone or drive them away.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "She's trying to make me feel better but she doesn't know these people like I do"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "There's something protective about that belief, isn't there? If you expect to be alone, if you believe you're destined for it, then you can't be surprised or hurt when relationships end. But I wonder what the cost is of organizing your life around the expectation that people will leave.",
+      "therapist_move": "exploring defensive function of beliefs"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "The cost is that I'm already half-gone before anyone else even thinks about leaving. I hold back parts of myself, I don't let people get too close. With my kids, I try to be perfect so they won't have any reason to choose their father over me when they get older. It's exhausting, but at least I'm prepared for the inevitable disappointment.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "This is exactly what I was afraid would happen - now I'm crying"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Grace, what you're describing sounds incredibly lonely and exhausting - constantly bracing for abandonment, working so hard to be perfect that you can't just be yourself. Even with your children, whom you clearly love deeply. This pattern seems to have roots in very early experiences of feeling like your authentic self was too much trouble.",
+      "therapist_move": "empathic reflection and connecting patterns"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "It is lonely. And the terrible thing is that I know I'm creating the very thing I'm afraid of. By holding back, by being so careful and controlled, I probably do push people away. But I don't know how to stop. Even if I tried to be different, it probably wouldn't matter anyway. People have already made up their minds about who I am.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Even understanding the problem doesn't mean I can fix it"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I hear both your insight about this painful cycle and your despair about whether anything can change. That despair itself might be part of the protection - if you don't hope, you can't be disappointed. As we end today, I want you to know that this conversation has shown me someone who is thoughtful, self-aware, and deeply caring, especially about your children.",
+      "therapist_move": "acknowledging insight while addressing hopelessness"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I appreciate you saying that, though it's hard to believe right now. I suppose I'm willing to keep coming, even if I'm not sure anything will really change. Maybe that's something, even if it feels like just going through the motions. I just don't want to get my hopes up and then have them crushed again.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "At least she didn't tell me everything would be fine, but I still don't think this will work"
+    }
+  ],
+  "persona_id": "P006",
+  "severity": "mild",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0121",
+  "method": "claude_generated"
+}

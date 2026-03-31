@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hi Ian, good to see you again. How have you been feeling since our last session?",
+      "therapist_move": "opening check-in"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I guess I'm doing okay... well, not really okay. It's been pretty rough actually. I keep thinking about Jake moving away and how everything feels different now. Sometimes I wonder if I'm just overreacting to all of this.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 6,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "Should I really be talking about this? Maybe I'm making too big a deal out of it"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like Jake's move has really affected you more than you might have expected. Can you tell me more about what specifically feels different now?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Everything just feels... empty, I guess. We used to hang out every weekend, text constantly, and he was the one person I could really talk to about anything. Now when something happens, good or bad, my first instinct is still to call him, but then I remember he's busy with his new life and probably doesn't want to hear from me.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "I miss him so much but I can't be that clingy friend who won't let go"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds really painful, losing that consistent connection with someone so important to you. What makes you think he wouldn't want to hear from you?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I mean, he's got a new job, new friends, a whole new life. Why would he want to deal with my problems when he's trying to start fresh? I'm just this reminder of his old life that he's moved on from. When we do talk, it feels forced and awkward, like we're both just going through the motions.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "He's probably relieved to be away from my constant negativity"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I'm hearing a lot of assumptions about what Jake is thinking and feeling. Have you actually asked him how he feels about staying in touch, or are these conclusions you've drawn on your own?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "No, I haven't asked him directly. I don't want to put him in an awkward position where he feels obligated to lie and say he wants to stay close. Besides, I can tell from how our conversations have changed - they're shorter, less personal, more surface level. The writing's on the wall, you know?",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Why would I set myself up for rejection by asking something I already know the answer to?"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're interpreting the changes in your conversations as evidence that he doesn't care anymore. But could there be other explanations for why your talks feel different now?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I suppose he could just be busy or stressed with the move and new job. Maybe he's not trying to distance himself on purpose. But even if that's true, it doesn't change the fact that I've lost my main support system. I feel like I'm drowning and there's no one I can really talk to about it anymore.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Even if he's not intentionally pulling away, I'm still alone with all of this"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "That feeling of losing your main support can be really overwhelming. Let's explore this thought about having no one to talk to. Are there other people in your life - your wife, family members, other friends - who might be available for support?",
+      "therapist_move": "behavioral activation"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "My wife tries to be supportive, but she has her own stress with the kids and work. I don't want to burden her with my problems on top of everything else she's dealing with. And my family... well, they'd probably just tell me to 'man up' and get over it. I've never been good at making close friends anyway - Jake was kind of a fluke.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I'm supposed to be the strong one, not the one falling apart over a friendship"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I notice you're making decisions for other people about what they can handle or how they'll react. What evidence do you have that your wife would see your struggles as a burden rather than wanting to support her husband?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "She's already so tired all the time, and when I do try to talk to her about how I'm feeling, she gets this look like she's worried about me but doesn't know what to say. It makes me feel guilty for adding to her stress. Maybe she would want to help, but I can see it's just one more thing on her plate.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I hate seeing that worried look on her face because of me"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're interpreting her worried expression as evidence that you're burdening her. But what if that look reflects love and concern rather than annoyance? How might you test whether your interpretation is accurate?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I guess I could try actually asking her how she feels when I talk about this stuff. But honestly, I'm scared of what she might say. What if she confirms that I am too much to handle? What if she's been thinking the same thing but just hasn't said it? Sometimes I think everyone would be better off if I just kept my problems to myself.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Why risk finding out that I really am as pathetic as I think I am?"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I can hear how scared you are of potential rejection or confirmation of your worst fears about yourself. Let's think about this differently - what's the cost of not sharing these feelings with the people who care about you?",
+      "therapist_move": "examining consequences"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "The cost is feeling completely isolated and like I'm carrying all this weight alone. It's exhausting pretending everything's fine when I feel like I'm falling apart inside. But at least if I keep quiet, I don't have to face the possibility that the people I care about might actually agree that I'm too much trouble.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe isolation is safer than risking confirmation of my worst fears"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "So you're choosing certain isolation over the risk of potential rejection. I'm wondering if we could design a small experiment - maybe having one honest conversation with your wife about how you've been feeling, just to test whether your predictions are accurate?",
+      "therapist_move": "behavioral experiment"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I mean, I could try that, but I already know how it will go. She'll listen and try to say the right things, but I'll be able to tell that she's overwhelmed or doesn't really know how to help. Then I'll feel worse for putting her in that position, and she'll feel bad that she can't fix me. It's a lose-lose situation.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "Why set us both up for failure when I can predict exactly how this will play out?"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "It sounds like you've already written the script for how that conversation will go. For our next session, I'd like you to consider just observing your thoughts when you have the urge to reach out to someone versus when you choose to isolate. We'll continue exploring these patterns and maybe look at some alternatives.",
+      "therapist_move": "homework assignment"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I can try to pay attention to those moments, though I'm not sure it will change anything. The patterns feel pretty set in stone at this point. I'll see you next week, I guess. Maybe by then I'll have figured out how to stop being such a mess about all of this.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Another week of homework that probably won't help, but at least I'm going through the motions"
+    }
+  ],
+  "persona_id": "P008",
+  "severity": "mild",
+  "therapist_orientation": "cbt",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0024",
+  "method": "claude_generated"
+}

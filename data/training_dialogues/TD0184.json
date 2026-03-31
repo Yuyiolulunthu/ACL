@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Diana. Thank you for coming in today. I'm wondering how you're feeling right now, in this moment?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Honestly? I'm questioning why I'm even here. My insurance is paying for this, but it feels like a complete waste of money and time. I don't think talking about my problems is going to magically fix anything. Nothing ever gets better anyway.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 6,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "This therapist probably thinks I'm just another broken person to fix"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear that you're feeling skeptical about being here, and that things feel pretty hopeless right now. It sounds like you're carrying a lot of pain, and maybe you've been disappointed before when you've tried to make things better.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Yeah, well, that's just how life is, isn't it? People leave, things fall apart, and you're left picking up the pieces alone. My husband died three years ago, and just when I thought I had one person I could count on - my best friend Sarah - she decides to move across the country for some job opportunity. So here I am, completely alone again.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "Why am I even telling them this? It's not like they can bring anyone back"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds incredibly painful, Diana. Losing your husband, and now feeling like you're losing Sarah too. It makes complete sense that you would feel alone and maybe even abandoned. These are really significant losses.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Everyone keeps telling me that Sarah isn't dead, that we can still keep in touch, but it's not the same. She was the only person who really understood me after Michael died. Now she's got this new life, new friends, and I'm just this obligation she has to text occasionally. I can already feel her pulling away.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "They probably think I'm being dramatic, but they don't understand what it's like"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're not just grieving the physical distance, but also anticipating that the emotional connection will fade too. That must feel terrifying - to worry about losing that understanding and support that meant so much to you.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Exactly. And the worst part is, I can't even blame her. Who would want to stay tied to someone like me? I'm this depressing widow who can barely function most days. My photography business is falling apart because I can't motivate myself to do anything creative. I'm probably just dragging everyone down around me.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "At least I'm being honest about what a mess I am"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I notice how harshly you're speaking about yourself, Diana. You're describing yourself as someone who drags others down, but I'm wondering if that's really how others see you, or if that's the voice of your pain talking.",
+      "therapist_move": "gentle challenge with empathy"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I mean, look at the evidence. Sarah moved away. My clients have been canceling shoots left and right. Even my neighbors avoid me now. When someone asks how I'm doing, I can see them regretting it immediately when I actually tell them the truth instead of just saying 'fine.' People don't want real honesty about grief and depression.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "See? The therapist is already trying to tell me I'm wrong about my own life"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "It sounds like you've had some really difficult experiences when you've been vulnerable with people. That must make it feel risky to open up, even here. I'm curious about what it's like for you to share these feelings with me right now.",
+      "therapist_move": "process observation"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Honestly? Part of me wants to just walk out right now. This feels too exposed, too raw. But another part of me is desperate enough to keep talking, even though I know it won't change anything. You're going to listen for fifty minutes, maybe nod sympathetically, and then I'll go home to my empty house and nothing will be different.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "Why am I even bothering to explain this? They've heard it all before from other patients"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I can feel the conflict you're experiencing - wanting connection but also protecting yourself from more disappointment. It takes courage to keep talking when part of you wants to flee. Your willingness to stay here and share, even while feeling this vulnerable, says something important about you.",
+      "therapist_move": "validation of courage"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I don't know about courage. It feels more like I'm out of other options. I've tried isolating myself, I've tried pretending everything's fine, I've tried throwing myself into work. Nothing works. The loneliness just follows me everywhere. Sometimes I wonder if this is just who I am now - the sad widow who can't move on.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "They're just being nice by calling it courage - this is really just desperation"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "The loneliness sounds overwhelming, Diana. Like it's become this constant companion that colors everything. When you say 'the sad widow who can't move on,' I wonder if there's pressure you're feeling - from yourself or others - about how grief should look or how quickly you should heal.",
+      "therapist_move": "empathic exploration"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "People definitely have opinions about my timeline. Three years seems to be the magic number where people start getting uncomfortable with your grief. They want you to 'get back out there' and 'start living again.' But what they don't understand is that I don't know how to be anyone other than Michael's wife. Without him, and now without Sarah, I don't even know who I'm supposed to be.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "Even this therapist probably thinks three years is too long to still be this broken"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "It sounds like you've lost not just the people you loved, but also your sense of who you are without them. That kind of identity loss can feel just as devastating as the relational losses. Your grief isn't following anyone else's timeline, and that's okay.",
+      "therapist_move": "validation of experience"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I keep waiting for some breakthrough moment, you know? Where I suddenly feel like myself again or find some new purpose. But every day just feels like more of the same emptiness. I go through the motions, but I'm not really living. I'm just... existing. And I'm starting to think maybe this is just how it's going to be forever.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I shouldn't have gotten my hopes up that therapy might actually help"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Diana, I hear how exhausted you are from carrying this pain day after day. The way you describe just existing rather than living - that takes its own kind of strength, even when it doesn't feel like it. I'm wondering what it would be like for us to meet again next week, to continue exploring these feelings together.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I suppose I could come back. I mean, what else am I going to do with my time? At least here someone listens for an hour, even if nothing changes. But I don't want you to expect any miraculous transformations or anything. I'm pretty sure I'm beyond help at this point. This is probably just who I am now.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Maybe it's better than sitting alone, but I doubt anything will really change"
+    }
+  ],
+  "persona_id": "P043",
+  "severity": "mild",
+  "therapist_orientation": "person_centered",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0184",
+  "method": "claude_generated"
+}

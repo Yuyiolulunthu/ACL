@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Thomas. I'm glad you decided to come in today. How are you feeling right now, in this moment?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I guess. Not really sure what I'm supposed to say. Everything feels... heavy.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "I don't know why I'm even bothering with this"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "Heavy... that sounds like you're carrying a lot right now. There's no right thing to say here - just whatever feels true for you in this moment.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Moving to this new city was supposed to be a fresh start, but it's just proving that I can't handle anything. I'm already falling apart and it's only been two months.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 4
+      },
+      "internal_thought": "I'm such a failure, can't even manage a simple move"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like this move has been really challenging for you, and you're being quite hard on yourself about how you're managing it. What does 'falling apart' look like for you?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "The panic attacks are back. Can't sleep. I keep thinking about how I messed up my marriage, and now I'm doing the same thing here - isolating myself, avoiding people. It's like I'm destined to be alone.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "Here I go again, same patterns, same failures"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You're connecting what's happening now with your marriage ending, and it sounds like there's a deep fear that this pattern will continue. That must feel overwhelming.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "What's the point in trying to connect with people here? They'll just see what my ex-wife saw - that I'm broken. Better to keep my distance and save everyone the trouble.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Why would anyone want to deal with my mess?"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "There's such pain in what you're sharing - this belief that you're broken, that others will inevitably reject you. I hear how much that hurts.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Sometimes I wake up in the middle of the night and I can't breathe, thinking about how I've screwed up everything good in my life. My kids are better off without me around so much.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 2,
+        "engagement": 6
+      },
+      "internal_thought": "I'm such a burden to everyone I care about"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "That sounds terrifying - waking up with panic and those thoughts about your children. You mentioned they're better off without you... tell me more about that.",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I mean, look at me. I moved away and I'm falling apart. They need stability, not a dad who can barely function. My ex was right to limit my custody time.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "I'm proving everyone right about what a failure I am"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I can hear how much you love your children, even as you're struggling with these painful thoughts about yourself as a father. That love is so present in your voice.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Love doesn't fix anything though, does it? I loved my wife too, and that didn't stop me from pushing her away. I keep thinking about all the ways I failed her, failed them.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "The same thoughts just keep cycling through my head"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You're revisiting those painful memories over and over. It's like your mind won't let you rest from examining what went wrong. That sounds exhausting.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Maybe talking about this isn't helping. I don't know what you expect me to do with all this. You can't fix what's fundamentally wrong with me.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "This is pointless, nothing can change who I am"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I hear you questioning whether this is helpful, and I'm not here to fix you. I'm just here to be with you in this pain you're carrying. You don't have to do anything with it right now.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I guess... it's just hard to imagine things being different. Every time I think maybe things could get better, something happens to remind me that this is just who I am.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "Maybe there's something here, but I don't want to get my hopes up"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Even in your doubt, I hear a small part of you that wonders if things could be different. That takes courage to even consider, given how much pain you've experienced.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I don't know about courage. Feels more like desperation. But I keep thinking about work tomorrow, and the weekend when I won't have the kids, and it all just feels so empty.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 4
+      },
+      "internal_thought": "I don't want to think about hope, it just leads to disappointment"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "The emptiness, especially those weekends without your children... that sounds like such a profound loneliness. You're facing these long stretches of time with that heavy feeling.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Yeah, the weekends are the worst. I just sit there thinking about how I ended up here, going over everything I did wrong. It's like I'm stuck in this loop.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 4
+      },
+      "internal_thought": "Same thoughts, same pain, nothing changes"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "That loop sounds so painful and isolating. As we wrap up today, I want you to know that this space will be here for you. You don't have to carry all of this alone.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I'll try to come back next week, I guess. Not sure it'll make a difference, but maybe it's worth a shot. Thanks for listening, even if I'm just going in circles.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 4
+      },
+      "internal_thought": "Maybe I should keep trying, even though I doubt anything will change"
+    }
+  ],
+  "persona_id": "P009",
+  "severity": "moderate",
+  "therapist_orientation": "person_centered",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0266",
+  "method": "claude_generated"
+}

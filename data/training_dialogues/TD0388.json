@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good afternoon, Marcus. I notice you seem a bit tense today. How are you feeling about being here?",
+      "therapist_move": "opening assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm fine. Just tired, I guess. Not really sure why I'm here to be honest - probably just wasting both our time.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "This feels pointless already. They don't really want to hear my problems."
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like part of you questions whether this will be helpful. That's understandable - sometimes it's hard to believe that talking can make a difference. What brought you in today specifically?",
+      "therapist_move": "exploring resistance"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My wife scheduled it. She's worried about me, says I've been different lately. The anniversary is coming up again - twenty years since the accident.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Here we go again. Same conversation every year."
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "Twenty years is a significant milestone. It seems like this anniversary continues to have a powerful impact on you. What's it like when this time of year approaches?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "It's like a cloud that just settles over everything. I start thinking about all the ways I could have prevented it, all the signs I missed. My family tries to be supportive but I can see the strain in their eyes - they're tired of dealing with this too.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "They probably wish I'd just get over it already like everyone else does."
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I'm hearing how the anniversary brings up intense self-blame and worry about being a burden to your family. It sounds like you're carrying this pain quite alone. Tell me more about what you see in their eyes.",
+      "therapist_move": "exploring unconscious projections"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "They try to hide it, but I know. When I get quiet or withdraw, I see that look - like they're walking on eggshells around me. My wife does everything she can but I know she's exhausted. I'm supposed to be the one helping people, not dragging everyone down with me.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "I'm failing everyone just like I failed back then."
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You mention being 'supposed to be the one helping people' - as a social worker, you've dedicated your life to caring for others. I wonder if there's a pattern here of feeling you must be strong for everyone else, but struggling to accept care for yourself.",
+      "therapist_move": "identifying patterns"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Maybe, but that's just how it's always been. Even as a kid, I was the one who had to keep things together when my dad was drinking. Someone has to be responsible. But when it really mattered twenty years ago, I couldn't do it.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I've been failing people my whole life when they needed me most."
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "There's such a heavy weight you carry - this sense that you must be perfect, always responsible, never allowed to need help yourself. It seems like that little boy who had to hold everything together is still very much alive in you. What would happen if you let someone else carry some of this burden?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I've tried that before and look what happened. People get hurt when I'm not vigilant enough. Besides, my family has their own problems - why should they have to deal with mine too? It's better if I just handle things myself and not make it anyone else's problem.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "They're trying to get me to be vulnerable again and that never works out."
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I notice how quickly you moved to protect your family from having to 'deal with' your pain. There's something very familiar about this - keeping others at a safe distance, even those closest to you. What do you imagine would happen if your wife truly saw your struggle?",
+      "therapist_move": "examining defense mechanisms"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "She'd realize what a mess I really am underneath it all. She married someone she thought was strong and capable, not this broken version of me. I can't keep pretending everything's okay but I also can't let her see how dark it gets sometimes.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 8
+      },
+      "internal_thought": "If she really knew how bad I feel inside, she'd leave like everyone else eventually does."
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "There's such profound loneliness in what you're describing - feeling like you must hide your true self to keep people close, yet that very hiding creates distance. It sounds like you're convinced that being seen fully would mean being abandoned.",
+      "therapist_move": "interpreting core fear"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "That's just reality though, isn't it? People can only tolerate so much before they get fed up and move on. I've seen it happen to my clients, I've lived it myself. Better to keep some walls up than to be completely exposed when they inevitably leave.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "This is just how the world works - I learned that lesson a long time ago."
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You speak with such certainty about this pattern of abandonment, as if it's an unchangeable law of nature. I'm curious about where this deep conviction comes from - what experiences taught you that being fully known means being left behind?",
+      "therapist_move": "exploring origins of beliefs"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Look, we could dig into my childhood all day but it doesn't change the facts. People have limits and I've learned not to test them. My family tolerates me because they have to, but that tolerance has boundaries I'm not willing to cross.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 4
+      },
+      "internal_thought": "I don't want to go down that road - it just makes everything hurt more."
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I can see how exploring these deeper places feels risky right now. The protection you've built makes sense given what you've experienced. As we wrap up today, I'm wondering what it's been like to share even this much with me.",
+      "therapist_move": "working with resistance"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Honestly? Exhausting. I feel like I've said too much already and now I'm second-guessing everything. I'll probably replay this conversation for days wondering if I should have just kept my mouth shut. Same old cycle.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Great, now I've opened up to another person who will eventually get tired of my problems."
+    }
+  ],
+  "persona_id": "P034",
+  "severity": "moderate",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0388",
+  "method": "claude_generated"
+}

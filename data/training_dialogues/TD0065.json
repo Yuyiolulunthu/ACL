@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Sarah. Thank you for coming in today. I'm wondering how you're feeling right now, in this moment.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Honestly, I'm exhausted before we even start. I know you're trying to help, but I've been down this road before with other therapists. I keep thinking maybe this time will be different, but then I remember how the last few ended - with me feeling just as broken as when I started, maybe worse because I got my hopes up for nothing.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 6,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Here we go again, another person who thinks they can fix me"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're carrying a lot of weariness from past experiences with therapy, and there's a part of you that wants to hope while another part protects you from disappointment. That exhaustion you're feeling - it makes complete sense given what you've been through.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Yeah, that's exactly it. And with everything falling apart financially right now, I just feel like I'm drowning. My partner tries to be supportive, but I can see the strain in their eyes when they look at me. I keep wondering how long before they realize I'm just too much work and decide they'd be better off without me dragging them down.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I shouldn't be dumping all this on them, but the words just keep coming out"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "There's so much pain in what you're sharing - the financial stress, the fear of being 'too much' for someone you care about. It takes courage to put those fears into words, even when they feel overwhelming.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Courage? I don't know about that. It feels more like I can't help myself from word-vomiting all my problems onto anyone who'll listen. My partner, my coworkers, now you. I used to be the strong one, you know? Thirty years in construction, and I could handle anything. Now I can barely handle my own thoughts without falling apart.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I'm pathetic compared to who I used to be"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You're describing such a contrast between who you were and how you're experiencing yourself now. That sense of losing the strong, capable person you knew yourself to be - that must feel like a profound loss.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "It is a loss, but maybe it's just reality catching up with me. Maybe I was never as strong as I thought. The financial problems started because I made stupid decisions, trusted the wrong people with investments. And now my partner has to deal with the mess I created. Sometimes I think they're only staying because they feel sorry for me, not because they actually want to be with someone so fundamentally broken.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "Everything good in my life is probably just pity"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You're making sense of your current struggles by questioning everything about yourself - your past strength, your judgment, even your partner's love for you. It sounds like you're searching for explanations, but the ones you're finding are so harsh toward yourself.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "But what if they're not harsh, what if they're just true? I mean, look at the evidence. I'm 66 years old and I've managed to screw up our retirement savings. I spend most days feeling like I'm barely keeping my head above water emotionally. My partner deserves someone who can be a real partner, not someone they have to take care of. Maybe the harsh explanations are the honest ones.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "The truth hurts but at least it's the truth"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I hear how convinced you are that these painful thoughts about yourself are simply facts. And I'm struck by how much suffering that brings you - this belief that you're not worthy of your partner's genuine love and care.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I want to believe differently, I really do. But every time something goes wrong, it just confirms what I already suspected about myself. Like last week when I forgot an important appointment - instead of thinking 'everyone makes mistakes,' my first thought was 'of course you screwed up again, that's what you do.' I try to fight those thoughts sometimes, but they always win in the end.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "I want to get better but I don't know how to stop my own mind"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "There's something beautiful in what you just shared - this part of you that wants to believe differently, that sometimes tries to fight those harsh inner voices. Even though those voices feel like they always win, you haven't stopped wanting something different for yourself.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I guess there is still some small part of me that hasn't given up completely. But it gets smaller every day, you know? And I'm scared that one day it'll just disappear entirely. Then what? I'll just accept that this is who I am - someone who destroys everything good in their life? My partner will finally see what everyone else who's left me has seen, and I'll be alone again like I probably deserve to be.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 8
+      },
+      "internal_thought": "That small hopeful part is dying and I'm terrified of losing it"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "The fear of that hopeful part disappearing completely - that's such a profound fear. And yet here you are, able to recognize it, to grieve for it. That awareness itself seems like something precious that hasn't been lost.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Maybe you're right about the awareness, but awareness doesn't change anything, does it? I can see my patterns, I can recognize when I'm being self-destructive, but I can't seem to stop doing it. It's like watching myself sabotage my own life in slow motion. I know my partner loves me, but I also know love isn't always enough when someone becomes too much of a burden.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "Seeing the problem clearly doesn't mean I can fix it"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You're describing such a painful place - being aware of patterns but feeling powerless to change them, knowing your partner's love but not feeling worthy of it. That sense of being trapped watching yourself seems incredibly isolating.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "It is isolating. Even when I'm with people who care about me, I feel completely alone because I know they don't really see who I am underneath. They see the version of me I try to present, but if they knew how dark and twisted my thoughts get, how much I hate myself most days, they'd run. Everyone has their limits, and I'm pretty sure I'm past most people's threshold for dealing with someone this damaged.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "If they really knew me, they'd understand why I can't love myself"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Sarah, I want you to know that nothing you've shared today has made me want to run. Your pain, your darkness, your self-hatred - you've let me see all of that, and I'm still here. I wonder if there might be others in your life who could handle more of your truth than you think.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "You say that now, but we've only had one session. Give it time - you'll see what I mean about being too much. Everyone starts out thinking they can handle me, that maybe I'm not as bad as I think I am. But eventually they all realize I was right about myself from the beginning. I appreciate what you're trying to do, but I've learned not to get my hopes up about people sticking around when things get really difficult.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "They'll leave too, just like all the others did"
+    }
+  ],
+  "persona_id": "P001",
+  "severity": "mild",
+  "therapist_orientation": "person_centered",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0065",
+  "method": "claude_generated"
+}

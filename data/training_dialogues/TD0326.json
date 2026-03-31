@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Robert. Thank you for coming in today. How are you feeling right now as we start our session?",
+      "therapist_move": "opening assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here. That's about all I can say.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 1
+      },
+      "internal_thought": "This is pointless but I promised my wife I'd try"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I can hear that it took effort just to be here today. Can you tell me what brought you to therapy at this point in your life?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My wife threatened to leave if I didn't get help. So here I am, wasting your time and mine.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "She doesn't understand that nothing can fix what's wrong with me"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like your wife is concerned about you, and that you're skeptical about whether therapy can help. What's been happening that's made her so worried?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I can't sleep. Haven't been able to function properly since the kids left for college last year. Everything feels... empty.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Why am I even bothering to explain this"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "That sounds incredibly difficult - having such a major life transition with the children leaving home. You mentioned feeling empty. Can you help me understand what that emptiness feels like for you?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Like there's no point to anything anymore. I spent years being their dad, and now... what am I good for?",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "She'll realize soon enough that I'm just a failure"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I hear you questioning your worth now that your role as an active parent has changed. You're also a husband and a teacher - how do you feel about those parts of your life?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Teaching? I'm just going through the motions. The kids probably think I'm pathetic. And my wife... she's probably planning her escape.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "Everyone can see how broken I am"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You're interpreting your students' and wife's thoughts in a very negative way. What evidence do you have that your students think you're pathetic or that your wife is planning to leave?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I don't need evidence. I know what I am.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 1
+      },
+      "internal_thought": "She's trying to trick me into thinking I'm worth something"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "Robert, I notice you seem very certain about these negative beliefs about yourself. Have you always felt this way, or did these thoughts become stronger after your children left home?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I've always known I was... different. Wrong somehow. But when the kids were here, I had a purpose. Now there's nothing to hide behind.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "At least when they were home I could pretend to be useful"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "It sounds like being a parent gave you a sense of identity and worth. Now that role has shifted, you're left with these long-held beliefs about being 'wrong' or 'different.' What would it be like to consider that your worth isn't dependent on one role?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "That's just therapy talk. You don't know me.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 1
+      },
+      "internal_thought": "She's just doing her job, she doesn't actually care"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You're right - I don't know you completely yet, and I can see you don't trust that this process will help. What would need to happen for you to feel like coming here wasn't a complete waste of time?",
+      "therapist_move": "collaborative goal setting"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I don't know... maybe if I could sleep again. But nothing's worked before.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "I suppose sleep would be something, but it won't happen"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Sleep is a concrete goal we can work on. The insomnia and depression often feed into each other. Between now and next week, would you be willing to keep a simple log of your sleep patterns and what you're thinking about when you can't fall asleep?",
+      "therapist_move": "homework assignment"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess I could try that. Won't change anything though.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "At least it's something concrete, even if it's pointless"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I appreciate your willingness to try, even while feeling doubtful. That actually takes courage. We'll look at what you discover together next week. How are you feeling about ending today's session?",
+      "therapist_move": "session wrap-up"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Same as when I came in, I suppose. Empty.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "Nothing really changes, does it"
+    }
+  ],
+  "persona_id": "P032",
+  "severity": "severe",
+  "therapist_orientation": "cbt",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0326",
+  "method": "claude_generated"
+}

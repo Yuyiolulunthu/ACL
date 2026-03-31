@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Leo. How are you feeling today as we start our session?",
+      "therapist_move": "open-ended check-in"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I guess. Been better, been worse. Hard to tell the difference anymore really.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Another week, another session where I pretend this might help"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're experiencing some emotional numbness, where things feel flat or similar. That's something many people with depression describe. What's been going on for you this week?",
+      "therapist_move": "empathic reflection and exploration"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Work's been the same grind. My fianc\u00e9e keeps asking if I'm okay, which just makes me feel worse because obviously I'm not. I keep thinking about how my dad would handle all this better than I am.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Even a year later, I'm still falling apart while everyone else moved on"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "I notice you're comparing yourself to your father and how you think he would have handled things. You mentioned your fianc\u00e9e is showing concern - what goes through your mind when she asks if you're okay?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I think she's getting tired of dealing with me like this. She's just being polite, you know? Eventually she'll realize I'm too much work and find someone who isn't broken.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "She deserves someone who can actually be happy"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "That's a really painful thought - that she'll leave because you're 'too much work.' Let's examine this belief. What evidence do you have that she's getting tired of you, and what evidence might contradict that?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Well, she hasn't left yet, I suppose. But that doesn't mean anything - people stay out of obligation all the time. My mom stayed with my dad even when things got bad near the end.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "They want me to see the positive but I know how these things really work"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You're bringing up your parents' relationship as evidence. That's understandable given your recent loss. Can you tell me more about what you observed between them, and how that might be influencing your view of your own relationship?",
+      "therapist_move": "exploring underlying beliefs"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "My mom took care of everything when dad got sick. She never complained, but I could see how exhausted she was. I don't want to put my fianc\u00e9e through that kind of burden. Maybe it would be better if I just... I don't know, gave her an out.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "I'm becoming the same burden my dad was"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "Leo, when you say 'gave her an out,' what exactly are you thinking about? I'm hearing a lot of pain in what you're sharing, and I want to make sure I understand what you're contemplating.",
+      "therapist_move": "clarification and safety assessment"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Nothing dramatic, don't worry. I just mean maybe I should push her away before she has to make the hard choice herself. At least then I'd have some control over it.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Better to end things on my terms than wait for the inevitable"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "So you're thinking about ending the relationship to protect both of you from potential future pain. That shows how much you care about her. But let's challenge this assumption - have you actually asked her how she feels about supporting you through this difficult time?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I can't ask her that. What if she says it is too much? Then I'd know for sure that I'm right, and I don't think I could handle that confirmation right now.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "Some truths are too dangerous to seek out"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I understand that fear. But notice what's happening here - you're making decisions based on what you imagine she might say, rather than what she's actually communicated. What has she actually said or done that shows her feelings about your relationship?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "She... she still makes my favorite coffee in the morning. Still texts me during her lunch breaks to check in. But that could just be routine, couldn't it? People do things out of habit even when they've checked out emotionally.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe I should try to notice these things more, but it's probably nothing"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You're acknowledging caring behaviors while immediately questioning their meaning. What would it look like to take these actions at face value, just for a moment? What might those daily coffee and text check-ins actually represent?",
+      "therapist_move": "challenging cognitive distortions"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I guess... if I really think about it, she doesn't have to do those things. She could just be going through the motions, but that seems like a lot of effort for someone who's checked out. Still feels risky to believe it though.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 4,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "What if I'm wrong to hope? What if I let myself believe and then get crushed?"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "It is risky to hope, and that makes perfect sense given your recent loss and depression. For this week, what if we tried a small behavioral experiment? Could you simply notice and write down one caring action from her each day, without analyzing it?",
+      "therapist_move": "behavioral experiment assignment"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I suppose I could try that. Though knowing me, I'll probably find ways to dismiss whatever I write down. It's like my brain is wired to find the negative angle in everything these days.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Even when I try to be hopeful, I can't stop predicting failure"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "You're showing good self-awareness about that pattern. The goal isn't to change your thoughts right away, just to notice them. Depression does wire our brains toward negativity - it's not a personal failing, it's a symptom we can work with.",
+      "therapist_move": "psychoeducation and normalization"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "That's something, I guess. Sometimes I forget that this is an illness and not just me being weak. Though it still feels like I should be able to think my way out of it by now.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "A year of this should be enough time to figure it out"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "Recovery isn't about willpower or intelligence - if it were, you'd have been fine long ago. Let's plan to check in next week about that observation exercise and continue working on challenging these self-critical thoughts. How does that sound?",
+      "therapist_move": "session wrap-up and planning"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "Yeah, okay. I'll try the writing thing, though I'm not expecting any big revelations. Same time next week then. Thanks for listening, I suppose it helps a little to talk about it.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Another week down, still feeling stuck, but maybe that's just how it is now"
+    }
+  ],
+  "persona_id": "P017",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0450",
+  "method": "claude_generated"
+}

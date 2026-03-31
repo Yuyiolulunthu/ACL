@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Alex. I'm glad you're here today. How are you feeling right now as we start our session?",
+      "therapist_move": "opening rapport building"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Honestly, I'm not sure why I'm here. I mean, I know I made the appointment, but sitting here now, I feel like I'm just wasting your time. I've been dealing with this chronic illness diagnosis and everything's just falling apart, but I doubt talking about it will change anything.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 6,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I shouldn't have come here today, this feels pointless"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're carrying a lot right now with the diagnosis and feeling uncertain about whether therapy can help. That's actually quite common - many people feel hesitant initially. Can you tell me a bit more about what's been falling apart since the diagnosis?",
+      "therapist_move": "empathic reflection and exploration"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Well, everything really. My ex-wife is using the illness as another reason why I shouldn't have more custody time with our daughter. She says I'm unreliable now, which honestly, she's probably right. At work, I'm making more mistakes because I can't focus, and my colleagues are starting to notice. It's like this diagnosis just confirmed what everyone already knew - that I'm not capable of handling important things.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "They'll see how messed up I really am"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "I notice you're interpreting your ex-wife's concerns and your colleagues' reactions as confirmation that you're incapable. Let's examine that thought - what evidence do you have that supports and contradicts the idea that you're not capable of handling important things?",
+      "therapist_move": "identifying automatic thoughts and examining evidence"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Look, I appreciate what you're trying to do, but the evidence is pretty clear. I've been a nurse for six years and I've always been competent, but now I'm second-guessing every decision I make. Last week I almost gave the wrong medication to a patient because my mind was elsewhere. And my custody arrangement - I went from having her three days a week to just weekends because I can't prove I'm stable anymore.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "They're trying to make me see things differently but they don't understand the reality"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You mentioned that you've been a competent nurse for six years - that's actually significant evidence of your capability. The near-mistake you described sounds frightening, but let's look at what happened next. Did you catch the error? What does your overall track record look like?",
+      "therapist_move": "Socratic questioning and cognitive restructuring"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Yes, I caught it, but that's not the point. The point is I shouldn't have gotten that close to making such a dangerous mistake in the first place. My OCD tendencies actually help me usually - I double and triple check everything - but lately even that's not enough. I feel like I'm losing the one thing I was actually good at, and it's terrifying because if I can't even do my job properly, what kind of father am I going to be?",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 6,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 7
+      },
+      "internal_thought": "I'm failing at everything that defines me"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I can hear how frightening this feels for you, especially when your identity as both a competent nurse and a good father feels threatened. Your OCD traits that usually help you be thorough at work are being overwhelmed right now. How has the chronic illness diagnosis specifically impacted your daily functioning?",
+      "therapist_move": "empathic reflection and exploration"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "The fatigue is the worst part. Some days I can barely get through my shifts, and when I have my daughter on weekends, I feel like I'm just going through the motions. She wants to play and go to the park, but I'm so exhausted I can barely keep up with her. I see the disappointment in her eyes, and I know she's better off spending more time with her mom who actually has energy for her.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Even my own daughter deserves better than me"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're interpreting your daughter's expressions as disappointment and concluding she'd be better off without you. Have you asked her how she feels about your time together? Children often understand more than we think, and your presence might mean more to her than your energy level.",
+      "therapist_move": "challenging assumptions and alternative perspectives"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I haven't asked her directly because she's only seven, but I can see it. Last weekend when I said I was too tired to take her to the playground, she just said 'okay daddy' in this resigned way. Kids shouldn't have to be that understanding. My ex-wife is right - she needs stability and energy that I just can't provide anymore. This illness has made me unreliable, and that's not fair to anyone, especially not to a child who depends on me.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I keep coming back to the same conclusion - I'm failing everyone"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I notice you keep returning to the theme that you're failing everyone and that this illness has made you fundamentally unreliable. Let's try a thought experiment - imagine a colleague of yours received the same diagnosis. Would you conclude they were suddenly incapable and should step back from their responsibilities?",
+      "therapist_move": "cognitive restructuring through perspective-taking"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "That's different though. If it were a colleague, I'd probably be supportive and help them find ways to manage. But that's because I care about them and want them to succeed. The thing is, when it comes to me, I don't have that same... I guess I don't believe I deserve that kind of consideration. I've always felt like I have to prove I'm worth keeping around, and now that I can't perform at the same level, it's like the mask is slipping and people are seeing who I really am underneath.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "I'm finally being honest about how worthless I feel"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "That's a powerful insight, Alex. You've identified that you apply different standards to yourself than to others - much harsher ones. This belief that you have to prove your worth and that people will abandon you when they see the 'real' you sounds like it existed even before your diagnosis. How long have you carried this feeling?",
+      "therapist_move": "identifying core beliefs and their origins"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Probably forever, honestly. Even in my marriage, I was always waiting for the other shoe to drop, always expecting my wife to realize she could do better. When she asked for the divorce, part of me wasn't even surprised - it felt inevitable. And now with this illness, it's just speeding up the timeline. My daughter will eventually figure out that her friends have more reliable dads, and she'll start preferring to spend time elsewhere. It's just how these things go for me.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "This is just confirmation of what I've always known about myself"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You're describing a pattern where you expect abandonment and interpret situations through that lens. Your marriage ending felt 'inevitable' - but what were the actual reasons your ex-wife gave for the divorce? Were they related to your worth as a person, or were there other factors?",
+      "therapist_move": "examining evidence for core beliefs"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "She said we wanted different things, that we'd grown apart, the usual stuff people say. But I know what she really meant. I was working too much, trying to prove myself at the hospital, and when I was home I was either exhausted or obsessing over whether I'd made any mistakes at work. She needed someone who could be present, and I just... wasn't. The illness diagnosis just makes it official - I'm someone who can't maintain relationships because I'm too focused on my own inadequacies.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Even when she gave other reasons, I know the truth"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I hear you connecting your work stress and emotional unavailability to relationship problems, which shows good self-awareness. As we wrap up today, I'm wondering if you'd be willing to try keeping a thought record this week - writing down situations that trigger these 'I'm inadequate' thoughts and what evidence supports or contradicts them.",
+      "therapist_move": "homework assignment and behavioral activation"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I can try, but honestly, I don't think it's going to change much. Writing down all the ways I'm failing seems like it might just make me focus on them more. My OCD brain already keeps pretty detailed records of every mistake and inadequacy - adding a formal structure to it feels like it might make things worse, not better.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "This homework will just give me more ways to obsess over my failures"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "That's a valid concern given your OCD tendencies. Instead of focusing on failures, what if we modified it to notice when you're being harder on yourself than you would be on others? Just catching those moments of double standards, without judgment. Would that feel more manageable?",
+      "therapist_move": "adapting intervention to patient concerns"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Maybe that's slightly more doable, though I suspect I'll find that I'm pretty consistently harder on myself than others. It's not really a double standard if it's accurate, you know? I mean, I have different responsibilities and people depend on me in ways that require me to be better than average. But I guess I could try to notice when I'm doing it, even if I don't think it'll lead to any major revelations.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I'll try this but it won't change the fundamental truth about who I am"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "I appreciate your willingness to try, even with reservations. That awareness you mentioned - noticing the different standards - is actually the first step in examining whether those standards are helpful or accurate. Let's plan to meet again next week and see what you discover. How does that timeline feel for you?",
+      "therapist_move": "scheduling and maintaining therapeutic alliance"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "Next week works fine. I'll do the noticing thing, though I can't promise I'll have anything groundbreaking to report. Part of me feels like we're just going to keep circling around the same issues - my illness, my inadequacies, my failed relationships. But I guess I committed to trying therapy, so I should at least follow through on that, even if I don't expect much to change.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "Nothing ever changes no matter what I do, but I'll go through the motions"
+    }
+  ],
+  "persona_id": "P038",
+  "severity": "mild",
+  "therapist_orientation": "cbt",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0379",
+  "method": "claude_generated"
+}

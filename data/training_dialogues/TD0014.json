@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hi Hannah, thank you for coming in today. I know it takes courage to be here. How are you feeling right now, in this moment?",
+      "therapist_move": "opening and rapport building"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here. That's about it.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "Why did I even bother coming here? This won't help anything."
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I can hear that you're feeling pretty low right now. Can you tell me what's been going on that brought you here today?",
+      "therapist_move": "empathic reflection and exploration"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Lost my job. Relationship ended. The usual disaster that is my life.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Here we go again, another thing falling apart. This is just how my life goes."
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds like a lot of difficult changes happening close together. When you say 'the usual disaster,' what does that mean to you?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Nothing good ever lasts. I should know that by now.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "I keep making the same mistakes over and over. When will I learn?"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're seeing a pattern where good things don't last in your life. Can you think of any times when something good did last, even if it was small?",
+      "therapist_move": "examining evidence against negative beliefs"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I can't think of anything right now. My brain doesn't work like that.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "They're trying to make me think positive, but that's not how reality works for me."
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "That's okay, sometimes when we're feeling depressed, it can be hard to access those memories. Let's focus on the job loss - can you tell me more about what happened there?",
+      "therapist_move": "normalizing and redirecting to concrete details"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I wasn't good enough. Made too many mistakes with the editing. They said I wasn't meeting expectations.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "I'm such a failure. I can't even do the one thing I thought I was decent at."
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "When you say you 'weren't good enough' and 'made too many mistakes,' I'm hearing some very harsh self-judgment. What specific feedback did your supervisor give you?",
+      "therapist_move": "identifying automatic thoughts and seeking specific evidence"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "She said I needed to double-check my work more... but I already spend hours on every project. I can't get anything right.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Even when I try my hardest, it's never enough. I'm doomed to fail at everything."
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I notice you mentioned spending hours on every project, which suggests you do care about quality work. Yet you're telling yourself you 'can't get anything right.' How do these two things fit together?",
+      "therapist_move": "cognitive restructuring and highlighting contradictions"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I don't know... caring doesn't matter if I still mess up.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "They're trying to confuse me with logic, but the fact remains I got fired."
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "It sounds like you have a very high standard for yourself - that caring and effort only count if the outcome is perfect. What would you tell a friend who lost their job and was being this hard on themselves?",
+      "therapist_move": "challenging perfectionist thinking and perspective taking"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I probably wouldn't have friends in this situation. People don't stick around when you're a mess.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "Why would anyone want to be around someone who can't even keep a job? I'm impossible to love."
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I hear you saying that people don't stick around when someone is struggling. That's a pretty painful belief to carry. Has that been your experience in relationships?",
+      "therapist_move": "exploring core beliefs about relationships"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "My ex left right after I lost the job. Coincidence? I don't think so.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "See? As soon as things got tough, they bailed. That's what always happens."
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That timing must have felt really painful and confirming of your fears about people leaving. Before we end today, I'm wondering what it would look like for us to work together on some of these thoughts that seem to be causing you extra suffering on top of the real losses you've experienced?",
+      "therapist_move": "empathic validation and collaborative treatment planning"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess... but I don't see how talking about it changes anything.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Maybe I should try, but I don't really believe it will help. Nothing ever does."
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I hear your skepticism, and that makes sense given how much pain you're in right now. For this week, would you be willing to just notice when those thoughts like 'nothing good lasts' come up, without trying to change them yet?",
+      "therapist_move": "homework assignment and behavioral activation"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I can try... but they're there all the time anyway.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "I'll go through the motions, but this feels pointless. Those thoughts are just reality."
+    }
+  ],
+  "persona_id": "P005",
+  "severity": "severe",
+  "therapist_orientation": "cbt",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0014",
+  "method": "claude_generated"
+}

@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Aaliyah. I'm glad you could make it today. How are you feeling about being here?",
+      "therapist_move": "opening and assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I guess that's something. My mom keeps saying I should talk to someone, so here I am. I don't really know what I'm supposed to say or if this will even help, but I figured I might as well try since everyone thinks I should.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "I'm just going through the motions to make everyone else happy"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear that you're here partly because others encouraged you, but you also chose to come yourself. That ambivalence about whether this will help is something many people feel. What's been going on in your life that led to this moment?",
+      "therapist_move": "exploring motivation and current situation"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "It's been a really hard year since my dad died. I keep thinking I should be over it by now, but I'm not. I feel like I'm stuck in this fog where nothing matters anymore. I go to work, come home, repeat. My mom worries about me, but I don't know how to explain that I just feel empty most of the time.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "Even talking about it makes me feel more hollow inside"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "Losing your father has created this profound emptiness, this fog. A year may feel like a long time to others, but grief doesn't follow anyone else's timeline. Tell me about your relationship with your father.",
+      "therapist_move": "empathic reflection and exploring past relationships"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "He was... he was the one person who really got me, you know? We didn't need to talk much, but he understood when I needed space or when I was struggling. Now that he's gone, I feel like there's no one left who really sees me for who I am. I'm just this burden living with my mom, working a dead-end job, and I can't even figure out how to move forward.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "Without him, I'm just worthless and alone"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "Your father sounds like he was a secure presence for you, someone who accepted you without judgment. When you describe yourself as a burden, I wonder if that's how you've always seen yourself, or if this feeling intensified after his death?",
+      "therapist_move": "exploring self-concept and patterns"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I've always felt like I was too much for people, even as a kid. But dad never made me feel that way. He'd just sit with me when I was anxious or upset. Now everyone else seems to want me to be different - more social, more motivated, more... something. But I know deep down that I'm just not the kind of person people want to be around long-term.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "People only tolerate me for so long before they get tired of my problems"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It sounds like your father provided something unique - unconditional acceptance. Without him, you're left feeling like you have to earn love or acceptance from others, which feels impossible. How do you think this belief about being 'too much' developed?",
+      "therapist_move": "connecting past to present and exploring origins"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I don't know, maybe I just picked up on things. My mom always seemed stressed when I was little, and I had a lot of anxiety issues. I remember her sighing when I'd have panic attacks or when I couldn't go to birthday parties. She tried, but I could tell I was making her life harder. Even now, she's constantly worried about me, and I hate that I'm still causing her stress at 38.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I've been a problem my whole life and nothing's changed"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "So from an early age, you learned to interpret your mother's stress as evidence that you were a burden. Your anxiety became proof of your unworthiness rather than a signal that you needed comfort. Your father's acceptance was the exception, not the rule in your experience.",
+      "therapist_move": "interpreting defense mechanisms and patterns"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Yeah, exactly. And now that he's gone, I'm back to feeling like I'm just this problem that everyone has to deal with. I mean, look at me - I'm 38, single, living with my mom, working in a warehouse. I can't even maintain friendships because I'm too anxious and depressing to be around. Everything just confirms what I've always suspected about myself.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "The evidence is right there - I'm a failure at life"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I notice how you use your current circumstances as evidence against yourself, as if they prove your unworthiness. But what if we looked at this differently? What if your anxiety and difficulty with relationships aren't character flaws, but patterns you learned to protect yourself in a world that felt unsafe?",
+      "therapist_move": "reframing and exploring defense mechanisms"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I mean, I guess that sounds nice in theory, but it doesn't change the reality of my situation. I still can't connect with people, I still feel anxious all the time, and I still can't seem to build anything meaningful in my life. Even if there are reasons for why I am the way I am, I'm still stuck being this version of myself that nobody really wants around.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Nice words don't change the fact that I'm fundamentally flawed"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You're holding onto this belief very tightly - that you're fundamentally unwanted. I wonder if letting go of that belief feels dangerous somehow, like it might leave you vulnerable to even more disappointment. What would it mean if you weren't inherently flawed?",
+      "therapist_move": "exploring resistance and unconscious motivations"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "That's... that's actually terrifying to think about. Because if I'm not fundamentally flawed, then that means all the loneliness and rejection I've experienced was just... random? Or that I could have done something different? I think it's easier to believe I'm the problem because at least then there's a reason for why my life is the way it is. If I'm not the problem, then I don't know what is.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "If I'm not broken, then why has everything been so hard?"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That's a profound insight, Aaliyah. Believing you're flawed gives you a sense of control and explanation for your pain. The alternative - that some of your suffering might have been circumstantial or that change is possible - feels more frightening because it's unknown. Your depression might be protecting you from hope.",
+      "therapist_move": "interpreting defense mechanisms and validating insight"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Right, because hope has always led to disappointment. Every time I've thought things might get better or that someone might actually care about me, it falls apart. My dad was the one exception, and now he's gone too. So yeah, maybe I am protecting myself from hope because I already know how this story ends - with me alone and disappointed again.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Hope is just setting myself up for more pain"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Your depression has become a familiar companion that shields you from the vulnerability of hoping. But I'm curious - in our conversation today, you've shown remarkable self-awareness and insight. That suggests there's a part of you that's still curious about understanding yourself, even if hope feels too dangerous.",
+      "therapist_move": "working with resistance and identifying strengths"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I suppose talking about it does help me understand myself better, but understanding doesn't really change anything, does it? I can analyze my patterns all day long, but I still go home to the same empty life. I still feel the same loneliness. I still miss my dad. All this insight just makes me more aware of how stuck I really am.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Understanding my problems doesn't make them disappear"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "You're right that insight alone doesn't magically transform your life. But what you've shared today - about your father's unique acceptance, about how you learned to see yourself as a burden, about how hope feels dangerous - these aren't just intellectual exercises. They're the beginning of understanding the prison you've built to protect yourself.",
+      "therapist_move": "summarizing insights and exploring change process"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "A prison I built to protect myself... I never thought of it that way before. But even if that's true, I don't know how to leave it. This is the only way I know how to be. And honestly, even sitting here talking about it, I can feel that voice in my head saying this is all pointless, that I'll just go back to feeling hopeless tomorrow anyway.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I can see the bars but I don't know how to unlock the door"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "That voice telling you this is pointless - that's the same protective mechanism we've been talking about. It's trying to keep you safe from disappointment. We don't have to figure out how to leave the prison today. For now, it's enough that you're beginning to see the walls. Would you be willing to continue exploring this together?",
+      "therapist_move": "normalizing resistance and planning next steps"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I guess I could come back. I mean, nothing else I've tried has worked, so maybe continuing to talk about this won't make things worse. I can't promise I'll believe any of it will actually help, but I suppose there's something to be said for at least understanding why I feel so trapped all the time. Even if I stay trapped, at least I'll know why.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Maybe understanding my cage is better than not knowing why I'm in it"
+    }
+  ],
+  "persona_id": "P046",
+  "severity": "mild",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0211",
+  "method": "claude_generated"
+}

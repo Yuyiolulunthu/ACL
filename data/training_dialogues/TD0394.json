@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Rachel. I'm glad you decided to come in today. How are you feeling about being here?",
+      "therapist_move": "opening engagement"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I guess I'm here, aren't I? My friend Sarah kept insisting I needed to talk to someone after the move. I'm not really sure this is going to help anything though. I mean, what's talking going to change about my situation?",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Sarah probably just wants me to stop complaining to her about feeling lonely"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like part of you is here because Sarah cares about you, but another part of you is skeptical about whether therapy can actually help. That ambivalence makes sense - it can feel vulnerable to open up to someone new, especially when you're already dealing with the stress of moving to a new place.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Yeah, well, Sarah means well I guess, but she doesn't really understand what it's like. She's one of those people who just naturally makes friends wherever she goes. The move has been... harder than I expected. I thought maybe a fresh start would be good, but it's just made me realize how bad I am at connecting with people.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Even admitting this feels pathetic - proving I'm as hopeless as I thought"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "You mentioned that the move made you realize how bad you are at connecting with people. I'm curious about that - what was it like for you to make connections before the move? Can you tell me about your relationships back home?",
+      "therapist_move": "exploring past relationships"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Well, I had Sarah, obviously, but even that took years to develop. And honestly, I always felt like I was more invested in our friendship than she was. I had a few other acquaintances from work, but nothing deep. I've never been good at the whole social thing - I always assume people find me boring or annoying. Moving just confirmed what I already knew about myself.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "See? Even my closest friendship was probably one-sided"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You've mentioned a pattern here - assuming that Sarah was less invested, that people find you boring or annoying. I wonder if we can explore where these assumptions about how others see you might have originated. What was it like for you growing up when it came to friendships and feeling accepted?",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Oh, childhood was pretty much the same story. I was always the weird quiet kid who tried too hard. My parents were always working, so I spent a lot of time alone. When I did try to make friends, it never seemed to stick. I remember being invited to birthday parties out of obligation, you know? Like their parents made them invite the whole class. I could tell the other kids didn't really want me there.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Even as a kid I knew I was different, unwanted"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It sounds like you developed some very painful beliefs about yourself early on - that you were unwanted, that you tried too hard, that you didn't naturally belong. And now, as an adult, you're still carrying those same assumptions into new situations. Do you notice how you might be interpreting your current experiences through that same lens?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I mean, maybe, but it's not like I'm making it up. The evidence is pretty clear - I moved here six months ago and I haven't made a single real connection. I eat lunch alone in my classroom every day while the other teachers chat in the break room. They're not excluding me on purpose, they just don't think to include me. That's just who I am.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "They're trying to make this about perception when it's just reality"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I notice something interesting here, Rachel. When I suggested that your past experiences might be influencing how you interpret current situations, you immediately provided evidence to prove that your negative view is accurate. It's as if you need to protect yourself from the possibility that things could be different. What do you think might happen if you considered that maybe some of these other teachers would welcome your company?",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "What would happen? I'd probably try, get my hopes up, and then feel even more pathetic when it doesn't work out. At least now I know where I stand. If I start believing things could be different and then they're not, that's just setting myself up for more disappointment. I've been disappointed enough for one lifetime.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 4
+      },
+      "internal_thought": "Hope is just a setup for more pain"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "So it feels safer to expect rejection and isolation than to risk hoping for connection and potentially being hurt again. That makes a lot of sense given how much pain you've experienced. But I'm wondering - what is the cost of this protective strategy? How does it feel to live with this assumption that you're destined to be alone?",
+      "therapist_move": "exploring unconscious motivations"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "The cost? I mean, it's lonely, obviously. Really lonely. Sometimes I come home from work and realize I haven't had a real conversation with anyone all day. But at least I'm not constantly getting my hopes crushed. At least I'm not putting myself out there just to be rejected again. The loneliness is familiar - I can handle familiar.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "This loneliness is killing me but it's better than the alternative"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You say the loneliness is familiar and you can handle familiar. That tells me so much about your experience - that unfamiliarity, even if it might lead to connection, feels more dangerous than the pain you know. I'm also struck by how you're protecting yourself from hope itself, as if hope is the enemy rather than rejection.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Hope is dangerous though, isn't it? I mean, look at where hoping got me before. Every time I've let myself believe that maybe this time would be different, maybe this person would actually want to be my friend, it just made the inevitable rejection hurt worse. At least when you expect nothing, you can't be disappointed. Hope is just... cruel.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "Hope is the cruelest joke of all"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I can hear how much hope has hurt you in the past, and how protecting yourself from it feels necessary for survival. But I'm also noticing something in our conversation - even in describing hope as cruel, there's a part of you that remembers what it felt like to hope, to want connection. That part of you is still there, even if it feels too risky to let it out.",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Maybe that part exists, but it's stupid and naive. It's the part that got me hurt over and over again. I'm 28 years old - I should know better by now. Other people figured out how to have friends and relationships, and I didn't. That's just who I am. Some people are meant to be alone, and pretending otherwise is just delusional.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "I'm too damaged and too old to change now"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Rachel, I hear you saying that wanting connection makes you stupid and naive, that you should have figured this out by now. But what if that part of you that still wants connection isn't naive - what if it's actually the wisest part of you? The part that knows, despite all the hurt, that you deserve to be known and cared for?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I don't know about deserving anything. I mean, what have I done to deserve that? I'm just a mediocre teacher in a new city who can't even make small talk in the break room. The idea that I deserve to be cared for feels... I don't know, presumptuous? Like, why would I deserve that when clearly I don't have whatever it takes to earn it?",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Deserve? That's laughable - you have to earn love and I clearly can't"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I notice you're talking about earning care and connection, as if love is something you have to prove you're worthy of rather than something that exists simply because you're human. This belief that you have to earn your place in people's lives - where do you think that came from? What early messages did you receive about your worth?",
+      "therapist_move": "identifying patterns across relationships"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I guess... my parents were always so busy, so stressed. I learned pretty early that if I was good, if I didn't cause problems, if I got good grades, then maybe they'd have time for me. But it never felt like enough. And with other kids, I always felt like I had to work extra hard to be interesting or funny just to get them to notice me. Nothing ever came naturally.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I've been performing my whole life just to be tolerated"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "So you learned very early that love and attention were conditional - something you had to earn through being good enough, interesting enough, perfect enough. And when that didn't guarantee connection, you concluded that the problem was with you rather than with a system that made a child feel they had to earn basic care. As we wrap up today, I want you to consider that maybe the problem was never with you at all.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I hear what you're saying, but it's hard to believe that when the pattern has been so consistent my whole life. I mean, if it wasn't me, wouldn't at least some relationships have worked out differently? I appreciate you trying to help, but I think I'm just one of those people who's better off alone. At least I can't disappoint myself.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "They're being kind but they don't really know me - if they did, they'd understand why I'm alone"
+    }
+  ],
+  "persona_id": "P016",
+  "severity": "mild",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0394",
+  "method": "claude_generated"
+}

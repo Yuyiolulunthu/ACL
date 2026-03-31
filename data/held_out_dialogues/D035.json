@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Erik, I'm glad you decided to come in today. I know it takes courage to reach out for help. How are you feeling about being here right now?",
+      "therapist_move": "establishing rapport"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Honestly? I'm not sure this is going to do anything. I've tried talking about my problems before and nothing really changes. But I guess I'm desperate enough to try again.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Here I am again, hoping someone can fix me when I know it's hopeless"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I can hear both your skepticism and your desperation - that conflict between wanting help but doubting it will work. That must feel exhausting to carry both feelings at once. What brought you to this point of feeling desperate?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "It's this situation at work. Some people in my graduate program have been... making my life hell, I guess. Making me feel like I don't belong there, like I'm not smart enough. And the worst part is, they're probably right.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Why am I even bothering to explain this? They'll probably think I'm overreacting too"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "You mention that they're 'probably right' about you not being smart enough. That sounds like their voices have become internalized as your own voice. Tell me more about what's been happening specifically with these colleagues.",
+      "therapist_move": "exploring patterns"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "They exclude me from study groups, make jokes about my work in front of professors, act like I'm invisible in meetings. It's subtle stuff, but it's constant. And I just... I don't fight back because I know they'll just see it as proof that I'm weak.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "I sound pathetic admitting how much this affects me"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "This pattern of not fighting back to avoid being seen as weak - I'm curious about when you first learned that defending yourself was dangerous. Does this dynamic remind you of any earlier relationships in your life?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I don't really want to talk about my childhood right now. That's all in the past anyway. The problem is what's happening now, at school, and how it's affecting my relationship with my fianc\u00e9e.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 3,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "I'm not ready to dig into family stuff - that's too much right now"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I notice you pulled back when I mentioned earlier relationships. That's understandable - sometimes the past feels too overwhelming to face. Let's stay with the present then. How is this workplace situation affecting your relationship?",
+      "therapist_move": "working with resistance"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "She keeps telling me to stand up for myself, to report them or confront them. But she doesn't understand that it'll just make things worse. Sometimes I think she's getting tired of dealing with my problems. Maybe she deserves someone stronger.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "She probably is getting tired of me - who wouldn't?"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You're interpreting her advice to stand up for yourself as evidence that she's tired of you. What if her encouragement comes from caring about you rather than frustration with you? What makes it hard to see her support as genuine?",
+      "therapist_move": "examining defense mechanisms"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Because... because people always leave eventually when they see who I really am. She hasn't seen the worst of me yet. When she does, she'll realize she made a mistake getting engaged to me.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "It's only a matter of time before she figures out I'm not worth staying with"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "This belief that people will leave when they see 'who you really are' - that sounds like a very lonely and frightening way to live. It also sounds familiar, like maybe you learned early that showing your true self wasn't safe. What was it like being yourself as a child?",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Fine, you want to know? My parents were always disappointed in me. Nothing I did was ever good enough. Maybe they were just being honest about what I was capable of. Maybe that's why I can't handle a little workplace drama without falling apart.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 7
+      },
+      "internal_thought": "I hate admitting this, but maybe they need to understand where this comes from"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You're describing parents who were chronically disappointed, and now you're wondering if their criticism was accurate. But I'm hearing a child who internalized their voices so completely that you can't distinguish between their judgment and reality. What would it mean if their disappointment said more about them than about you?",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I can't... I can't think about it that way. If they were wrong, then I've been living my whole life believing lies about myself. That would mean I've wasted so much time hating myself for nothing.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "This is too much - if they were wrong about me, what does that mean about everything?"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "The idea that you might have been carrying their judgment unnecessarily feels overwhelming. That makes sense - it would mean grieving for the self-compassion you never had. But Erik, what if instead of wasted time, we thought of it as protection? You believed their voices to survive.",
+      "therapist_move": "reframing defense mechanisms"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Protection from what? All it's done is make me miserable and push people away. I'm still the same worthless person, just with more understanding of why I'm worthless.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Even therapy just confirms what I already knew about myself"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "You're holding onto that word 'worthless' very tightly, even when we're exploring where it came from. I wonder if letting go of that familiar pain feels more dangerous than keeping it. What would happen if you weren't worthless?",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I don't know. I've never been anything else. If I'm not worthless, then what am I? At least when I know I'm worthless, I know what to expect from people.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 4
+      },
+      "internal_thought": "I'm too tired to imagine being different - this is who I am"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "That's exactly it - worthlessness has become your identity, your way of predicting and controlling relationships. It's terrifying to imagine existing without that familiar framework. We'll need to go slowly as we explore what else might be possible for you. How does it feel to end today's session?",
+      "therapist_move": "summarizing patterns"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Exhausted. And confused. Part of me wants to believe what you're saying, but mostly I just feel like we've talked in circles. Nothing's really changed, has it? I'm still going back to the same problems tomorrow.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "I knew this wouldn't fix anything - I'm still the same broken person I was an hour ago"
+    }
+  ],
+  "persona_id": "P028",
+  "severity": "moderate",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "D035",
+  "method": "claude_generated"
+}

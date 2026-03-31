@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Wei, I'm glad you're here today. I know it took some effort to come in. How are you feeling right now, being in this room with me?",
+      "therapist_move": "establishing therapeutic frame"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know why I'm here. This feels like a waste of time.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 9,
+        "engagement": 3
+      },
+      "internal_thought": "I shouldn't have come here. Nothing they say will change anything."
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like there's a part of you that's questioning whether this process can be helpful. That resistance might be protecting you from disappointment. What does it feel like to express that doubt?",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "It feels... nothing. I'm just tired.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "I can't even put words together properly anymore."
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That exhaustion seems to run very deep. I'm curious about when this tiredness started feeling so overwhelming. Can you remember a time when you didn't feel this way?",
+      "therapist_move": "exploring timeline and patterns"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Before Marcus left, I guess. But that's over now.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "Why bring up something that just hurts more?"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "Marcus was your friend who moved away. It sounds like his leaving marked a significant shift for you. I wonder if this pattern of people leaving feels familiar from earlier in your life?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Everyone leaves eventually. It's probably because I'm too much work.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "I'm proving their point right now by being difficult."
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You've concluded that you're 'too much work' - that's a heavy burden to carry about yourself. This belief about being burdensome, where do you think that first took root? What relationships taught you that?",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I don't want to talk about my parents.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 9,
+        "engagement": 3
+      },
+      "internal_thought": "That's not going anywhere good."
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I notice how quickly you moved away from that topic. Even the mention of parents seems to activate something protective in you. What do you think you're protecting yourself from right now?",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "From wasting more time on things that can't be fixed.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "Some things are just broken beyond repair."
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "There's such finality in how you speak about yourself and your relationships - 'can't be fixed,' 'everyone leaves.' I'm wondering if this certainty about hopelessness protects you from the risk of hoping and being hurt again?",
+      "therapist_move": "examining unconscious motivations"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Hope is just setting yourself up to get crushed.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "At least when you expect nothing, you can't be disappointed."
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "So you've learned to expect disappointment as a way to protect yourself. I'm struck by how similar this feels to what you described with Marcus leaving - that you somehow knew it would happen. What's it like to sit here with someone who isn't leaving right now?",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "You're paid to be here. It's not the same thing.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 4
+      },
+      "internal_thought": "They're just doing their job. This isn't real connection."
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You're dismissing this relationship because it's professional, but I wonder if that's another way to protect yourself from the possibility that someone might genuinely care about your wellbeing, even in this context. What would it mean if I actually did care what happens to you?",
+      "therapist_move": "challenging defensive patterns"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "It would mean you don't know me very well yet.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "Once they really see who I am, they'll understand why everyone leaves."
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "We're ending for today, but I want you to know that this conversation has given me a clearer picture of how much pain you're carrying and how hard you're working to protect yourself from more hurt. That tells me something important about who you are. Can you make it back next week?",
+      "therapist_move": "providing containment and continuity"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess. If I remember.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "I probably won't remember, or I'll find an excuse not to come."
+    }
+  ],
+  "persona_id": "P047",
+  "severity": "severe",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0349",
+  "method": "claude_generated"
+}

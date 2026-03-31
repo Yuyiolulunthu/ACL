@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Sofia, thank you for coming in today. I can see this might not be easy for you. How are you feeling right now, being here?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know why I'm even here. My sister made the appointment and keeps pushing me to come. I guess I'm just wasting everyone's time like usual.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "Another person I'm going to disappoint"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like there's a part of you that feels like you're burdening others, even by being here. That must be a heavy feeling to carry. What's that like for you?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "It's exhausting. Everyone acts like they care, but I know they're just counting down until they can be done with me. My sister probably regrets even suggesting this.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "She's probably thinking the same thing about me right now"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "You mentioned your sister suggested this. It seems like despite feeling like people might give up on you, she's still reaching out. I'm wondering what that's like to hold both of those experiences at the same time.",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I guess... I mean, she says she cares, but actions speak louder than words, right? People always leave eventually. My ex proved that three months ago.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 4
+      },
+      "internal_thought": "Here I go again, talking about him like a broken record"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "The breakup three months ago seems to still be very present for you. That pain sounds raw and real. Can you tell me what that experience was like for you?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "He said I was too needy, too much work. And you know what? He was right. I am too much for anyone to handle long-term.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I'm proving his point right now by being here"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You're taking on his words as truth about who you are. That sounds incredibly painful, to hear someone you cared about describe you that way. How did those words land for you when he said them?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "It felt like confirmation of what I already knew deep down. I mean, my daughter barely calls anymore, my friends don't invite me places. The evidence is pretty clear, isn't it?",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Even she can see how pathetic I am"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You're connecting these different experiences - your daughter, friends, your ex - and drawing conclusions about yourself. I can hear how much pain you're in. What would it be like to consider that maybe these situations are more complex than they appear?",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Look, I appreciate what you're trying to do, but I've been living this for 54 years. I know what the pattern is. People get tired of dealing with me.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 4
+      },
+      "internal_thought": "She's being nice but she doesn't really get it"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You've lived with this pain for a long time, and you know your own experience better than anyone else. I hear you saying that this feels like a clear pattern to you. What has it been like to carry this understanding about yourself all these years?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "It's like being tired all the time, you know? Like I'm always bracing for the next person to figure out I'm not worth the trouble. Sometimes I think about... God, I can't even say it.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "I almost said too much there"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "Something came up for you there that feels hard to put into words. I can see this is painful territory. You don't have to share more than you're comfortable with, but I'm here with you in this.",
+      "therapist_move": "sitting with silence"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Let's just... can we talk about something else? I don't want to go down that road today. How's the weather been lately? Seems like it's been raining a lot.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "That was too close to dangerous territory"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I notice you're pulling back from that painful place, and that makes complete sense. You get to control what we talk about here. At the same time, I'm holding space for that pain you touched on, whenever you're ready.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Yeah, well, maybe never is when I'll be ready. Some things are better left alone. I just keep thinking about what he said - 'too needy, too much work.' Those words keep playing on repeat.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "I can't stop hearing his voice saying those words"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Those words have really taken up residence in your mind. It's like they're playing on a loop, confirming fears you already had about yourself. That sounds exhausting to live with.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Exhausting is right. I just want to sleep most days. Even coming here today took everything I had. My daughter texted me this morning asking how I was, and I couldn't even respond properly.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I can barely function and she wants to know how I am"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "Even being here today was a significant effort for you. I want to acknowledge that. And your daughter reaching out - even if you couldn't respond the way you wanted to - she's still connecting with you.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I suppose, but probably only because she feels obligated. I'm her mother, so she has to check in. It's not like she actually wants to deal with my problems. I'm just another burden on her plate.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "I'm dragging everyone down with me"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "As we're coming to the end of our time today, I'm struck by how much pain you're carrying and how isolated you feel, even when people are reaching out. This is real suffering, Sofia. What feels most important to you as you leave here today?",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I guess... I don't know. Maybe just making it through another week without completely falling apart. I'm not sure this helps, but I said I'd try. For my sister's sake, not mine.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "At least I can tell her I tried"
+    }
+  ],
+  "persona_id": "P040",
+  "severity": "moderate",
+  "therapist_orientation": "person_centered",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0052",
+  "method": "claude_generated"
+}

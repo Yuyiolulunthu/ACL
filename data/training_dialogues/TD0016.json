@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Ian. How are you feeling today? I know it's been a couple weeks since your last session.",
+      "therapist_move": "opening check-in"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm... I don't know, honestly. Some days feel okay, but then something reminds me that Jake's gone and it all comes crashing down again. Like yesterday, I saw this movie trailer he would have loved and I just felt this wave of emptiness. I keep thinking I should be over this by now.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I'm probably being dramatic about this whole thing"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're still really missing Jake, and that's completely understandable - losing a close friend is a significant loss. I'm curious about that thought 'I should be over this by now.' What makes you feel like there's a timeline you should be following?",
+      "therapist_move": "empathic reflection and Socratic questioning"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "I mean, it's been three months since he moved. Everyone else seems to think I should just move on, make new friends, get back to normal. My wife keeps suggesting I join clubs or hang out with coworkers more, but I just can't bring myself to do it. What if I try and they don't like me? What if I'm just not good enough to maintain friendships?",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 6,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "She's probably thinking the same thing - that I'm being pathetic"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "I hear you expressing some really painful fears about connecting with others - worries about not being liked or not being good enough. These thoughts seem to be creating a barrier to reaching out. Can you tell me more about what specifically makes you think you might not be good enough for friendships?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Well, look at what happened with Jake. We were best friends for years, and when it came time for him to make a big life decision, he didn't even consider staying. Maybe if I had been a better friend, more interesting, more supportive, he would have found a way to stay here. Instead, he chose his career over our friendship without even seeming conflicted about it.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "I'm just proving her point that I'm not worth keeping around"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "Ian, I want to examine that conclusion with you. You're saying that because Jake moved for his career, it means you weren't a good enough friend. Let's think about this - what evidence do you have that supports this belief, and what evidence might contradict it?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I guess... I mean, he did seem upset when he told me about the move. And he said he'd miss me. But actions speak louder than words, right? If I really mattered that much, he would have tried harder to find something local. I've been thinking about all the times I probably let him down or wasn't there when he needed me. There must have been signs that I was failing as a friend.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 2,
+        "engagement": 6
+      },
+      "internal_thought": "I'm just making excuses for why someone would want to leave me behind"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I notice you're focusing heavily on what you might have done wrong, but you also mentioned that Jake seemed upset and said he'd miss you. That suggests the friendship was meaningful to him too. What do you think about the possibility that career decisions are complex and don't necessarily reflect on the value of friendships?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Maybe you're right in theory, but it's hard to believe that when I'm sitting here alone while he's off building this exciting new life. I keep checking his social media and seeing him meeting new people, going to new places. He looks happy, like he doesn't miss this place or me at all. I feel like I'm stuck here, unable to move forward, while everyone else just moves on without me.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "She's being nice but she doesn't understand how replaceable I really am"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "Social media can be particularly painful when we're already feeling down because it typically shows only the highlights of people's lives. I'm wondering if checking Jake's posts regularly might be reinforcing these painful thoughts. What do you think about taking a break from looking at his updates for a week and seeing how that affects your mood?",
+      "therapist_move": "behavioral activation suggestions"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I've thought about that, but what if something important happens and I miss it? What if he needs me and I don't know because I'm not checking? I know it sounds stupid, but looking at his posts is like the only connection I have left with him. If I stop doing that, it feels like I'm completely cutting ties, and I'm not ready for that.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "She doesn't get that this is all I have left of the friendship"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I understand your concern about maintaining that connection, and it makes sense that you'd worry about missing something important. What if we thought about this differently - instead of cutting ties completely, what would it be like to reach out to Jake directly? Have you considered sending him a message or giving him a call?",
+      "therapist_move": "behavioral activation suggestions"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I've written so many texts to him that I never sent. I start typing something like 'hey, how are you settling in?' but then I delete it because I think he's probably busy with his new life and doesn't want to hear from me. What if he doesn't respond, or gives me some polite but distant reply? That would just confirm that I was right - that I don't really matter to him anymore.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I want to reach out but I'm terrified of the rejection I know is coming"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "Ian, I hear you caught between wanting to connect and fearing rejection. Let's examine this prediction that Jake doesn't want to hear from you. Based on your years of friendship, is there any evidence that Jake was the type of person to maintain friendships out of politeness rather than genuine care?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "No, Jake was always pretty direct about things. If he didn't want to hang out or wasn't interested in something, he'd just say so. But that was before he moved and got this whole new life. People change, don't they? Maybe the distance has made him realize that our friendship wasn't as important as he thought. Maybe he's relieved to have a fresh start without having to maintain old relationships.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "I'm just setting myself up for disappointment by hoping he still cares"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I notice you're predicting the worst possible outcome - that Jake is relieved to be done with your friendship. But you also acknowledged that he was always direct and honest with you. What would be a more balanced way to think about this situation, considering both possibilities?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I suppose... maybe he's just busy getting settled and hasn't had time to reach out either. Maybe he's wondering why I haven't contacted him. But even if that's true, I still feel like I'm the one who has to make all the effort now, and that feels exhausting. What if this becomes a pattern where I'm always the one trying to maintain the friendship while he just lives his life?",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "Even the best case scenario still feels like I'm going to end up disappointed"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're recognizing that there might be other explanations for the lack of contact, which is important progress in our work together. For this week, I'd like you to consider sending one simple message to Jake - maybe something like what you mentioned earlier. We can also work on a thought record to track these predictions about friendship and see how accurate they are.",
+      "therapist_move": "homework assignments"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I can try the thought record thing, but I'm not sure about texting him yet. What if I'm wrong about him being busy and he really has moved on? I don't think I can handle getting confirmation that I was right about being replaceable. Maybe I need more time to prepare myself for that possibility before I reach out.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I'm just going to disappoint her like I disappoint everyone else"
+    }
+  ],
+  "persona_id": "P008",
+  "severity": "mild",
+  "therapist_orientation": "cbt",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0016",
+  "method": "claude_generated"
+}

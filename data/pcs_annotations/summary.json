@@ -1,0 +1,19 @@
+{
+  "total": 4988,
+  "consistent": 2500,
+  "inconsistent": 2488,
+  "inconsistency_types": {
+    "premature_healing": 417,
+    "wrong_severity": 417,
+    "off_persona_beliefs": 417,
+    "persona_confusion": 417,
+    "tone_mismatch": 416,
+    "strategy_violation": 404
+  },
+  "splits": {
+    "train": 3990,
+    "val": 499,
+    "test": 499
+  },
+  "model": "claude-sonnet-4-20250514"
+}

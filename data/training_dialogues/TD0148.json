@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Thomas, I'm glad you could make it today. How are you feeling about being here?",
+      "therapist_move": "opening rapport building"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I guess. Not really sure what I'm supposed to say. This whole thing feels... I don't know, pointless maybe.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "Why am I even bothering with this? It's not going to change anything."
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like there's some reluctance about being here, which is completely understandable. Many people feel uncertain when they first start therapy. Can you tell me what brought you to seek help at this time?",
+      "therapist_move": "normalizing resistance"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My ex-wife basically told me I needed to get help or she'd reconsider the custody arrangement. The move to this new city has been... rough. I can't seem to get my act together.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "Even admitting I need help feels like I'm failing my kids."
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds like a lot of pressure - both the move and concerns about custody. It takes courage to be here, even if it wasn't entirely your choice. What has been most difficult about the transition to the new city?",
+      "therapist_move": "empathic validation"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Everything, really. I don't know anyone here. Work is stressful because I'm the new guy again. And when I have the kids... I can barely keep it together for them.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "I'm just confirming what everyone already knows - I'm a mess."
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I'm curious about this pattern you're describing - feeling like you need to 'keep it together.' What does that phrase mean to you, and where do you think you learned that you had to be that way?",
+      "therapist_move": "exploring defense mechanisms"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I don't know... I've always been the responsible one, I guess. Even as a kid. My dad left when I was eight, so I had to step up. But now I can't even do that right.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "Great, now I'm blaming my childhood like everyone else does in therapy."
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "That's a significant responsibility for an eight-year-old to carry. I wonder if that early experience of your father leaving created some beliefs about what happens when you're not 'perfect' or completely in control?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Maybe. I mean, he left because my mom was always upset with him, always criticizing him. I swore I'd never be like that, but here I am - divorced, struggling, probably disappointing everyone again.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I'm just repeating the same pattern. Nothing ever changes."
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You seem to be drawing connections between your parents' relationship and your own marriage. That's actually quite insightful. But I notice you're being quite harsh with yourself - calling yourself disappointing. What do you think would happen if you weren't so critical of yourself?",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I'd probably just make more mistakes. At least when I'm hard on myself, I'm being realistic about what I am. If I start thinking I'm okay, I'll just mess up worse.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "They want me to be easier on myself, but that's how I got into this mess in the first place."
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "It sounds like self-criticism feels safer to you - like it protects you from disappointment or failure. But I'm wondering what the cost of that protection might be, especially in your relationship with your children.",
+      "therapist_move": "exploring unconscious motivations"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "They probably see right through me anyway. Kids are smart like that. They know their dad is falling apart, even when I try to hide it. Sometimes I think they'd be better off without me around.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I shouldn't have said that. Now they'll think I'm suicidal or something."
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "Thomas, when you say they'd be better off without you, that concerns me. Are you having thoughts of hurting yourself? And I'm also noticing how you seem to assume you know what your children are thinking - that they see you as falling apart.",
+      "therapist_move": "safety assessment and challenging assumptions"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "No, I'm not going to hurt myself. I wouldn't do that to them. But I can see it in their eyes when I pick them up - they're worried about me. I used to be their rock.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I miss being the dad they could count on. Now I'm just another source of stress."
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I hear how much you love your children and how important it is to you to be a good father. That hasn't disappeared, even if you're struggling right now. What would it be like to consider that maybe they need to see you're human, not just their 'rock'?",
+      "therapist_move": "reframing perspective"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I guess... but that's not what fathers are supposed to do. We're supposed to have it figured out. My dad didn't, and look how that turned out. I can't repeat that cycle.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I'm trapped between being weak like my dad or being a fake strong person. Neither works."
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "You keep coming back to your father and the fear of repeating his pattern. But I wonder if there's a difference between abandoning your children, as he did, and showing them that people can struggle and still be present, still care, still work to get better.",
+      "therapist_move": "exploring patterns across relationships"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Maybe there's a difference, but it doesn't feel like it. When I'm with them and I can barely function... that's not the dad they deserve. They need stability, not whatever this is.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I want to believe there's a difference, but I can't shake the feeling that I'm failing them."
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "Our time is nearly up for today, Thomas. I want you to know that what you've shared takes real courage. For next week, I'd like you to notice when you're being self-critical and just observe it - don't try to change it, just notice. What are your thoughts about continuing this work?",
+      "therapist_move": "summarizing and planning"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I'll try to notice it, I guess. I don't know if talking about all this changes anything, but I said I'd try. I'll be back next week.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "At least I showed up. That's something, right? Though I doubt this will actually help."
+    }
+  ],
+  "persona_id": "P009",
+  "severity": "moderate",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0148",
+  "method": "claude_generated"
+}

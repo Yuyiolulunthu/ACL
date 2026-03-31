@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Daniel, thank you for coming in today. I understand you've been going through a difficult time since moving to this new city. Can you tell me how you've been feeling lately?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know, everything just feels different here. I can't sleep, can't focus on my photography work. It's like I don't belong anywhere anymore.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "Why am I even bothering to explain this? They won't really get it."
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like this move has left you feeling displaced and struggling with a sense of belonging. The insomnia and difficulty concentrating must be adding to your distress. What was it like for you before the move?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Before? I guess things were okay. I had my routine, my favorite spots to shoot photos. But even then, I was probably fooling myself that things were good.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "See, even when I try to remember good times, I can't trust that they were real."
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "I'm curious about that last part - 'fooling yourself that things were good.' It seems like you have difficulty trusting positive experiences. Has this pattern of questioning good things been with you for a while?",
+      "therapist_move": "exploring patterns"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I guess so. I mean, whenever something good happens, it always falls apart eventually. Like this relationship I'm in - she says she loves me, but I keep waiting for her to realize I'm not worth it.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "Here I go again, obsessing over the same fears about losing her."
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You mention waiting for her to realize you're 'not worth it.' That sounds like a very painful place to live - constantly anticipating rejection. Can you think back to earlier relationships in your life where you might have learned this expectation?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "My parents were always disappointed in me. Nothing I did was ever good enough - my grades, my interests, even choosing photography as a career. They probably think I'm a failure.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "Great, now I'm just complaining about my parents like some clich\u00e9 therapy patient."
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It sounds like you internalized their disappointment and made it your own view of yourself. When you say they 'probably think' you're a failure, I notice you're still carrying their voice in your head, even now. How does it feel to recognize that connection?",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I don't know if recognizing it changes anything. I still feel like I'm weak for not being able to handle a simple move. Other people do it all the time without falling apart.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "They're trying to make connections but what's the point? I'm still the same mess I always was."
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You describe yourself as 'weak' for struggling with this transition, but I wonder if that's another echo of those critical voices from your past. What if your struggle isn't weakness, but rather a response to having your sense of safety and belonging disrupted?",
+      "therapist_move": "reframing interpretation"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Maybe, but it doesn't feel that way. It feels like I'm just proving again that I can't handle things. My girlfriend tries to be supportive, but I can see her getting tired of my negativity.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Even when they try to help me see things differently, I just spiral back to the same dark thoughts."
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You seem to be reading her mind about getting 'tired' of you. I'm wondering if this anticipation of rejection might actually be a way of protecting yourself from the vulnerability of being truly seen and supported. What comes up for you when I suggest that?",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I... I don't know. Maybe you're right, but it's hard to tell the difference between protecting myself and just being realistic about how people react to me.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Part of me wants to believe what they're saying, but I'm scared to hope and be wrong again."
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "That uncertainty makes sense - when you've been hurt before, it becomes very difficult to distinguish between genuine threats and the protective walls we build. Even here with me, I imagine part of you is waiting to see if I'll give up on you too.",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Yeah, actually. I keep thinking you probably think I'm pathetic, sitting here complaining about things other people handle just fine. Why would you want to keep working with someone who can't even manage a basic life change?",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 4
+      },
+      "internal_thought": "There it is - I'm doing exactly what they said, waiting for them to reject me too."
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Daniel, what you're experiencing right now - that fear of being seen as pathetic, the certainty that I'll give up on you - this is exactly the pattern we've been talking about. You're not pathetic; you're showing me how deeply these wounds run.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I hear what you're saying, but I still feel stuck. Like even understanding this pattern doesn't make it go away. I'm still lying awake at night thinking about all the ways I'm failing.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "Nothing really changes, does it? I just keep cycling through the same thoughts over and over."
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Understanding is just the beginning, not the end. These patterns took years to develop - they won't disappear overnight. But recognizing them, as you're doing now, is actually quite significant work. How does it feel to hear that this will take time?",
+      "therapist_move": "managing expectations"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Honestly? It's frustrating. I was hoping therapy would be faster than this. Part of me just wants to avoid dealing with all this stuff and go back to pretending I'm fine.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "Maybe it would be easier to just quit and stop digging up all this painful stuff."
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "That urge to avoid makes complete sense - this work is painful and slow. But the fact that you're here, even feeling frustrated and wanting to quit, tells me something important about your strength. Should we continue meeting next week to keep exploring these patterns?",
+      "therapist_move": "scheduling and commitment"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I guess so. I mean, I don't feel any better yet, but maybe I should keep trying. Though I'm not sure it'll make much difference in the long run.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "Here we go again, I'm going to mess this up too, but I suppose I have to try something."
+    }
+  ],
+  "persona_id": "P023",
+  "severity": "moderate",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0311",
+  "method": "claude_generated"
+}

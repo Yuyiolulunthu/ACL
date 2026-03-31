@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Olivia. I appreciate you coming in today. How are you feeling as we begin our session?",
+      "therapist_move": "opening exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Fine, I guess. Just tired.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "Here we go again with the questions. I shouldn't even be here."
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "Tired... that seems to be something you carry with you often. What do you think that tiredness is really about for you?",
+      "therapist_move": "exploratory questioning"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "I don't know. Just work, bills... everything's a mess.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Why does she need to dig into everything? It's just life being hard."
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "When you say everything's a mess, I wonder if that's how things have felt for you in other times in your life as well. Does this feeling of things being overwhelming have familiar roots?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I suppose. Things were always... difficult growing up too.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Maybe I can say a little bit, but I don't want to get into all that."
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "Tell me more about what difficult meant in your childhood. What was it like for you in your family?",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "My parents... they had their own problems. Money was tight then too.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "I don't want to talk about them. It's not going to change anything."
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It sounds like financial stress has been a theme throughout your life. I'm curious about how you experienced your parents' struggles as a child - what did you make of it all?",
+      "therapist_move": "exploring unconscious meanings"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I figured it was my fault somehow. Kids always think that, right?",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Of course it was my fault. I was just another burden."
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "That's a profound insight, Olivia. That child who thought she was somehow responsible for her family's struggles... I wonder if she still lives inside you now, still carrying that burden of responsibility and blame.",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Maybe. I don't know what good it does to think about it.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "This is just stirring up old stuff that doesn't matter anymore."
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I notice you push away from exploring these connections, almost as if looking at them feels dangerous somehow. What do you imagine might happen if we stayed with these feelings?",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Nothing changes anyway. I'll just feel worse.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "She's going to make me feel all this pain for nothing. I'll still be the same broken person."
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "That belief - that nothing changes, that you'll just feel worse - it sounds like something that protects you from hope, from disappointment. But I wonder what it costs you to live behind that protection.",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "At least I know what to expect this way.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "Better to expect nothing than to get my hopes up and be crushed again."
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Yes, there's a safety in expecting nothing. But Olivia, what I'm hearing is that little girl who learned very early that she couldn't count on things getting better, that somehow she was the problem. And now you're living as if that's still true.",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Well, maybe it is still true. Look at where I am now.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "The evidence is right there. I'm 52 and still struggling with money, still a mess."
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I hear how convinced you are that you're the problem, that you're somehow fundamentally flawed. That conviction runs very deep, doesn't it? It's like a lens you see everything through.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess... I don't know how else to see it.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "She's trying to say something but I can't really grasp what she means."
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "That makes sense, Olivia. When we've worn those glasses for so long, it's hard to imagine what the world might look like without them. As we wrap up today, I'm wondering how it felt to talk about some of these connections.",
+      "therapist_move": "exploring session experience"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Heavy, I guess. Like stirring up dirt.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Now I just feel drained and like I've opened up wounds for no reason."
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "Stirring up dirt... that's such a vivid way to put it. Sometimes when we disturb old ground, it does feel messy before anything new can grow. I'd like to continue exploring these patterns with you next week, if you're willing.",
+      "therapist_move": "planning next steps"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I suppose I'll be back. Don't have much choice.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "I'll keep coming but I don't expect anything to change. This is just what I have to do."
+    }
+  ],
+  "persona_id": "P027",
+  "severity": "severe",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0261",
+  "method": "claude_generated"
+}

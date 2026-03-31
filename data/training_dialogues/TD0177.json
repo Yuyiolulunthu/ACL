@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good afternoon, Ian. I'm glad you could make it today. How are you feeling right now, and what's been on your mind since we last spoke?",
+      "therapist_move": "open-ended assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I guess. Been thinking about how this whole move has just turned everything upside down. Keep going over the same thoughts about whether I made the right decision.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 4,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Here I go again, same complaints as always"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like the move is still weighing heavily on you, and you're caught in a cycle of questioning that decision. When you say you keep going over the same thoughts, can you help me understand what specifically you're telling yourself?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Just... did I mess everything up for my kid? Should I have stayed put? I analyze it from every angle but never get anywhere.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "They want specifics but it's all just a mess in my head"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "I can hear how much you care about your child and how this uncertainty is really troubling you. When you're analyzing this decision from every angle, what evidence are you considering on both sides?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Well, logically I know the job opportunity was better here, and the schools are supposed to be good. But I keep focusing on how my kid seems withdrawn, how we don't know anyone. Maybe I'm just not cut out for big decisions like this.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Even when I try to be logical, I just prove I'm inadequate"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I notice you mentioned the logical reasons for the move, but then quickly shifted to self-criticism about not being 'cut out' for decisions. That's a pretty harsh judgment about yourself. What makes you think you're not capable of making good decisions?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I don't know, it's not like I have a great track record. Look where I ended up - single dad, starting over at 56. Other people seem to handle life transitions without falling apart.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "They're trying to make me feel better but the facts speak for themselves"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You're comparing yourself to others and concluding you're 'falling apart,' but I'm curious - what would falling apart actually look like versus what you're actually doing? You're working, caring for your child, and you're here seeking support.",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I suppose when you put it that way... but it doesn't feel like I'm managing well. I'm just going through the motions most days.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe they have a point, but it still doesn't change how empty everything feels"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "That feeling of 'going through the motions' sounds really difficult. Can you tell me more about what a typical day looks like for you now versus before the move?",
+      "therapist_move": "behavioral assessment"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Before, I had routines, knew where everything was, had a few guys I'd grab coffee with sometimes. Now it's just work, home, repeat. We don't really have anywhere we belong yet.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "At least I can admit how lonely this all is"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "That sense of not belonging anywhere sounds really isolating. You mentioned coffee with friends before - what small steps might help you and your child start building some connections in your new community?",
+      "therapist_move": "behavioral activation suggestions"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I mean, I could try I guess. But honestly, at my age, starting over with making friends feels pretty pointless. Most people already have their circles figured out.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "They mean well but they don't understand how hard this is"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I hear you saying it feels pointless, and that's a thought worth examining. What evidence do you have that people your age can't form new friendships? Have you ever seen examples that might contradict that belief?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Well, I suppose there are people at work who seem friendly enough. And there's this neighbor who waves when I'm outside. But it's different when you're the new person trying to insert yourself into established groups.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe there are some possibilities, but it still feels forced"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You've identified some potential openings - friendly coworkers and a neighbor who acknowledges you. What's one small, low-pressure way you might test out connecting with one of them this week?",
+      "therapist_move": "behavioral experiment planning"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Maybe I could actually stop and chat with the neighbor instead of just waving back. Though I'll probably just end up seeming desperate or awkward.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "Even thinking about it makes me cringe at how pathetic I'll seem"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "You're already predicting you'll seem desperate before you've even tried. What if we treated this as an experiment to gather information rather than a test of your worth? What would you actually say if you did stop to chat?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess I could just ask about the neighborhood, or mention something about settling in. Nothing too personal. But I still think I'm overthinking something that should be natural.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Normal people don't have to strategize basic human interaction like this"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "That sounds like a reasonable approach. As we wrap up today, let's plan to check in next week about how that conversation goes, if you decide to try it. What else feels important to focus on in our next session?",
+      "therapist_move": "session closure and planning"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Sure, we can talk about it. I'm still stuck on whether this whole move was the right choice though. That's going to keep eating at me regardless of neighborhood small talk.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "This is all just surface level stuff anyway"
+    }
+  ],
+  "persona_id": "P004",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0177",
+  "method": "claude_generated"
+}

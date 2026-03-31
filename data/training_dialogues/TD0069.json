@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Diana, please make yourself comfortable. I know it takes courage to be here today. How are you feeling about starting this conversation?",
+      "therapist_move": "opening and invitation"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Honestly? I feel like I'm wasting your time. I don't even know why I'm here - talking isn't going to bring anyone back or make people stay. My friend Sarah said I should come, but she's probably just tired of listening to me complain before she moves across the country too.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "This therapist probably thinks I'm just another pathetic widow who can't cope"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're experiencing some pain around people leaving - first with the loss you mentioned, and now with Sarah moving away. There's something important about how you describe feeling like a burden to others. Can you tell me more about what that feels like?",
+      "therapist_move": "empathic reflection and exploration"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "It's not just a feeling, it's reality. When my husband died two years ago, I watched people disappear one by one. They'd say the right things at first, but then the calls stopped coming. Now Sarah's leaving too, and she was literally the only person who still checked on me regularly. I'm good at driving people away, apparently.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 6,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "See? Even explaining it makes me sound needy and pathetic"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "The loss of your husband and now Sarah's departure seem to have activated some deep beliefs about yourself and relationships. When you say you're 'good at driving people away,' I wonder if this might be a pattern you've noticed before, perhaps even earlier in your life?",
+      "therapist_move": "exploring patterns across relationships"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "You're probably going to say this goes back to my childhood or something predictable like that. But yeah, I guess it's always been this way. My parents were... distant. My dad left when I was twelve, and my mom basically checked out emotionally after that. I learned early that people leave, and it's usually because I'm too much work.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Great, now I'm giving them exactly what they want to hear for their textbook analysis"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I notice some defensiveness when you mention childhood connections - that's understandable, it can feel like being reduced to a formula. But what you're sharing about learning that people leave because you're 'too much work' - that's a profound wound for a twelve-year-old to carry. How do you think that belief shows up in your relationships now?",
+      "therapist_move": "working with resistance and connecting past to present"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I don't know, maybe I push people away before they can leave me? With my photography clients, I'm fine - it's professional, there's distance. But with personal relationships, I always assume they're just being polite when they invite me places or ask how I'm doing. When my husband got sick, I probably pushed him away too, being so focused on taking care of everything myself.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Am I actually talking about this? This feels too vulnerable"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "There's something poignant about how you protected yourself during your husband's illness by 'taking care of everything' yourself. It sounds like a way of controlling the inevitable loss, but also perhaps a way of not burdening him with your needs. What was it like to be the caregiver when you were also facing the loss?",
+      "therapist_move": "exploring defense mechanisms"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Terrible. I felt like I had to be strong for him, but inside I was falling apart. I couldn't let him see how scared I was because he was already dealing with enough. And after he died, everyone kept saying how 'strong' I was, how well I was handling everything. But it was all an act. I was dying inside and couldn't let anyone see it because that would make me a burden.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "Why am I telling them this? They probably think I'm weak for not being able to handle it better"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "What you're describing - this pattern of hiding your pain to avoid being a burden - it seems like it might be connected to what you learned as a child about your emotional needs being 'too much work.' But what if your husband wanted to comfort you too? What if being strong meant allowing him to give to you as well?",
+      "therapist_move": "interpreting defense mechanisms and reframing"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Maybe, but it doesn't matter now, does it? He's gone and I can't change how I handled it. Besides, even if he wanted to help, I probably would have just made things worse for him. I have this way of taking up all the air in the room when I'm upset - at least that's what my mother used to say. It's better that I kept it to myself.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "They're trying to make me feel better about something that can't be fixed"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I'm hearing your mother's voice in that phrase about 'taking up all the air in the room.' It sounds like you've internalized her criticism and now use it to justify isolating yourself when you're in pain. What do you think it would have been like to have a mother who saw your emotions as valid rather than burdensome?",
+      "therapist_move": "exploring childhood experiences and examining internalized voices"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I can't even imagine that, honestly. A mother who didn't roll her eyes when I cried or sigh heavily when I needed something? It sounds like fantasy. But even if I had that, it wouldn't change the fact that I'm almost forty and still can't handle being alone. Normal people don't fall apart when their friend moves away. I should be more independent by now.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I'm just proving their point about how damaged I am from childhood"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "There's that harsh inner critic again, telling you how you 'should' be at thirty-eight. But grief and attachment don't follow developmental timelines. Sarah wasn't just any friend - she was your lifeline after tremendous loss. It makes complete sense that her leaving would reactivate all these feelings of abandonment.",
+      "therapist_move": "empathic validation and normalizing"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I suppose that makes sense logically, but it doesn't make me feel any less pathetic. And knowing why I feel this way doesn't make Sarah any less gone. In two weeks, I'll be completely alone again, just like after David died. The difference is this time I won't even have the excuse of grief to explain why I can't function like a normal adult.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "All this talking and I still feel just as hopeless as when I walked in"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I notice how you dismiss your grief as just an 'excuse,' as if your pain isn't legitimate. It seems like part of you believes you should have recovered by now and moved on. What do you think would happen if you allowed yourself to grieve Sarah's departure the same way you grieved David?",
+      "therapist_move": "examining unconscious motivations and challenging beliefs"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I'd probably just spiral into that dark place again where I can barely get out of bed or pick up my camera. When David died, I lost months of work because I couldn't function. I can't afford to do that again, literally or figuratively. At least if I keep it together, I can maintain some semblance of a normal life, even if it feels empty.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "They want me to fall apart again, but I barely survived it the first time"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "So there's this dilemma - allowing yourself to feel the loss fully feels dangerous, like it might consume you again, but keeping it together leaves you feeling empty and disconnected. It sounds like you're caught between two forms of survival. As we wrap up today, what feels most important for you to hold onto from our conversation?",
+      "therapist_move": "summarizing dilemma and closing"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess it's somewhat validating to know that my reactions aren't completely insane, even if they feel that way to me. But honestly, I still feel just as stuck as when I came in. I'm still going to be alone in two weeks, and I still don't know how to handle that without falling apart. Maybe that's just who I am - someone who can't handle life without other people propping me up.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "An hour of talking and I'm still the same broken person I was when I walked in"
+    }
+  ],
+  "persona_id": "P043",
+  "severity": "mild",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0069",
+  "method": "claude_generated"
+}

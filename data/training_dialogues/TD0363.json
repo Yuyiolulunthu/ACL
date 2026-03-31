@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Ian. I'm glad you're here today. How are you feeling as we start our session?",
+      "therapist_move": "open-ended inquiry"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm okay, I guess. Well, not really okay, but you know... I'm here. My wife thinks this will help, so I figured I'd give it a shot. I don't really know what I'm supposed to say or how this is supposed to work.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 6,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I should try to participate since I'm here, but I doubt this will actually change anything"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're here partly for your wife, and there's some uncertainty about what to expect. That's completely normal. Tell me, what's been on your mind lately that brought you to consider therapy?",
+      "therapist_move": "exploratory questioning"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Everything just feels harder lately. My best friend Jake moved across the country for work about three months ago, and I know it's stupid to be this affected by it, but I can't shake this feeling. I feel like I'm falling apart over something that shouldn't even matter that much. Adults are supposed to handle these things better.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "I sound pathetic complaining about a friend moving away like I'm still in elementary school"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "You're describing this as something you 'should' handle better, but I'm hearing that losing this friendship has had a profound impact on you. What was your relationship with Jake like? How long had you been friends?",
+      "therapist_move": "exploring relationships"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "We've been friends since high school, so about seven years. He was... I don't know, the one person I could actually talk to about real stuff. With everyone else, including my wife sometimes, I feel like I have to put on this act like everything's fine. But with Jake, I could just be myself. Now he's gone and I realize how alone I actually am.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 8
+      },
+      "internal_thought": "I'm sharing too much, but maybe that's what I'm supposed to do here"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "It sounds like Jake served a very special function in your life - someone with whom you could drop the mask and be authentic. I'm curious about this feeling of needing to 'put on an act' with others. When did you first notice this pattern of hiding your true self?",
+      "therapist_move": "identifying patterns"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Probably forever, honestly. Even as a kid, I learned pretty quickly that showing weakness or being upset just made people uncomfortable. My parents weren't bad people, but they had their own problems, and I figured out that being the 'easy' kid was better. But now I'm starting to think that maybe I never learned how to actually connect with people properly.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "Great, so I'm fundamentally broken at relationships - that's probably why Jake left too"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You learned early that your authentic emotions weren't always welcomed, so you developed a protective strategy. But I notice you said Jake left - do you experience his move as him leaving you specifically?",
+      "therapist_move": "exploring unconscious meanings"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I mean, logically I know it was about his career, but it feels like he abandoned me. Like maybe if I had been a better friend, or if our friendship had meant more to him, he would have found a way to stay. I keep thinking about all the times I should have reached out more or been more supportive. Maybe I drove him away somehow.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 8
+      },
+      "internal_thought": "I'm probably right - I'm just not the kind of person worth staying for"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You're taking responsibility for his decision to move, as if your worth as a friend could have influenced a career opportunity. This reminds me of how you learned to be the 'easy' child - taking responsibility for others' actions. What do you think would happen if you let yourself feel angry about Jake leaving?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I can't be angry at him. That would make me selfish and awful. He had to do what was best for his career and his future. If I'm angry, that just proves I'm a terrible friend who only cares about himself. Plus, what if he found out I was angry? He'd probably be relieved he got away from someone so needy and clingy.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 7
+      },
+      "internal_thought": "Even thinking about being angry makes me feel like a horrible person"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "So anger feels dangerous - it threatens your image of being a 'good' person and risks further abandonment. But I wonder, might there be room for both caring about Jake's success and feeling hurt by his departure? What comes up when you consider that possibility?",
+      "therapist_move": "exploring defense mechanisms"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "That sounds nice in theory, but I don't think I'm capable of that kind of balance. I'm either completely supportive or I'm selfish - there's no in-between for me. And honestly, I've been trying to convince myself that I can handle this on my own, but I'm clearly failing at that too. I can't even manage my emotions about a friend moving away without falling apart.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I want to believe there's another way, but I've tried and failed so many times before"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You're describing a very black-and-white world where you're either perfect or failing, supportive or selfish. This all-or-nothing thinking seems to leave little room for the full range of human experience. How do you think this pattern serves you, even if it's painful?",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I guess it keeps me from being disappointed in myself or having others be disappointed in me. If I expect the worst, then at least I'm prepared for it. But lately, even that's not working because I keep finding new ways to mess things up. Like, I've been distant with my wife since Jake left, and now she's frustrated with me, which just proves that I can't handle relationships properly.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "See? I can't even do this therapy thing right - I'm just making everything worse"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You're caught in a cycle where protecting yourself from disappointment creates the very isolation you fear. Your wife's frustration becomes evidence of your failure, rather than perhaps a sign that she misses the connection with you. What would it mean to consider that she might be reaching for you, not pulling away?",
+      "therapist_move": "offering alternative perspective"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I want to believe that, but what if I let my guard down and she realizes how needy and broken I actually am? What if she sees that I can't even handle a friend moving away without becoming a mess? I keep thinking she's better off not knowing how much I'm struggling because then she won't have to deal with my problems on top of everything else she has to manage.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "The therapist doesn't understand - if people really knew me, they'd leave too"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "So you're protecting her from your pain, just as you learned to protect your parents from your needs as a child. But in doing so, you're making the same assumption - that your authentic self is too much to bear. What are you experiencing right now as we talk about this?",
+      "therapist_move": "exploring present moment"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I feel tired and kind of hopeless, honestly. Like even talking about this stuff just makes me more aware of how stuck I am. I see the patterns you're pointing out, but knowing about them doesn't make them feel any less true. I still feel like a burden, and I still think people would be better off without having to deal with my emotional mess.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 8
+      },
+      "internal_thought": "This is exactly what I was afraid of - seeing the problems clearly but feeling powerless to change them"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "The awareness feels heavy right now, and insight alone doesn't immediately shift these deeply held beliefs about yourself. This work takes time. As we wrap up today, what feels most important for you to hold onto from our conversation?",
+      "therapist_move": "summarizing and planning"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I guess it's something that these patterns started somewhere and made sense at the time, even if they're not helping me now. But honestly, I'm leaving here feeling more confused than when I came in. I understand myself better maybe, but I don't feel any more capable of changing anything. I suppose that's something, but it doesn't feel like enough.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I tried to engage with this process, but I still feel just as stuck and broken as before"
+    }
+  ],
+  "persona_id": "P008",
+  "severity": "mild",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0363",
+  "method": "claude_generated"
+}

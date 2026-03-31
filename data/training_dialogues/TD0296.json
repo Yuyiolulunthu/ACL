@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good afternoon, Ian. I'm glad you decided to come in today. How are you feeling about being here, and what brought you to seek therapy at this point in your life?",
+      "therapist_move": "opening exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Well, I suppose I'm here because things have been... difficult since the move. My daughter thought it might help, though I'm not entirely sure what good talking about it will do. It's not like anything can change what's already happened.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "She means well, but this feels like going through the motions"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear some skepticism in your voice about whether this will be helpful, and that makes sense. Moving to a new place can be incredibly disorienting. Can you tell me more about what this move has been like for you? What's been the most difficult part?",
+      "therapist_move": "empathic reflection and exploration"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "It's hard to put into words, really. Everything feels foreign here - the roads, the people, even the way the light hits things differently. I keep thinking about how I used to know every corner of my old route, every truck stop, every shortcut. Now I'm just... lost, I guess.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Why am I telling them this? They probably think I'm being dramatic about something so simple"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sense of being lost, of everything feeling foreign - that sounds deeply unsettling. You mention knowing every corner of your old route. It sounds like there was a real sense of mastery and belonging there that you're missing now. What was it like to make the decision to move?",
+      "therapist_move": "exploring underlying meaning"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Decision? I'm not sure I'd call it that. My daughter got into a good college here, and being a single parent... well, you do what you have to do. But sometimes I wonder if I made the right choice, uprooting everything for her future when I can barely keep myself together.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I keep going over this same question - was it worth it? Did I mess everything up?"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You made a significant sacrifice for your daughter's future, yet you're questioning whether you can 'keep yourself together.' There seems to be a pattern here - taking care of others while doubting your own worthiness of care. What comes up for you when I say that?",
+      "therapist_move": "identifying patterns"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I... well, that's just what parents do, isn't it? You put your kids first. I mean, what else was I supposed to do - tell her she couldn't go to her dream school because I was afraid of being uncomfortable? That would make me pretty selfish.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "They're trying to make this about me being some kind of martyr, but I'm just doing the bare minimum as a father"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I notice how quickly you moved to calling yourself selfish for even considering your own needs. That's quite a harsh judgment. I'm curious about where you learned that taking care of yourself somehow conflicts with being a good parent. What was it like for you growing up - how were emotions and needs handled in your family?",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "My parents... they were good people, hardworking. But there wasn't much room for feelings or complaints. You just did what needed to be done. My father worked double shifts, never complained, never asked for anything. Maybe that's just how men in my family are supposed to be.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I don't want to go down this road - they were good parents, I don't want to blame them for my problems"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "So you learned early that being a 'good man' meant working hard, not complaining, never asking for anything. But I wonder what happened to the part of you that might have had needs, feelings, or wanted comfort. What do you think happened to that little boy who might have needed reassurance or care?",
+      "therapist_move": "exploring unconscious patterns"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I suppose he learned to... I don't know, maybe he just grew up. Kids need things, adults handle things. That's just the way it works. Though lately, I feel like I'm not handling anything very well at all.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Great, now I'm admitting I can't even do the one thing I'm supposed to be good at - handling things"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You're being quite hard on yourself - first calling yourself selfish, now saying you can't handle things. I'm noticing how you seem to have very little compassion for your own struggles. What do you imagine would happen if you allowed yourself to be human, to have needs and difficulties without immediately judging yourself as inadequate?",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "If I start making excuses for myself, where does it end? I see other people my age who've moved, started over, and they seem to manage just fine. There must be something wrong with me that I can't just... adapt like a normal person would.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Everyone else figures it out, why can't I? What's so defective about me that I'm struggling with something so basic?"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You keep comparing yourself to others and finding yourself lacking. But I'm wondering if this voice that says 'something's wrong with me' might be familiar. Did you hear similar messages growing up? And more importantly, what might it be like to consider that struggling with a major life change doesn't mean something is fundamentally wrong with you?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Maybe you have a point, but it's hard to shake the feeling that I should be stronger than this. Even sitting here talking about it feels like... I don't know, like I'm wasting your time with problems that aren't really problems. Other people have real issues.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "They seem to think this matters, but I still feel like I'm being dramatic about something others would just deal with"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Even as you acknowledge I might have a point, you immediately minimize your own experience again - 'wasting my time,' 'not real problems.' This pattern of invalidating your own feelings runs very deep. As we wrap up today, I'm wondering what it would be like to simply notice this critical voice without immediately agreeing with it.",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I can try, I suppose, though it feels a bit artificial. That voice has been there so long, it feels more like truth than criticism. But maybe... maybe paying attention to it is something I could do.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "I'm saying the right things, but I don't really believe this will change anything fundamental about who I am"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "The fact that this voice feels like truth rather than criticism tells us how early and deeply these beliefs took hold. That's actually important information, not something to dismiss. How are you feeling as we end today's session? What's coming up for you about continuing this work?",
+      "therapist_move": "exploring transference dynamics"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Honestly? I'm not sure what to think. Part of me wonders if I'm just creating problems where there aren't any, making mountains out of molehills. But another part feels... I don't know, maybe a little less alone with all this, even if nothing's really changed.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "It does feel slightly less isolating to have someone listen, but I doubt this feeling will last"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "That sense of feeling less alone, even while doubting the validity of your own experience - that's significant. The part of you that's questioning whether your problems are 'real' is doing what it learned to do early on. I'd like to continue exploring these patterns with you. Would you be willing to meet again next week?",
+      "therapist_move": "planning next steps"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Yes, I think so. I mean, my daughter will ask how it went anyway, and I suppose one session isn't enough to really know if this helps. Though I'm still not convinced I'm not just making things more complicated than they need to be.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I'll keep coming, but mainly because it's expected of me, not because I really believe it will fix whatever's wrong with me"
+    }
+  ],
+  "persona_id": "P004",
+  "severity": "moderate",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0296",
+  "method": "claude_generated"
+}

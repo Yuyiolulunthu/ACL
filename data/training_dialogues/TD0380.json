@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Yuki. I'm glad you decided to come in today. How are you feeling about being here?",
+      "therapist_move": "establishing rapport"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm not really sure why I'm here, to be honest. My partner insisted I come, but I don't think talking is going to fix anything. You probably have better things to do with your time.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 4,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "This is exactly what I expected - I'm wasting both our time"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like there's a part of you that feels uncertain about whether this process will be helpful. That's actually quite common - many people feel ambivalent about starting therapy. What do you think your partner saw that made them encourage you to come?",
+      "therapist_move": "exploring resistance"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "They said I've been different lately, more withdrawn I guess. But that's just who I am now. I'm 66, people don't really change at my age, do they?",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "See, even they think something's wrong with me"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "You mention being 'different lately' and that this is 'just who you are now.' I'm curious about what might have shifted for you recently. Sometimes life events can stir up feelings and patterns that have deeper roots.",
+      "therapist_move": "exploring triggers"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Well, there was this promotion at work that I didn't get. But really, I shouldn't have expected it anyway. I'm not management material, never have been.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Of course I didn't get it - why would I deserve anything good?"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "That sounds like a significant disappointment. You say you 'shouldn't have expected it anyway' - I wonder if that's a familiar feeling for you, expecting disappointment. Can you tell me more about what that promotion meant to you?",
+      "therapist_move": "exploring patterns"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "It probably meant more than it should have. I've been doing the same job for twenty years, watching younger people get promoted around me. I guess I thought maybe this time would be different, but that was stupid of me.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "I'm such an idiot for thinking I had a chance"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You describe hoping for the promotion as 'stupid,' but I hear someone who has been dedicated to their work for two decades. That kind of commitment and experience seems valuable. What was it like growing up - were your hopes and aspirations met with encouragement or disappointment?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "My parents weren't exactly the encouraging type. They believed in being realistic, which usually meant expecting the worst so you wouldn't be disappointed. Maybe they were right all along.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "They always said I aimed too high for someone like me"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "It sounds like you learned early on to protect yourself from disappointment by not expecting good things. That makes sense as a child's way of coping. But I'm wondering if that protective strategy might also be limiting you now, keeping you from recognizing your own worth and capabilities.",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Maybe, but it's also realistic. I mean, look at what happened with the promotion. If I hadn't gotten my hopes up, it wouldn't have hurt so much. Sometimes protection is just common sense.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 4
+      },
+      "internal_thought": "They're trying to make me believe in myself, but that's just setting me up for more pain"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You're right that protecting yourself makes sense, especially given your early experiences. But I notice how quickly you move to dismiss your own disappointment and hurt. What would it be like to sit with those feelings instead of immediately telling yourself you shouldn't have expected better?",
+      "therapist_move": "working with resistance"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I don't know... sitting with hurt feelings just seems like wallowing. And honestly, it's painful enough without dwelling on it. I'd rather just accept that this is how things are and move on.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Why would I want to feel worse than I already do?"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I hear you wanting to avoid the pain, which is so human and understandable. Yet I'm struck by how you describe acknowledging your feelings as 'wallowing.' It seems like there might be an internal voice that's quite harsh with you when you're hurting. Does that voice sound familiar?",
+      "therapist_move": "exploring internal dynamics"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "It sounds like my mother, actually. She always said crying over spilled milk was pointless, that you just clean it up and be more careful next time. But maybe... maybe I am being too hard on myself sometimes.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "This is uncomfortable but maybe they have a point"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That's a significant recognition, Yuki. You can hear your mother's voice in how you treat yourself. It's interesting how we often internalize these early messages, even when they might not serve us well as adults. What do you think your mother was trying to protect you from with that approach?",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Probably disappointment, like me. She had a hard life, didn't get many breaks. I suppose she thought if I expected less, I'd hurt less. But I still ended up hurting anyway, so what's the point?",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "All that protection and I still feel empty and worthless"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "You're touching on something profound - that despite all the protective strategies, the pain is still there. It seems like you've been carrying this sense of disappointment and hurt for a long time, perhaps even before this recent promotion situation. As we wrap up today, I'm wondering what it's been like to talk about these patterns.",
+      "therapist_move": "summarizing insights"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "It's been... I don't know, strange I guess. I can see the connections you're making, but I'm not sure it changes anything. I still didn't get the promotion, I'm still the same person who expects too little and gets disappointed anyway.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Understanding why I'm this way doesn't make me feel any better"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "Change often takes time, and understanding is just one part of the process. You've shown courage today in exploring these difficult feelings and patterns. I'm curious about whether you might be willing to continue this exploration in future sessions, even if the path forward isn't immediately clear.",
+      "therapist_move": "planning next steps"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I suppose I could come back. My partner will probably ask how it went anyway. But I don't want to get my hopes up that this will fix everything. That would just be setting myself up for another disappointment.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "Here I go again, maybe hoping for something that won't happen"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "I appreciate your honesty about not wanting to get your hopes up - that protective part of you is still very active, and that makes sense given everything we've discussed. Perhaps we can work together without the pressure of 'fixing everything,' just exploring and understanding. Would that feel more manageable?",
+      "therapist_move": "managing expectations"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "Maybe. I guess there's no harm in just talking more about it. But I'm not making any promises about feeling better or anything like that. I've learned not to count on things working out.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "At least they're not pushing me to be optimistic about this"
+    }
+  ],
+  "persona_id": "P025",
+  "severity": "moderate",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0380",
+  "method": "claude_generated"
+}

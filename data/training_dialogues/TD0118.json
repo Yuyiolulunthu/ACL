@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Robert. Thank you for coming in today. I can see this might not be easy for you. How are you feeling right now, being here?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know why I'm here. This isn't going to help.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 1
+      },
+      "internal_thought": "Another person who thinks they can fix me with talking"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're feeling pretty skeptical about this process, and maybe even frustrated that you're here. That makes complete sense - it takes courage to walk through that door when you're not sure it will make a difference.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Courage? I'm just here because my wife threatened to leave if I didn't come.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "Even she can't stand me anymore"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "So you're here because your wife is concerned about you, not necessarily because you chose to be here yourself. That must feel pretty complicated - having someone you care about worried enough to give you an ultimatum.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "She should just leave. Would save us both the trouble.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "I'm just dragging her down with me"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "When you say she should just leave, I hear a lot of pain underneath those words. It sounds like you might be feeling like you're somehow a burden to the people you care about.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I am a burden. Look at me - can't sleep, can't function. What good am I to anyone?",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "Finally someone who might see the truth about me"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "Robert, I can hear how much you're struggling right now - with sleep, with feeling like you're not contributing the way you want to. When you look at yourself and see someone who's 'no good to anyone,' that must be incredibly painful.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "The kids left and everything just... fell apart. Thirty years of teaching, and I can't even get through a day without wanting to disappear.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "Why am I telling her this"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "The kids leaving seems to have been a real turning point for you. After thirty years of dedicating yourself to young people, and now feeling like everything has fallen apart - that sounds like a profound loss.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "What's the point of any of it? I taught thousands of kids and none of them remember me. My own wife can barely stand to be around me.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "I keep coming back to the same thoughts over and over"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You're carrying so much right now - this feeling that your years of teaching didn't matter, that you're not remembered or valued, and that even your wife finds you difficult to be around. Those thoughts must be incredibly heavy to live with every day.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Heavy? Try crushing. I wake up every morning and remember all over again how useless I am.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "Every single day starts the same way"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "Every morning you wake up to that same crushing realization. That cycle of remembering and re-experiencing that pain - it sounds exhausting, Robert. No wonder you're having trouble sleeping.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Sleep would just mean waking up again. What's the point?",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 2
+      },
+      "internal_thought": "Even rest feels pointless now"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Even rest has become something that feels pointless to you - because it just leads back to waking up and facing the same pain again. You're in such a dark place right now that even basic things like sleep feel meaningless.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "This is just how it is. Nothing changes. I've tried everything and nothing works.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "Why does she think talking will be any different"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "You've been fighting this for a while now, trying different things, and nothing has shifted for you. That sense of being stuck, of nothing working despite your efforts - that must feel incredibly discouraging.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Discouraging? It's hopeless. I'm 61 years old. This is just who I am now.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 2
+      },
+      "internal_thought": "Too old to change anything about myself"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "You're feeling like this is just your reality now - that at 61, this pain and emptiness is simply who you are, and there's no possibility for anything different. That's such a lonely and frightening place to be.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Yeah. Well, I guess I'll see you next week. If I bother showing up.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 1
+      },
+      "internal_thought": "Time to get out of here before this gets worse"
+    }
+  ],
+  "persona_id": "P032",
+  "severity": "severe",
+  "therapist_orientation": "person_centered",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0118",
+  "method": "claude_generated"
+}

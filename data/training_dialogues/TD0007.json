@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Erik, I'm glad you decided to come in today. I know it can feel difficult to take that first step. How are you feeling right now, being here?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I honestly don't know why I'm here. My parents kept pushing me to come, saying I needed help, but I don't really see the point.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "This is just going to be another waste of time where someone pretends to care"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like coming here wasn't entirely your choice, and that can make it feel even more challenging. I hear some uncertainty in your voice about whether this will be helpful. That's completely understandable.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Yeah, I guess. I mean, I've been struggling for a while now, but talking about it just makes me feel worse usually. Plus, nothing really changes anyway.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Even when I try to explain, people don't really get how hopeless everything feels"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "You mentioned you've been struggling for a while and that talking sometimes makes things feel worse. That must be really exhausting, carrying that weight. Can you tell me more about what that struggle has been like for you?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I don't know, it's hard to explain. Everything just feels pointless lately. I'm in grad school but I can't focus, I live with my parents which is embarrassing, and I just feel like I'm failing at everything.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I'm such a mess compared to where I should be at my age"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're being really hard on yourself about where you are in life right now. You mentioned feeling like you're failing - that must be incredibly painful to carry. I'm wondering what it's like for you to be living at home during this time.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "It's humiliating, honestly. All my friends have their own places, jobs, relationships. I'm 22 and still dependent on my parents like some kind of child. I keep thinking about how disappointed they must be, even though they don't say it.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I'm such a burden on everyone around me"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I can hear how much shame and pain you're carrying about your living situation. You're comparing yourself to others and imagining your parents' disappointment. That sounds like a heavy burden. What makes you believe your parents are disappointed?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I mean, they don't say it directly, but I can see it in their looks sometimes. When their friends ask about me, there's this pause. They probably wish they had a son who had his life together instead of whatever this is.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "They're just being polite when they say they're not disappointed"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You're reading a lot into those pauses and looks, imagining what your parents might be thinking or feeling. It sounds like you're in a lot of pain right now, and that pain is coloring how you see their responses to you. What would it be like if their concern came from love rather than disappointment?",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I don't know, maybe. But even if that's true, it doesn't change the fact that I'm a mess. I can barely get through my coursework, I have no social life, and I spend most days just lying in bed feeling anxious about everything.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Even if they love me, I'm still failing at everything that matters"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You're acknowledging that their concern might come from love, and that takes courage to consider. At the same time, you're still carrying this deep sense that you're a mess. It sounds like the anxiety and depression are making even basic daily tasks feel overwhelming.",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Exactly. And then I feel guilty about feeling this way because I know other people have real problems. I have a roof over my head, I'm getting an education - I shouldn't be complaining.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "I don't even deserve to feel bad when my life is relatively privileged"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "Now you're telling yourself that your pain isn't valid, that you shouldn't be feeling this way because others have it worse. Your suffering is real, Erik. Depression and anxiety don't discriminate based on circumstances. Your feelings matter.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I appreciate you saying that, but it's hard to believe it. Like, logically I know depression is a real thing, but I still feel like I'm just weak or lazy or something.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe they're right, but I still can't shake the feeling that I'm just making excuses"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "There's a part of you that can hear what I'm saying, and another part that's still convinced you're weak or lazy. That internal critic sounds very harsh and persistent. What do you think that voice is trying to protect you from?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I guess... maybe if I keep telling myself I'm the problem, then there's something I could theoretically fix? But then I try to fix things and nothing works, so I just end up more convinced that I'm broken.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "It's like I'm stuck in this loop where I can't win no matter what I do"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That's such an insightful observation, Erik. You're caught in this painful cycle where self-blame feels like it might lead to a solution, but then when the solutions don't work, it reinforces the belief that you're broken. That sounds exhausting and hopeless.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Yeah, it really is exhausting. I don't know... maybe talking about it helps a little, but I still feel like I'm going to leave here and just fall back into the same patterns.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "This felt okay for a moment, but nothing really changes in the end"
+    }
+  ],
+  "persona_id": "P018",
+  "severity": "moderate",
+  "therapist_orientation": "person_centered",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0007",
+  "method": "claude_generated"
+}

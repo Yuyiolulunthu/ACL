@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Alex. I'm glad you decided to come in today. How are you feeling right now, and what brought you to therapy at this time?",
+      "therapist_move": "open-ended assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Honestly, I'm not sure why I'm here. My ex-wife suggested it after I got my diagnosis, but I don't really think talking is going to fix anything. I mean, what's the point? I've got this chronic illness now, my marriage fell apart, and I can barely keep it together at work. I shouldn't have bothered you with this mess.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 6,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "They're going to see right through me and realize I'm just wasting their time"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're dealing with a lot of significant changes and challenges right now - the diagnosis, the divorce, work stress. That's overwhelming for anyone. I'm curious about your thought that you're bothering me or that talking won't help. What makes you feel that way?",
+      "therapist_move": "empathic reflection with Socratic questioning"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Because that's just how things work for me. Every time I think something might get better, it just gets worse. The illness is proof of that - I was finally starting to feel stable after the divorce, getting into a routine with my son, and then boom. Now I'm damaged goods, and it's only a matter of time before everyone else figures that out too. My ex probably already regrets suggesting therapy because she knows I'm a lost cause.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "See? I'm already proving their point by being so negative"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "I hear you saying that good things don't last for you, and that this diagnosis confirms that pattern. When you say you're 'damaged goods,' that sounds like a really painful way to see yourself. Can you tell me more about what that means to you?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "It means I'm broken in a way that can't be fixed. I work as a nurse, so I see people struggling with chronic conditions every day, and I know what this means for my future. The fatigue, the unpredictability, the medications - who's going to want to deal with that? I can already see it affecting my relationship with my son. When I'm too tired to play with him or take him places, he looks disappointed, and I know he's starting to see me the way everyone else will - as someone who can't be counted on.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "At least I'm being honest about how hopeless this all is"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "That connection with your son clearly means everything to you. I can hear how much pain you're in when you imagine disappointing him. Let's examine this thought that he sees you as unreliable. What evidence do you have that supports this belief, and what evidence might contradict it?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Well, he hasn't said anything directly, but kids don't always say what they're thinking. The evidence is pretty clear though - last weekend I had to cancel our trip to the zoo because I was having a flare-up, and the weekend before that I fell asleep during our movie night. I see the pattern even if he doesn't understand it yet. And honestly, even if he doesn't see it now, he will eventually. Everyone always figures out that I'm not worth the effort.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "They're trying to make me see something positive that isn't there"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I notice you're focusing on those two specific incidents where you weren't feeling well. That makes sense - those moments probably felt really significant to you. But I'm wondering, in the overall context of your relationship with your son, are there other interactions or moments that might tell a different story?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I mean, sure, we have good moments, but those are just temporary. The real me is the one who cancels plans and falls asleep during movies. That's what he's going to remember when he's older. Just like my ex-wife remembered all the times I was too anxious about germs to be spontaneous, or too worried about work to be fully present. The good moments don't matter if you can't be consistent, and with this illness, consistency is impossible.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "They keep trying to make me focus on positives but they don't understand the bigger picture"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "It sounds like you have a very specific definition of what makes someone worthy of love - perfect consistency and never letting anyone down. That's an incredibly high standard. I'm curious - would you apply that same standard to your patients at work, or to your son if he were going through something similar?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "That's different though. My patients are genuinely sick and trying their best despite circumstances beyond their control. My son is just a kid. But I'm supposed to be the adult, the reliable one, the one who has it together. When I fail at that, it's because I'm fundamentally flawed, not because I'm facing challenges. There's a difference between having compassion for others and accepting that I'm just not good enough.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "They're trying to trap me with logic but it doesn't apply to my situation"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I hear you making a distinction between yourself and others - that others deserve compassion for their struggles while you deserve judgment for yours. This sounds like what we call a 'double standard.' What do you think might happen if you tried applying the same compassion to yourself that you naturally give to your patients?",
+      "therapist_move": "psychoeducation about depression"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I've tried that before, and it just leads to making excuses and lowering standards. If I start accepting that it's okay to disappoint people or let my illness be a reason for failing, then I'll just become even more unreliable. At least when I hold myself to high standards, I push myself to try harder, even if I ultimately fall short. The self-criticism might be painful, but it's what keeps me from completely giving up.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe they have a point, but I can't risk becoming even more of a failure"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "That's an interesting perspective - that self-criticism motivates you. Let's explore that a bit. Can you think of a time recently when being harsh with yourself actually led to a better outcome, versus a time when it might have made things worse or kept you stuck?",
+      "therapist_move": "behavioral experiments"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Honestly, it's hard to separate out because the criticism is always there. When I mess up at work - like forgetting to double-check a medication order - the self-criticism makes me triple-check everything for weeks afterward. But then I get so anxious about making mistakes that I second-guess every decision, which actually makes me less efficient. It's like I'm trapped between being careless and being paralyzed, and neither option is good enough.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 7
+      },
+      "internal_thought": "See? Even when I try to analyze it, it just proves how messed up I am"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "What you're describing sounds exhausting - this constant internal battle between being too careful and not careful enough. It seems like the self-criticism isn't actually solving the problem, but rather creating a new one. As we wrap up today, I'm wondering what small step you might be willing to try this week - not to fix everything, but just to experiment with a different approach?",
+      "therapist_move": "homework assignments"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I don't know if I'm ready for experiments. Every time I try something different, it backfires somehow. Maybe I could try to notice when I'm being especially hard on myself, but I doubt it'll change anything. The thoughts just feel so automatic and true. Plus, with everything else going on - managing my symptoms, work stress, co-parenting - adding another task feels overwhelming.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "They mean well but they don't understand how stuck I really am"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I appreciate your honesty about feeling overwhelmed. You're right that you have a lot on your plate. Maybe we start even smaller - just noticing, without trying to change anything yet. Sometimes awareness is the first step, not because it fixes things, but because it helps us understand our patterns better.",
+      "therapist_move": "collaborative approach"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I suppose I could try just noticing, though I'm pretty sure I already know what I'll find - constant negativity and self-doubt. It feels pointless to document something I'm already aware of, but maybe there's something I'm missing. I just don't want to get my hopes up that this will lead anywhere meaningful. I've been disappointed by my own efforts too many times before.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I'll try because I said I would, but I know it won't really help"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "That skepticism makes complete sense given what you've been through. We don't need to focus on hope or big changes right now - just curiosity about what you might notice. Would it be helpful to schedule our next session for the same time next week to check in on how this goes?",
+      "therapist_move": "scheduling and support"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Yeah, I can do next week. Same time works for me. I'll try the noticing thing, but I'm going into it assuming it won't change much. At least that way I won't be disappointed when it doesn't help. Maybe that's the most realistic approach I can take right now - low expectations and minimal effort, which is probably all I'm capable of anyway.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "Another week, another small attempt that probably won't matter"
+    }
+  ],
+  "persona_id": "P038",
+  "severity": "mild",
+  "therapist_orientation": "cbt",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0432",
+  "method": "claude_generated"
+}

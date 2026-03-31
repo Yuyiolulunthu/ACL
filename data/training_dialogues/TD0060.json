@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Victor. I'm glad you could make it in today. How are you feeling about being here, and how has your week been since our last session?",
+      "therapist_move": "open-ended assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I suppose that's something. The week was... fine, I guess. Same as always really. I went to work, came home, tried not to get in Sarah's way too much. I keep telling myself I should be more grateful that she's still putting up with me after this move.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 4,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I should try to participate but nothing's really going to change"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I notice you mentioned 'putting up with you' - that's an interesting way to describe your relationship with Sarah. It sounds like you might be viewing yourself as a burden to her. Can you tell me more about what makes you think she's just 'putting up' with you?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Well, look at the facts. She had to leave her job, her friends, her whole life behind because I couldn't handle staying in our old city anymore. Now we're here and I'm still struggling, still not the husband she deserves. She says she's fine with it, but I can see it in her eyes sometimes - that look of disappointment.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "Even the therapist can see what a burden I am"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're interpreting Sarah's expressions and the circumstances of your move in a very self-critical way. When you say you 'couldn't handle' staying in your old city, are you referring to the PTSD symptoms that were being triggered there?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I mean, yes, but that doesn't make it any less my fault. Other people deal with trauma and don't fall apart like I did. I should have been stronger, should have found a way to cope without dragging her away from everything she loved. That's what a real man would do.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "They're trying to make excuses for my weakness"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "Victor, I want to explore this idea of what a 'real man' would do. Where do you think these expectations come from? And let's examine the evidence - do you actually know of people who've faced similar trauma and handled it without any impact on their lives or relationships?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I... well, I don't really know other people's stories that well, I suppose. But that's just how I was raised - you handle your problems, you don't let them affect other people. My father never showed weakness, never let his issues from Vietnam impact us kids. At least, that's what I thought growing up.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 7
+      },
+      "internal_thought": "Maybe there's something to what they're saying, but it doesn't change what I've done"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "That's very insightful, Victor. You mentioned 'that's what I thought growing up' - which suggests maybe your perspective on your father has shifted. Can you tell me more about that? And how do you think those early messages about handling problems might be affecting how you view your current situation?",
+      "therapist_move": "exploring cognitive origins"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Well, as an adult I can see that my dad was probably struggling more than he let on. He drank too much, worked all the time, barely talked to us. Maybe that wasn't strength, maybe that was just... hiding. But even knowing that, I still feel like I'm failing everyone. At least he kept working, kept providing. I can barely function at my retail job half the time.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 7
+      },
+      "internal_thought": "Understanding doesn't make the pain go away"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You're showing a lot of self-awareness in recognizing the difference between your father's coping and true strength. But I'm hearing you dismiss your own efforts - you say you 'barely function' yet you're going to work, you moved to a new city to take care of your mental health, and you're here in therapy. How do those actions fit with your belief that you're failing everyone?",
+      "therapist_move": "examining evidence against negative beliefs"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I guess when you put it like that, it sounds more positive than it feels. But those things... they're just the bare minimum, aren't they? Going to work, going to therapy - that's what anyone would do. It's not special or admirable. And the move wasn't brave, it was running away. I couldn't face my problems so I made Sarah uproot her entire life.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "They're trying to make me feel better but they can't change reality"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I want to challenge this idea of 'bare minimum' versus meaningful action. Let's do a thought experiment - if a close friend came to you and said they were struggling with PTSD, had moved to get better care, and were consistently attending therapy and work despite feeling terrible, what would you tell them?",
+      "therapist_move": "cognitive restructuring exercise"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I'd probably tell them they were doing their best in a difficult situation, that seeking help takes courage. But that's different - that would be someone else. When it's me, I know all the thoughts I have, all the times I want to just give up. I know how much effort Sarah has to put in to keep me going some days. A friend wouldn't see all of that.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "The therapist doesn't understand - they don't see the real me"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "So you're applying a completely different standard to yourself than you would to others. That's something we call a double standard in cognitive therapy. What if we tried to apply that same compassion you'd show a friend to yourself? What would that look like in practice?",
+      "therapist_move": "psychoeducation and behavioral suggestion"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I understand the concept, I really do. And maybe intellectually it makes sense. But emotionally, it just doesn't stick. When I try to be compassionate with myself, this voice in my head says 'you don't deserve it' or 'you're just making excuses.' It feels fake, like I'm lying to myself. The negative thoughts feel more true, more real.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 7
+      },
+      "internal_thought": "I want to get better but I don't know how to believe good things about myself"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That's actually a very common experience, Victor, and it's important that you're honest about it. These negative thought patterns have been with you for a long time - they feel familiar and 'true' even when they're not helpful. What if we started with just noticing when these thoughts come up, without trying to change them immediately?",
+      "therapist_move": "behavioral activation and mindfulness suggestion"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I could try that, I suppose. Though I worry I'll just end up noticing how negative I am all the time and feel worse about myself. It seems like everything I try to do to get better just gives me more reasons to criticize myself. Like even my attempts at self-improvement are proof that I'm broken.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "Even trying to get better becomes another way to fail"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I hear that concern, and it shows how pervasive this self-critical pattern has become. For this week, what if we focused on just collecting data without judgment? Simply write down the negative thoughts when they occur - not to change them, just to observe them. Think of yourself as a scientist studying your own mind.",
+      "therapist_move": "homework assignment"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "A scientist studying my own mind... that's an interesting way to put it. I can try that approach - it feels less threatening than trying to force positive thoughts. Though I have a feeling that notebook is going to fill up pretty quickly. Maybe that will at least show you what I'm dealing with on a daily basis.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "At least they'll see how bad my thoughts really are"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "That's exactly the right attitude - approaching it with curiosity rather than judgment. And Victor, even if the notebook does fill up quickly, that information will be valuable for both of us. It's not about proving how 'bad' your thoughts are, but about understanding patterns so we can work with them more effectively.",
+      "therapist_move": "reframing and encouragement"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I'll give it a try. I mean, I'm already having the thoughts anyway, so writing them down shouldn't make things worse, right? At least it might make me feel like I'm doing something productive in therapy instead of just complaining week after week. Though knowing me, I'll probably find a way to do this assignment wrong too.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I want to try but I'll probably mess this up like everything else"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "Victor, I want you to notice what just happened there - you committed to trying the assignment, which is a positive step, but then immediately criticized yourself and predicted failure. That's exactly the kind of pattern we're looking to observe. There's no 'wrong' way to write down your thoughts.",
+      "therapist_move": "in-the-moment cognitive observation"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "You're right, I did it again didn't I? It's like I can't help myself. Even when I'm trying to be hopeful about something, that voice jumps in to remind me not to get my expectations up. I guess that's exactly what you want me to notice. I'll see you next week and we'll see what I've collected in this notebook of negativity.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I can see the pattern but I can't seem to stop it"
+    }
+  ],
+  "persona_id": "P044",
+  "severity": "mild",
+  "therapist_orientation": "cbt",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0060",
+  "method": "claude_generated"
+}

@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Jerome, thank you for coming in today. I can see this might not be easy for you. How are you feeling right now, being here?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Honestly, I'm not sure why I'm here. My ex-wife thinks I need help, but I doubt talking about things will change anything. I keep telling myself I should be handling this better on my own.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 8,
+        "engagement": 4
+      },
+      "internal_thought": "She's probably just going through the motions like everyone else"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like there's a part of you that feels you should be managing everything independently, and maybe some uncertainty about whether this process can be helpful. That takes courage to share.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Courage? I don't know about that. Most people my age have their lives together by now. Here I am, divorced, sick, and can't even keep it together for my kids when they visit. Everyone else seems to handle life's curveballs just fine.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "She's being nice but she doesn't understand how pathetic I really am"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "I hear you comparing yourself to others and feeling like you're falling short. It sounds particularly painful when you think about how this affects your time with your children.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "The kids... they deserve better than a father who's falling apart. Last weekend my daughter asked why I look so tired all the time, and I didn't know what to say. How do you explain to a ten-year-old that daddy is broken?",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I'm failing them just like I failed their mother"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "That moment with your daughter sounds really difficult and tender. You're carrying so much pain about how your struggles might be affecting the people you love most.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I keep going over that conversation in my head, wondering what I should have said differently. Maybe I should have just smiled and said I was fine. But then I think about all the times my own father pretended everything was okay when it wasn't. I don't want to lie to them, but I don't want to burden them either.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "There's no right answer - I'm going to mess this up no matter what I do"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You're really wrestling with this dilemma - wanting to be honest with your children while also protecting them. It sounds like your father's way of handling things still influences how you think about these situations.",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Yeah, and look how well that turned out. I'm just repeating the same patterns, aren't I? The illness, the divorce - it's like I'm destined to mess up everything I touch. My kids will probably end up in therapy someday talking about their inadequate father.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I'm a walking disaster and everyone can see it"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I notice how quickly you move to seeing yourself as inadequate and predicting negative outcomes for your children. What would it be like to consider that your struggles don't define your worth as a father?",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I want to believe that, but the evidence suggests otherwise. I mean, my marriage fell apart right around the time I got diagnosed. Coincidence? I think my ex just couldn't handle being married to someone who's... diminished. And honestly, I don't blame her.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "She's trying to make me feel better but the facts are the facts"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You're connecting your diagnosis with the end of your marriage and seeing yourself as diminished. That must feel incredibly isolating - to believe that your illness makes you less worthy of love and partnership.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Maybe we should talk about something else. This is getting pretty heavy, and I have to pick up the kids later. I need to at least pretend to have my act together for a few hours. They don't need to see me like this.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "I shouldn't have opened up this much - now I feel even worse"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I can feel you pulling back, wanting to protect yourself and your children from this pain. It's okay to feel overwhelmed by these feelings - they're very real and very difficult.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I suppose... I mean, I know you're trying to help, but some days it feels like I'm just going through the motions. Work, kids, sleep, repeat. I used to enjoy reading, used to look forward to things. Now everything feels gray and mechanical.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Maybe she does care a little, but it won't change how empty everything feels"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That grayness you're describing sounds so heavy - like you're moving through life but not really living it. You mentioned reading used to bring you joy. What was that like for you before?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Books were my escape, my passion. I could lose myself in stories for hours. But now when I try to read, the words just blur together. I can't concentrate, can't care about fictional characters when I can barely care about my own life. Even at work, I just go through the motions of helping patrons.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Even the things I loved are gone now - there's nothing left of who I used to be"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Losing that connection to something that was so meaningful to you - that's a profound loss. It sounds like you're grieving not just your health, but parts of yourself that felt alive and engaged with the world.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess that's one way to put it. I keep thinking I should snap out of it, get back to normal, but what if this is just who I am now? What if I never get that spark back? I don't even know if it's worth trying anymore.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "This is probably just how the rest of my life is going to be - empty and pointless"
+    }
+  ],
+  "persona_id": "P030",
+  "severity": "moderate",
+  "therapist_orientation": "person_centered",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0353",
+  "method": "claude_generated"
+}

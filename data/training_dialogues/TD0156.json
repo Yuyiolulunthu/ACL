@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hannah, thank you for coming in today. I know it can be difficult to take that first step. How are you feeling right now, being here?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know. Fine, I guess.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "I shouldn't have come here. This won't help anything."
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I notice you seem a bit hesitant. Sometimes when people say they're 'fine,' there's often more underneath. What brought you here today?",
+      "therapist_move": "exploring defenses"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Lost my job. People said I should talk to someone.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "They're already pushing. I knew this was a mistake."
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "Losing a job can be really challenging, especially when others are suggesting you seek help. I'm curious about what that experience has been like for you - both the job loss and having others tell you what to do.",
+      "therapist_move": "connecting external pressures to internal experience"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "It's just... everything falls apart eventually. I should have seen it coming.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Nothing good lasts. It's always the same pattern."
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "That sounds like a painful pattern you've noticed - things falling apart. When you say you should have seen it coming, it makes me wonder if this feeling of things not lasting is familiar to you from other times in your life.",
+      "therapist_move": "identifying patterns across time"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "It's always the same. My relationship ended too. Everything just... ends.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Here I go again, talking about the same things over and over. Nothing changes."
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "So both your job and your relationship ended recently. That's a tremendous amount of loss to carry. I'm wondering what it was like growing up - did you experience losses or endings that felt significant then?",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I guess. My dad left when I was twelve. But that's different.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "I don't want to talk about that. It's not the same thing."
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You say it's different, but I notice you brought it up when I asked about early losses. Sometimes our minds make connections we're not fully aware of. What made your father leaving feel different from these recent losses?",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Because that wasn't my fault. This stuff... I probably drove them all away somehow.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I always mess everything up. I'm impossible to love."
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "That's interesting - you see your father's leaving as not your fault, but these recent losses as something you caused. I wonder if part of you learned early on that when people leave, it might be safer to blame yourself rather than face the unpredictability of loss.",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Maybe. But it doesn't matter now. It's too late to fix anything.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Even if they're right, what's the point? Nothing will change."
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You say it's too late, but you're nineteen years old, Hannah. That voice telling you it's too late sounds familiar - like maybe it's been with you for a while, keeping you from trying. Where do you think that voice comes from?",
+      "therapist_move": "exploring unconscious motivations"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I don't know. It's just... true. Why bother when everything ends anyway?",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 2
+      },
+      "internal_thought": "They want me to have hope but there's no point. This is just how life is."
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I notice how quickly you move to 'why bother' - it's almost like a protective stance. If you don't try, you can't be disappointed when things end. But I'm also sitting here with someone who did show up today, despite believing it won't help.",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I only came because people kept pushing me. This is a waste of your time.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "I'm just going through the motions. They probably wish I hadn't come."
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "You keep telling me this is a waste of my time, but that's my decision to make, isn't it? I'm wondering if you're trying to get me to give up on you before you have to risk being disappointed again. We'll need to explore this pattern more, but our time is almost up for today.",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Whatever. Same time next week, I guess.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "Nothing will be different next week. This is pointless."
+    }
+  ],
+  "persona_id": "P005",
+  "severity": "severe",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0156",
+  "method": "claude_generated"
+}

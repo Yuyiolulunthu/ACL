@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Aaliyah, thank you for coming in today. I know it can feel difficult to take this step. How are you feeling right now, being here?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm... I don't know, honestly. I keep telling myself I should be doing this, that I need help, but part of me feels like I'm just wasting your time. I mean, I've been struggling for over a year now since my mom died, and I can't seem to get my act together. Everyone keeps saying therapy helps, but I don't really see how talking about it changes anything.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "I should try to be cooperative but this feels pointless"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like there's a part of you that recognizes you're struggling and wants support, and another part that questions whether this will really help. That ambivalence makes complete sense - you've been carrying this pain for a long time. Can you tell me more about what it's been like for you since your mother passed?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "It's been... awful, really. She was the one person who really got me, you know? Now I'm back living with my dad, and we barely talk. I go to work, come home, and just exist. I keep thinking about how she used to worry about me being alone, and now look - she was right to worry. I'm 38 and I can't even maintain a relationship or live independently. It's like everything she feared for me came true.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "Even talking about her makes me realize how much of a disappointment I am"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "Losing someone who truly understood you must feel devastating. It sounds like your mother was a significant source of connection for you, and now you're feeling very alone. When you say everything she feared came true, I hear a lot of self-criticism there. What do you think she would say if she could see you now?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "She'd probably be disappointed but not surprised. She always tried to encourage me to put myself out there, to date, to make friends, but I was always too anxious, too awkward. She'd say she loves me anyway, but I could always see the worry in her eyes. She knew I'd end up alone like this. The thing is, even when she was alive, I felt like I was letting her down constantly. Now I can't even pretend I'm trying anymore.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Even my own mother knew I was a lost cause"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "It sounds like you carry a lot of pain about feeling like you disappointed her, and that you believe she saw you as someone who would inevitably end up alone. I'm wondering though - when you say she'd tell you she loves you anyway - might there have been more acceptance in her love than you're able to feel right now?",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Maybe... I mean, she never actually said she was disappointed. She was always supportive, always there for me. But I could feel it, you know? The way she'd get quiet when I'd tell her about another date that went nowhere, or when I'd come home early from social events because my anxiety got too bad. She tried to hide it, but I knew she wanted more for me. And now she's gone and I'm exactly where she feared I'd be - alone, living at home, with no prospects for anything better.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I keep going over the same thoughts about disappointing her"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You're describing a mother who was consistently supportive and loving, yet you felt her quiet moments as disappointment. It sounds like you may have been reading your own harsh self-judgment into her reactions. The anxiety you mention - how long has that been part of your experience?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Forever, it feels like. Since I was a teenager at least. It's gotten worse over the years though. At work, I can barely make small talk with my coworkers. Dating is a nightmare - I overthink everything, assume the worst, and then it becomes a self-fulfilling prophecy. I tell myself I should try harder, but what's the point? I already know how it ends. People get tired of my awkwardness, my neediness, my inability to just be normal.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "Why would anyone want to deal with all my problems?"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You're describing a cycle where the anxiety makes social connection feel risky, and when things don't go as hoped, it reinforces your belief that you're somehow fundamentally flawed. That must be exhausting to live with. What would it feel like to consider that maybe people don't see you the way you see yourself?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I... I don't know. I mean, I want to believe that, but the evidence suggests otherwise. I'm almost 40 and I've never had a relationship last more than a few months. I have maybe one friend who I see occasionally, and even then I feel like I'm bothering her. If I wasn't as off-putting as I think I am, wouldn't things be different by now? Wouldn't someone have stuck around?",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "The facts speak for themselves - I'm unlovable"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I can hear how much pain you're in, and how the loneliness feels like proof of something fundamentally wrong with you. When you think about those relationships that lasted a few months - what was happening during the good times? What did those connections feel like when they were working?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "The good times were... nice, I guess. But I was always waiting for the other shoe to drop. I'd analyze every text, every conversation, looking for signs they were getting tired of me. I'd get clingy when I sensed them pulling back, which probably pushed them away faster. Even when things were going well, I couldn't just enjoy it because I knew it wouldn't last. And I was always right - it never did last.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "See? Even when I had something good, I ruined it"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "It sounds like even in those good moments, you were protecting yourself from the hurt of eventual loss by expecting it. The anxiety about losing connection actually interfered with your ability to experience the connection itself. That makes so much sense given how much loss and disappointment you've experienced.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Yeah, exactly. But knowing that doesn't really change anything, does it? I still feel the same way. I still expect people to leave. And honestly, why shouldn't they? I'm exhausting to be around. I work in a warehouse, I live with my dad, I have social anxiety, I'm depressed... I mean, what do I really have to offer anyone? My mom was the only person who could love me despite all of that, and now she's gone.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I'm just making excuses for why I'm fundamentally unlovable"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You're holding yourself to such harsh standards, and it seems like you believe love has to be earned through being 'enough' in specific ways. Your mother's love wasn't conditional on you being different than you are - it existed because of who you are. That love was real, Aaliyah.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I know she loved me, but she was my mom. That's what moms do, right? It's different with other people. They have choices, and they choose not to stick around. Maybe I'm just one of those people who isn't meant for relationships. Some people end up alone, and maybe that's just my path. I should probably accept it instead of torturing myself trying to change it.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I need to stop hoping for something that will never happen"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I hear you considering acceptance, but it sounds more like resignation - giving up on connection because it feels too painful to keep hoping. The pain of loneliness you're carrying is so real, and it makes sense that you'd want to protect yourself from more hurt. What would it be like to sit with both the pain and the longing without having to resolve it right now?",
+      "therapist_move": "sitting with silence"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I... I don't know if I can do that. The longing is what hurts the most. It would be easier if I could just not want connection anymore, but I do want it. I want someone to care about me, to choose me, to stick around when things get hard. But wanting it and never getting it just feels like setting myself up for more disappointment. I'm tired of hoping for things that don't happen.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "I hate that I still want what I can't have"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "Thank you for sharing that with me. The longing you're describing - that deep human need for connection and belonging - that's not something wrong with you, it's something deeply right with you. As we wrap up today, I want you to know that your willingness to be here, to share your pain, that takes courage.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I appreciate you saying that, but I'm not sure how much courage it really takes to just complain about my problems for an hour. I guess we'll see if this actually helps anything, though I'm not holding my breath. I'll come back next week if you think it's worth it, but I honestly don't see how talking about the same stuff over and over is going to change anything about my situation.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I went through the motions but nothing has really changed"
+    }
+  ],
+  "persona_id": "P046",
+  "severity": "mild",
+  "therapist_orientation": "person_centered",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0208",
+  "method": "claude_generated"
+}

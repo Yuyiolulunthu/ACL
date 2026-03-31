@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Sofia, thank you for coming in today. I know it can be difficult to take that first step. How are you feeling right now, in this moment?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know why I'm here, honestly. My friend practically dragged me here, said I needed to talk to someone. I feel like I'm just wasting your time.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "Great, another person I'm going to disappoint"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like your friend cares about you and was concerned. And you're here now, which took courage. You mentioned feeling like you're wasting my time - that sounds like you might be carrying some heavy feelings about yourself right now.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Yeah, well, she worries too much. I'm fine, just going through a rough patch. Everyone has those, right? I'm probably just being dramatic about the whole thing.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "I need to minimize this before they think I'm completely pathetic"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "I hear you saying this might be dramatic, but your friend saw something that concerned her enough to encourage you to come here. What does this rough patch look like for you?",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "My ex and I broke up three months ago. Since then, everything just feels... harder. Getting up, going to work, even simple things like grocery shopping. I keep thinking I should be over it by now.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Maybe if I share just a little, they'll see it's not that serious"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "Three months isn't very long when you're dealing with the end of a significant relationship. It makes sense that daily tasks would feel harder right now. You're being pretty hard on yourself about the timeline of healing.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "But everyone else seems to bounce back faster. My coworkers talk about their breakups like they're no big deal. I feel like such a failure for letting this affect me so much. I should be stronger than this.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "I'm proving their point - I really am weak"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're comparing your inside experience to what you see on the outside from others. Everyone processes loss differently, and there's no right or wrong timeline. What was this relationship like for you?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "We were together for two years. I thought... I thought maybe this was it, you know? But I should have seen the signs. I always pick the wrong people, always get too attached too fast.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Here I go again, making the same mistakes"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You had hope for a future together, and that hope was important to you. Losing that vision can be deeply painful. When you say you always pick the wrong people, what does that feel like for you?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "It feels like I'm destined to be alone. Like there's something fundamentally wrong with me that drives people away. My daughter's father left when she was two, and now this. Maybe I'm just not meant for relationships.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "The pattern is so clear - everyone leaves eventually"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "That's such a painful place to be, feeling like you're destined to be alone. It sounds like these experiences have left you questioning your worth in relationships. You've been carrying this burden for a long time.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Yeah, well, what's the point of talking about it? It's not going to change anything. People leave, that's just what they do. I should probably just focus on my daughter and stop pretending I deserve more.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "Why am I even bothering with this conversation?"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I hear how hopeless this feels right now, like change isn't possible. And I also hear how much you care about your daughter. That love you have for her - that's something real and valuable about who you are.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Sometimes I wonder if she'd be better off without me being such a mess. She's sixteen now, practically an adult. She doesn't need her depressed mom dragging her down anymore.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Even my own daughter would be better off without me"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Sofia, I can hear how much pain you're in, thinking that the people you love most would be better off without you. That must be incredibly lonely. What would it be like if you could see yourself through your daughter's eyes?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I... I don't know. She tells me she loves me, but kids say that. She probably just feels obligated. I mean, I work at a bank, I pay the bills, but that's not exactly inspiring, is it?",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "She's just being nice because she has to be"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "You're providing for your daughter, being present in her life, showing up even when you're struggling. That takes tremendous strength. It sounds like it's hard for you to believe that your love matters to her.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Maybe. I just feel so tired all the time. Like I'm going through the motions but not really living. I don't want to keep feeling like this, but I don't see how anything's going to change.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I want to believe things could be different, but that feels impossible"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "That exhaustion sounds overwhelming, and yet you're still here, still trying. That tells me something important about your resilience, even when you can't feel it. What would it look like to take this one day at a time?",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I guess... I guess I could try coming back next week. I mean, I'm already here, and my friend will probably ask how it went anyway. But I'm not expecting miracles or anything.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Maybe I'll give this one more shot, but I doubt it'll help"
+    }
+  ],
+  "persona_id": "P040",
+  "severity": "moderate",
+  "therapist_orientation": "person_centered",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0094",
+  "method": "claude_generated"
+}

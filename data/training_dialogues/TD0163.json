@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello David, I'm glad you decided to come in today. I know it took some courage to make this appointment. How are you feeling right now?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I shouldn't have come. This was a mistake.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 8,
+        "engagement": 1
+      },
+      "internal_thought": "I already know this won't help"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like part of you is questioning whether this is the right place for you. That's actually pretty common - many people feel uncertain about therapy at first. What made you decide to schedule the appointment in the first place?",
+      "therapist_move": "normalizing and exploring ambivalence"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My girlfriend made me. Said I need help or whatever.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "I should just keep quiet and not bother anyone"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "So your girlfriend is concerned about you. That suggests she cares about your wellbeing. Can you tell me what's been going on that has her worried?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Everything's falling apart. My best friend moved across the country last month. I can barely get out of bed most days.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Even if I try, it won't make a difference"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "That sounds really difficult - losing someone important to you and then struggling with basic daily activities. When you say everything's falling apart, what specific thoughts go through your mind during those hard moments?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "That I'm just a burden. Everyone leaves eventually anyway. What's the point?",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "I will always end up alone"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "Those are some really painful thoughts - feeling like a burden and believing that people will inevitably leave. When you think 'everyone leaves eventually,' what evidence comes to mind that supports that belief?",
+      "therapist_move": "examining evidence for beliefs"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Well, Mike left. My dad left when I was eight. It always happens.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "If I trust someone, they will inevitably let me down"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I can see how those experiences would shape your thinking. Let me ask you this - Mike moved for work, right? Is it possible that his leaving wasn't about you personally, but about his career opportunities?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I guess... but it doesn't matter. The result's the same. I'm alone.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "What's the point of talking about this"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You're right that it feels the same - the loss is real regardless of the reason. But what about your girlfriend? She's still here, concerned enough to encourage you to get help. How does she fit into this pattern you're describing?",
+      "therapist_move": "examining evidence against beliefs"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "She'll leave too. It's just a matter of time. I'm too messed up.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "If things go wrong, it's because I'm incompetent"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're predicting the future based on past hurt. That's understandable, but I'm wondering - has your girlfriend given you any actual signs that she's planning to leave, or are these fears coming from your own thoughts?",
+      "therapist_move": "distinguishing thoughts from facts"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "No signs, I guess. But that doesn't mean anything.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Maybe she's just waiting for the right moment to leave"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I hear you acknowledging that there aren't actual signs, which shows you can step back and look at the facts. For this week, would you be willing to try keeping track of one thing - just notice when you're predicting negative outcomes versus observing what's actually happening?",
+      "therapist_move": "homework assignment"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I don't know. Seems pointless. I already know what I'll find.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "I already know this won't help"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I understand you're skeptical - that makes sense given how much pain you're in right now. Even if you just notice these thoughts without writing anything down, that could be a small first step. We'll meet again next week and see how things go.",
+      "therapist_move": "validating resistance and planning follow-up"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Yeah, whatever. I'll probably forget anyway.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 1
+      },
+      "internal_thought": "This whole thing is a waste of time"
+    }
+  ],
+  "persona_id": "P036",
+  "severity": "severe",
+  "therapist_orientation": "cbt",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0163",
+  "method": "claude_generated"
+}

@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Nadia. Thank you for coming in today. I know it can be difficult to take that first step. How are you feeling right now, being here?",
+      "therapist_move": "opening engagement"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know. Tired, I guess.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 1
+      },
+      "internal_thought": "I shouldn't have come. This won't help anything."
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I can hear the exhaustion in your voice. That must be really weighing on you. Can you tell me a bit about what brought you here today?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My sister made me come. Said I needed help after... after everything fell apart.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "She thinks I'm pathetic too. That's why she forced this on me."
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like your sister cares about you and is concerned. When you say everything fell apart, what specifically has been happening in your life recently?",
+      "therapist_move": "gentle exploration"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Failed my certification exam. Lost my promotion. Marcus left. Everything's just... gone.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "See? Even listing it out proves how much of a failure I am."
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "That's a lot of significant losses happening close together. No wonder you're feeling exhausted. Let's start with the exam - can you tell me more about what that meant to you?",
+      "therapist_move": "exploring automatic thoughts"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "It was supposed to change everything. Three years of studying, and I just... I'm too stupid. Should have known I'd mess it up.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I always ruin everything. This is just more proof."
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I notice you're calling yourself stupid and saying you 'should have known' you'd fail. When you studied for three years, what does that tell us about your commitment and intelligence?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Doesn't matter. I still failed. All that time was wasted.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "They're trying to make me feel better but it's pointless. The facts are the facts."
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're seeing this exam as the only measure of those three years. But I'm wondering - did you learn anything during that time? Develop any skills, even if the test didn't go as planned?",
+      "therapist_move": "challenging cognitive distortions"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "What's the point? It doesn't matter what I learned if I can't prove it.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "They don't get it. Nothing I do matters if I just fail in the end."
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I can see how devastating this feels right now. You mentioned Marcus left too. How do you understand the connection between these events?",
+      "therapist_move": "exploring patterns"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "He saw what I really am. A failure. Why would anyone stay with someone like that?",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "At least he was smart enough to leave before I dragged him down too."
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You're connecting failing the exam to being unworthy of love. Has Marcus actually said that the exam failure is why he left, or might there be other factors in your relationship?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "He didn't have to say it. He just... couldn't handle my problems anymore. I don't blame him.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "I'm too much for anyone. That's why I end up alone."
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're making assumptions about his reasons. When relationships end, there are usually multiple factors involved. What would it mean if there were other reasons beyond your perceived failures?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "It wouldn't change anything. I'm still alone. Still failed.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "Why are they trying to make excuses? The truth is I'm not good enough."
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I hear how hopeless this all feels right now. You're dealing with real losses and real pain. What would be one small thing that might help you get through today?",
+      "therapist_move": "behavioral activation"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I don't know. Sleep, maybe. Everything feels too hard.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "I just want to disappear and not have to try anymore."
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "Sleep is important, especially when we're dealing with depression. Along with rest, would you be willing to try keeping track of some of these thoughts we've discussed? Just noticing them, not trying to change them yet?",
+      "therapist_move": "homework assignment"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I guess. But it won't help. Nothing really helps.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "I'll probably forget or mess this up too, but whatever."
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "I appreciate your willingness to try, even when you're not feeling hopeful about it. That actually takes strength. Should we plan to meet again next week to see how things go?",
+      "therapist_move": "scheduling and validation"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "Sure. Same time, I guess.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "This is a waste of their time, but I said I'd try. At least for my sister."
+    }
+  ],
+  "persona_id": "P020",
+  "severity": "severe",
+  "therapist_orientation": "cbt",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0093",
+  "method": "claude_generated"
+}

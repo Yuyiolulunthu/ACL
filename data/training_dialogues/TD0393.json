@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good afternoon, Hiroshi. Thank you for coming in today. I know it took some courage to reach out and schedule this appointment. How are you feeling right now, being here?",
+      "therapist_move": "empathic validation"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know why I'm here, honestly. My wife... ex-wife said I should talk to someone. I guess I'm tired of feeling like crap all the time, but I don't see how talking is going to fix anything.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "This is probably just another waste of time and money"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're feeling pretty skeptical about therapy right now, which is completely understandable. Many people feel that way initially. You mentioned feeling tired of feeling bad - can you tell me more about what that's been like for you lately?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Everything just feels... heavy. I wake up and it's like there's this weight on my chest. Work is the same routine every day, come home to an empty house. My best friend Ken moved to Portland last month, and now it's just me.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "At least I can admit how bad it really is"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds incredibly isolating and exhausting. Losing your close friend Ken on top of the separation must feel overwhelming. When you say everything feels heavy, what thoughts tend to go through your mind during those moments?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I keep thinking that this is just how my life is going to be now. Everyone I care about leaves eventually. Ken had to move for his job, and I get that, but it still feels like I'm not worth staying for. Maybe I'm just one of those people who ends up alone.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I'm just confirming what I already know - I'm not worth sticking around for"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I'm hearing you say that people leaving means you're not worth staying for. That's a really painful way to interpret these situations. Let's examine that thought - is it possible there could be other reasons why people move away or relationships end?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Sure, logically I know Ken moved for work and my marriage ended because we grew apart. But it doesn't change how it feels. I keep going over all the ways I could have been a better friend, a better husband. Maybe if I wasn't so... I don't know, boring or needy or whatever.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Even when I try to think rationally, I always come back to what I did wrong"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're spending a lot of mental energy replaying these situations and focusing on what you might have done differently. That kind of repetitive thinking can be really draining. What evidence do you have that you were boring or needy in these relationships?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I... well, Ken never said that directly. And my ex-wife, she said we just wanted different things. But I must have been doing something wrong, right? Normal people don't end up completely alone at 44. There has to be something fundamentally wrong with me.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I can't even come up with good evidence, which just proves how pathetic I am"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I notice you're making a jump from 'relationships ended' to 'something is fundamentally wrong with me.' That's quite a leap. What if we tried to look at this differently - what are some qualities about yourself that your friend Ken valued in your friendship?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Ken used to say I was reliable, that he could count on me to help with projects or just listen when he had problems. We'd work on cars together on weekends. But that just makes me feel worse - if I was such a good friend, why didn't he try harder to stay in touch after moving?",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "See, even the good things just prove how disposable I am"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "So Ken valued your reliability and your ability to listen - those are significant qualities. But you're interpreting his difficulty staying in touch as evidence that you're not worth the effort. Have you considered that long-distance friendships are challenging for most people, regardless of how much they value the relationship?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Maybe, but I haven't reached out to him either. I keep thinking I should call or text, but then I think he's probably busy with his new life and doesn't want to hear from me. So I just... don't. And then weeks go by and it gets harder to reach out.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I'm too much of a coward to even try to maintain the friendship"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "That's a very human response - the longer we avoid something, the more difficult it becomes. What would it be like to test out that assumption? Perhaps we could explore what might happen if you sent Ken a simple text this week, without expecting a particular response?",
+      "therapist_move": "behavioral experiment suggestion"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I guess I could try, but what if he doesn't respond? Or worse, what if he responds just to be polite but I can tell he doesn't really want to talk? I'm already feeling like garbage - I don't know if I can handle confirmation that he's moved on completely.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "Why set myself up for more rejection and disappointment?"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Those are understandable concerns. It sounds like you're trying to protect yourself from potential hurt. What if we started smaller - instead of a text to Ken, what's one small thing you could do this week to connect with another person or engage in an activity you used to enjoy?",
+      "therapist_move": "behavioral activation"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I used to like working on my motorcycle, but I haven't touched it in months. There's this bike night at a local diner on Thursdays... I always thought about going but never did. I probably wouldn't fit in anyway - those guys all seem to know each other already.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe I could try something small, but I'll probably just embarrass myself"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Working on your motorcycle sounds like something that brought you satisfaction before. And the bike night could be an opportunity to connect with people who share your interest. What would make it feel more manageable - maybe just driving by this week to see what it's like?",
+      "therapist_move": "behavioral activation"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I suppose I could drive by, just to see. But I'm not making any promises about actually going in or talking to anyone. This whole thing still feels pointless - one conversation isn't going to fix the fact that I'm fundamentally alone. But maybe... maybe I'll try the small stuff.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "I want to believe this could help, but I know I'll probably just disappoint myself again"
+    }
+  ],
+  "persona_id": "P015",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0393",
+  "method": "claude_generated"
+}

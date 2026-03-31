@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, David. I appreciate you coming in today. I know it's not always easy to take that first step. How are you feeling about being here?",
+      "therapist_move": "establishing rapport"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know. My girlfriend made me come.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 8,
+        "engagement": 1
+      },
+      "internal_thought": "I shouldn't have come here. This is pointless."
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like coming here wasn't entirely your choice. That can feel frustrating or uncomfortable. What's it been like for you lately that brought her to suggest this?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "She says I'm different. Whatever that means.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "I don't want to get into this with a stranger."
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "Different how? Sometimes the people closest to us notice changes before we do ourselves. It might be worth exploring what she's observing.",
+      "therapist_move": "gentle exploration"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I already know this won't help. You don't know me.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 0,
+        "defensiveness": 9,
+        "engagement": 1
+      },
+      "internal_thought": "Here we go with the typical therapist questions. They think they can fix everything."
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You're right, I don't know you yet. And I'm hearing some skepticism about whether this process can be helpful. That resistance itself tells me something important - maybe you've been let down before when you've reached out or trusted someone?",
+      "therapist_move": "interpreting resistance"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "People leave. That's what they do.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "At least he's not pretending this will be different."
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "That sounds like a painful pattern you've experienced. When you say people leave, I'm wondering about specific relationships that have shaped this belief. Can you tell me about someone important who left?",
+      "therapist_move": "exploring patterns"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "My best friend moved across the country. We were supposed to... doesn't matter now.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Why am I even mentioning this? It just proves my point."
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "It does matter, David. This friend meant something significant to you. When you say 'we were supposed to' - it sounds like there were plans or expectations that got disrupted. How long had you been friends?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Twenty years. Since we were kids. I'm just not worth sticking around for.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "There it is. The truth about what I'm worth."
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "Twenty years is a significant bond. When someone that important leaves, even for their own life reasons, it can feel like a judgment about our worth. But I'm curious - was his leaving really about you not being worth it, or might there be other factors at play?",
+      "therapist_move": "challenging cognitive distortions"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "He got a job offer. But if I mattered enough, he would've found a way to stay.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "I keep going over this same thing. Maybe if I had been a better friend..."
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I notice you're holding yourself responsible for his career decision. This pattern of taking responsibility for other people's choices - where might that have started? Were there early relationships where you learned that love meant people staying, and leaving meant you weren't enough?",
+      "therapist_move": "exploring childhood patterns"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "My dad left when I was eight. But that's different.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "I don't want to talk about my dad. That has nothing to do with this."
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You say it's different, but I'm wondering if the eight-year-old boy who watched his father leave might have made some decisions about what it means when important people go away. Sometimes our adult relationships replay those early wounds in ways we don't fully recognize.",
+      "therapist_move": "connecting childhood to present"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Even if that's true, what's the point? People still leave.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Understanding it doesn't change anything. I'm still alone."
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "You're right that understanding doesn't immediately change external circumstances. But it might change how you experience relationships and whether you allow yourself to be fully present in them. Our time is nearly up today. I'm wondering if you'd be willing to come back next week to continue this conversation.",
+      "therapist_move": "planning next steps"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess. My girlfriend will ask about it anyway.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "I'll come back but I don't expect anything to change. At least I can tell her I'm trying."
+    }
+  ],
+  "persona_id": "P036",
+  "severity": "severe",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0334",
+  "method": "claude_generated"
+}

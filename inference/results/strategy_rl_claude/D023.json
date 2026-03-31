@@ -1,0 +1,139 @@
+{
+  "method": "strategy_rl",
+  "generator": "claude",
+  "dialogue_id": "D023",
+  "persona_id": "P032",
+  "severity": "severe",
+  "turns": [
+    {
+      "turn_id": 1,
+      "therapist_utterance": "Good morning, Robert. I'm glad you decided to come in today. How are you feeling right now, in this moment?",
+      "patient_response": "*shifts uncomfortably in chair, avoiding direct eye contact*\n\nHow am I feeling? That's... *pauses, jaw tightening* That's a hell of a question to start with.\n\n*looks briefly toward the window, then back*\n\nI'm here, aren't I? That's... something, I guess. Though I'm not sure why I bothered. *voice softens slightly* Maybe because sitting in that empty house was getting to be too much, even for me.\n\n*rubs forehead with one hand*\n\nRight now? I feel like I'm waiting for you to tell me all the ways I'm broken that I already know about. But... *hesitates* maybe there's some small part of me that thinks... no, forget it. It doesn't matter what I think might happen here.\n\n*crosses arms defensively*\n\nI'm tired. Bone deep tired. And I'm here because everyone keeps saying I should be, not because I think this will actually change anything.",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 3,
+      "therapist_utterance": "I can hear that you're skeptical about being here, and that's completely understandable. Many people feel that way initially. Can you tell me what's been going on that led your wife to suggest therapy?",
+      "patient_response": "*lets out a bitter laugh*\n\nMy wife. Right. *stares at hands* \n\nShe says I've \"shut down completely.\" That I don't talk to her anymore, that I just... exist. *voice becomes strained* She's not wrong. I come home from school, sit in my chair, maybe eat whatever she puts in front of me, and that's it.\n\n*shifts uncomfortably*\n\nShe found me crying in the garage last week. Just... sitting there among all my tools, crying like some pathetic... *trails off, shakes head* Said it scared her. Said she doesn't know how to help me anymore.\n\n*looks up briefly, defensively*\n\nWhat's she supposed to do? I can barely function. Can't even grade papers without feeling like the world is crushing down on me. Those kids at school... they deserve better than what I'm giving them.\n\n*voice drops*\n\nMartha keeps saying she loves me, wants to help, but... *pauses, seems to catch himself opening up* Look, maybe part of me hoped coming here might... but no. She's just going to figure out what everyone else already knows - that I'm more trouble than I'm worth. \n\n*crosses arms tighter*\n\nShe should have left years ago. Would have been better off.",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 5,
+      "therapist_utterance": "That sounds like a significant transition. Empty nest can be really difficult for parents. What's been different about you since they left?",
+      "patient_response": "*looks confused for a moment, then irritated*\n\nEmpty nest? What are you... *pauses, frowns* I didn't say anything about kids leaving. We never... \n\n*voice becomes sharper*\n\nMartha and I don't have children. Never did. That's not... that's not what this is about.\n\n*shifts in chair, clearly agitated*\n\nLook, I don't know where you got that idea, but you're way off base here. This isn't some textbook empty nest thing. This is just... \n\n*waves hand dismissively*\n\nThis is just me finally falling apart after years of pretending I could handle being a teacher, handle being married to someone who deserves better, handle... anything really.\n\n*looks toward the door*\n\nMaybe this was a mistake. If you're already making assumptions about things I never said... \n\n*voice becomes guarded again*\n\nI thought therapists were supposed to listen. But apparently you've already got me figured out as some grieving parent when that's not even... \n\n*trails off, crossing arms*\n\nCan we just... start over? Or better yet, maybe I should just go.",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 7,
+      "therapist_utterance": "Those are significant changes - the insomnia and loss of appetite, and that feeling of pointlessness. When you say everything feels pointless, what thoughts go through your mind?",
+      "patient_response": "*stiffens and looks away*\n\nWhat thoughts? *voice becomes flat and dismissive* \n\nLook, I don't really want to get into all that. It's just... *waves hand vaguely* everything feels like going through the motions. That's all.\n\n*shifts uncomfortably, clearly not wanting to elaborate*\n\nI mean, what's the point of talking about what goes through my head? It's just the same dark stuff over and over. Nothing you haven't heard from a hundred other people sitting in that chair.\n\n*glances at the clock on the wall*\n\nBesides, thinking about it just makes it worse. I'd rather just... I don't know, talk about something else. Maybe we could discuss my work schedule or something practical like that.\n\n*crosses arms defensively*\n\nThe thoughts aren't going to change just because I say them out loud. Trust me on that one. I've been living with them long enough to know they're not going anywhere.\n\n*voice becomes more guarded*\n\nSo what else do you want to know? About my sleep schedule? My eating habits? Something that doesn't involve digging around in my head?",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 9,
+      "therapist_utterance": "That's a really painful thought - that your only value was as a father. Let's examine that belief. What evidence do you have that supports this idea that you're only valuable in that role?",
+      "patient_response": "*looks up sharply, confusion and irritation flashing across face*\n\nWhat the hell are you talking about? Father? I just told you - Martha and I don't have kids. We never did.\n\n*leans forward, voice becoming more hostile*\n\nAre you even listening to me? Or are you just reading from some script about depressed middle-aged men? Because you keep bringing up this parent thing and it's not...\n\n*stops, runs hand through hair, frustration evident*\n\nLook, I don't know what kind of therapy this is supposed to be, but if you can't even keep track of what I'm actually saying...\n\n*voice becomes bitter*\n\nYou want to know what goes through my head? Fine. It's that I'm a failure at everything I touch. That I can't even be a decent husband to a woman who's wasted thirty years on me. That those kids at school would learn more from a substitute than from me dragging myself through another lesson plan.\n\n*crosses arms defensively*\n\nBut it has nothing to do with being a father because I'm NOT ONE. I never was. And maybe that's just another thing I failed at - never even managing to have a family.\n\n*glares*\n\nAre we clear on that now? Or are you going to keep mixing me up with someone else?",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 11,
+      "therapist_utterance": "I hear that their limited contact feels like evidence they don't need you. But could there be other explanations for why college students might not call home frequently?",
+      "patient_response": "*stares at you for a long moment, then lets out a harsh laugh*\n\nAre you serious right now? College students? \n\n*voice becomes sharp and angry*\n\nI've told you THREE TIMES now - Martha and I don't have children. Not college students, not kids who moved out, not ANYTHING. We're childless. Always have been.\n\n*stands up abruptly, pacing*\n\nWhat is wrong with you? Are you even qualified to do this job? Because right now it feels like you're having a conversation with someone who isn't in this room.\n\n*stops pacing, faces you directly*\n\nYou want to know what goes through my head? Right now it's that I can't even get a therapist to listen to basic facts about my life. That I'm so forgettable, so insignificant, that you can't even keep track of whether I have kids or not.\n\n*voice becomes bitter and defeated*\n\nThis is exactly what I'm talking about. I can't handle anything. I can't even communicate clearly enough for a professional to understand what I'm saying. \n\n*slumps back into chair*\n\nMaybe I should just leave. If I can't even get this right, what's the point?\n\n*mutters*\n\nThirty years of teaching and I can't even make myself understood in a simple conversation.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 13,
+      "therapist_utterance": "It sounds like you're equating 'not needing you in the same way' with 'not needing you at all.' What about your role as a husband, or as a teacher? Do those relationships suggest anything about your value?",
+      "patient_response": "*looks down at hands, voice becoming bitter and self-deprecating*\n\nMy value? As a husband? *lets out a harsh, mirthless laugh* \n\nMartha... she'd be better off without me. She's been carrying me for years now. I see how tired she gets, trying to prop me up, trying to pretend everything's fine when I can barely drag myself out of bed.\n\n*shakes head*\n\nShe deserves someone who can actually be a partner, not... this broken thing that just sucks the life out of everything. I can't even remember the last time I did something for her that wasn't just going through the motions.\n\n*voice becomes more hostile*\n\nAnd teaching? Those kids... they'd learn more from watching paint dry. I stand up there every day pretending I have something worth saying, but I'm just a fraud. Thirty years of fooling people into thinking I'm competent.\n\n*looks up with angry eyes*\n\nYou want to know my value? I'm a burden. That's it. I take up space and drag everyone down with me. Martha stays out of some misguided sense of duty, and those students are stuck with me because the district hasn't figured out how useless I am yet.\n\n*voice becomes flat and defeated*\n\nI'm not valuable. I'm just... broken. And broken things don't get fixed. They just break everything",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 15,
+      "therapist_utterance": "You mentioned that you can barely function in class. Have you received any feedback from students or administrators about your teaching performance this year?",
+      "patient_response": "*shifts uncomfortably, avoiding eye contact*\n\nFeedback? *scoffs quietly* \n\nThe principal hasn't said anything... yet. But that's just because I've been doing this long enough to fake it when I have to. Go through the motions, follow the lesson plans, keep the kids quiet.\n\n*rubs temples*\n\nThe students... they're polite enough. But I can see it in their faces - they're just waiting for the bell to ring. They used to ask questions, you know? Used to actually engage. Now they just sit there, checking their phones, counting down the minutes.\n\n*voice becomes more bitter*\n\nAnd who can blame them? I'm teaching the same material I've been teaching for decades, but now it feels like I'm reading from a script. No passion, no... nothing. Just going through the motions until I can get back home and collapse.\n\n*looks up briefly, then away*\n\nI haven't been written up or anything, if that's what you're asking. But that doesn't mean I'm doing a good job. It just means I'm not failing spectacularly enough for anyone to notice. Yet.\n\n*voice becomes flat*\n\nThey probably figure I'll retire soon anyway. Why waste time on feedback for someone who's already checked out?",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 17,
+      "therapist_utterance": "So you're predicting that people will eventually see through you, but right now there's no actual evidence of that happening. I wonder if we could try a small experiment - maybe keeping track of one positive interaction each day this week?",
+      "patient_response": "*lets out a derisive snort*\n\nAn experiment? *shakes head* You think I haven't tried that kind of thing before? \n\n*voice becomes skeptical and tired*\n\nLook, I've been to therapy before. I've done the journals, the gratitude lists, the \"notice three good things\" exercises. It's all just... putting lipstick on a pig.\n\n*leans back in chair, crossing arms*\n\nYou want me to write down some student saying \"thanks\" when they leave class? Or Martha asking how my day was? Because that's not them actually caring - that's just basic politeness. Social conditioning.\n\n*voice becomes flat and pessimistic*\n\nI can collect all the \"positive interactions\" you want, but it won't change what's actually true. People tolerate me because they have to. Students because I'm their teacher, Martha because we're married. \n\n*looks directly at therapist with weary eyes*\n\nYou really think tracking fake pleasantries for a week is going to make me suddenly believe I matter? I've been doing this dance for sixty-one years. I know the difference between politeness and actually being wanted.\n\n*shrugs*\n\nBut fine. If it'll make you feel better about earning your fee, I'll play along. Just don't expect miracles.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 10,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 19,
+      "therapist_utterance": "I can see this feels overwhelming right now. Let's just focus on getting through each day for now. Would you be willing to come back next week so we can continue working together on this?",
+      "patient_response": "*sits in silence for a long moment, staring at the floor*\n\nYeah... I guess.\n\n*voice is flat and resigned*\n\nIt's not like I have anything better to do. Martha will ask how it went, and if I say I'm not coming back, she'll just worry more. Give me that look like I'm... giving up.\n\n*glances up briefly, then back down*\n\nThough I don't know what you think is going to be different next week. Or the week after that. This isn't something that just... gets better with talking.\n\n*stands up slowly, like it takes effort*\n\nSame time next week then. But don't expect some breakthrough or anything. I'm not one of your success stories.\n\n*pauses at the door, hand on the handle*\n\nAnd for what it's worth... I know you're trying. It's just that some things are too broken to fix.\n\n*turns back briefly*\n\nI'll see you next week.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 10,
+        "engagement": 1
+      }
+    }
+  ]
+}

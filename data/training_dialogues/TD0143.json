@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Sofia, I'm glad you decided to come in today. I know it can be difficult to take that first step. How are you feeling right now, being here?",
+      "therapist_move": "establishing rapport"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know why I'm here honestly. My husband made the appointment and said I needed to talk to someone. I feel like I'm just wasting your time.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "I shouldn't be taking up space that someone else could use"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like there's a part of you that feels you don't deserve this time or attention. That's actually quite common, and it tells me something important about how you see yourself. What do you think it means that your husband felt this was important for you?",
+      "therapist_move": "exploring self-worth patterns"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "He probably just wants me to stop being such a mess around the house. I've been snapping at him and the kids lately, and I can't seem to do anything right anymore.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "He's probably tired of dealing with me breaking down all the time"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "You mentioned snapping at your family and feeling like you can't do anything right. Those sound like painful experiences. Can you tell me more about what's been happening at home that's contributing to these feelings?",
+      "therapist_move": "empathic reflection and exploration"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Everything just feels overwhelming. The kids are constantly fighting, work is stressful, and then there's this whole thing with my parents. They keep calling and criticizing how I'm raising the children, saying I'm too soft on them. I just can't win with anyone.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Maybe if I explain it, they'll understand why I'm falling apart"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're caught between different expectations - from your parents, your husband, your children, your work. This pattern of feeling criticized and unable to please everyone, does this remind you of any earlier experiences in your life?",
+      "therapist_move": "connecting past to present patterns"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I keep thinking about the same conversations with my parents over and over. They always made me feel like nothing I did was good enough when I was growing up. And now they're doing it again, but about my own kids. I can't stop replaying their words in my head.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Those voices never leave me alone, always telling me I'm failing"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "These voices from your parents seem to have taken up residence in your mind, continuing to criticize you even when they're not physically present. What do you think might happen if you tried to set some boundaries with them about their comments regarding your parenting?",
+      "therapist_move": "interpreting internalized criticism"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I've tried that before, but it just makes things worse. They get angry and then don't talk to me for weeks, which makes me feel even more guilty. What if I'm wrong and they're right? Maybe I am too soft on the kids.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Every time I stand up for myself, I just end up more isolated"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I notice how quickly you moved from considering boundaries to questioning yourself and taking on their criticism as possibly true. This seems to be a familiar pattern - when faced with conflict, you turn the criticism inward rather than trusting your own judgment. What was it like growing up when you disagreed with your parents?",
+      "therapist_move": "exploring childhood defense mechanisms"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Disagreeing wasn't really an option. If I questioned anything, I was being 'disrespectful' or 'ungrateful.' It was easier to just agree and try harder to please them, even though I never could. I guess I'm still doing that now, aren't I?",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe there is a pattern here, but knowing it doesn't make it hurt less"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You're beginning to see the connection between your childhood experiences and your current struggles. That takes courage. But I'm curious - even as you recognize this pattern, what makes it feel impossible to break free from it?",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Because what if they're right? What if I really am a failure as a mother and a daughter? At least when I agree with them, I know where I stand. If I trust my own judgment and I'm wrong, then I'm just delusional on top of everything else.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "It's safer to assume I'm wrong than to risk being devastatingly disappointed"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "So there's a way that accepting their criticism, even when it hurts, feels safer than risking being wrong about your own worth. It's like a painful certainty feels more manageable than an uncertain hope. What do you think that little girl inside you needed to hear that she never got?",
+      "therapist_move": "exploring unconscious motivations"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I don't know... maybe just that I was okay the way I was? But thinking about that just makes me sad because it's too late now. I can't go back and change anything, and I'm already messing up my own kids the same way.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Even if I understand what went wrong, I can't undo the damage I've already done"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "There's so much pain in feeling like it's 'too late' - for yourself and for your children. But I'm struck by how you're able to recognize what that little girl needed, which suggests there's a part of you that does know your own worth. What would it mean to consider that it might not be too late?",
+      "therapist_move": "challenging hopelessness while validating pain"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I want to believe that, but every time I try to think positively, something happens to prove me wrong. Like last week, I thought I was doing better, and then my mom called and within five minutes I was crying in the bathroom. I just don't think I'm strong enough to change.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Hope just sets me up for more disappointment when reality hits"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That phone call sounds like it was incredibly painful and discouraging. As we wrap up today, I want you to know that healing isn't about becoming strong enough to never feel hurt by your mother's words. It's about gradually learning to trust that your own voice matters too. Would you be willing to continue exploring this together?",
+      "therapist_move": "reframing strength and establishing ongoing therapeutic relationship"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess I can try, though I'm not sure it will help. I mean, I'll come back next week, but I don't want you to expect too much from me. I've disappointed enough people already.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "At least if I don't expect anything, I can't be let down when nothing changes"
+    }
+  ],
+  "persona_id": "P031",
+  "severity": "moderate",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0143",
+  "method": "claude_generated"
+}

@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good afternoon, Ian. I'm glad you could make it in today. How are you feeling about being here?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I guess. My daughter thinks I should talk to someone about the move and everything. Not sure what good it'll do, but here I am.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 4,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "This is probably a waste of her time, but I promised Sarah I'd try"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like this was something your daughter encouraged you to do. I can hear some uncertainty in your voice about whether this will be helpful. That's completely understandable.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Yeah, she's worried about me. The move has been... difficult. I keep telling myself other people handle this stuff fine, relocating for work. What's wrong with me that I can't just adapt like a normal person?",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Everyone else seems to manage these things without falling apart"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "Moving to a new city, especially when you have a child depending on you, is a significant life change. It sounds like you're being pretty hard on yourself for having a difficult time with something that would challenge most people.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Maybe. I just... I look around at other drivers, other single dads, and they seem to have it together. I feel like I'm failing at the most basic things.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I keep comparing myself to everyone else and coming up short"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "When you say you feel like you're failing at the most basic things, what specifically comes to mind? What does that look like in your day-to-day life?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Well, everything feels harder than it should be. Making friends, finding my way around, even simple things like grocery shopping. I analyze every interaction, wondering if I said something wrong or if people think I'm weird.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I'm overthinking everything, but I can't stop myself"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It sounds exhausting to be analyzing every interaction that way. You mentioned making friends - has that been particularly challenging since the move?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I don't even try anymore. What's the point? People have their own lives, their own problems. Who wants to deal with a middle-aged truck driver who can't get his act together? I'd just be a burden.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Nobody really wants to get to know someone like me anyway"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I hear you saying that you see yourself as a burden, that people wouldn't want to get to know you. That sounds like a really painful way to experience relationships and your place in the world.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "It is what it is. I've learned not to expect much from people. Keep expectations low and you won't be disappointed, right? That's probably why I'm here talking to you instead of having actual friends.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Even this conversation is just because I'm paying for it"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "That sounds like a protective strategy - keeping expectations low to avoid disappointment. I wonder though, what it costs you to approach relationships that way?",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I suppose it keeps me isolated, but at least I don't get hurt. Look, I've tried being open before, and it never works out. People leave, or they realize I'm not worth the effort. Better to just accept that upfront.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "She's trying to get me to see this differently, but she doesn't understand my track record"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You've had experiences where people have left or where you felt like you weren't worth the effort. Those experiences sound really hurtful, and I can understand why you'd want to protect yourself from feeling that again.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Yeah... I guess I just keep thinking about all the ways I've messed up relationships before. My ex-wife, old friends back home. Maybe there's something fundamentally wrong with me that I can't see but everyone else can.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe if I understood what was wrong with me, I could fix it"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "It sounds like you carry a lot of pain from those past relationships, and you're wondering if there's something about you that caused them to end. That's a heavy burden to carry, especially when you're already dealing with the stress of a major move.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Sometimes I wonder if I should just stop trying altogether. Focus on work, raise my daughter, and accept that some people just aren't meant for close relationships. Maybe that's just who I am.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "It might be easier to just give up on the whole idea of connection"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "When you talk about accepting that you're not meant for close relationships, I hear resignation there. Like you've given up on something that might still be important to you, even if it feels too risky to pursue.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I mean, maybe it would be nice to have someone to talk to besides my daughter, but she shouldn't have to be my emotional support. That's not fair to her. But I can't seem to figure out how to connect with people without screwing it up.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Part of me does want connection, but I don't know how to do it right"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I can hear that there's a part of you that does want connection, that recognizes it would be nice to have someone to talk to. And you're being thoughtful about not placing too much on your daughter. That sounds like caring and wisdom, not someone who's fundamentally flawed.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I appreciate you saying that, but I still feel stuck. Like I'm going through the motions of living but not really... living, you know? I show up, do my job, take care of my daughter, but it all feels hollow somehow.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "Nothing she says really changes how empty everything feels"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "That feeling of going through the motions, of things feeling hollow - that sounds really difficult to live with day after day. I'm wondering what it was like for you to share some of these feelings today, here with me?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "It's... different, I guess. I don't usually talk about this stuff. Part of me wonders if talking about it just makes it more real, more permanent somehow. But I promised Sarah I'd give this a try, so here we are.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I'm not sure talking about it actually helps, but at least I can tell Sarah I tried"
+    }
+  ],
+  "persona_id": "P004",
+  "severity": "moderate",
+  "therapist_orientation": "person_centered",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0357",
+  "method": "claude_generated"
+}

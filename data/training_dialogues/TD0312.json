@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Hiroshi. Thank you for coming in today. I know it can be difficult to take that first step. How are you feeling right now, coming into this session?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know why I'm here, honestly. My wife said I should talk to someone, but I doubt this is going to change anything.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "This feels like a waste of time but I promised I'd try"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're here partly because your wife encouraged you, but you're not sure it will be helpful. That's actually pretty common - many people feel uncertain about therapy at first. Can you tell me a bit about what's been going on that led to this conversation with your wife?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Everything's just falling apart. My best friend Ken moved across the country last month, my wife and I separated, and I can barely get myself to work most days. I'm just tired all the time.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Maybe if I just say it all out loud, something will make sense"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That's a lot of significant changes happening close together - losing your best friend to distance, separating from your wife, and struggling with energy for work. No wonder you're feeling overwhelmed. When you say you're tired all the time, can you help me understand what that feels like for you day to day?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "It's like everything takes ten times more effort than it used to. Even simple stuff like making coffee or fixing a car feels impossible some days.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 4
+      },
+      "internal_thought": "I can't even explain how exhausted I feel"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "That exhaustion sounds really overwhelming. You mentioned Ken moving away - it sounds like that friendship was important to you. What was it like when he told you he was leaving?",
+      "therapist_move": "exploring core issues"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Ken was the only person who really got me, you know? We've been friends since high school. When he told me he was leaving, I just knew that was it - nothing good lasts in my life. I should have expected it.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I always lose the people who matter most"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I noticed you said 'nothing good lasts in my life' and that you 'should have expected it.' It sounds like Ken's move confirmed something you already believed about your relationships. Can you tell me more about that belief?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I mean, look at the pattern. Ken leaves, my wife leaves. It's obvious that once people really know me, they realize I'm not worth sticking around for. I'm just too weak to keep anyone in my life.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "The evidence is right there - I drive people away"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "So you're seeing Ken's job opportunity and your marital separation as evidence that you're 'not worth sticking around for' and 'too weak.' Let's examine that thought together. Ken moved for his job - did he say anything about why he was leaving?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "He got some promotion, better pay. But still, if our friendship really mattered to him, wouldn't he have found a way to stay? I would have fought harder to keep him here if I was stronger.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "A real friend would have done more to keep him here"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "So you're thinking that you should have been able to convince Ken to turn down a career opportunity to stay near you. Let's think about this - if Ken had come to you and said his friendship with you was more important than his career advancement, how would that have felt to you?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I guess I wouldn't want him to sacrifice his future for me. That would make me feel guilty. But I keep thinking about all our plans we made, places we were going to go together. Now what's the point?",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe they have a point, but it still hurts so much"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "It makes sense that you're grieving those lost plans and the day-to-day presence of someone who understood you. That's a real loss. At the same time, you just recognized that you wouldn't want Ken to sacrifice his career. What does that tell you about the kind of friend you are?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I don't know. I guess I care about what's best for him, but that doesn't change the fact that everyone important to me ends up leaving. My dad left when I was twelve, Ken's gone, my wife moved out.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "It's still the same pattern - everyone leaves me eventually"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You're connecting these very different situations - your father leaving, Ken's career move, and your separation. Each of these has different circumstances. For homework, I'd like you to keep a thought record this week when you notice yourself thinking 'everyone leaves me.' Can we talk about how to do that?",
+      "therapist_move": "homework assignment"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I suppose I could try writing stuff down, but I already know what I'll find. The same thoughts, over and over. I'm not sure tracking them will change anything.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "This feels like busy work that won't actually help"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I hear your skepticism, and that's understandable. The goal isn't to change the thoughts right away, but to notice patterns in when they come up and how intense they are. Sometimes just observing our thoughts can give us some distance from them. What would make this feel more useful to you?",
+      "therapist_move": "collaborative approach"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I don't know. Maybe if I could see some actual proof that things could be different, but I can't even imagine that right now. I'll try the writing thing, but I'm not expecting miracles.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I'll go through the motions but nothing's really going to change"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I appreciate your willingness to try, even with those doubts. That actually takes some courage. We'll meet again next week to see how the thought record goes and continue working on these patterns you're noticing. Is there anything specific you want to focus on next time?",
+      "therapist_move": "session planning"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I guess we could talk more about the separation. I haven't really gotten into that yet, but honestly, I'm already tired just thinking about it. See you next week, I suppose.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "I'm not ready to dig into the marriage stuff yet"
+    }
+  ],
+  "persona_id": "P015",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0312",
+  "method": "claude_generated"
+}

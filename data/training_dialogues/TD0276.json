@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Ahmed. Thank you for coming in today. I'm wondering how you're feeling right now, in this moment.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here. That's about all I can say.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 1
+      },
+      "internal_thought": "I shouldn't have come. This won't help anything."
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like just being here took effort today. I appreciate that you made it. There's no pressure to say more than what feels right for you.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Yeah, well... my fianc\u00e9e said I should keep coming. So here I am.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "She's probably getting tired of me too. Just like everyone else."
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like your fianc\u00e9e cares about you and wants to support you. How does it feel to know she encouraged you to be here?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I don't know. She says she cares, but... I keep waiting for her to realize she made a mistake.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "She'll leave eventually. They always do when they see who I really am."
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "That sounds like a painful place to be - loving someone but also bracing yourself for them to leave. Can you tell me more about that feeling of waiting for her to realize she made a mistake?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "It's just... I'm not the person she fell in love with anymore. Since my dad died, I'm just... broken.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "I used to be someone worth loving. Now I'm just this empty shell."
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "Losing your father has clearly had a profound impact on you. When you say you feel broken, I hear someone who is grieving deeply. That kind of pain can make us feel very different from who we used to be.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "It's been over a year. I should be better by now. Everyone keeps saying I need to move on, but I can't... I just can't.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "A year and I'm still stuck. What's wrong with me that I can't just get over it?"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "There's no timeline for grief, Ahmed. The fact that you're still hurting doesn't mean you're doing anything wrong. It sounds like others' expectations about when you 'should' feel better are adding pressure to an already difficult experience.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Maybe. But I keep thinking about the same things over and over. The funeral, how I couldn't even cry properly, how I failed him.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "I replay that day constantly. I should have been stronger for him, for everyone."
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're carrying a lot of judgment about how you grieved at the funeral. When you say you 'couldn't cry properly' and 'failed him,' I wonder what that means to you.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Everyone was looking at me, expecting me to... I don't know, be the strong son. But I just felt numb. Empty.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I let everyone down when they needed me most. I couldn't even grieve right."
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "That numbness you felt - that's actually a very common response to overwhelming grief and trauma. Your body and mind were protecting you from more than you could handle in that moment. There's no 'right' way to grieve.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "That's what people keep telling me, but it doesn't change anything. I still wake up every day feeling like I'm drowning.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "They're just saying what they think I want to hear. Nothing actually helps."
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That drowning feeling sounds exhausting to carry every single day. I can understand why reassurances from others might feel empty when you're experiencing something so overwhelming inside.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Yeah... it is exhausting. Sometimes I wonder if it would be easier for everyone if I just... wasn't around.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 3,
+        "engagement": 4
+      },
+      "internal_thought": "Maybe they'd all be better off without me dragging them down."
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Ahmed, I'm concerned about what you just shared. When you say it might be easier if you weren't around, are you having thoughts about hurting yourself or ending your life?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I... I think about it sometimes. But I wouldn't actually... I mean, my fianc\u00e9e would be devastated.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I can't hurt her like that, even though everything else hurts so much."
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I'm glad you're thinking about how much your fianc\u00e9e cares about you. Those thoughts you mentioned - they're important for us to talk about. You don't have to carry that pain alone.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I guess. But nothing really changes, does it? I'll go home, feel the same way tomorrow, and we'll do this again next week.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "This is pointless. I'm just going through the motions."
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "I hear how stuck and hopeless you're feeling right now. Change can feel impossible when you're in this much pain. But you've shown courage by being here today and sharing what you're going through.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I suppose. I'll probably be back next week anyway. My fianc\u00e9e will ask how it went.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "At least I can tell her I came. Maybe that's enough for now."
+    }
+  ],
+  "persona_id": "P042",
+  "severity": "severe",
+  "therapist_orientation": "person_centered",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0276",
+  "method": "claude_generated"
+}

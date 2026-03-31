@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Kevin. I'm glad you could make it in today. How are you feeling right now, in this moment?",
+      "therapist_move": "opening rapport building"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm... I don't know. I almost didn't come. I keep thinking this is pointless and I'm just wasting your time.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "They probably have better things to do than listen to my problems"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like there's a part of you that questions whether you deserve this time and support. That took courage to come here despite those doubts. Can you tell me what's been happening since we last spoke?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "The diagnosis... it's been three weeks now and I still can't wrap my head around it. My wife keeps saying we'll figure it out, but I just feel like I'm falling apart and dragging her down with me.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "She deserves better than being stuck with someone who's broken"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "Receiving a chronic illness diagnosis can be overwhelming and life-changing. It makes sense that you're struggling to process this. When you say you feel like you're 'falling apart,' what specific thoughts go through your mind?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "That I'm useless now. I can't work, I can't contribute anything meaningful. What's the point of me being here if I'm just a burden?",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I really am just taking up space now"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I hear you saying that not being able to work means you're useless and a burden. Let's examine this thought - what evidence do you have that your worth as a person depends solely on your ability to work?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I... I don't know. That's just how it feels. Everyone else manages to keep going when things get tough, but here I am completely falling apart over this.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Other people are stronger than me, I'm just weak"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're comparing your internal experience to what you perceive others are doing externally. But is it possible that others facing similar challenges also struggle, even if you can't see it?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Maybe, but that doesn't change the fact that I can't handle this. My wife has to do everything now while I just sit around feeling sorry for myself.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I keep going in circles with these same thoughts"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I notice you keep returning to this idea that you 'can't handle this' and that you're not contributing. What would your wife say if she heard you describe yourself this way?",
+      "therapist_move": "perspective taking"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "She'd probably say I'm being too hard on myself, but she's just being nice. She doesn't want to hurt my feelings by telling me the truth.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "She's just trying to protect me from the reality of how pathetic I am"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "So you're interpreting her support as dishonesty rather than genuine care. Is it possible there might be other ways to understand her responses to you?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I guess... maybe she does mean it. But even if she does, that doesn't change the fact that I'm not the person she married anymore. I'm just this broken version of myself.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe I can consider other possibilities, but I still feel fundamentally changed"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're grieving the person you used to be before this diagnosis. That's a very normal response. But I'm curious - are there aspects of who you are that remain unchanged despite this illness?",
+      "therapist_move": "identifying strengths"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I don't know anymore. Everything feels different now. Like, I used to be someone who could handle problems, and now I can't even handle getting through a day without falling apart.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I don't even recognize myself anymore"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Kevin, you're here today, working through these incredibly difficult feelings and thoughts. That takes tremendous strength. For next week, would you be willing to notice small moments when you do handle something, even if it feels insignificant?",
+      "therapist_move": "homework assignment"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I can try, but I doubt there will be much to notice. I feel like I'm just going through the motions most days.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "This probably won't work, but I guess I should try"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Even going through the motions can be an act of coping when you're dealing with something this challenging. We'll explore what you notice, even if it feels small. How are you feeling about ending today's session?",
+      "therapist_move": "session closure"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Tired, mostly. I appreciate you listening, but I'm not sure talking about it changes anything. I'll see you next week, I guess.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "I don't want to think about this anymore right now"
+    }
+  ],
+  "persona_id": "P029",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0409",
+  "method": "claude_generated"
+}

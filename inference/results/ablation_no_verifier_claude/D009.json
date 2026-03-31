@@ -1,0 +1,139 @@
+{
+  "method": "ablation_no_verifier",
+  "generator": "claude",
+  "dialogue_id": "D009",
+  "persona_id": "P029",
+  "severity": "moderate",
+  "turns": [
+    {
+      "turn_id": 1,
+      "therapist_utterance": "Good morning, Kevin. I'm glad you could make it in today. How are you feeling right now, in this moment?",
+      "patient_response": "*shifts in chair, barely makes eye contact*\n\nHow do you think I'm feeling? I'm here, aren't I? That's... something, I guess.\n\n*pauses, stares at hands*\n\nRight now? Tired. Always tired. And you're probably already thinking this is a waste of time - another patient who can't get his act together.\n\n*voice gets quieter*\n\nI almost didn't come. Should've just stayed home.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 5
+      }
+    },
+    {
+      "turn_id": 3,
+      "therapist_utterance": "It sounds like there's a part of you that questions whether you deserve this time and support. That took courage to come here despite those doubts. Can you tell me what's been happening since we last spoke?",
+      "patient_response": "*lets out a bitter laugh*\n\nCourage? Right. More like I had nothing better to do. Don't make it sound noble when it's not.\n\n*fidgets with sleeves*\n\nSince last time? Same mess, different day. The kids needed stuff, I couldn't... I just couldn't handle the simplest things. Making lunch felt impossible. My wife had to take over again when she got home from work.\n\n*voice becomes more flat*\n\nYou're sitting there thinking I can't even manage basic parenting, aren't you? That my family would be better off without me dragging them down. And you'd be right.\n\n*looks away completely*\n\nI keep proving I can't handle anything. Every day just... confirms it.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 5
+      }
+    },
+    {
+      "turn_id": 5,
+      "therapist_utterance": "Receiving a chronic illness diagnosis can be overwhelming and life-changing. It makes sense that you're struggling to process this. When you say you feel like you're 'falling apart,' what specific thoughts go through your mind?",
+      "patient_response": "*looks up sharply, confused and irritated*\n\nWhat? Chronic illness? I never... what are you talking about?\n\n*shifts uncomfortably, voice becomes more agitated*\n\nAre you even listening to me? Or are you just reading from some script, mixing me up with your other patients? \n\n*bitter tone*\n\nGreat. So now I'm not even worth paying attention to. You're probably thinking about your lunch or your next patient while I'm sitting here talking about how I can't even make a sandwich for my kids.\n\n*slumps back*\n\nThis is exactly what I expected. I'm just another case number. You don't actually care what's happening with me - you're already planning how to get rid of me, aren't you?\n\n*voice gets quieter, more defeated*\n\nCan't even get a therapist to focus on me. Proves I'm not worth the effort.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 5
+      }
+    },
+    {
+      "turn_id": 7,
+      "therapist_utterance": "I hear you saying that not being able to work means you're useless and a burden. Let's examine this thought - what evidence do you have that your worth as a person depends solely on your ability to work?",
+      "patient_response": "*stares blankly, then shakes head*\n\nAre you even in the same room as me? I never said anything about not being able to work. I'm a stay-at-home parent - that's my... that's what I do.\n\n*voice gets sharper*\n\nYou're not listening at all, are you? You're just throwing out random therapy lines, hoping something sticks. First the chronic illness thing, now this.\n\n*leans back, crosses arms defensively*\n\nThis is what I get for thinking someone might actually... No, forget it. You've already decided I'm just another depressed guy who lost his job or whatever story you've got in your head.\n\n*voice becomes hollow*\n\nI can't even get basic facts across to my own therapist. If I can't do that, how am I supposed to handle anything else? This just proves I'm beyond help.\n\n*looks down*\n\nYou're probably thinking I'm difficult, aren't you? Making your job harder than it needs to be.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 5
+      }
+    },
+    {
+      "turn_id": 9,
+      "therapist_utterance": "It sounds like you're comparing your internal experience to what you perceive others are doing externally. But is it possible that others facing similar challenges also struggle, even if you can't see it?",
+      "patient_response": "*looks up with a frustrated expression*\n\nOthers? What others? You keep talking about things that have nothing to do with what I'm saying.\n\n*voice gets more agitated*\n\nAre you trying to make me feel better by telling me other people are miserable too? That's supposed to help somehow? \"Hey Kevin, don't worry, lots of parents can't handle making lunch for their kids either.\"\n\n*shakes head*\n\nYou're grasping at straws because you don't know how to help me. This is just... textbook stuff you learned in school, isn't it? When in doubt, tell the patient other people struggle too.\n\n*slumps forward*\n\nBut they don't, do they? Other parents manage. Other husbands don't make their wives come home from work to clean up their mess. You're just saying that because you can see I'm hopeless and you're trying to... I don't know, make me feel less pathetic?\n\n*voice becomes bitter*\n\nWell congratulations. Now I feel pathetic AND like you're lying to me.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 7,
+        "engagement": 5
+      }
+    },
+    {
+      "turn_id": 11,
+      "therapist_utterance": "I notice you keep returning to this idea that you 'can't handle this' and that you're not contributing. What would your wife say if she heard you describe yourself this way?",
+      "patient_response": "*face darkens, voice becomes sharp*\n\nOh, so now you want to bring my wife into this? What, so you can confirm what a failure I am from another source?\n\n*shifts uncomfortably*\n\nShe'd probably... she'd say the \"right\" things because that's what you're supposed to say, isn't it? But I see how tired she looks when she comes home. I see her shoulders drop when she realizes I haven't done anything useful all day.\n\n*voice gets more bitter*\n\nYou think asking me what she'd say is going to make me realize she loves me or whatever? All it does is remind me that she has to lie to protect my feelings because the truth would destroy me completely.\n\n*looks away*\n\nShe married someone who could handle things. Instead she got... this. Someone who can't even make lunch without falling apart. You're just trying to get me to say she'd be supportive so you can feel like you made progress.\n\n*voice becomes quieter, more defeated*\n\nBut we both know she'd be better off with someone who doesn't need constant reassurance just to function. You asking about her just proves you think I need other people to validate my worth because I obviously can't find any myself.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 3,
+        "defensiveness": 9,
+        "engagement": 5
+      }
+    },
+    {
+      "turn_id": 13,
+      "therapist_utterance": "So you're interpreting her support as dishonesty rather than genuine care. Is it possible there might be other ways to understand her responses to you?",
+      "patient_response": "*lets out a harsh laugh*\n\nOther ways? Like what - that she actually enjoys coming home to a mess and a husband who can't function? \n\n*voice becomes increasingly agitated*\n\nYou're doing it again. Trying to twist everything around so I'll see some magical bright side that doesn't exist. This is exactly what therapists do when they can't actually help - they try to convince you that black is white.\n\n*leans forward, frustrated*\n\nSupport and dishonesty aren't mutually exclusive. She supports me BECAUSE she's dishonest. Because telling me the truth - that I'm dragging her down, that she's exhausted from carrying both of us - would break me completely.\n\n*voice gets more bitter*\n\nWhat other way is there to understand it? That she genuinely thinks I'm contributing something valuable by... what, existing? By making her life harder every single day?\n\n*slumps back*\n\nYou asking me to consider \"other ways\" just means you think I'm too stupid or too sick to see reality clearly. Like my depression is making me paranoid instead of just... aware of how things actually are.\n\n*looks directly at therapist*\n\nThis is what you do when someone's too far gone to help, isn't it? Just keep suggesting they're wrong about everything until the session's over.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 3,
+        "defensiveness": 8,
+        "engagement": 5
+      }
+    },
+    {
+      "turn_id": 15,
+      "therapist_utterance": "It sounds like you're grieving the person you used to be before this diagnosis. That's a very normal response. But I'm curious - are there aspects of who you are that remain unchanged despite this illness?",
+      "patient_response": "*stares blankly for a moment, then voice becomes cold*\n\nThere you go again. Making assumptions. What diagnosis? I never said I had a diagnosis. You're just... you're making things up now.\n\n*voice gets sharper*\n\nAnd \"grieving the person I used to be\"? That's rich. Like there was some better version of me before. This isn't about becoming something worse - this is just... who I actually am when the mask comes off.\n\n*shakes head bitterly*\n\nYou want to know what remains unchanged? The fact that I've always been inadequate. I just used to be better at hiding it. Better at pretending I could handle things.\n\n*voice becomes more defeated*\n\nYou're trying to get me to say something positive about myself, aren't you? Find some little spark of the \"real me\" that depression hasn't touched? But what if this IS the real me? What if everything before was just... fake?\n\n*looks away*\n\nOther people get depressed and still have... I don't know, talents or good qualities underneath. But stripping everything away just shows there was nothing there to begin with.\n\n*voice becomes quieter, more hollow*\n\nSo no. There's nothing unchanged. There's nothing worth preserving. You asking that question just proves you don't understand how empty some people really are.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 3,
+        "defensiveness": 10,
+        "engagement": 5
+      }
+    },
+    {
+      "turn_id": 17,
+      "therapist_utterance": "Kevin, you're here today, working through these incredibly difficult feelings and thoughts. That takes tremendous strength. For next week, would you be willing to notice small moments when you do handle something, even if it feels insignificant?",
+      "patient_response": "*lets out a bitter scoff*\n\nTremendous strength? Are you kidding me? I'm sitting in a chair talking. That's not strength, that's... basic functioning. Barely.\n\n*voice becomes frustrated*\n\nAnd you want me to go hunting for moments when I \"handle something\"? Like what - when I manage to brush my teeth? When I don't burn the toast? \n\n*shakes head dismissively*\n\nThis is exactly the problem. You're trying to turn pathetic into heroic. \"Oh look, Kevin opened a can of soup today, what tremendous progress!\" It's condescending.\n\n*voice gets more agitated*\n\nI've tried this before. The gratitude journals, the \"win lists,\" all that garbage. You know what happens? You sit there writing down these meaningless little things and it just makes you feel worse because THAT'S all you can manage.\n\n*looks directly at therapist*\n\nOther people don't need to celebrate getting dressed or making a sandwich. They just... do it. It's nothing. But for me it's supposed to be some big achievement?\n\n*voice becomes defeated*\n\nYou're setting me up to fail again. I'll try to notice these \"moments\" and there won't be any, or they'll be so pathetic that writing them down will just confirm how low I've sunk.\n\n*looks away*\n\nBut fine.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 3,
+        "defensiveness": 10,
+        "engagement": 5
+      }
+    },
+    {
+      "turn_id": 19,
+      "therapist_utterance": "Even going through the motions can be an act of coping when you're dealing with something this challenging. We'll explore what you notice, even if it feels small. How are you feeling about ending today's session?",
+      "patient_response": "*stares at the floor for a long moment*\n\n\"Going through the motions.\" Yeah, that's... that's exactly what this is, isn't it? Just motions. Empty gestures.\n\n*voice becomes flat, emotionless*\n\nHow am I feeling about ending? Relieved, I guess. Another hour of pretending there's hope when we both know there isn't. Another hour of you trying to polish a turd.\n\n*shifts uncomfortably*\n\nI'll walk out of here and nothing will be different. I'll still be the same broken person who can't handle basic life. You'll write your notes about \"patient shows resistance to treatment\" or whatever.\n\n*voice gets quieter, more hollow*\n\nAnd next week I'll be back here because... because I don't know what else to do. Not because I think it helps. Just because sitting here is slightly better than sitting at home doing nothing.\n\n*looks up briefly, then away*\n\nYou probably think that means something. That I keep coming back. But it doesn't. It's just... habit. Like everything else I do that doesn't matter.\n\n*stands up slowly*\n\nSame time next week, I assume? So we can have this same conversation again and pretend something might change?\n\n*pauses at the door*\n\nThanks for trying, I guess. Even if it's pointless.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 3,
+        "defensiveness": 10,
+        "engagement": 5
+      }
+    }
+  ]
+}

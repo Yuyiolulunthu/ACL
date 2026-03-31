@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Ian. I'm glad you decided to come in today. How are you feeling as we begin our session?",
+      "therapist_move": "opening check-in"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I guess I'm okay. My wife keeps saying I should talk to someone, so here I am. I don't really know what to say though. Everything feels kind of... heavy lately, you know?",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 6,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I should try to give her something to work with, but I don't want to seem too needy"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "That heaviness you're describing sounds quite burdensome. I notice you mentioned your wife encouraged you to come - what do you think she's been observing that prompted her suggestion?",
+      "therapist_move": "exploring external perspective"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "She says I've been different since Marcus moved to Portland last month. I mean, she's probably right - I've been staying in more, not really talking much at dinner. But it's not like I'm falling apart or anything. I just don't see the point in pretending everything's fine when it's not.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "At least I can admit something's wrong, but I don't want her to think I'm completely broken"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "Marcus seems to have been quite significant in your life. Tell me about your friendship with him and what his departure has meant for you.",
+      "therapist_move": "exploring significant relationship"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Marcus was... well, he was my best friend since college. We worked at the same company, hung out every weekend, our families were close. When he told me about the job offer, I tried to be supportive, but honestly? I felt like he was abandoning me. Now I just feel stupid for depending on someone so much.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I sound pathetic admitting how much I needed him"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "The word 'abandoning' is quite powerful. It sounds like Marcus's departure has stirred up some deep feelings about being left behind. Have you experienced similar feelings of abandonment before in your life?",
+      "therapist_move": "exploring patterns across relationships"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I don't know... maybe? My dad traveled a lot for work when I was growing up, and my mom was always stressed about money. I guess I learned early that people leave when things get tough. But that's just life, right? Everyone's got their own problems to deal with.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "I don't want to sound like I'm making excuses or blaming my parents"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You seem to minimize your own emotional needs, Ian. When you say 'that's just life,' I wonder if you're protecting yourself from feeling the full impact of these losses. What would happen if you allowed yourself to truly feel angry or sad about people leaving?",
+      "therapist_move": "exploring defense mechanisms"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "If I let myself get angry or sad every time someone disappoints me, I'd never stop crying. Besides, what's the point? Marcus didn't move away to hurt me - he did what was best for his family. Getting emotional about it just makes me look selfish and weak.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "She's trying to make me fall apart, but I can't afford to be that vulnerable"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "There's that word again - 'weak.' It seems like showing emotion feels dangerous to you, as if it might drive people away. I'm curious about how this belief developed. What messages did you receive growing up about expressing feelings?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "My parents were always stressed about money and work. The last thing they needed was me complaining about kid problems. My mom would always say 'Ian, we don't have time for drama right now.' So I learned to just... handle things myself. But look where that got me - married with two kids and falling apart because my friend moved away.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I'm proving their point - I really am just creating drama when people have real problems"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You learned early that your emotional needs were secondary to others' problems. That must have been a lonely way to grow up. Now, when Marcus leaves, it activates that same feeling - that your needs don't matter, that you're on your own again.",
+      "therapist_move": "empathic interpretation"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Maybe, but what am I supposed to do with that information? I can't change the past, and I can't make Marcus come back. I still have to go to work every day and pretend I'm fine. My clients don't care about my personal problems, and neither should I.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "This therapy stuff is just making me feel worse about things I can't control"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I notice how quickly you move to 'what's the point' when we touch on your pain. It's as if allowing yourself to feel might be too risky. What do you imagine would happen if you stopped pretending to be fine?",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "If I stop pretending to be fine? Well, my wife would worry more than she already does. My kids would pick up on it and get anxious. My work performance might slip, and then what? I'd lose my job and prove that I really am as unreliable as I feel. Sometimes pretending is all that keeps things together.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "See, she doesn't understand that I have responsibilities - I can't just fall apart"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You carry such a heavy burden, Ian - feeling responsible for everyone else's emotional well-being while denying your own. The fear that showing vulnerability would lead to catastrophic consequences seems to keep you trapped in this pattern of isolation.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I don't know if it's trapped or just... realistic? I mean, look at my parents - they both worked multiple jobs just to keep us afloat. They didn't have the luxury of processing their feelings. Maybe I'm just not the type of person who gets to have close friendships and emotional support. Maybe that's okay.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I'm probably just being dramatic - some people are meant to be alone"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "As we near the end of our session, I'm struck by how you've normalized emotional deprivation as if it's your fate. The little boy who learned not to have needs is still very much present in this room, still believing he doesn't deserve comfort.",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess that makes sense, but knowing it doesn't really change anything, does it? I still go home to a wife who's worried about me and kids who need their dad to be stable. Marcus is still gone, and I still have to figure out how to function without that friendship. Understanding why I feel this way doesn't make me feel less alone.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "She's probably right, but what's the point if nothing actually changes?"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "Change takes time, and right now it sounds like you're grieving not just Marcus's departure, but also the recognition of how long you've been carrying this burden alone. That's significant work you're doing, even if it doesn't feel like progress.",
+      "therapist_move": "validating the process"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I suppose. It's just hard to see this as progress when I feel worse than when I walked in here. Now I'm thinking about all the ways I've been alone, not just losing Marcus. But I guess my wife was right that I needed to talk to someone, even if I don't feel any better.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "At least I showed up and tried, even if it didn't help"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "Sometimes feeling worse initially is part of the process - you're no longer numbing yourself to the pain. I'd like to continue exploring these patterns of connection and loss with you. How does scheduling another session feel?",
+      "therapist_move": "planning next steps"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "Yeah, I'll come back. I mean, I'm here now, and my wife will ask how it went. I can't really say it helped, but I can't say it didn't either. Maybe if we keep talking, something will click. Or maybe this is just who I am, and I need to accept that.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "I'll keep trying, but I'm not convinced anything will really change"
+    }
+  ],
+  "persona_id": "P008",
+  "severity": "mild",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0298",
+  "method": "claude_generated"
+}

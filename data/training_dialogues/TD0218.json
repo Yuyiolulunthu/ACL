@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hi Sofia, thank you for coming in today. I know it can be difficult to take that first step. How are you feeling right now, being here?",
+      "therapist_move": "rapport building"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I guess. My husband made the appointment. I don't really know what I'm supposed to say or if this will even help anything.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "This feels like a waste of time but I promised him I'd try"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're here partly because your husband encouraged you, and you're feeling uncertain about whether therapy can be helpful. That's completely understandable - many people feel that way at the beginning. Can you tell me what's been going on that led to this appointment?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Everything's just falling apart with my family. My sister and I had this huge fight, and now my parents are involved, taking sides. I just feel like I ruin everything I touch. Maybe it would be better if I just stayed away from everyone.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "See, I'm already dumping my problems on a stranger"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds really painful, Sofia. Family conflicts can be especially difficult because these are the people closest to us. When you say you 'ruin everything you touch,' what evidence do you have for that belief?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Well, look at what happened. The fight started because I said something stupid at dinner, and now the whole family is divided. My kids are asking why we don't see Aunt Sarah anymore, and I don't know what to tell them.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I keep replaying that dinner over and over in my head"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're carrying a lot of responsibility for this family conflict. Help me understand - what exactly happened at that dinner? Sometimes when we're in pain, we can see ourselves as more responsible than we actually are.",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "My sister was talking about her new job promotion, and I made some comment about how lucky she was. She got really defensive and said I was always putting her down. But I wasn't trying to be mean - I genuinely think she's lucky. Everything just goes wrong when I open my mouth.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Even when I try to be supportive, I mess it up"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "So you intended to express that you thought she was fortunate, but she interpreted it as criticism. That sounds like a miscommunication rather than you deliberately trying to hurt her. What do you think might have contributed to that misunderstanding?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I don't know, maybe she's stressed about the new job. But that doesn't change the fact that I said the wrong thing. I should have just kept my mouth shut like I usually do. At least then I wouldn't have caused all this drama for everyone.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I always find a way to make things worse"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I'm hearing you blame yourself entirely for this situation. But relationships and communication involve two people. What would you tell a friend who came to you with this exact same story about a misunderstanding with their sister?",
+      "therapist_move": "perspective taking"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I'd probably tell them it wasn't their fault, that it was just a misunderstanding. But that's different - they're not me. I have a pattern of saying the wrong thing at the wrong time. My husband tries to tell me the same thing, but he doesn't really understand how cursed I am.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "Everyone tries to make me feel better but they don't see the real me"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You mention feeling 'cursed' - that's a pretty strong word. It sounds like you see yourself as fundamentally different or flawed compared to others. Can you help me understand what makes you believe you're cursed?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "It's just... things always go wrong around me. At work, I make mistakes that other people don't make. At home, I can't even have a normal conversation with my own family. Sometimes I think my kids and husband would be better off without me bringing them down all the time.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "Maybe if I wasn't here, everyone could just be happy"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "Sofia, I'm concerned when you say your family might be better off without you. Are you having thoughts of hurting yourself? And I want you to know that what you're describing - feeling like you make more mistakes than others - is very common in depression.",
+      "therapist_move": "safety assessment"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "No, I'm not going to hurt myself. I just... I feel so tired of disappointing everyone. Maybe I should just stop trying to connect with people. Keep my head down at work, be quiet at home. At least then I won't make things worse.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "If I just become invisible, maybe I'll stop hurting people"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I understand you want to protect others from what you see as your negative impact, but isolation often makes depression worse. What if we worked on some strategies to help you feel more confident in your interactions, rather than avoiding them altogether?",
+      "therapist_move": "behavioral activation"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I guess we could try, but I don't see how talking about it is going to change who I am fundamentally. I've been this way my whole life. Even if I learn some techniques, I'll probably just mess those up too.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I want to believe this could help, but nothing has worked before"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I hear your willingness to try, even though you're skeptical. That takes courage. For next week, would you be willing to keep track of one positive interaction you have each day, no matter how small? Sometimes we focus so much on what goes wrong that we miss what goes right.",
+      "therapist_move": "homework assignment"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I can try to write things down, but I honestly don't think there will be much to record. Most days I just try to get through without causing problems. But I'll do it if you think it might help somehow.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "I'll go through the motions but this probably won't change anything"
+    }
+  ],
+  "persona_id": "P031",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0218",
+  "method": "claude_generated"
+}

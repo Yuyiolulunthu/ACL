@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hi Raj, thank you for coming in today. I know it took some effort to make it here. How are you feeling right now, in this moment?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here. That's about all I can say.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "I don't want to be here but everyone keeps pushing me to come"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I can hear that just being here feels like a significant step for you. Can you tell me what's been going on that brought you to seek therapy at this time?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My fianc\u00e9e insisted. She thinks talking will fix everything. I failed the CPA exam again.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "She doesn't understand that some things can't be fixed"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds like a really difficult setback, failing an exam that's important to you. When you say your fianc\u00e9e thinks talking will fix everything, what's your sense of whether this might be helpful?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I don't know. Nothing else has worked so far.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Why would this be any different from all the other things that haven't helped"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "It sounds like you've tried other approaches before. Can you help me understand what's been happening since you got the exam results? How has this been affecting you day to day?",
+      "therapist_move": "behavioral assessment"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I can barely get out of bed. Work is a nightmare. I keep making mistakes there too now.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Even the job I've been doing for years is falling apart now"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "When you say you keep making mistakes at work, what kinds of thoughts go through your mind when that happens? What do you tell yourself?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "That I'm cursed. That nothing good lasts. Everyone else can handle their jobs fine.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "It's just the truth - some people are meant to fail"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "That's a really painful way to think about yourself - feeling cursed. Let's look at that thought 'everyone else can handle their jobs fine.' Is that something you've observed directly, or might there be evidence that challenges that belief?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I don't know... maybe. But they didn't fail the exam three times.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "They're trying to make me feel better but the facts are the facts"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "The exam failure is clearly very significant to you. When you think about failing it three times, what does that mean about you as a person in your mind?",
+      "therapist_move": "exploring core beliefs"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "That I'm not good enough. That I never will be.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Finally someone is hearing what I've been trying to tell everyone"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "That's such a heavy conclusion to carry - that you're not good enough and never will be. Has there ever been a time in your life when you accomplished something difficult or overcame a challenge?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Maybe when I was younger. But that was different.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Those things don't count anymore, they were too long ago"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I'm curious about what makes those past accomplishments feel different to you now. It sounds like there might be a pattern in how you're interpreting your experiences. What would it be like to consider that failing this exam, while painful, doesn't define your entire worth as a person?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I can't see it that way. Everything keeps going wrong.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "They want me to pretend things aren't as bad as they are"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I hear how stuck you feel in this painful cycle. For our next session, would you be willing to keep track of some of these thoughts when they come up? Just noticing them, not trying to change them yet - we could start there.",
+      "therapist_move": "homework assignment"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess I could try. But I don't think it'll change anything.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "At least they're not asking me to think positive thoughts or something impossible"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "That's completely understandable - you don't have to believe it will change anything right now. Just the willingness to notice is enough to start with. We'll take this one small step at a time. How does it feel to end our session here today?",
+      "therapist_move": "session closure"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Same as when I came in, I guess. Maybe a little tired.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "At least it's over and I can tell my fianc\u00e9e I went"
+    }
+  ],
+  "persona_id": "P048",
+  "severity": "severe",
+  "therapist_orientation": "cbt",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "D007",
+  "method": "claude_generated"
+}

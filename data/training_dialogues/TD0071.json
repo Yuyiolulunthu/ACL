@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Jerome. I'm glad you decided to come in today. How are you feeling right now, in this moment?",
+      "therapist_move": "opening assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I suppose that's something. Though I have to wonder if this is just another waste of time. I've been thinking about this appointment all week, going back and forth about whether I should even show up.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 8,
+        "engagement": 4
+      },
+      "internal_thought": "I shouldn't have come here, they can't really help me anyway"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear that you've been wrestling with some uncertainty about being here. That back-and-forth thinking sounds exhausting. What finally helped you decide to come in today?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My ex-wife keeps saying I need to 'get help' for the kids' sake. She probably thinks I'm falling apart, which I guess I am. Everyone else seems to handle life just fine, but here I am, a 43-year-old man who can't even manage his own problems.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "She's right, I am falling apart and everyone can see it"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're carrying a lot of pressure right now, both from your ex-wife's concerns and your own expectations of how you 'should' be handling things. Can you tell me more about what's been making life feel unmanageable lately?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Well, there's the diagnosis - chronic fatigue syndrome. The doctors say it's real, but part of me wonders if I'm just weak. I used to be able to work full days, take care of everything. Now I come home from the library completely drained, and the kids notice when they're with me.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe I'm just making excuses for being lazy"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "Chronic fatigue syndrome is a legitimate medical condition that affects your energy levels in very real ways. I'm noticing you seem to question whether it's 'real' or if you're just weak. What evidence do you have that supports each of these perspectives?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "The doctors ran tests, did bloodwork, ruled out other things. They say it's real. But then I see other people my age running marathons, working two jobs, and I think maybe I'm just not trying hard enough. Maybe if I pushed myself more, I wouldn't feel this tired all the time.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "I should be stronger than this, other people don't have these problems"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I'm hearing you compare yourself to others quite a bit. When you think about those comparisons, how does that affect your mood and energy? And what might it be like to consider that different people have different challenges, many of which aren't visible?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I suppose you're right that I don't know what other people are dealing with. But it's hard not to feel like I'm the only one struggling this much. When I'm with my kids on weekends, I want to be the dad who takes them hiking or to the park, but sometimes I can barely get through grocery shopping with them.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I'm letting my kids down, they deserve better than this"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "It's clear how much you love your children and want to be present for them. That love itself is valuable to them, regardless of whether you're hiking or grocery shopping. What do you think your kids actually value most about their time with you?",
+      "therapist_move": "reframing perspective"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "They say they like reading together, and we do that a lot since I work at the library. But I worry they're just being nice because they can see I'm tired. Kids are perceptive - they probably know something's wrong with me even if they don't say it.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "They're just trying to make me feel better, but they can see I'm broken"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "Let's examine that thought more closely. You mentioned they say they like reading together - what if we considered the possibility that they genuinely enjoy that time? What evidence do you have that they're 'just being nice' versus actually valuing those moments?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Well, they do get excited when I bring home new books for them. And my daughter asks me questions about stories even when we're not together. I guess... maybe I'm assuming the worst. But it's easier to believe they're just tolerating me than to hope they actually enjoy our time and risk being disappointed.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 4,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe I am being too negative, but I can't let myself believe things are okay"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "That's a really insightful observation about how it feels 'safer' to assume the worst than to risk disappointment. This sounds like a pattern that might show up in other areas of your life too. Where else do you notice yourself expecting the worst to protect against disappointment?",
+      "therapist_move": "identifying patterns"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Everywhere, really. At work, I assume my supervisor thinks I'm not pulling my weight because I'm not as energetic as I used to be. In relationships - well, there's a reason I'm divorced. I convinced myself my ex-wife was getting tired of me before she actually was, so I started pulling away first.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "I ruin everything by expecting the worst, but I can't seem to stop"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "It sounds like this pattern of expecting rejection and pulling away first has been costly for you. I wonder what it might be like to experiment with staying present in one small relationship or situation this week, even when that voice says to expect the worst?",
+      "therapist_move": "behavioral experiment"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "That sounds terrifying, honestly. What if I try to stay engaged and then get confirmation that people really don't want me around? At least when I pull away first, I have some control over the rejection. Though I suppose I'm just rejecting myself before anyone else can.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "I can't risk opening myself up to more hurt"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That fear makes complete sense - it would be terrifying to risk that kind of vulnerability. At the same time, you've identified that you're already experiencing rejection by rejecting yourself first. What would be a very small, low-risk way to test this pattern?",
+      "therapist_move": "collaborative problem-solving"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Maybe... I could try not immediately deflecting when my coworkers ask how I'm doing? I always just say 'fine' and change the subject. Though knowing me, I'll probably chicken out and go back to my usual routine. I've been doing this for so long, I'm not sure I remember how to be any different.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I want to try but I'll probably just fail like always"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "That sounds like a manageable first step - simply allowing a brief, honest response when someone asks how you're doing. Remember, patterns this entrenched take time to change, and even small steps count. How do you feel about trying this just once this week?",
+      "therapist_move": "encouragement and planning"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I suppose I could try it once. Though I'm already thinking about all the ways it could go wrong - what if they think I'm complaining, or what if they don't know what to say and it gets awkward? I guess that's exactly what we've been talking about though, isn't it? Me expecting the worst before anything even happens.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Even when I try to be hopeful, my mind goes straight to the problems"
+    }
+  ],
+  "persona_id": "P030",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0071",
+  "method": "claude_generated"
+}

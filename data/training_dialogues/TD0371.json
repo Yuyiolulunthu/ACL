@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Robert. Thank you for coming in today. I know this might not be easy, and I want you to know that this is your space to share whatever feels right for you. How are you feeling right now, being here?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here because my wife made me come. Don't really see the point.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 1
+      },
+      "internal_thought": "Another person trying to fix me when nothing can be fixed"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like this wasn't your choice to be here, and that can feel frustrating. I hear that you're skeptical about whether this will be helpful. That's completely understandable - you don't know me yet, and you might have doubts about the whole process.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Yeah, well... I already know this won't help. Nothing does.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "Why am I even bothering to talk? This is pointless"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That feeling of 'nothing helps' - that sounds like you've been carrying some real pain for a while. It must be exhausting to feel like you've tried things before and they haven't worked. What's that been like for you?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "It's been... it's just the same thing over and over. Wake up, go through the motions, go to bed.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Every day is exactly the same meaningless routine"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "Going through the motions... that sounds like you're feeling disconnected from the things that used to matter to you. Like you're just surviving each day rather than really living it. Is that how it feels?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I guess. The house is so quiet now. Used to be full of life when the kids were around.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Even mentioning them hurts - they're better off without me anyway"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "The quiet house... that must feel so different from what you were used to. It sounds like having the kids around brought energy and meaning to your days, and now there's this emptiness where that life used to be.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "They don't call much. Can't blame them really. Who wants to talk to someone like me?",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "I'm just a burden they're relieved to be away from"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I hear you saying 'someone like me' in a way that sounds really harsh and painful. It seems like you're carrying some beliefs about yourself that are causing you a lot of hurt. What does 'someone like me' mean to you?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Someone who's... empty. Broken. I can't even sleep anymore.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "She's going to see how pathetic I really am"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "Empty and broken... those are such heavy words to carry about yourself. And the sleeplessness on top of everything else - that must make each day even harder to get through. You're dealing with so much right now.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Three, maybe four hours a night if I'm lucky. Just lie there thinking about everything I've screwed up.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Every mistake, every failure, playing over and over"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "Those long, dark hours when your mind won't let you rest... going over and over the things you wish had been different. That sounds like such a lonely, painful place to be stuck in night after night.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "My wife tries to help but... I don't know why she bothers. I'm not worth the effort.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "She'd be better off without me dragging her down"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "It sounds like even when someone cares about you and tries to help, it's hard to believe you deserve that care. Like there's a voice inside telling you that you're not worth it. That must be so isolating, even when you're not alone.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Yeah, well... that's just how it is. Some people matter, some don't.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "I'm in the category that doesn't matter and never will be"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Robert, I want you to know that I see someone here who is carrying tremendous pain, and that pain matters. You matter. I know those might just be words right now, but I want you to hear them. We're going to need to stop for today, but I hope you'll consider coming back.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I'll think about it. Don't hold your breath though.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "She's just saying what she has to say - no one really believes that"
+    }
+  ],
+  "persona_id": "P032",
+  "severity": "severe",
+  "therapist_orientation": "person_centered",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0371",
+  "method": "claude_generated"
+}

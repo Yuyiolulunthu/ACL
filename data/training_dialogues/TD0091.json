@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, James. Thank you for coming in today. I know it can be difficult to take this step. How are you feeling right now, being here?",
+      "therapist_move": "establishing rapport"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I guess. My wife said I should come, so here I am. I'm not really sure what I'm supposed to say or if this will actually help anything.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "I'm only here because she made me come, but I doubt talking will fix anything"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like there's some ambivalence about being here - part of you willing to try, but another part that's skeptical. That's completely understandable. Can you tell me what's been happening that led to your wife suggesting therapy?",
+      "therapist_move": "exploring ambivalence"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "We've been having problems. Arguments, mostly about stupid things that somehow turn into big fights. I suppose it's my fault - I get defensive or shut down when she tries to talk to me. The kids are starting to notice, and that makes me feel terrible.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "Of course it's my fault - I ruin everything I touch"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "You mentioned feeling terrible about the kids noticing. It seems like you care deeply about protecting them, yet you're also blaming yourself for the family tensions. What does it feel like when these arguments happen?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "It feels like I'm trapped in my own head. Like I want to say the right thing, but nothing comes out right. Then I just get quiet because I know if I keep talking, I'll make it worse.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "At least someone is asking how it feels, but can they really understand this trapped feeling?"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "That trapped feeling sounds very isolating. You mentioned getting defensive or shutting down - I'm curious about what that pattern might remind you of. Have you experienced similar dynamics in other important relationships in your life?",
+      "therapist_move": "exploring patterns across relationships"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I suppose... I mean, my dad was never much of a talker either. When my mom would get upset with him, he'd just go to his workshop and stay there for hours. I always thought that was normal, but maybe I learned that's just what you do when conflict comes up.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe there is something to this pattern thing, but I doubt understanding it will actually change anything"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "So you learned early that when emotions run high, the safe thing to do is withdraw. That makes sense - it protected you then. But now it seems like this same protective mechanism might be creating distance in your marriage. What do you think about that connection?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I can see the logic in what you're saying, but knowing that doesn't make it easier to change. Even if I understand why I shut down, I still do it. It's like my brain just goes blank when she's upset, and I revert back to being that kid watching my dad disappear.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Understanding doesn't equal fixing - I'm probably just doomed to repeat the same mistakes"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "It's important that you can see this connection, even if changing it feels overwhelming right now. These patterns developed over decades - they won't shift overnight. What do you imagine your wife experiences when you withdraw during these conflicts?",
+      "therapist_move": "exploring perspective taking"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "She probably feels like I don't care, like I'm abandoning her when she needs me most. Which isn't true, but I can see how it would look that way. I do care, I just... I don't know how to show it when everything feels so intense and overwhelming.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 2,
+        "engagement": 7
+      },
+      "internal_thought": "I want to be there for her, but I always seem to fail when it matters most"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You can see how your withdrawal affects her, and you clearly do care deeply. The overwhelming feeling you describe - that's significant. What happens inside you right before you shut down? What are you protecting yourself from?",
+      "therapist_move": "examining defense mechanisms"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I guess I'm protecting myself from saying something stupid or hurtful that I can't take back. Or from her seeing how inadequate I really am. It's easier to be quiet than to prove that I'm not good enough for her and the kids.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "If I stay quiet, maybe she won't realize how much of a failure I am as a husband and father"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "So the withdrawal isn't just about avoiding conflict - it's about protecting against the deeper fear that you're not enough. That's a profound insight, James. Where do you think this belief about your inadequacy originated?",
+      "therapist_move": "exploring core beliefs origins"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Probably from growing up feeling like I could never measure up. My dad worked construction, very successful, and I ended up as a janitor. My mom always seemed disappointed that I didn't amount to more. Even now, when I look at other fathers, I feel like I'm playing catch-up.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I keep coming back to the same thoughts about not being good enough - it's like a broken record in my head"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Those early messages about worth being tied to achievement seem to have stayed with you. But I'm struck by something - you chose to come here today, you're engaging thoughtfully with difficult questions, and you clearly care about your family's wellbeing. What do you make of that?",
+      "therapist_move": "challenging negative self-perception"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I mean, I guess I'm trying, but trying doesn't always count for much, does it? I've been trying to be a better husband and father for years, and we still ended up here. Maybe some people just aren't cut out for this stuff.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Even when I try, it's never enough - maybe I'm just fundamentally flawed"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I notice how quickly you dismiss your efforts and return to this idea that you're fundamentally lacking. That's the same protective mechanism we've been discussing - pushing away anything that might challenge your negative self-view. What would it mean if you actually were enough?",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I don't know... it's hard to even imagine that. If I was enough, maybe I wouldn't have to work so hard to hide my flaws. But honestly, that feels like wishful thinking. The evidence of my life suggests otherwise.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "This is getting too uncomfortable - I'd rather not go down this path of false hope"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "The idea of being enough feels dangerous to consider, doesn't it? Like it might set you up for disappointment. As we wrap up today, I'm wondering what it's been like to talk about these patterns and connections we've explored.",
+      "therapist_move": "processing session experience"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "It's been... illuminating, I guess. I can see some things more clearly, but I'm not sure if seeing them changes anything. I still feel like the same person who will probably go home and shut down the next time my wife wants to talk about something difficult.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "Understanding myself better doesn't automatically make me better - I'm still stuck in the same patterns"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "Change is often a gradual process, and awareness is an important first step, even when it doesn't feel like enough. These patterns took decades to develop. I'd like to continue exploring this with you. How do you feel about scheduling another session?",
+      "therapist_move": "planning next steps"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I suppose it couldn't hurt to keep coming. My wife will be happy that I'm at least trying, even if I'm not optimistic about how much I can actually change. Maybe that's something, even if it's not much.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "I'll keep coming to make her happy, but I don't expect miracles - people like me don't really change"
+    }
+  ],
+  "persona_id": "P021",
+  "severity": "moderate",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0091",
+  "method": "claude_generated"
+}

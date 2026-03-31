@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Daniel, thank you for coming in today. I know this is our first session since your move. How are you feeling about being here, and what's been on your mind lately?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I guess I'm here because my girlfriend said I should be. Everything feels different since we moved, and I can barely sleep anymore. I don't really know if talking about it will help anything.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "She's probably going to ask a bunch of questions I don't want to answer"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like the move has stirred up some difficult feelings for you, and sleep has become a real struggle. I'm curious about your hesitation - what makes you doubt that talking might help?",
+      "therapist_move": "exploring resistance"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "I've tried talking before, you know? Nothing really changes. People say they want to help but then they get tired of dealing with me. The move was supposed to be a fresh start, but I feel worse than ever.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "Here I go again, complaining to another person who'll eventually give up"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "You've had experiences where people have gotten tired of you, and that's created an expectation that it will happen again. That must make it hard to open up. Tell me about this pattern you've noticed.",
+      "therapist_move": "identifying patterns"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "It's always the same. I start feeling overwhelmed, I need more support, and eventually people pull away. Maybe I'm just too much work. My photography used to help me process things, but even that feels pointless now.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "I'm probably boring her already with the same old problems"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You describe yourself as 'too much work' - that's a painful way to see yourself. I wonder if this belief about being burdensome has roots in earlier relationships. What comes to mind when you think about the first time you felt like too much for someone?",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "My parents were always stressed about money and work. When I'd get upset about school or friends, my mom would say 'I can't deal with this right now.' I learned pretty quickly to keep things to myself. But keeping everything inside just makes it worse, doesn't it?",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Why am I telling her this? It's not going to change anything"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "So you learned early that your emotional needs were inconvenient, that expressing distress meant being too much. It makes sense that you'd carry that fear into your adult relationships. How do you think this shows up with your girlfriend now?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I try not to burden her, but she keeps asking what's wrong. The move has been hard on both of us, but I feel like I'm failing at everything - finding work here, making friends, even basic stuff like sleeping. She's trying to be supportive, but I can see she's getting frustrated.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I'm probably going to lose her too if I keep this up"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You're anticipating that she'll get frustrated and pull away, just like your mother did. But I notice something - you said she keeps asking what's wrong. What do you make of the fact that she's still reaching out, even when you try to protect her from your struggles?",
+      "therapist_move": "examining defense mechanisms"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Maybe she's just being nice for now. Good things don't last for me - that's just how it is. Even when I had gallery shows back home, I'd focus on the one person who didn't seem interested instead of the ones who liked my work. I guess I'm doing the same thing with her support.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "She's probably going to point out how negative I'm being, like everyone else does"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You've developed a kind of protective pessimism - expecting disappointment so it won't catch you off guard. But I wonder if this defense mechanism also prevents you from fully receiving the support that is actually there. What would it mean to let yourself believe she genuinely cares?",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "That's terrifying, honestly. If I let myself believe she really cares and then she leaves, it would destroy me. At least this way I'm somewhat prepared for it. I know it sounds crazy, but the disappointment feels safer than hope.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 7
+      },
+      "internal_thought": "I can't believe I just admitted that out loud"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "That doesn't sound crazy at all - it sounds like a child's brilliant solution to an impossible situation. When hope led to disappointment over and over, you learned to protect yourself by not hoping. But I'm curious about what it costs you to live this way.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "It costs me everything, doesn't it? I can't enjoy anything good because I'm always waiting for it to end. I push people away before they can leave me. Even my photography - I used to love capturing beautiful moments, but now I just see them as temporary. What's the point of documenting something that won't last?",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I'm just proving how hopeless I really am"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You're describing a profound loneliness - being surrounded by beauty and love but unable to let yourself fully experience it. It strikes me that you're doing with me what you do with others - sharing your pain but then immediately telling yourself it's hopeless. Do you notice that happening right now?",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Yeah, I do that. I'm probably doing it right now, aren't I? Part of me wants to trust this process, but there's this voice saying you'll get tired of my problems too. Even sitting here, I'm thinking about how I'll mess this up somehow.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "Why can't I just let myself try without sabotaging it?"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That voice you're hearing - the one predicting I'll get tired of you - whose voice does it sound like? And what would it be like to consider that maybe, just maybe, this relationship could be different from those early experiences?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "It sounds like my mom, honestly. But even knowing that doesn't make it stop. I want to believe things could be different, but every time I've tried that before, I end up more disappointed than if I'd just stayed guarded. I don't know if I have the strength to keep hoping and failing.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "She's asking me to do something I don't think I'm capable of"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "The part of you that keeps hoping despite all the disappointments - that's actually a sign of incredible strength, not weakness. But I hear how exhausted you are from this pattern. We don't have to solve this today. What feels most important to focus on as we continue meeting?",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I guess I need to figure out how to sleep again. And maybe... maybe I need to stop assuming the worst about everyone, including you. But I don't really know how to do that. It's like asking me to speak a different language.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I sound so pathetic saying I don't know how to trust people"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "Learning a new language is exactly what it's like - it takes time, practice, and patience with yourself. The sleep issues and the trust issues are connected, I think. When we're constantly expecting threat, our bodies can't truly rest. Shall we plan to meet again next week?",
+      "therapist_move": "summarizing and planning"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "Yeah, okay. I'll try to come back. I can't promise I'll be any different next week, but I'll try to show up. That's about all I can commit to right now.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "At least she's not pushing me to feel better about everything"
+    }
+  ],
+  "persona_id": "P023",
+  "severity": "moderate",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0322",
+  "method": "claude_generated"
+}

@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Thomas, please come in and make yourself comfortable. I know this is our first session since your move here. How are you feeling about being here today?",
+      "therapist_move": "opening rapport building"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I guess. My ex-wife thought it would be good for me to find someone new since I moved. Not sure what I'm supposed to say.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "Another therapist to start over with. This feels pointless."
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like there's some uncertainty about what this process might offer you. Starting over with someone new can feel daunting. Can you tell me a bit about what led to this move?",
+      "therapist_move": "empathic reflection and exploration"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Work transfer. Had to take it or lose my job. So now I'm in a city where I don't know anyone, kids are back with their mom most of the time. It's just... everything's different and I don't handle change well.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 4
+      },
+      "internal_thought": "At least this one seems to actually listen."
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That's a significant transition - new job demands, geographic isolation, and less frequent contact with your children. I'm curious about your comment that you don't handle change well. What does that experience feel like for you?",
+      "therapist_move": "exploring patterns and internal experience"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Like everything's falling apart again. Same pattern - something changes and I just... shut down. Can't think straight, can't sleep. And then I start messing up at work because I'm so scattered. Here we go again, right?",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "I'm already explaining the cycle. They'll see how broken I am."
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You describe this as 'again' - a familiar pattern. It sounds like you've experienced this cycle before. I wonder what your earliest memories are of feeling this way when things changed in your life?",
+      "therapist_move": "exploring childhood patterns and history"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "My parents divorced when I was twelve. Dad just... left. One day he was there, next day he wasn't. Mom kept saying it wasn't my fault, but kids don't just believe that. I figured if I was worth staying for, he would have stayed.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Why am I telling them this? This is exactly what happened with Sarah too."
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "A twelve-year-old mind trying to make sense of such a profound loss and abandonment. That conclusion - that your worth determined whether he stayed - that's a heavy burden for a child to carry. How do you think that belief has shaped your relationships since then?",
+      "therapist_move": "connecting past to present relationship patterns"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Well, my marriage ended too, didn't it? Sarah said I was too distant, too hard to reach. Maybe she was right. I mean, if you expect people to leave, you don't get too attached. Safer that way, but apparently not great for marriages.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "I'm doing it again - pushing people away. Even here."
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You're describing a protective mechanism - keeping distance to avoid the pain of abandonment. Yet you also recognize it contributed to the end of your marriage. That's quite an insight. What's it like to find yourself in that impossible position?",
+      "therapist_move": "exploring defense mechanisms and their costs"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Exhausting. And lonely. But what's the alternative? Get close to people and wait for them to figure out I'm not worth the effort? At least this way I have some control over when it ends. Even if it always ends the same way.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "I sound pathetic. They probably see right through this whole routine."
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "There's something powerful happening here. You're describing a pattern where your attempts to protect yourself from abandonment actually create the very abandonment you fear. I wonder if you might be experiencing some of these same dynamics with me, here in this room?",
+      "therapist_move": "interpreting transference patterns"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "You mean like waiting for you to get tired of hearing about my problems? Yeah, probably. I keep thinking this is a waste of your time. You probably have patients with real problems, not someone who just can't handle basic life changes.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "There it is. I'm already devaluing myself to them."
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "Notice what just happened. You moved from recognizing the pattern to immediately demonstrating it - questioning your worthiness of my time and attention. What do you imagine would happen if you allowed yourself to believe that your struggles matter, that you deserve care?",
+      "therapist_move": "real-time interpretation of defense mechanisms"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I don't know. Maybe nothing would change and I'd just be disappointed again. Or maybe things would get better for a while and then crash harder when reality sets in. Either way feels risky.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "They're trying to get me to hope again. I can't afford that."
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Risk and disappointment - these seem to be central concerns for you. Your father's leaving created an early template that hope leads to devastating loss. What would it mean to consider that your adult relationships don't have to follow that same script?",
+      "therapist_move": "challenging core beliefs through insight"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I want to believe that, but... look at the evidence. Dad left. Sarah left. Now I'm alone in a new city talking to a stranger about why I can't keep people in my life. The pattern seems pretty clear to me.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "They can offer all the insights they want, but facts are facts."
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "The evidence feels overwhelming to you right now, and that makes sense given your experiences. As we work together, I'm curious about exploring what it might look like to examine that evidence with fresh eyes. What are your thoughts about continuing this exploration in our next session?",
+      "therapist_move": "therapeutic frame and future planning"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I suppose I should keep coming. Not like I have much else to do here anyway. Though I'm not sure how much more there is to dig into. This is pretty much who I am at this point.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "At least they listened. Maybe I can try this again next week."
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I hear both a willingness to continue and a belief that you're somehow fixed in this pattern. That tension itself might be worth exploring. Before we end today, how are you feeling about what we've discussed?",
+      "therapist_move": "processing session content and feelings"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Drained, honestly. It's hard talking about this stuff. Part of me feels like maybe there's something here worth looking at, but mostly I just feel tired. Like I've been carrying this around for so long I don't know who I'd be without it.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "They got me to open up more than I expected. Not sure if that's good or bad."
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "That exhaustion makes complete sense - you've been carrying these protective patterns for over thirty years. The question of who you might be without them is profound. Let's plan to meet again next week at the same time, and we can continue exploring these themes at whatever pace feels manageable for you.",
+      "therapist_move": "normalizing and scheduling"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "Alright. Same time next week. I can't promise I'll have any great revelations between now and then, but I'll be here. That's about all I can commit to right now.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "One session down. Still feel just as stuck, but maybe that's okay for now."
+    }
+  ],
+  "persona_id": "P009",
+  "severity": "moderate",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0174",
+  "method": "claude_generated"
+}

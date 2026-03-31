@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hi Wei, thank you for coming in today. I know it's not always easy to take that first step. How are you feeling right now, being here?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know. Tired.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 9,
+        "engagement": 3
+      },
+      "internal_thought": "This feels pointless already"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "Tired... that sounds like it's been weighing on you for a while. Sometimes when we're carrying a lot, everything can feel exhausting. What's been on your mind lately?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Nothing important. Just... everything's falling apart.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 4
+      },
+      "internal_thought": "Why would they care about my problems"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're experiencing a lot of things crumbling around you right now. That must feel overwhelming. Can you help me understand what 'everything falling apart' looks like for you?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Lost my job months ago. My friend moved across the country. I can barely take care of my kid.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "I shouldn't be telling them this, they'll just judge me"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "That's a lot of significant losses happening close together - your job, your friend moving away, and then feeling like you're struggling as a parent on top of all that. It makes complete sense that you'd feel exhausted.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Yeah, well, that's what happens when you're useless.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 8,
+        "engagement": 4
+      },
+      "internal_thought": "They're just being polite, they know I'm a failure"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I hear you describing yourself as useless, and I can feel how much pain is behind those words. When you look at everything that's happened - losing your job, your friend moving - how much of that feels like it was really about you being useless?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "All of it. Good things don't stick around for me.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "They're trying to make me feel better but they don't understand"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "It sounds like you've come to believe that good things just aren't meant to last for you. That must feel so hopeless, like no matter what you do, loss is inevitable.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "That's just how it is. I don't know why I'm even here talking about it.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "This is a waste of both our time"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "Part of you is questioning why you're here, and yet another part of you showed up today. Even feeling as exhausted and hopeless as you do, something brought you through that door.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "My kid's caseworker said I should come. Didn't really have a choice.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 9,
+        "engagement": 3
+      },
+      "internal_thought": "Now they know I'm such a mess that social services is involved"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "So you're here because someone else thought it might help, not necessarily because you wanted to be. That can make it feel even harder to open up. How is it for you, having to be here when you didn't choose it yourself?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Like everything else in my life - not up to me.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "I can't even control my own decisions anymore"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're feeling powerless, like important decisions about your life are being made by other people. That sense of having no control... that must be incredibly difficult to live with.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I keep thinking about when Jake left. He said he'd stay in touch but... people always say that.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "I can't stop replaying that conversation over and over"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Jake's leaving is still very present for you. It sounds like his promise to stay in touch felt important, but now you're doubting whether he meant it. Tell me about what Jake meant to you.",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "He was... the only person who actually got me. Now he's gone and I'm just... alone with all this.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I shouldn't have let myself depend on someone like that"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "Losing someone who truly understood you... that's not just losing a friend, that's losing a part of yourself that felt seen and accepted. No wonder you feel so alone right now.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Yeah, well. Should've known better than to count on anyone.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "This is exactly why I don't let people get close"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "I can see how much hurt is underneath those words. We're coming near the end of our time today. I wonder how it's been for you, sharing some of these feelings that you've been carrying alone.",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I don't know. Same as always, I guess.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "Nothing changes, talking doesn't fix anything"
+    }
+  ],
+  "persona_id": "P047",
+  "severity": "severe",
+  "therapist_orientation": "person_centered",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0422",
+  "method": "claude_generated"
+}

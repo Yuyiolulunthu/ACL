@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Robert. Thank you for coming in today. I know this might feel difficult, but I'm wondering how you've been feeling since we last spoke about starting therapy.",
+      "therapist_move": "opening exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Fine. Same as always.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 1
+      },
+      "internal_thought": "Here we go with the fake concern again"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I notice there seems to be some reluctance in your voice. That's completely understandable - sitting here can feel vulnerable. Can you tell me what 'fine' means for you right now?",
+      "therapist_move": "exploring resistance"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "It means I'm here because my wife made the appointment. This isn't going to change anything.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "They always want more than I can give"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're feeling pushed into this, and perhaps skeptical about whether talking can help. That feeling of being forced into something - does that remind you of other times in your life?",
+      "therapist_move": "connecting to patterns"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Everything's always been forced. What's the point in talking about it?",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "Same old pattern - nobody really cares what I want"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "That sense of things always being forced on you - that sounds like it goes way back. I'm curious about your early experiences with having your voice heard, or not heard. What was it like growing up in your family?",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "My parents did their best. I was just... difficult.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Even as a kid I was the problem"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You describe yourself as 'difficult' - that's quite a harsh judgment for a child. I wonder if that's how you learned to see yourself, or if that's how others saw you. What made you feel you were difficult?",
+      "therapist_move": "examining self-concept formation"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I cried too much. Asked for too much attention.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "I was always too needy, too much"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "So as a child, your natural needs for comfort and attention felt like 'too much.' That must have been confusing and painful. How did you learn to manage those feelings of being too much?",
+      "therapist_move": "exploring defense mechanisms"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Stopped asking. Kept quiet.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "Easier to just shut up than deal with disappointment"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You learned to protect yourself by becoming quiet, by not asking. And now, decades later, you're here because your wife asked you to come. I'm wondering if there's a connection between that little boy who stopped asking and the man who feels forced into things today.",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Maybe. Doesn't matter now though.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "Why dig up old pain when nothing changes anyway"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You say it doesn't matter, but I notice you seem to shut down when we get close to that pain. That protective response - the shutting down - it served you well as a child. But I wonder what it costs you now in your relationships.",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "My wife... she deserves better than this.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "She's stuck with someone who can't even function properly"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "There's pain in your voice when you talk about your wife. You believe she deserves better - but what if that's the same voice that told that little boy he was 'too much'? What if your wife sees something in you that you can't see in yourself?",
+      "therapist_move": "challenging negative self-perception"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "She's just... stubborn. Stays out of habit.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Nobody could actually want to be with me"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "So even when someone chooses to stay with you, to care about you enough to encourage therapy, you tell yourself it's just habit or stubbornness. That's a very lonely way to live, Robert - unable to let in love even when it's offered.",
+      "therapist_move": "empathic interpretation"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "This is pointless. I already know what's wrong with me.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 1
+      },
+      "internal_thought": "They're just going to tell me things I already know"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "Your resistance right now - pushing me away when I get too close to something real - this might be exactly what happens in your other relationships. But you came back today, Robert. Part of you is still here, still trying. That matters.",
+      "therapist_move": "working with transference"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I'm only here because I promised her.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "Even this promise feels like another burden"
+    }
+  ],
+  "persona_id": "P032",
+  "severity": "severe",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0400",
+  "method": "claude_generated"
+}

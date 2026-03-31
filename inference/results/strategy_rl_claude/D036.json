@@ -1,0 +1,139 @@
+{
+  "method": "strategy_rl",
+  "generator": "claude",
+  "dialogue_id": "D036",
+  "persona_id": "P042",
+  "severity": "severe",
+  "turns": [
+    {
+      "turn_id": 1,
+      "therapist_utterance": "Good morning, Ahmed. I'm glad you made it in today. How are you feeling as we begin our session?",
+      "patient_response": "*shifts slightly in chair, glancing up briefly before looking down again*\n\nMorning... I'm here, I guess. That's something, right? \n\n*fidgets with sleeves*\n\nI don't know... I keep thinking maybe I should try to engage more in these sessions. My sister mentioned something about how I never really open up to anyone anymore. But honestly? *sighs heavily* I'm not sure what good it would do. I mean, talking about things hasn't really changed anything so far.\n\n*pauses, voice quieter*\n\nBut I suppose... maybe I could try saying more than just \"I'm fine\" today. Even though I doubt it'll make a difference. Nothing I do ever seems to matter much anyway.\n\n*looks up uncertainly*\n\nIs that... is that what I'm supposed to do here? I'm never really sure what you want from me.",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 3,
+      "therapist_utterance": "I notice you sound quite low today. Can you tell me what's been going on for you since our last session?",
+      "patient_response": "*rubs forehead with palm, looking tired*\n\nSince last week... *long pause* I don't know, it's all kind of a blur. Days just blend together, you know?\n\n*voice barely above a whisper*\n\nI called in sick to work twice. Just... couldn't get out of bed. My supervisor left this voicemail asking if everything was okay, and I kept meaning to call back but... *trails off* What would I even say? That I'm falling apart over nothing?\n\n*picks at a loose thread on clothing*\n\nMy mom called too. I let it go to voicemail. She sounded worried, said she hadn't heard from me. But if I pick up, I'll just drag her down with my problems. She has enough to worry about.\n\n*glances up briefly*\n\nI keep thinking maybe I should try to... I don't know, do something different. Take a walk or read something other than the same three pages I've been staring at for weeks. But what's the point? *voice gets smaller* It's not going to fix anything. I'll still be the same broken person tomorrow.\n\n*looks at you with slight desperation*\n\nI'm here though. That has to count for something, right? Even if I don't think it'll help?",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 5,
+      "therapist_utterance": "That sounds exhausting - feeling stuck in that cycle. I'm wondering about your relationship with Sarah. How have things been between you two lately?",
+      "patient_response": "*body tenses slightly, looks away toward the window*\n\nSarah? Oh... *fidgets with hands* \n\n*long pause, then speaks quickly*\n\nShe's fine. We're... we're fine. I mean, she's busy with her new job and everything. We don't really talk as much as we used to but that's normal, right? People get busy.\n\n*shifts uncomfortably in chair*\n\nActually, you know what's been bothering me more? The library's changing their computer system and I can't figure it out. All the other staff picked it up so quickly and I'm just... *shakes head* I'm falling behind on everything. Even simple tasks that I used to be good at.\n\n*glances at clock on wall*\n\nMaybe we should focus on that instead? The work stuff, I mean. That feels more... manageable to talk about. Sarah doesn't really need to be dragged into my mess anyway. She's got her own life.\n\n*voice gets quieter*\n\nSome things are just better left alone, don't you think?",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 7,
+      "therapist_utterance": "You say she deserves better - that suggests you see yourself as somehow inadequate or harmful to her. I'm curious about where this belief about yourself comes from.",
+      "patient_response": "*stiffens, eyes darting away*\n\nI... I didn't say that exactly... \n\n*long uncomfortable pause, fidgeting with sleeve*\n\nLook, I just think... *voice gets defensive* Why do we have to analyze everything? Can't some things just be what they are? \n\n*shifts in chair, looking increasingly uncomfortable*\n\nMaybe we could talk about something else today? Like... like the medication adjustment you mentioned last week? Or those breathing exercises? I've actually been trying to remember to do those.\n\n*wraps arms around self slightly*\n\nI just don't see how picking apart every relationship is going to help anything. Some thoughts are better left... you know... buried. That's how normal people function, right? They don't dissect every feeling.\n\n*glances toward the door briefly*\n\nBesides, I'm probably just overthinking things anyway. I always do that. Make everything more complicated than it needs to be.\n\n*voice gets smaller*\n\nCan we just... focus on the practical stuff today? Please?",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 9,
+      "therapist_utterance": "Your father's death was a profound loss, Ahmed. I wonder if there's something about how you experienced that loss that connects to these feelings about not being good enough for Sarah.",
+      "patient_response": "*freezes completely, face goes pale*\n\nI... no, we're not... *voice shakes slightly*\n\n*looks down at hands, gripping them tightly*\n\nThat's not... why would you bring that up? That was three years ago. I've dealt with it. I'm fine with it.\n\n*voice getting strained*\n\nHe had a heart attack. People have heart attacks. It happens. There's nothing to... to analyze about it.\n\n*shifts uncomfortably, avoiding eye contact*\n\nLook, if we're going to keep pushing into things I don't want to talk about, maybe I should just... *gestures vaguely toward door*\n\n*long pause, voice becomes very quiet*\n\nSome things don't need to be connected to everything else. Sometimes bad things just happen and you move on. That's what adults do.\n\n*finally looks up briefly, eyes glistening*\n\nI really think we should talk about something else today. The work stuff, or... or those coping strategies you mentioned. Something helpful.\n\n*voice barely audible*\n\nPlease.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 11,
+      "therapist_utterance": "It sounds like you carry a lot of guilt about your father's illness. Tell me more about what you mean by not being able to help him.",
+      "patient_response": "*face crumbles slightly, then hardens*\n\nI... I never said... *voice breaks*\n\n*long silence, staring at floor*\n\n*finally speaks, voice hollow*\n\nYou want to know? Fine. I was supposed to visit that weekend. I had plans to drive up and see him, help him with some yard work he'd been putting off. But I... I canceled. Said I had too much work to catch up on at the library.\n\n*voice gets smaller*\n\nThat was a lie. I just didn't want to deal with him asking about my life, about why I wasn't dating anyone, why I looked so tired all the time. I didn't want him to see what a mess I was becoming.\n\n*wraps arms tighter around self*\n\nSo instead I stayed home and did nothing. Watched Netflix and felt sorry for myself. And he... *voice breaks* he was alone when it happened. In his backyard, trying to move that heavy planter by himself.\n\n*looks up with hollow eyes*\n\nThe neighbor found him the next morning. If I had been there... maybe I could have called 911 faster. Maybe he'd still be alive.\n\n*voice becomes a whisper*\n\nSo yeah, I couldn't help him. I was too selfish and broken to even show up. That's who I am. That's who Sarah's stuck with.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 13,
+      "therapist_utterance": "That word 'useless' - it's quite harsh. I'm wondering if this is how you've felt about yourself for a long time, perhaps even before your father became ill.",
+      "patient_response": "*entire body seems to deflate*\n\n*stares at hands for a very long time*\n\n*voice comes out flat, defeated*\n\nYou really want to dig into this, don't you? \n\n*bitter laugh*\n\nUseless... yeah. Yeah, that's... that's probably the right word. I mean, what have I ever actually accomplished? What have I ever done that mattered?\n\n*voice getting quieter*\n\nEven as a kid, I was just... there. Never the smart one, never the athletic one. Just sort of... taking up space. My dad would try to teach me things - how to fix the car, how to use tools - and I'd just mess it up. Every time.\n\n*shakes head slowly*\n\nHe'd get this look, you know? Not angry, just... disappointed. Like he was wondering how he ended up with such a pathetic excuse for a son.\n\n*voice becomes almost a whisper*\n\nI couldn't even do basic things right. Still can't. I work at a library - literally the easiest job in the world - and I can barely handle that. Sarah tries to be supportive but I can see it in her eyes sometimes. That same look.\n\n*looks up briefly, eyes hollow*\n\nSome people are just broken, aren't they? Some people are just... less than everyone else. That's just how it is.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 15,
+      "therapist_utterance": "I notice when we get close to examining these feelings, you pull back. It's like there's a part of you that protects against looking too closely at the pain.",
+      "patient_response": "*tenses up immediately, jaw clenching*\n\n*looks away sharply*\n\nProtect... *scoffs quietly* Right. Because that's what I do, protect myself. \n\n*voice gets edgy*\n\nYou know what? Maybe I pull back because this isn't helping. We've been doing this for months and I still feel like garbage every day. I still can't sleep, I still disappoint everyone around me, I still can't function like a normal person.\n\n*shifts restlessly in chair*\n\nWhat's the point of \"examining\" anything if it just makes me feel worse? At least when I don't think about it, I can pretend to be okay for a few hours.\n\n*voice becomes bitter*\n\nAnd honestly? I've heard this before. From other therapists, from self-help books, from well-meaning friends. \"Face your feelings, process your trauma, examine your patterns...\" It's all the same recycled advice.\n\n*looks directly at therapist for first time, eyes hard*\n\nNothing changes. I'm still the same broken person I was six months ago, just with more vocabulary to describe how broken I am.\n\n*voice drops*\n\nSo yeah, maybe I pull back. Maybe that's the only thing that keeps me from falling completely apart. Some protection is better than none.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 17,
+      "therapist_utterance": "You're right - talking won't bring him back. But perhaps it might help you understand why you're so convinced you're destined to disappoint everyone you care about, including Sarah.",
+      "patient_response": "*goes completely still, eyes widening slightly*\n\n*voice becomes very quiet, almost defensive*\n\nDon't... don't bring Sarah into this.\n\n*long pause, fidgeting with sleeve*\n\n*voice gets strained*\n\nYou think I don't know what I'm doing to her? You think I don't see how she looks at me sometimes? Like she's waiting for me to snap out of it, to just... be normal again?\n\n*shakes head slowly*\n\nShe deserves someone who doesn't drain the life out of every room they walk into. Someone who doesn't make her worry constantly, who doesn't make her feel like she has to walk on eggshells.\n\n*voice cracks slightly*\n\nI keep waiting for her to realize what everyone else eventually figures out - that I'm not worth the effort. That loving me is just... exhausting.\n\n*looks up with haunted eyes*\n\nMy dad spent years trying to make something decent out of me and look how that ended. Sarah's been trying for three years and I'm still the same mess. How long before she gets tired too?\n\n*voice becomes a whisper*\n\nAt least when my dad died, he didn't have to be disappointed in me anymore. Sarah... she's still stuck watching me fail at being a person every single day.\n\n*wraps arms around self*\n\nMaybe some people are just meant to be alone.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 1
+      }
+    },
+    {
+      "turn_id": 19,
+      "therapist_utterance": "We're going to need to stop for today, but I want you to know that this belief you have - that you inevitably disappoint people - this is something we can continue to explore. There's more to understand here.",
+      "patient_response": "*lets out a long, shaky breath*\n\n*voice flat and tired*\n\nYeah, sure. More to explore.\n\n*stands up slowly, movements heavy*\n\n*pauses at the door, not turning around*\n\nYou know what the funny thing is? You keep saying we can \"understand\" this, like understanding is going to magically fix anything. Like if I just dig deep enough, I'll suddenly realize I'm not actually a disappointment.\n\n*voice gets quieter*\n\nBut understanding doesn't change facts. It doesn't bring my dad back. It doesn't make me someone Sarah should stay with.\n\n*turns slightly, eyes hollow*\n\nI'll see you next week. Same time, same broken person, same pointless conversations about feelings that don't matter.\n\n*grips door handle*\n\nAnd we'll both pretend like talking about it is helping, even though nothing ever actually changes.\n\n*voice drops to almost a whisper*\n\nAt least you get paid to listen to this garbage. Sarah does it for free.\n\n*walks out without waiting for a response*",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 9,
+        "engagement": 1
+      }
+    }
+  ]
+}

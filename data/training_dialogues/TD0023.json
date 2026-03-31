@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Nadia, thank you for coming in today. I know this isn't easy. How are you feeling right now, being here?",
+      "therapist_move": "establishing rapport"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here. That's about it.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 1
+      },
+      "internal_thought": "This feels pointless already"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I can sense how difficult it is for you to be present right now. Sometimes just showing up takes enormous strength. Can you tell me what brought you to seek therapy at this time?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My sister made me come. Said I wasn't... handling things well.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "Even she thinks I'm falling apart"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like your sister is concerned about you. What do you think she's noticing that worries her?",
+      "therapist_move": "exploring external perspectives"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I don't know. Maybe because I can barely get out of bed anymore.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Why did I admit that"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "That sounds incredibly exhausting - that basic daily activities feel overwhelming. When did you first notice this shift in your energy and motivation?",
+      "therapist_move": "exploring timeline"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "After I failed my certification exam. Everything just... stopped mattering.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "That exam destroyed everything"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "That exam failure seems to have triggered something profound for you. I'm wondering if this pattern of shutting down when faced with disappointment feels familiar from earlier times in your life?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I guess. I've always been... disappointing.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Story of my life"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "That word 'disappointing' carries such weight. Who first taught you that you were disappointing? What early relationships come to mind?",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "My parents. Nothing was ever good enough.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "Here we go with the childhood stuff"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "It sounds like you learned very early that your worth was tied to your performance, and when you couldn't meet those impossible standards, you internalized that you were the problem. I wonder if that's playing out now with your recent separation as well?",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "He left because I'm impossible to live with. That's what he said.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "He was right though"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You're taking his words as absolute truth about who you are. But I'm noticing how quickly you shut down when we get close to your pain - perhaps the same way you shut down with him when things got difficult?",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "What's the point of staying open? People leave anyway.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 9,
+        "engagement": 2
+      },
+      "internal_thought": "They always do"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That's a protective strategy that makes complete sense - if you expect people to leave, you can't be surprised or hurt when they do. But I wonder what it costs you to live behind that wall?",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Everything. But it's safer than hoping.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "At least I can't be disappointed"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "You've built this fortress to protect yourself from the devastating disappointment you felt as a child, and again with your marriage and the exam. The cost is that you're also protected from any possibility of connection or success.",
+      "therapist_move": "identifying patterns across relationships"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "So what am I supposed to do? Just... trust people again?",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "That sounds terrifying"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "Not yet. First we need to understand how deep these patterns go, and why your psyche chose this particular way of protecting you. This work takes time, and right now you're barely surviving. Let's meet again next week and continue exploring this.",
+      "therapist_move": "planning next steps"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I guess. If I can make it that long.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "Another week of this emptiness"
+    }
+  ],
+  "persona_id": "P020",
+  "severity": "severe",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0023",
+  "method": "claude_generated"
+}

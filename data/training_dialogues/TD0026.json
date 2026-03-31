@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Thomas, thank you for coming in today. I know this is our first session since your move to the city. How have you been settling in?",
+      "therapist_move": "establishing rapport"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "It's been rough. Everything feels different and I don't know anyone here. I keep thinking this was a mistake, moving away from what little stability I had left.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "Another new person I'll have to explain everything to"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "The move sounds like it's stirred up some difficult feelings for you. You mentioned stability - what did that look like before, and what feels most unstable now?",
+      "therapist_move": "exploring current experience"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "I had my routine, my ex-wife and kids were nearby. Now I see them every other weekend if I'm lucky. I mess up the schedule, forget things. Just proving again that I can't handle being a proper father.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 4
+      },
+      "internal_thought": "I'm failing at the one thing that matters most"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "I hear a lot of self-criticism in how you're describing these challenges with the custody arrangements. This pattern of being hard on yourself - does it feel familiar from other times in your life?",
+      "therapist_move": "identifying patterns"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Yeah, I guess. Same thing happened with my marriage. I'd mess something up, she'd get frustrated, and I'd just shut down. Then she'd get more frustrated. It's like I'm programmed to ruin everything good.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Here I go again, the same destructive pattern"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "This cycle you're describing - messing up, your ex-wife's frustration, your shutting down - it sounds like it became a painful dance between you two. What do you think you were protecting yourself from when you would shut down?",
+      "therapist_move": "exploring defense mechanisms"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I don't know, maybe from hearing how disappointed she was again? But then shutting down just made it worse. Now I do the same thing at work, with my kids. It's like I can't stop myself.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Maybe there's something to what they're saying, but it doesn't change anything"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You're recognizing something important - this protective shutting down that once helped you avoid immediate pain, but now seems to create distance in your most valued relationships. Where do you think you first learned that withdrawing was safer than staying present?",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "My dad, probably. He'd explode over the smallest things. I learned to just disappear, go to my room, wait it out. But that was different - he was actually dangerous.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "I don't want to think about him right now"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "So withdrawing protected you from real danger then. That little boy learned a survival strategy that made perfect sense. But now you're finding that same strategy in relationships where you're not in danger - with your ex-wife, your children. What's it like to recognize that connection?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "It makes sense I guess, but knowing it doesn't fix it. I still freeze up when my kids seem upset with me. I still assume everyone's going to leave eventually anyway.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Understanding doesn't magically make me better"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You're right that insight alone doesn't automatically change these deeply rooted patterns. But I'm curious about this assumption that everyone will leave. When you freeze up with your kids, what's happening inside? What are you most afraid they're thinking or feeling?",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "That they're disappointed in me like their mom was. That I'm not the dad they deserve. Sometimes I catch them looking at me like they're waiting for me to say something, and I just... can't.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I'm failing them just like I failed their mother"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "In those moments when they're looking at you, waiting, and you can't speak - it sounds like you're experiencing them the way you might have experienced your father. Unpredictable, potentially critical. But these are your children who love you. What would it be like to consider that their waiting might come from wanting connection, not judgment?",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Maybe, but what if I say the wrong thing? What if I mess it up like I always do? It's easier to just stay quiet and not risk making things worse.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Why risk it when I know I'll just disappoint them"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That protection makes sense, Thomas. But I wonder if staying quiet is actually making things worse in a different way - creating the very distance you're afraid of. What would your children say about having an imperfect father who tries versus one who withdraws to avoid mistakes?",
+      "therapist_move": "challenging defense mechanisms"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I know what you're getting at, but they're better off with me keeping my mouth shut than dealing with my problems. They've already been through enough with the divorce.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "I need to protect them from me"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I can see how much you want to protect them. That speaks to your love for them. But I'm wondering if this protection is also a way of protecting yourself from the risk of being truly seen and potentially rejected. What would it mean if they saw all of you - struggles included - and still loved you?",
+      "therapist_move": "exploring unconscious motivations"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "That's not going to happen. People don't stick around when they see the real me. My ex-wife didn't. Why would my kids be different when they get older?",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "It's inevitable that they'll leave too"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "This belief that people will inevitably leave when they see the 'real you' seems to be at the center of so much pain. We've seen how it played out with your ex-wife, and how it's shaping your relationship with your children now. This is something we'll need to continue exploring together. How are you feeling about coming back next week?",
+      "therapist_move": "summarizing patterns"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I'll come back, but I don't know if talking about it changes anything. I am who I am at this point.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "This is probably a waste of time, but what else am I going to do"
+    }
+  ],
+  "persona_id": "P009",
+  "severity": "moderate",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0026",
+  "method": "claude_generated"
+}

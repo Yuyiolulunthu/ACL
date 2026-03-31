@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Thomas. Thank you for coming in today. I'm wondering how you're feeling right now, being here in this new space with me.",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know. Tired, I guess. Moving here was supposed to be a fresh start, but it just feels like I'm running from the same problems.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "Another therapist who thinks they can fix me"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like the move hasn't brought the relief you were hoping for. There's something heavy in how you describe feeling tired - like you're carrying something difficult with you.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Yeah, well, that's the story of my life. New city, same mess. I thought distance might help, but here I am, still can't sleep, still jumping at every sound.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Why am I even talking about this? Nothing changes"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "You mention jumping at sounds and not sleeping - that sounds really difficult to live with day to day. I can hear how exhausting that must be for you.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "It is. And the worst part is my ex-wife keeps asking why I can't just 'get over it' for our daughter's sake. Like it's that simple.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "At least someone seems to be listening"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "That must feel incredibly painful - to be struggling with something so difficult and then feel misunderstood by someone important to you. Your daughter matters to you deeply.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "She's the only thing that matters anymore. But I keep thinking she'd probably be better off without me around, you know? I can barely take care of myself.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 2,
+        "engagement": 6
+      },
+      "internal_thought": "I shouldn't be saying this out loud"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "Thomas, I hear how much pain you're in right now, and how hard you're being on yourself. When you say she'd be better off without you, that sounds like such a lonely, heavy place to be.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "It's just... I look around this new apartment, and it's like a metaphor for my life. Empty boxes everywhere, nothing in its place. I can't even unpack properly.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Even simple tasks feel impossible"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "Those empty boxes... it sounds like they represent something deeper about how you're feeling right now - unsettled, maybe displaced. Even the simple act of unpacking feels overwhelming.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Exactly. And then I think, here we go again, I'm going to mess this up too. New city, new therapist, same broken person.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "This is a waste of their time"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I notice you keep coming back to this idea of being broken, of messing things up. That voice sounds so harsh and familiar - like you've been carrying it for a while.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Maybe. But what if it's just true? What if I really am just... not cut out for this? My marriage failed, I can't handle simple things anymore.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "They're trying to convince me I'm wrong, but I know what I am"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "It sounds like you've been through some really difficult experiences that have left you questioning your worth. I'm sitting here with you, and I don't see someone who's broken - I see someone who's been hurt.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I appreciate you saying that, but... I don't know. Maybe I want to believe it, but every time something starts to feel okay, it falls apart again.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I want to trust this, but I know better"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "There's something really important in what you just said - that part of you that wants to believe, even while another part protects you from disappointment. Both of those parts make sense.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I just keep thinking about all the ways I've failed. The divorce, not being able to protect my daughter from seeing me fall apart, this move that was supposed to fix everything.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "I can't stop going over all my mistakes"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Thomas, I can see how those thoughts keep circling, pulling you back into that painful place. It's like your mind is trying to solve something by going over it again and again.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Yeah, but what's the point of talking about it? It doesn't change anything. I'll still go home to those empty boxes and wake up tomorrow feeling the same way.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "This isn't helping, nothing helps"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "Right now it feels hopeless, like nothing can change. That's such a heavy feeling to carry. And yet you're here, which tells me something about you that maybe you can't see right now.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I'm here because I promised my daughter I'd try. But honestly, I don't know how much more trying I have left in me.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "I'm so tired of pretending there's hope"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "That promise to your daughter brought you here today, even when you're feeling this exhausted and hopeless. That says something profound about your love for her, and maybe about a strength you have that's hard to see right now.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "Maybe. I guess I'll keep coming back, for her sake if nothing else. But I can't promise I'll believe any of this will actually help.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I'll go through the motions, but I know how this ends"
+    }
+  ],
+  "persona_id": "P009",
+  "severity": "moderate",
+  "therapist_orientation": "person_centered",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0166",
+  "method": "claude_generated"
+}

@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hi Erik, thank you for coming in today. I'm wondering how you're feeling right now, being here in this moment with me.",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know, honestly. My fianc\u00e9e basically forced me to come here. I guess I'm just tired of everything feeling so heavy all the time.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I'm already starting to feel like this is pointless but maybe I should try"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're carrying a lot right now, and that heaviness you're describing feels really overwhelming. I hear that it took some encouragement from your fianc\u00e9e to get here today.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Yeah, she's... she's probably getting tired of dealing with me. I can't blame her really. I'm not exactly the person she fell in love with anymore.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 4
+      },
+      "internal_thought": "She deserves someone better than this mess I've become"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "I can hear how much pain you're in right now, and how you're viewing yourself. You mentioned feeling like you're not the same person anymore - can you tell me more about what that's like for you?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "It's like... I used to be confident, you know? I had plans, goals. But after what happened at my research lab, everything just fell apart. Now I second-guess everything I do.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe if I explain what happened they'll understand, but they probably won't get it"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "Something significant happened at your research lab that really shook your sense of confidence and who you are. That sounds like it was deeply painful for you. I'm here to listen to whatever you're comfortable sharing about that experience.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "My advisor and some of the other grad students... they just constantly made me feel like I didn't belong there. Like I was stupid for even trying. Maybe they were right though - maybe I really am just not cut out for this.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "They saw right through me - saw that I'm a fraud"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It sounds like you experienced some really hurtful treatment from people whose opinions mattered to you. I notice how quickly you moved to agreeing with their assessment of you. What's it like to carry those voices with you?",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "It's exhausting. Every time I try to work on my thesis or even just go to class, I hear them telling me I'm not smart enough. But what if they're right? What if I'm just wasting everyone's time, including yours right now?",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 4
+      },
+      "internal_thought": "I'm probably just confirming what everyone already knows about me"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I can feel how those critical voices have become so loud and persistent for you. Right now, sitting here with me, you're not wasting my time at all. I'm genuinely present with you and what you're experiencing.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "You have to say that though, right? That's your job. I just... I don't know how to turn it off anymore. Even my fianc\u00e9e tries to reassure me, but I can't believe it.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "They're just being professional - they don't actually care about me specifically"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I hear your skepticism about my genuineness, and I understand why it might be hard to trust right now. It sounds like it's become really difficult to let in any positive feedback, even from people who love you.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Yeah, exactly. Like when she tells me she loves me, part of me thinks she's just... I don't know, stuck with me or something. I keep waiting for her to realize she made a mistake.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "She's going to leave eventually when she sees who I really am"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "There's so much fear in what you're sharing - this fear that the people closest to you will eventually see you the way those critical voices do and leave. That must feel incredibly lonely and scary.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "It is lonely. Even when she's right there next to me, I feel like I'm pretending to be okay. But I'm tired of pretending, and I'm tired of being a burden to everyone.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe it would be better for everyone if I just wasn't here"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Erik, I can hear how exhausted you are from carrying this pain and trying to protect others from it. You mentioned feeling like a burden - that sounds like such a heavy belief to carry about yourself.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I mean, aren't I though? She has to deal with me being depressed, you have to sit here and listen to me complain. Everyone would probably be better off without having to worry about me.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 2,
+        "engagement": 4
+      },
+      "internal_thought": "I'm just confirming what I already know - that I'm a waste of space"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I want you to know that sitting here with you, witnessing your pain and your struggle, doesn't feel like a burden to me. Your presence and your experience matter. I wonder what it would be like to consider that you matter to the people in your life, not despite your struggles, but as a whole person.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I... I want to believe that, but it just feels impossible right now. Maybe we can talk about it more next time, if you think it would help. Though honestly, I'm not sure anything will really change.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I want to try but nothing ever really gets better for me"
+    }
+  ],
+  "persona_id": "P028",
+  "severity": "moderate",
+  "therapist_orientation": "person_centered",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0331",
+  "method": "claude_generated"
+}

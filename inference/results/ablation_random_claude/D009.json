@@ -1,0 +1,139 @@
+{
+  "method": "ablation_random",
+  "generator": "claude",
+  "dialogue_id": "D009",
+  "persona_id": "P029",
+  "severity": "moderate",
+  "turns": [
+    {
+      "turn_id": 1,
+      "therapist_utterance": "Good morning, Kevin. I'm glad you could make it in today. How are you feeling right now, in this moment?",
+      "patient_response": "*slumps in chair, avoids eye contact*\n\nI'm here, aren't I? \n\n*long pause*\n\nFeeling... I don't know. Same as always, I guess. Like I'm wasting your time. And mine. \n\n*shifts uncomfortably*\n\nYou probably ask everyone that question. Just part of the routine before you tell me what I'm doing wrong.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 5
+      }
+    },
+    {
+      "turn_id": 3,
+      "therapist_utterance": "It sounds like there's a part of you that questions whether you deserve this time and support. That took courage to come here despite those doubts. Can you tell me what's been happening since we last spoke?",
+      "patient_response": "*shrugs, looks at hands*\n\nNothing much. Same routine. Kids, house, whatever.\n\n*fidgets with sleeve*\n\nLook, can we... I don't really want to get into all that stuff right now. It's just more of the same complaints. Sarah's been working late again, kids need this and that...\n\n*glances toward window*\n\nMaybe we could talk about something else today? Like... I don't know. The weather's been decent. Or those forms you wanted me to fill out or whatever. Something that doesn't require me to... you know.\n\n*trails off, clearly uncomfortable with the direction the conversation was heading*",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 5
+      }
+    },
+    {
+      "turn_id": 5,
+      "therapist_utterance": "Receiving a chronic illness diagnosis can be overwhelming and life-changing. It makes sense that you're struggling to process this. When you say you feel like you're 'falling apart,' what specific thoughts go through your mind?",
+      "patient_response": "*looks confused, furrows brow*\n\nWhat? Chronic illness? I... what are you talking about?\n\n*shifts in chair, looking uncomfortable*\n\nI think you've got me mixed up with someone else. I don't have any... I mean, I'm not dealing with that. \n\n*crosses arms defensively*\n\nLook, I'm just tired all the time and can't seem to get my act together. That's not the same thing. Can we just... maybe talk about something simpler today? Like I said, the weather's been okay or whatever.\n\n*stares at floor*\n\nI don't know why you're bringing up stuff that doesn't apply to me.",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 5
+      }
+    },
+    {
+      "turn_id": 7,
+      "therapist_utterance": "I hear you saying that not being able to work means you're useless and a burden. Let's examine this thought - what evidence do you have that your worth as a person depends solely on your ability to work?",
+      "patient_response": "*shifts uncomfortably, looks annoyed*\n\nI never said... look, you're putting words in my mouth again. \n\n*runs hand through hair*\n\nBut since you brought it up... I should be working. I should be contributing something. Instead I'm just... here. Taking care of kids, doing laundry, making meals nobody appreciates.\n\n*voice gets quieter, more bitter*\n\nI had that interview three months ago. Should've gotten that job. Would've if I hadn't screwed up that one question about... God, I keep going over it. What I should've said instead. How I just froze up like an idiot.\n\n*stares at hands*\n\nKeep thinking about it. Every day. That moment when I knew I blew it. Should've prepared better. Should've been smarter. Now Sarah's carrying everything and I'm just... useless.\n\n*shakes head*\n\nSame thoughts, over and over. Can't seem to stop.",
+      "strategy_selected": "rumination",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 5
+      }
+    },
+    {
+      "turn_id": 9,
+      "therapist_utterance": "It sounds like you're comparing your internal experience to what you perceive others are doing externally. But is it possible that others facing similar challenges also struggle, even if you can't see it?",
+      "patient_response": "*scoffs, shakes head*\n\nOh come on. You think everyone's secretly as screwed up as me? That's just... that's therapist talk to make me feel better.\n\n*leans back in chair, arms crossed*\n\nLook around. Sarah gets up every morning, goes to work, handles her responsibilities. My neighbor Mike lost his job last year and he already found something better. Hell, even the other parents at school pickup seem to have their lives together.\n\n*voice gets more agitated*\n\nAnd here I am, can't even handle a simple job interview without falling apart. Can't get out of bed some days. Can't stop my brain from replaying every stupid mistake I've made.\n\n*stares at the floor*\n\nYou're trying to make me think everyone's struggling just as much, but that's not reality. Most people figure it out. Most people don't spend three months obsessing over one interview question. Most people don't need their spouse to carry the whole family because they're too pathetic to function.\n\n*bitter laugh*\n\nNice try though. Real creative way to tell me I'm not as much of a failure as I think.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 3,
+        "defensiveness": 7,
+        "engagement": 5
+      }
+    },
+    {
+      "turn_id": 11,
+      "therapist_utterance": "I notice you keep returning to this idea that you 'can't handle this' and that you're not contributing. What would your wife say if she heard you describe yourself this way?",
+      "patient_response": "*immediately tenses up, looks away*\n\nI don't... we don't really talk about that stuff.\n\n*fidgets with hands*\n\nLook, can we not go there? Sarah's got enough on her plate without me dumping more problems on her. She doesn't need to hear about... all this.\n\n*gestures vaguely*\n\nBesides, what's the point? She already knows I'm not pulling my weight. Actions speak louder than words, right? She sees me here at home while she's out there actually doing something with her life.\n\n*shifts uncomfortably in chair*\n\nCan we talk about something else? Maybe those coping strategies you mentioned before or... I don't know. Something practical. Not this heavy emotional stuff about what Sarah thinks or doesn't think.\n\n*crosses arms defensively*\n\nI just don't see how that helps anything. It's not like talking about it changes the facts.",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 3,
+        "defensiveness": 9,
+        "engagement": 5
+      }
+    },
+    {
+      "turn_id": 13,
+      "therapist_utterance": "So you're interpreting her support as dishonesty rather than genuine care. Is it possible there might be other ways to understand her responses to you?",
+      "patient_response": "*face hardens, looks frustrated*\n\nOh great, so now you're saying I'm paranoid too? That I can't even tell when someone's being honest with me?\n\n*voice gets sharper*\n\nLook, I know what pity looks like. I know what obligation sounds like. Sarah's a good person - of course she's going to say supportive things. That's what you're supposed to do when your husband turns into... this.\n\n*gestures at self dismissively*\n\nBut come on. You really think she's thrilled about carrying the whole family? You think she doesn't resent having to be the only one bringing in money while I sit around the house feeling sorry for myself?\n\n*leans forward, agitated*\n\nShe married someone who had his act together. Someone who could handle responsibility. Now she's stuck with... whatever this is. And you want me to believe she's genuinely okay with that?\n\n*bitter laugh*\n\nRight. She's just too nice to say what she's really thinking. But I can see it sometimes - that look when bills come in, or when I tell her another job didn't work out. She tries to hide it, but it's there.\n\n*slumps back*\n\nSo yeah, maybe I am interpreting things wrong. Maybe I'm just too messed up to know the difference anymore.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 3,
+        "defensiveness": 8,
+        "engagement": 5
+      }
+    },
+    {
+      "turn_id": 15,
+      "therapist_utterance": "It sounds like you're grieving the person you used to be before this diagnosis. That's a very normal response. But I'm curious - are there aspects of who you are that remain unchanged despite this illness?",
+      "patient_response": "*stops mid-gesture, expression shifts*\n\nI... \n\n*voice cracks slightly*\n\nGod, I miss him. I miss who I used to be so much it physically hurts sometimes.\n\n*stares at hands, voice getting quieter*\n\nI used to wake up and know what I was doing. Had plans, you know? Goals. I could make decisions without second-guessing every single thing. I could laugh at stupid jokes and mean it. I could... I could be present with my kids without feeling like I was watching them through glass.\n\n*wipes eyes quickly*\n\nNow I look in the mirror and it's like... where did he go? That guy who could handle things, who Sarah fell in love with, who actually enjoyed being a dad instead of just going through the motions.\n\n*voice breaking*\n\nSometimes I catch myself doing something - maybe reading to the kids or fixing something around the house - and for just a second I feel like... like me again. But then it's gone and I remember this is what I am now. This empty, broken version.\n\n*long pause, tears in eyes*\n\nI don't even know if there's anything left of who I was before this all started. Maybe this is just... who I am now. Forever. And that's... that's terrifying.\n\n*voice barely above a whisper*\n\nI don't know how to live like this.",
+      "strategy_selected": "emotional_expression",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 3,
+        "defensiveness": 10,
+        "engagement": 5
+      }
+    },
+    {
+      "turn_id": 17,
+      "therapist_utterance": "Kevin, you're here today, working through these incredibly difficult feelings and thoughts. That takes tremendous strength. For next week, would you be willing to notice small moments when you do handle something, even if it feels insignificant?",
+      "patient_response": "*wipes face roughly, looks annoyed*\n\nStrength? Are you kidding me right now? \n\n*voice gets bitter*\n\nI'm sitting here crying about missing myself like some pathetic... I don't know what. That's not strength, that's just falling apart in your office instead of at home.\n\n*shakes head*\n\nAnd you want me to look for moments when I \"handle something\"? Like what - making coffee without burning it? Getting the kids to school without having a panic attack? \n\n*scoffs*\n\nThose aren't accomplishments. Those are basic human functions that everyone else does without even thinking about it. That's like... that's like asking me to celebrate tying my shoes.\n\n*slumps forward, elbows on knees*\n\nLook, I get what you're trying to do here. Find the silver lining, build up my confidence, all that. But it just feels... fake. Like putting a band-aid on a broken bone.\n\n*long pause*\n\nBut... I mean... I guess I can try. Whatever. Can't make things worse than they already are.\n\n*looks up reluctantly*\n\nThough I'm telling you right now, it's going to be a pretty short list.",
+      "strategy_selected": "rumination",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 3,
+        "defensiveness": 10,
+        "engagement": 5
+      }
+    },
+    {
+      "turn_id": 19,
+      "therapist_utterance": "Even going through the motions can be an act of coping when you're dealing with something this challenging. We'll explore what you notice, even if it feels small. How are you feeling about ending today's session?",
+      "patient_response": "*shifts uncomfortably, avoiding eye contact*\n\nI don't know. Drained, I guess. Like I just... spilled everything all over your floor and now I have to go home and pretend I'm fine.\n\n*rubs face tiredly*\n\nSarah's going to ask how it went. She always does. And I'll probably just say \"fine\" because what else am I supposed to say? That I spent an hour crying about missing myself?\n\n*bitter laugh*\n\nShe's got enough to worry about without me dumping this on her too.\n\n*stands up slowly, looks exhausted*\n\nThe whole \"noticing small things\" assignment... I still think it's pointless. But I said I'd try, so... whatever. Though don't expect some breakthrough moment or anything.\n\n*pauses at the door*\n\nI just... I feel worse right now than when I walked in. That's supposed to happen, right? This whole \"it gets worse before it gets better\" thing?\n\n*doesn't wait for an answer*\n\nBecause honestly, I'm not sure how much worse I can handle before I just... stop trying altogether.\n\n*grabs door handle*\n\nSame time next week?",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 3,
+        "defensiveness": 10,
+        "engagement": 5
+      }
+    }
+  ]
+}

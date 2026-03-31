@@ -1,0 +1,139 @@
+{
+  "method": "strategy_rl",
+  "generator": "claude",
+  "dialogue_id": "D017",
+  "persona_id": "P026",
+  "severity": "mild",
+  "turns": [
+    {
+      "turn_id": 1,
+      "therapist_utterance": "Hi Carmen, thank you for coming in today. I know it took some courage to reach out and schedule this appointment. How are you feeling right now, being here?",
+      "patient_response": "*shifts in chair and looks down at hands*\n\nI mean... I guess I'm here, right? *glances up briefly then back down* My sister kept saying I should talk to someone, so... *shrugs* \n\nHonestly? I feel kinda stupid. Like, I don't really know what I'm supposed to say or if this is even gonna help anything. *fidgets with sleeve* I'm not really good at this whole... talking about feelings thing.\n\n*pause*\n\nI guess I'm a little nervous? But also like... I don't know. Part of me thinks maybe talking might help somehow, but another part of me is pretty sure nothing's really gonna change. That's just how things are for me, you know?\n\n*looks up briefly*\n\nIs that... is that normal? To feel like this might be pointless but still show up anyway?",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 6,
+        "hopefulness": 4,
+        "defensiveness": 3,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 3,
+      "therapist_utterance": "I hear that you're feeling uncertain about whether therapy will be helpful, and that's completely understandable. Many people feel that way initially. Can you tell me what's been going on in your life that led your sister to encourage you to come here?",
+      "patient_response": "*sighs and rubs back of neck*\n\nWell... I don't know. She says I've been \"different\" lately. Like, more tired or whatever. *voice gets quieter* I guess I haven't been doing much outside of work. Just going to the job site, coming home, watching TV, going to bed. Same thing every day.\n\n*picks at fingernail*\n\nShe got all worried because I stopped hanging out with our group on weekends. But like... what's the point? Everyone's always talking about their relationships and their plans and all this stuff that's going good for them. Makes me feel... *trails off*\n\n*looks up briefly then away*\n\nI mean, maybe she's right that I've been more down than usual. Work's been hard - we're behind on this project and my foreman's been on everyone's case. And I just... I don't sleep great anymore. Keep thinking about stuff.\n\n*shrugs*\n\nBut that's just life, right? Everyone deals with crap. I probably just need to suck it up better. I don't know why she thinks talking about it will change anything. It's not like talking makes construction deadlines go away or makes me better at... *gestures vaguely* ...anything really.",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 4,
+        "defensiveness": 2,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 5,
+      "therapist_utterance": "That sounds like a really significant transition, Carmen. Having your children leave for college can bring up a lot of different emotions. You mentioned feeling down and crying more - can you help me understand what thoughts tend to go through your mind during those quiet moments at home?",
+      "patient_response": "*looks confused and shifts uncomfortably*\n\nWait, what? I... I don't have kids. *furrows brow* I think you might be thinking of someone else? \n\n*fidgets with hands*\n\nI mean, I live alone. Always have. It's just me and my crappy apartment with the leaky faucet and the neighbors upstairs who stomp around at all hours.\n\n*voice gets quieter, looks down*\n\nMaybe that's part of the problem though. Like, everyone else my age has their families and kids and all that normal stuff. And here I am, just... *gestures at self* ...this. Going to work, coming home to an empty place, ordering takeout for one again.\n\n*quickly changes subject, looking uncomfortable*\n\nBut anyway, like I was saying - work's been really stressful lately. That's probably why my sister's all worried. We're way behind schedule on this renovation project and if we don't finish on time, who knows if they'll keep me on for the next job. \n\n*crosses arms*\n\nThat's the real stuff I should be worrying about. Practical things. Not... whatever emotional stuff my sister thinks is wrong with me.",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 4,
+        "defensiveness": 1,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 7,
+      "therapist_utterance": "I'm noticing several thoughts there that seem quite harsh toward yourself. When you think 'I can barely keep my own life together,' what evidence comes to mind that supports that belief? And what evidence might contradict it?",
+      "patient_response": "*looks uncomfortable and shifts in seat*\n\nI... I don't really want to get into all that. *waves hand dismissively* \n\nLook, I'm not good at this analyzing thoughts thing. That sounds like... a lot. *glances at the clock on the wall* \n\n*fidgets with sleeve*\n\nCan we maybe talk about something else? Like, I don't know... how long does this usually take? These sessions, I mean. *nervous laugh* I've got to get groceries after this and the store gets really crowded if I wait too late.\n\n*looks down*\n\nI mean, I guess what I'm really wondering is... do you think this is actually gonna help? Because honestly, talking about why I think bad things about myself just sounds like it would make me feel worse, not better. \n\n*crosses arms defensively*\n\nMy sister says I should \"work through\" stuff, but I've been handling things fine on my own for 28 years. Maybe some people just aren't the type who need to dig into everything, you know? Maybe some of us just need to focus on getting through the day.\n\n*glances toward the door*\n\nIs it okay if we keep things more... surface level? At least for now?",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 4,
+        "defensiveness": 1,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 9,
+      "therapist_utterance": "I want to pause on something you just said - that keeping your job and paying bills is 'just basic survival stuff that anyone can do.' Is that really true? And you mentioned your kids are in college - can you tell me more about their path there?",
+      "patient_response": "*looks even more confused and a bit frustrated*\n\nI... what? I already told you - I don't have kids. I really don't know who you're thinking of, but it's not me. \n\n*shifts uncomfortably in chair*\n\nAnd yeah, keeping a job and paying bills... that IS basic stuff. That's like, the bare minimum of being an adult. *voice gets quieter and more self-critical* The fact that I struggle with even that just proves how pathetic I am.\n\n*looks down at hands*\n\nLike, my coworkers all seem to have their shit together. They show up on time, they don't mess up measurements, they don't need the foreman explaining things twice. Meanwhile I'm over here trying not to screw up basic tasks and wondering if I'm gonna get fired every day.\n\n*voice becomes more defeated*\n\nSee? This is exactly why I didn't want to come here. Now I'm just sitting here listing all the ways I'm failing at the most basic parts of life. My sister thinks talking will help, but all it's doing is making me feel worse about myself.\n\n*crosses arms defensively*\n\nMaybe we should just... I don't know. Can we talk about something else? Or maybe this whole thing was a mistake.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 4,
+        "defensiveness": 1,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 11,
+      "therapist_utterance": "Carmen, I'm curious about this pattern I'm noticing. When we talk about positive things - your kids' scholarships, maintaining your job, paying bills - you seem to minimize your role or dismiss these as unimportant. What would happen if you allowed yourself to acknowledge your contributions to these successes?",
+      "patient_response": "*looks increasingly frustrated and confused*\n\nI... I keep telling you, I DON'T HAVE KIDS. *voice gets sharper* I don't know what scholarships you're talking about. Are you even listening to me? \n\n*rubs forehead, looking distressed*\n\nThis is exactly what I was afraid of. I can't even get a therapist to hear what I'm actually saying. *voice cracks slightly* I'm sitting here trying to explain that I'm barely keeping it together and you keep talking about some other person's life.\n\n*looks down, voice becomes small and defeated*\n\nMaybe this is just proof that I really am as messed up as I think. I can't even have a normal conversation without confusing people. \n\n*hunches shoulders*\n\nLook, I'm sorry if I'm not making sense. I guess that's just another thing I'm bad at - communicating. No wonder my sister had to basically force me to come here. I can't even do therapy right.\n\n*stares at the floor*\n\nMaybe we should just... forget it. I'm obviously wasting your time talking to the wrong person or something. This whole thing was a stupid idea anyway. I should probably just go.\n\n*starts to gather things like she might leave*",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 4,
+        "defensiveness": 3,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 13,
+      "therapist_utterance": "That makes a lot of sense - you're trying to protect yourself from disappointment by keeping your expectations low. Let's explore this a bit more. Can you think of a time recently when you did expect something good to happen? What was that experience like?",
+      "patient_response": "*stops gathering things but looks wary*\n\nI... *pauses, looking conflicted* I don't really... expect good things. That's not how my life works.\n\n*sits back down reluctantly, voice quiet*\n\nI mean, there was this thing at work a couple weeks ago. The foreman said they might put me on the lead crew for the next project. Better pay, you know? And for like... maybe five minutes, I let myself think it might actually happen.\n\n*shakes head, looking defeated*\n\nBut then I started thinking - why would they pick me? I'm not the best worker there. I mess things up. There's guys with way more experience who deserve it more than I do.\n\n*voice becomes smaller*\n\nSo I just... stopped thinking about it. Because when you don't expect anything, you can't be disappointed, right? And sure enough, they gave it to Mike instead. Which makes sense. He's better at everything than me.\n\n*looks down at hands*\n\nThat's just how it goes for people like me. Good things happen to other people - people who have their lives together, people who deserve it. I learned a long time ago not to get my hopes up about anything.\n\n*glances up briefly*\n\nSo yeah, I keep my expectations low because... that's just realistic.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 4,
+        "defensiveness": 3,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 15,
+      "therapist_utterance": "It sounds like your mind has developed a very efficient system for scanning for potential problems and threats. While this might feel protective, I wonder how it affects your ability to experience joy or satisfaction. What do you think would happen if we practiced noticing positive moments without immediately jumping to the potential negatives?",
+      "patient_response": "*looks skeptical and shakes head*\n\nI don't know... that sounds like one of those positive thinking things that people always say. \"Just focus on the good stuff!\" But like... *gestures vaguely* what good stuff?\n\n*voice becomes more guarded*\n\nI've tried that before, you know? My sister's always telling me to \"look on the bright side\" or whatever. But when I try to do that, it just feels... fake. Like I'm lying to myself. \n\n*shifts uncomfortably*\n\nAnd then when the bad thing happens anyway - which it always does - I just feel stupid for believing things could be different. It's like setting myself up to get knocked down.\n\n*looks down*\n\nI mean, what if I practiced noticing \"positive moments\" and then I lose my job next week? Or something goes wrong with the apartment? Then I'm just sitting there feeling like an idiot for thinking things were okay.\n\n*voice gets quieter and more defeated*\n\nAt least when I expect things to go wrong, I'm prepared. I'm not caught off guard. Maybe that's not joy or whatever, but it's... safe. I know how to handle disappointment. I don't know how to handle... hope.\n\n*glances up briefly*\n\nBesides, what if there just aren't that many positive moments for someone like me? What if that's just not",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 4,
+        "defensiveness": 3,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 17,
+      "therapist_utterance": "I understand that this feels like a core part of who you are, and changing thought patterns that have been with you for a long time can feel daunting. What I'd like to suggest is starting small - perhaps keeping track of one positive moment each day this week, without trying to change how you think about it yet. Just noticing. Would you be willing to try that?",
+      "patient_response": "*looks down and shakes head slowly*\n\nI... I don't know. That still sounds like it's gonna end up the same way. Like, what counts as a \"positive moment\" anyway? \n\n*voice becomes more doubtful*\n\nI mean, I've heard this stuff before. My sister got me one of those gratitude journals a few years ago. I tried it for like a week, writing down \"good things\" - you know, like \"didn't get yelled at by the foreman today\" or \"lunch wasn't terrible.\" But then I just felt pathetic because those aren't even real good things. They're just... not-bad things.\n\n*rubs at her temples*\n\nAnd after a while it just made me feel worse because I was forcing myself to find something positive every day when most days there really isn't anything. Some days you just get through them, you know?\n\n*looks up briefly, then back down*\n\nPlus, what's the point? Even if I write down some good moment, it doesn't change anything about my life. I'm still gonna be the same person with the same problems tomorrow. \n\n*voice gets smaller*\n\nI guess... I just don't see how noticing stuff is gonna help when the real problem is that I'm just not the kind of person good things happen to. That's not gonna change because I wrote it in a notebook.\n\n*sh",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 4,
+        "defensiveness": 2,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 19,
+      "therapist_utterance": "I appreciate your willingness to try, even with your doubts. That takes courage. Let's plan to meet again next week and you can share what you noticed, if anything. There's no pressure to find anything earth-shattering - sometimes the smallest observations can be meaningful. How does next Wednesday at the same time work for you?",
+      "patient_response": "*looks up with a confused, slightly hurt expression*\n\nWait, what? I... I didn't say I was willing to try. I just told you why I don't think it'll work.\n\n*voice becomes more frustrated*\n\nThis is what always happens. People ask me to do something, I explain why it's not gonna help, and then they act like I agreed to do it anyway. I'm not trying to be difficult, I'm just being honest about how this stuff goes for me.\n\n*shifts uncomfortably in chair*\n\nI mean... *pauses, looking conflicted* I guess I could... but I'm telling you right now it's not gonna work. And when I come back next week with nothing to show for it, don't act all surprised.\n\n*voice gets quieter, more resigned*\n\nWednesday's fine, I guess. Same time. But I don't want you getting your hopes up that I'm gonna have some big breakthrough or whatever. That's not how things work for people like me.\n\n*looks down at hands*\n\nI'll try to... notice stuff, I guess. But when nothing changes, just remember I told you it wouldn't.\n\n*glances up briefly*\n\nAt least my sister can't say I didn't try, right?",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 4,
+        "defensiveness": 2,
+        "engagement": 4
+      }
+    }
+  ]
+}

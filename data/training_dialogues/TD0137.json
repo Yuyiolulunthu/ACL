@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hi Erik, good to see you again. How have you been feeling since our last session?",
+      "therapist_move": "open-ended assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Not great, honestly. Same stuff, different day. I keep thinking about what happened at the lab and I just feel like such an idiot for letting it get to me this much.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Here I am complaining again, they probably think I'm pathetic"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like those experiences at the lab are still weighing heavily on you. When you say you feel like an idiot for letting it get to you, what thoughts are going through your mind about that?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "I just think, you know, other people would have handled it better. They would have stood up for themselves or brushed it off. But me? I'm still here weeks later obsessing over every little comment they made.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Everyone else is stronger than me, that's just the truth"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "I hear you comparing yourself to others and feeling like you're not measuring up. Let's explore that thought about other people handling it better - what evidence do you have that supports this belief?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I mean, they're not sitting in therapy talking about it, are they? They're probably out living their lives while I'm stuck replaying the same conversations over and over in my head.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "This is exactly what I mean - I can't stop thinking about it"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "That's an interesting assumption - that because others aren't in therapy, they must be handling things better. But is it possible that people cope with difficult experiences in different ways, some visible and some not?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Maybe, but that doesn't change the fact that I'm falling apart over this. My advisor made those comments about my research being unfocused, and instead of using it constructively, I just... I can't even look at my thesis anymore without hearing his voice.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "I'm so tired of feeling this broken"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It sounds like your advisor's feedback triggered some really painful feelings for you. When you hear his voice while looking at your thesis, what specific thoughts come up about yourself?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "That I'm not cut out for this. That I'm wasting everyone's time, including my fianc\u00e9e's, who believes in me more than I deserve. Sometimes I think she'd be better off without having to deal with my constant self-doubt.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I'm just dragging everyone down with me"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I notice you're having thoughts about not being deserving of your fianc\u00e9e's support and that she'd be better off without you. These sound like some pretty harsh judgments about yourself. Let's examine the evidence - what would your fianc\u00e9e say about these thoughts?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "She'd probably say I'm being ridiculous, but that's just because she's trying to be supportive. I know she gets frustrated with me sometimes, even if she doesn't say it. I can see it in her face when I'm having a bad day.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "They're trying to make me feel better but they don't see what I see"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "So you're interpreting her facial expressions as frustration, even though she's telling you something different with her words. What if we considered some alternative explanations for what you're seeing in her face?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I guess... maybe she's worried about me? But that still means I'm causing her stress. Either way, I'm the problem. And honestly, these exercises feel kind of pointless sometimes. Like, I know what you're trying to do, but it doesn't change how I actually feel.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I want this to work but nothing ever really changes"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I hear your frustration with the process, and it makes sense that you'd want to feel different right away. The gap between understanding something intellectually and feeling it emotionally is real. What would need to happen for you to feel like these conversations were worthwhile?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I don't know, maybe if I could actually stop having the same thoughts every day? But that feels impossible. I've been like this for so long, I'm starting to think this is just who I am - someone who can't handle normal stress.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Nothing ever changes no matter what I do"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That feeling of being stuck in the same patterns can be really discouraging. For our remaining time today, I'd like to suggest we try a small behavioral experiment - just observing and recording these thoughts when they come up, without trying to change them yet. Would you be willing to try that this week?",
+      "therapist_move": "behavioral experiment assignment"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I mean, I can try, but I already know what I'm going to find. It's the same negative stuff on repeat. But fine, I'll write it down if you think it might help somehow.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "This is just going to confirm what I already know about myself"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I appreciate your willingness to try, even when you're feeling skeptical. Sometimes the act of observing our thoughts can reveal patterns we hadn't noticed before. Let's plan to review what you discover when we meet next week. How does that sound?",
+      "therapist_move": "homework assignment"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Yeah, okay. I'll see you next week then. I just hope something starts to shift eventually, because I'm getting tired of feeling this way all the time.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 4
+      },
+      "internal_thought": "I want to believe this can help but I'm so tired of disappointment"
+    }
+  ],
+  "persona_id": "P028",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0137",
+  "method": "claude_generated"
+}

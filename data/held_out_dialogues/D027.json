@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hi Daniel, thank you for coming in today. I know it can be difficult to take that first step. How are you feeling right now, being here?",
+      "therapist_move": "rapport building"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here. That's about all I can say right now.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "I don't even know why I bothered coming here"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I appreciate that you're here, and I can hear that even being here feels like an effort right now. Can you tell me a little about what's been going on that brought you to therapy?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My girlfriend convinced me to come. We moved to this new city a few months ago, and I guess I haven't been handling it well. Everything feels different and wrong here.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 4
+      },
+      "internal_thought": "She probably thinks I'm pathetic for not being able to handle a simple move"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "Moving to a new city is a significant life change that can be really challenging. It sounds like this transition has been particularly difficult for you. What specifically has felt wrong or different?",
+      "therapist_move": "normalizing and exploring"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I don't know anyone here. My photography work has dried up because I don't have connections. I can't sleep at night, just lie there thinking about how I've screwed everything up by agreeing to move.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Here I go again, dwelling on the same problems over and over"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're experiencing several challenges at once - social isolation, work concerns, and sleep difficulties. When you say you've 'screwed everything up,' what thoughts go through your mind?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "That I'm too weak to handle basic life changes. Other people move all the time and adapt fine, but I can't even function properly. I should have been stronger and said no to the move.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "They probably think I'm pathetic for not being able to handle what everyone else can"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I'm hearing some very harsh self-criticism there. You're calling yourself 'weak' and comparing yourself unfavorably to others. Let's examine that thought - what evidence do you have that you're 'too weak' to handle life changes?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Well, look at me. I'm sitting in therapy because I can't handle a move. I've lost clients, I'm not sleeping, and my girlfriend has to push me to get help. That seems like pretty clear evidence to me.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "They're trying to make me see it differently but the facts are right there"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I can see how those experiences might feel like evidence of weakness. But let me ask you this - what would it mean if someone you cared about was struggling with the same challenges? Would you view them as weak?",
+      "therapist_move": "perspective shifting"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "That's different though. If it was someone else, I'd probably try to help them or tell them it's understandable. But I should be able to handle this myself without falling apart.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "They're trying to trick me into being easier on myself but that won't change reality"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "That's a really important observation you just made - that you'd show compassion to someone else in your situation but hold yourself to a different, harsher standard. What do you think creates this double standard?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I guess... I don't know. Maybe because I expect more from myself? But honestly, talking about this just makes me think about how I'm failing at everything even more.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Now I'm just going in circles thinking about my failures again"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I notice when we try to examine your thoughts more closely, you seem to get pulled back into focusing on perceived failures. That's a pattern we can work with. What would it be like to try one small step toward building connections in your new city?",
+      "therapist_move": "behavioral activation"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I mean, I could try, but what's the point? Even if I meet people, they'll probably realize I'm not worth getting to know. And if something good did happen, it wouldn't last anyway.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "If I trust someone, they'll inevitably let me down like always"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Those are some pretty strong predictions about the future - that people will reject you and that good things won't last. Have you always had these beliefs, or did they develop after certain experiences?",
+      "therapist_move": "exploring belief origins"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I don't really want to get into my past right now. Can we talk about something else? Maybe the sleep thing - that's more concrete.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "I don't want to dig into painful memories right now"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Of course, we can focus on the sleep difficulties. That's definitely affecting how you're coping with everything else. Tell me about your typical night - what happens when you try to sleep?",
+      "therapist_move": "behavioral assessment"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I lie there for hours just thinking about everything I've messed up. The move, my career, how I'm probably disappointing my girlfriend. My mind just won't shut off, and then I get more frustrated that I can't even do something as basic as sleep.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Even sleep is another thing I'm failing at"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "That rumination cycle is keeping you awake and probably making the depression worse. There are some techniques we can explore to help interrupt those thought patterns at bedtime. Would you be willing to try some structured approaches to managing those nighttime thoughts?",
+      "therapist_move": "psychoeducation and collaboration"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I guess I could try, but I've tried stuff before and nothing really works long-term. I don't know if I have the energy to put effort into something that might not help.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Maybe they can help a little, but I doubt anything will really change"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "I hear your hesitation, and it makes sense given your past experiences. For now, let's start very small - maybe just one simple technique you could try tonight. We're not looking for a complete solution, just a small step. How does that sound?",
+      "therapist_move": "small steps approach"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "Okay, I can try one thing. But I'm not getting my hopes up that it'll make much difference. When do we meet again?",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "I'll go through the motions but I doubt anything will really change"
+    }
+  ],
+  "persona_id": "P023",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "D027",
+  "method": "claude_generated"
+}

@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hi Jennifer, thank you for coming in today. I know it took some courage to be here. How are you feeling right now, in this moment?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I guess. Not sure what else to say.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 2
+      },
+      "internal_thought": "I don't know why I bothered coming here"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're feeling a bit uncertain about being here today. That's completely understandable. Sometimes just showing up is the hardest part. What brought you to make this appointment?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My ex said I needed help. Probably right, but what's the point? People keep telling me to get better but I don't see how talking changes anything.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "Here I am again, disappointing someone else"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're feeling some pressure from others to be here, and you're questioning whether this can really make a difference. That skepticism makes sense - you've been carrying a lot of pain.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Yeah, well... three months now since we split up. Should be over it by now, right? Everyone else seems to handle these things fine.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "What's wrong with me that I can't just move on"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "There's no timeline for grief, Jennifer. Everyone processes loss differently, and comparing your healing to others can be so painful. This breakup clearly meant something significant to you.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "It's just... I'm sixty years old. Thought I'd figured life out by now. But I keep making the same mistakes, driving people away.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 3,
+        "engagement": 4
+      },
+      "internal_thought": "I'm a failure at relationships, always have been"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I hear you saying you feel like you're somehow responsible for driving people away. That must be such a heavy burden to carry, especially when you're already hurting from the loss.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I mean, what else explains it? First marriage, now this... I must be doing something wrong. Maybe I'm just meant to be alone.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 3,
+        "engagement": 3
+      },
+      "internal_thought": "There's a pattern here and it's all my fault"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're searching for reasons, trying to make sense of the pain by blaming yourself. That pattern of thinking - that you're somehow fundamentally flawed - that must be exhausting.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Exhausting, yeah. I drive truck for twelve hours a day and that's easier than... this. Least on the road I know what I'm doing.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "Work is simpler than dealing with feelings"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "It makes sense that you'd find comfort in your work - there's clarity there, competence, a sense of control. Relationships can feel so uncertain and vulnerable in comparison.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Vulnerable, yeah. That's the problem. Soon as I let my guard down, people see who I really am and... well, you know how it ends.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "Being vulnerable just leads to rejection"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You've learned to protect yourself by staying guarded, but it sounds like part of you also longs for real connection. That conflict between wanting closeness and fearing rejection must be so difficult.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I guess... but what's the point of wanting something you can't have? Better to just accept reality.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "Hope just sets me up for more disappointment"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "It sounds like hope has become dangerous for you - like it only leads to more hurt. You've found a way to survive by expecting the worst.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Pretty much. Can't be disappointed if you don't expect anything good. My kids probably think I'm pathetic, coming here.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "Even my own children must be ashamed of me"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Jennifer, I wonder if your children see someone who's struggling and trying to get help, rather than someone pathetic. Sometimes our harshest critic is ourselves.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Maybe. I don't know. This is all just... a lot. I should probably go.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 2
+      },
+      "internal_thought": "This is too much, I need to get out of here"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I can see this has been really difficult for you today. You've shared some very painful things, and that takes courage. Would you be willing to come back next week?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I suppose. Don't expect miracles though.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "I'll come back but nothing will change"
+    }
+  ],
+  "persona_id": "P019",
+  "severity": "severe",
+  "therapist_orientation": "person_centered",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0008",
+  "method": "claude_generated"
+}

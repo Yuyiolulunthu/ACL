@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Kevin. I'm glad you could make it today. How are you feeling right now, being here?",
+      "therapist_move": "open-ended assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm not sure I should be here. This feels like a waste of your time, honestly.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "They're going to realize I'm just making excuses and there's nothing really wrong with me"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're having some doubts about being here. That's actually very common - many people feel uncertain about starting therapy. Can you tell me what brought you to make this appointment?",
+      "therapist_move": "normalization and gentle exploration"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My wife insisted. She's worried about me since I got diagnosed with this chronic condition a few months ago. But I don't know what talking is supposed to fix.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "She made me come here but talking won't change the fact that my body is failing"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "A chronic illness diagnosis can be incredibly overwhelming and life-changing. It makes sense that your wife is concerned and that you might be struggling with this adjustment. What has this been like for you?",
+      "therapist_move": "empathic validation"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Everything's different now. I used to be the one who took care of things, and now I can barely get through the day without feeling exhausted.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I hate admitting how weak I've become"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "That sounds like a significant shift in how you see yourself and your role. When you say you 'used to be the one who took care of things,' what specifically has changed?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I can't do the physical stuff around the house anymore. My wife has to pick up all the slack, and I just sit here feeling useless. She deserves better than this.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "She's going to get tired of carrying me and leave eventually"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I hear you saying that you feel 'useless' because you can't do the physical tasks you used to do. That's a very strong word - useless. Are there other ways you contribute to your household or relationship beyond physical tasks?",
+      "therapist_move": "challenging cognitive distortion"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I guess I still handle some of the finances and planning, but that's just sitting at a computer. Anyone could do that. It's not the same as actually being helpful.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "They're trying to make me feel better about being a burden but it's not working"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "So you're telling me that managing finances and planning - which requires knowledge, skill, and responsibility - isn't 'actually being helpful.' I'm curious about this standard you're applying to yourself. Would you tell a friend in your situation that their contributions don't matter?",
+      "therapist_move": "perspective-taking challenge"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "That's different. Other people don't have the same expectations I have for myself. I should be able to handle my own problems without dragging everyone else down.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "They don't understand that I'm supposed to be strong enough to deal with this alone"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I notice you have different rules for yourself than you would for others. This is something called a double standard. Let's explore this belief that you 'should be able to handle your own problems.' Where do you think this expectation comes from?",
+      "therapist_move": "psychoeducation and exploration"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I've always been the reliable one. My parents, my wife, everyone counts on me to have it together. Now I can't even trust my own body to work properly.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I'm letting everyone down by not being who they need me to be"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "It sounds like being 'the reliable one' has been a core part of your identity, and now this illness feels like it's threatening that. But I wonder - is it possible to be reliable in new ways, even with this condition?",
+      "therapist_move": "reframing and behavioral activation"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Maybe, but it won't be the same. I keep thinking about all the things I'll never be able to do again, and it just feels hopeless. What's the point of trying to adapt when everything's already ruined?",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Why bother adjusting when I'll just be a shadow of who I used to be"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You're focusing on everything that's been lost, which is understandable - grief is a normal part of adjusting to chronic illness. But you said 'everything's already ruined.' Let's examine that thought. Is absolutely everything in your life ruined by this diagnosis?",
+      "therapist_move": "examining evidence against catastrophic thinking"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Well, my marriage is still intact, I guess. But I keep waiting for my wife to realize she'd be better off without me. I can't shake the feeling that I'm just a burden now.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I can acknowledge some things aren't ruined but I still feel like dead weight"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "So you acknowledge your marriage is still intact, yet you're anticipating that your wife will leave. Has she given you any indication that she feels burdened or wants to leave?",
+      "therapist_move": "examining evidence for negative predictions"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "No, she keeps saying she loves me and wants to support me. But I just can't believe it's sustainable. Eventually she'll get tired of this version of me.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "She says the right things now but she can't possibly mean them long-term"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "So despite evidence that your wife is committed and supportive, you're predicting a future where she abandons you. For our next session, I'd like you to keep track of these predictions versus what actually happens. Would you be willing to try that?",
+      "therapist_move": "homework assignment for thought monitoring"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I suppose I could try, but I don't think it's going to change anything. I'll probably just find more evidence that I'm right about being a burden.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "This exercise will just confirm what I already know about being too much for people"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "I hear your skepticism, and that's okay. Sometimes our minds are very good at finding evidence for what we already believe. But I'm curious to see what happens when we pay attention to all the evidence, not just what confirms our existing thoughts. We'll explore what you discover next week.",
+      "therapist_move": "acknowledging resistance and planning follow-up"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "Alright, I'll give it a shot. But I'm not holding my breath for any revelations. I still think this is just how things are now.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "I'll go through the motions but nothing's really going to change how broken I am"
+    }
+  ],
+  "persona_id": "P029",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0330",
+  "method": "claude_generated"
+}

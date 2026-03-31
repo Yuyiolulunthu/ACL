@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Amara. I'm glad you decided to come in today. How are you feeling right now, in this moment?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I guess. I mean, I'm trying to be optimistic about this, but honestly I'm not sure therapy is going to help me. I've been feeling pretty low lately, and I keep thinking that maybe I'm just not the kind of person who gets better. But I figured I should at least try, even though I'm probably wasting your time.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 5,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I want this to work but I've been disappointed so many times before"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear that you're feeling uncertain about whether therapy will help, and yet you made the effort to be here today. That takes courage. You mentioned feeling low lately - can you tell me more about what that's been like for you?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "It's like I'm stuck in this fog, you know? Everything feels pointless and I can't shake the feeling that I'm just fundamentally broken somehow. I look at other people my age and they seem to have their lives together, careers, relationships, their own places. And here I am, 28, living with my parents like some kind of failure. I keep telling myself things will get better but then nothing changes and I just feel more pathetic.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 4,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "See, I'm already complaining and making this about me being a failure"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That fog you describe sounds really overwhelming and isolating. You're comparing yourself to others and feeling like you're falling short, like you're somehow broken. Those are incredibly painful feelings to carry. What's it like for you, living at home right now?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "It's complicated. I mean, my parents are good people and they're trying to be supportive, but I can see the worry in their eyes. They keep asking if I'm okay, if I need anything, and I know they mean well but it just reminds me that I'm this burden they have to deal with. I should be taking care of myself by now, maybe even helping them out, but instead I'm this grown adult who can barely manage her own life.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I'm such a disappointment to them, they must be so tired of me"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You're carrying so much guilt and shame about your living situation. I'm wondering - you mentioned that your parents show worry and care. How do you make sense of their concern for you?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I think they're worried because they can see that I'm not okay, but they don't really know what to do about it. They probably think if they just love me enough or give me enough support, I'll magically get better. But that's not how this works, is it? I mean, if love could fix depression, I wouldn't be sitting here. Sometimes I think they'd be better off if I just wasn't around to worry about anymore.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "They're going to get tired of trying to help me eventually"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "Amara, when you say you think they'd be better off without you around, that sounds like you're in a lot of pain right now. Those thoughts about not being around - how often do those come up for you?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "More than I'd like to admit. It's not like I have some grand plan or anything, I'm not going to do something dramatic. It's more like this constant background thought that everyone would just have easier lives if I wasn't here being this weight they have to carry. My freelance work is inconsistent, I don't contribute much to the household, I just exist and take up space. Sometimes I wonder what the point of all this struggling even is.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "I shouldn't be telling her this, she's going to think I'm really messed up"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "Thank you for sharing something so painful with me. I can hear how much you're struggling with feeling like a burden, like you don't matter or contribute value. That must be exhausting to carry those thoughts every day. You mentioned your freelance work being inconsistent - what's that been like for you?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "The work itself used to bring me some satisfaction, you know? I'm actually pretty good at graphic design when I can focus. But lately, even when I get projects, I just stare at the screen feeling overwhelmed. Everything feels like too much effort. I'll get a brief from a client and immediately start thinking about all the ways I'm going to mess it up or disappoint them. Then I procrastinate because I'm anxious, which makes me feel even more worthless.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Even talking about work makes me feel like a fraud"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "So there's this cycle happening where you anticipate disappointing clients, then that anxiety leads to procrastination, which then confirms those negative feelings about yourself. And yet you mentioned you're actually pretty good at design when you can focus. What was it like when you did feel satisfaction from your work?",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "That feels like a lifetime ago, honestly. There were times when I'd get into this flow state, you know? Hours would pass and I'd be completely absorbed in creating something. I felt competent, maybe even talented. But now when I think back on those moments, they feel like flukes. Like maybe I was just fooling myself into thinking I was good at something. The depression has this way of making everything good feel temporary or fake.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Those good moments were probably just me being delusional about my abilities"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "Depression does have that way of rewriting our past experiences, making the good feel false and the difficult feel permanent. You described those flow states so vividly - being absorbed, feeling competent and talented. Even if depression is telling you those were flukes, those experiences were real for you in those moments.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Maybe, but what good does that do me now? I can't seem to access that part of myself anymore. It's like watching someone else's life through a window - I can see that person who used to enjoy creating, but I can't figure out how to be her again. And the longer I go without feeling that way, the more convinced I become that maybe that person never really existed in the first place.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I keep going in circles, talking about the same hopeless things"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're feeling disconnected from that part of yourself that found joy and meaning in creating. Like there's this version of you that feels lost or unreachable right now. That sense of disconnection from who you used to be - that sounds incredibly lonely.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Lonely is exactly the right word. I feel isolated even when I'm around people. My parents try to engage with me, but I feel like I'm just going through the motions of being their daughter. I have a few friends who still reach out sometimes, but I've been pulling away because I don't want to drag them down with my negativity. It's easier to just be alone with these thoughts, even though they're terrible company.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "At least she seems to understand what I'm going through"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "You're protecting others from what you see as your negativity, but in doing so, you're also cutting yourself off from potential connection and support. It takes so much energy to go through the motions, to pretend everything's okay when you're feeling so disconnected inside.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Exactly, it's exhausting. And then I feel guilty about being exhausted because I'm not really doing anything that should tire me out. It's this constant loop of feeling bad about feeling bad. I know my friends would probably be understanding if I told them what I'm going through, but there's this voice in my head that says I'm just making excuses for being a terrible friend and person.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I'm trapped in my own head and I can't find a way out"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "That voice in your head sounds harsh and unforgiving - telling you that your struggles aren't valid, that you're making excuses. It's like having a constant critic with you. As we start to wrap up today, I'm wondering what it's been like for you to talk about these feelings here with me?",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "It's been both relieving and scary, if that makes sense. Relieving because I don't have to pretend everything's fine, but scary because talking about it makes it feel more real somehow. Part of me was hoping that just coming here would make me feel more hopeful, but I still feel pretty stuck. I guess I was expecting some kind of immediate shift, which probably isn't realistic.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I'm disappointed that I don't feel magically better after one session"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "That makes complete sense - wanting to feel more hopeful while also being afraid of getting your hopes up. You've shared so much with me today, and I can see how much courage it took to be here and speak so honestly about your pain. What feels most important for you as you leave today?",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I guess just trying to get through the week without falling deeper into this hole. I know you probably want me to say something about feeling hopeful or having goals, but honestly, right now I just want to not feel worse than I do today. Maybe that's not much of an aspiration, but it's about all I can manage. I suppose I'll try to come back next week, though I can't promise I won't cancel.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I don't want to disappoint her by not showing up, but I also don't want to make promises I can't keep"
+    }
+  ],
+  "persona_id": "P050",
+  "severity": "mild",
+  "therapist_orientation": "person_centered",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0164",
+  "method": "claude_generated"
+}

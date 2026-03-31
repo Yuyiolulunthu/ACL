@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Robert. Thank you for coming in today. I know it took some courage to make this appointment. How are you feeling right now, being here?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Honestly, I'm not sure this is going to help. I've been thinking about it all week, and I keep coming back to the same conclusion - nothing really changes, does it? People say therapy works, but I don't know.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "They probably think I'm just another broken middle-aged guy"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear you expressing some doubt about whether this will be helpful, and that makes complete sense. Many people feel uncertain when they first start therapy. Can you tell me a bit about what's been happening that led you to make this appointment?",
+      "therapist_move": "validation and gentle exploration"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My wife left three months ago. Said she couldn't deal with my drinking and my attitude anymore. The whole family's basically written me off - my kids barely talk to me. I keep going over it in my head, you know? What I could have done different, but it's too late now.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Here I go again, rehashing the same old story"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds incredibly painful, Robert - losing your wife and feeling disconnected from your children. I notice you mentioned going over things in your head repeatedly. What kinds of thoughts tend to circle around when you're thinking about what happened?",
+      "therapist_move": "empathic reflection and identifying automatic thoughts"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I just... I'm weak, you know? A real man would have handled things better. Wouldn't have turned to drinking when things got tough. I'm 57 years old and I can't even keep my own family together. What kind of person does that make me?",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "They're probably judging me just like everyone else does"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I'm hearing you be very hard on yourself, calling yourself weak and questioning what kind of person you are. Let me ask you this - if a friend of yours was going through exactly what you're describing, would you tell him he's weak?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Well, no, I guess I wouldn't say that to a friend. But that's different - they'd probably handle it better than I did anyway. Most people don't mess up their lives like this. Look, I appreciate what you're trying to do, but I know myself better than anyone.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "They're trying to make me feel better but they don't understand how bad I really am"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You mentioned that most people don't mess up their lives like this. I'm curious about that belief. What evidence do you have that you're uniquely bad at handling life's challenges compared to others?",
+      "therapist_move": "examining evidence for beliefs"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I mean, look around - other guys my age aren't sitting in therapy because their families abandoned them. They manage to keep their marriages together, stay close to their kids. When I think about the guys at the shop, they seem to have their act together. Maybe some drink a little, but not like me.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Everyone else seems to manage just fine"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "So you're comparing yourself to what appears to be other people's successes. That's a very human thing to do. But I wonder - do you think the guys at your shop share their struggles openly? Do you know what really goes on in their marriages or family relationships?",
+      "therapist_move": "challenging cognitive distortions"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I suppose I don't really know what goes on behind closed doors. But still, I feel like such a failure. Sometimes I think about how much better off everyone would be if I just... I don't know. It's hard to see the point sometimes, you know?",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I'm getting too vulnerable here, but I can't help it"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "Robert, I'm concerned when you say you don't see the point sometimes. Are you having thoughts of hurting yourself or ending your life? I need to make sure you're safe.",
+      "therapist_move": "suicide risk assessment"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "No, no, I'm not going to hurt myself. I'm too much of a coward for that, honestly. I just meant... life feels pretty empty right now. Going through the motions, you know? Work, home, sleep, repeat. I'm not dangerous to myself, just tired.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I should probably reassure them so they don't worry"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "Thank you for being honest with me about that. The emptiness you're describing sounds like a heavy burden to carry. You mentioned work, home, sleep, repeat - have there been things you used to enjoy that don't interest you anymore?",
+      "therapist_move": "behavioral activation exploration"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Yeah, I used to work on cars in my spare time, restore old engines. Had a '68 Camaro I was fixing up for years. But what's the point now? Even if I finished it, who would I share it with? My son used to help me with it, but he won't even return my calls.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Everything I cared about is connected to people who don't want me around anymore"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "It sounds like working on that Camaro brought you joy, and it was also a way to connect with your son. Right now you're thinking 'what's the point without him,' but I'm wondering - could there be any value in the activity itself, separate from sharing it?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I don't know... maybe you're right in theory, but it just doesn't feel the same. When I look at that car now, it just reminds me of what I've lost. Even if I tried to work on it, I'd probably just end up thinking about him the whole time and feeling worse.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "They don't understand that everything is ruined now"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I can see how those memories make the car feel painful rather than enjoyable right now. As we wrap up today, I'm wondering what you think would be most helpful to focus on in our next session?",
+      "therapist_move": "collaborative treatment planning"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I honestly don't know what would help. Maybe we could talk about the drinking - that's probably where everything started falling apart. Though I'm not sure talking about it will change anything. I've tried to cut back before and it never sticks.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I should probably work on something, but I doubt it'll make a difference"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "That sounds like a good place to start exploring - the relationship between your drinking and what happened with your family. Before our next session, would you be willing to keep track of your thoughts and feelings when you feel the urge to drink?",
+      "therapist_move": "homework assignment"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I can try, I suppose. Though I'm not great with writing things down. And honestly, I'm not sure it'll show you anything new - I drink when I feel like garbage, which is most of the time these days. But I'll give it a shot.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "Another homework assignment that probably won't help"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "I appreciate your willingness to try, even when you're feeling doubtful about it. That actually takes some courage. We'll talk about whatever you discover, or don't discover, when we meet next week. How does that sound?",
+      "therapist_move": "encouragement and scheduling"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "Yeah, okay. Same time next week works for me. I'll try to do that tracking thing, though I can't promise I'll be any good at it. Thanks for... well, for listening, I guess. Even if I'm not sure where this is all going.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "At least they listened, but I still don't think this will change anything"
+    }
+  ],
+  "persona_id": "P022",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0239",
+  "method": "claude_generated"
+}

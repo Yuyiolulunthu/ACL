@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, James. Thank you for coming in today. I know it can be difficult to take that first step. How are you feeling about being here?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Honestly, I'm not sure this is going to help. I've been thinking about it logically, and most people don't really change, do they? But my wife insisted I try, so here I am.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "I'm just going through the motions to keep peace at home"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like part of you is skeptical about therapy, which is completely understandable. At the same time, you're here, which suggests another part of you might be open to the possibility of things being different. Can you tell me what's been happening that led your wife to suggest this?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "We've been having a lot of arguments lately. The kids are stressed, my wife is frustrated with me, and I just can't seem to do anything right anymore. I analyze it all the time, but I keep coming back to the same conclusion - I'm just not good enough for them.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Even explaining it makes me sound pathetic"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds incredibly painful, James. When you say you're 'not good enough,' what specifically goes through your mind? What evidence are you using to reach that conclusion?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Well, look at me. I'm 45 and I'm just a janitor. My kids need things I can't provide, my wife works two jobs to make ends meet. When I try to help with their homework or talk to them, they get impatient. The evidence is pretty clear.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "The facts speak for themselves - I'm a disappointment"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I hear you listing several observations about your life circumstances. Let me ask you this - when your children get impatient during homework, what other explanations might there be besides you not being good enough?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I suppose they could just be tired or stressed about school. But that's just making excuses, isn't it? If I was a better father, I'd know how to help them without causing more stress. Other dads seem to manage just fine.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe there are other reasons, but I still fall short compared to other fathers"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You started to consider alternative explanations, which is really important. But then you seemed to dismiss them as 'making excuses.' What makes you so certain that other fathers are managing better? What evidence do you have for that comparison?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I don't really have evidence, I guess. I just assume they are because they have better jobs, nicer houses. But thinking about it logically, I don't actually see what goes on in other families. Still, that doesn't change the fact that I feel like I'm failing mine every day.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "Even when I try to be logical, I keep coming back to the same feelings of failure"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You're doing something really important here - you're questioning your assumptions and looking for evidence. That feeling of failing every day sounds overwhelming. Can you walk me through a specific recent day when you felt this way?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Yesterday was typical. I came home tired from work, tried to help my daughter with math, and she got frustrated and went to her mom instead. Then at dinner, my son barely talked to anyone. I just sat there thinking about how I'm this burden they have to deal with.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "Sharing this makes me feel exposed, but maybe they need to understand how bad it really is"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "Thank you for sharing that specific example. When your daughter went to her mom for help with math, the thought 'I'm a burden they have to deal with' came up. Let's examine that thought. Is it possible there could be other reasons she went to her mom?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Well, maybe my wife is just better at explaining things, or maybe my daughter feels more comfortable asking her certain questions. I can see how that might not be about me being inadequate. But I still end up feeling useless in those moments, you know?",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I can understand it intellectually, but the feelings don't change"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "That's a crucial observation, James. You can intellectually see alternative explanations, but the feeling of being useless persists. This is very common - our emotions don't always immediately follow our logic. What do you think might help bridge that gap between what you understand and what you feel?",
+      "therapist_move": "psychoeducation about depression"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I honestly don't know. I've been analyzing my thoughts and feelings for years, and I always end up in the same place. Maybe some people are just wired to see themselves negatively. I want to believe things could be different, but wanting something doesn't make it true.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "This is just who I am - someone who disappoints the people they love"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I hear the frustration in your voice about being stuck in these patterns. What if we tried something different - instead of just analyzing, what if we designed some small behavioral experiments to test these beliefs? For instance, paying attention to moments when your family does seem to value your presence?",
+      "therapist_move": "behavioral activation suggestions"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I suppose I could try to notice those things, but I'm pretty sure they're rare. Most of the time I just feel like I'm in the way. Even when I try to be helpful, it usually backfires somehow.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Why would paying attention to positive moments change anything when there are so few of them?"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I'd like to suggest we start with just observing without trying to change anything yet. Between now and our next session, could you simply notice any moment - however small - when someone in your family seeks you out or responds positively to you? We're not looking for dramatic changes, just data collection.",
+      "therapist_move": "homework assignments"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I can try that, I suppose. Though I suspect it'll just confirm what I already know - that those moments are few and far between. But I'll make an effort to pay attention, even if it doesn't change how I feel about myself.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "I'll go through the motions, but I don't expect it to make any real difference"
+    }
+  ],
+  "persona_id": "P021",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0189",
+  "method": "claude_generated"
+}

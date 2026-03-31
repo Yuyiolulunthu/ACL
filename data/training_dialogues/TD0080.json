@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Amara. I'm glad you decided to come in today. How are you feeling about being here?",
+      "therapist_move": "establishing rapport"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Honestly, I'm not sure this is going to help. I mean, I want it to, but I've tried so many things before and nothing really changes. I guess I'm here because I don't know what else to do anymore.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Another therapist who will probably give up on me eventually"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're feeling some ambivalence about being here - part of you wants help but another part feels doubtful based on past experiences. That's completely understandable. Can you tell me what brought you to seek therapy now?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My siblings both moved away for college this year, and I thought I'd be happy to have more space at home. But instead I just feel... empty. Like I was only useful when they needed me around, and now that they don't, I'm realizing how pathetic my life really is. I'm 28 and still living with my parents, barely making ends meet with my design work.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "They're going to think I'm just a failure who can't even handle her siblings growing up"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like your siblings leaving has stirred up some painful feelings about your own worth and place in the world. You mentioned feeling useful when they needed you - can you help me understand what that relationship was like for you?",
+      "therapist_move": "exploring relationships"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I was basically like a second parent to them after our dad left when I was sixteen. Mom was working two jobs, so I helped with homework, drove them places, made sure they ate dinner. I guess I felt important then, like I mattered. But now they're off living their lives and I'm stuck here, and it's clear that was the only thing I was good for.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "Even when I try to explain, it just sounds like I'm making excuses for being a loser"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "So when your father left, you stepped into a caretaking role at a very young age. It sounds like that gave you a sense of purpose and identity, but now you're questioning your worth without that role. I'm wondering what it was like for you as a sixteen-year-old to suddenly have those responsibilities.",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "It was hard, but at least I felt needed. Before that, I was just the quiet middle child who never did anything remarkable. When Dad left, suddenly I had a purpose. I could help Mom, take care of my siblings. But I guess even that wasn't enough to make me someone worth staying for. And now that they don't need me anymore, I'm back to being nobody special.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 8
+      },
+      "internal_thought": "I'm just confirming what I already know - I'm only valuable when people need something from me"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I notice how you connect your father leaving with not being 'worth staying for.' It seems like you took on responsibility not just for your siblings' care, but also for your father's departure. I'm curious about that pattern - this idea that your worth depends on being needed by others.",
+      "therapist_move": "identifying patterns"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Well, isn't that how it works? I mean, if I was a better daughter, maybe he wouldn't have left. If I was more successful, maybe I'd have my own life by now instead of being stuck at home. Everything I touch just falls apart eventually, so at least when people need me, I can pretend I'm useful for a while before they figure out I'm not worth it.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "I'm just proving their point - I really am the problem in all of this"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "It sounds like you've developed a very harsh internal voice that blames you for things that were beyond your control as a child. When you say 'everything I touch falls apart,' I wonder if that's your way of trying to make sense of painful experiences like your father leaving by taking responsibility for them.",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Maybe, but what if it's just true? I mean, look at my track record. Dad left, my long-term relationship ended last year because I was 'too needy,' my freelance work is barely paying the bills. Even my siblings don't really call much anymore now that they're in college. It's like once people get to know the real me, they realize I'm not worth the effort.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "They're trying to make me feel better but the evidence speaks for itself"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You mention your ex saying you were 'too needy' - I'm wondering if that connects to what we've been discussing about deriving your worth from being needed. Sometimes when we've learned to give ourselves value only through caregiving, we can struggle with our own needs for connection and support.",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "That's probably true, but it doesn't change anything. I still ended up alone and he's probably happier without me dragging him down. I keep hoping someone will stick around, but then I get clingy and desperate and they leave. It's like I'm destined to repeat the same mistakes over and over again. I don't even know who I am when I'm not taking care of someone.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "Even when I understand the pattern, I can't seem to break it"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "That must feel very frightening - not knowing who you are outside of that caretaking role. It sounds like that identity became so central to how you see yourself that without it, you feel lost. I'm wondering what it might be like to explore who Amara is beyond what she does for others.",
+      "therapist_move": "exploring identity"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I honestly don't know. When I try to think about what I want or who I am, it's just... blank. Like there's nothing there. I used to think I wanted to be a designer, but even that feels pointless now. Why would anyone want my work when there are so many better artists out there? I guess I'm just afraid that if I look too closely, I'll confirm what I already suspect - that there's nothing interesting or valuable about me at all.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "They want me to find something positive but I'm terrified there's nothing there"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "It takes courage to sit with that fear and uncertainty. The fact that you're here, willing to explore these painful feelings, suggests something important about who you are. I notice you're able to articulate these complex emotions and insights about yourself - that's not nothing.",
+      "therapist_move": "supportive confrontation"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I appreciate you saying that, but it doesn't feel like much. Being able to analyze my problems doesn't seem to help me solve them. I've been thinking in circles about this stuff for months and I still feel just as stuck. Sometimes I wonder if I'm just too broken to fix, you know? Like maybe some people are just meant to be alone and struggling.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "They're being kind but it feels hollow - I can't shake this feeling that I'm fundamentally flawed"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I can hear how exhausted you are from carrying these heavy beliefs about yourself. The work we're doing here isn't about 'fixing' you, because you're not broken. It's about understanding these patterns that developed as protective responses to early pain. That process takes time and patience with yourself.",
+      "therapist_move": "reframing perspective"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I want to believe that, I really do. But right now it's hard to imagine feeling any different than I do today. I guess I'll keep coming back and see what happens, even though part of me expects I'll just end up disappointing you too eventually. At least for now I have somewhere to talk about all this mess in my head.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I'm willing to try but I can't shake the feeling this will end like everything else"
+    }
+  ],
+  "persona_id": "P050",
+  "severity": "mild",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0080",
+  "method": "claude_generated"
+}

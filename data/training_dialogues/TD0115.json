@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hi Nadia, thank you for coming in today. I know it takes courage to be here. How are you feeling right now, in this moment?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know. Tired, I guess.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 1
+      },
+      "internal_thought": "I don't even know why I'm here. This won't change anything."
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I can hear the exhaustion in your voice. You mentioned on the intake form that your best friend recently moved away. Can you tell me a bit about what that's been like for you?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "She moved across the country. We used to talk every day and now... I don't know, it's different.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 2
+      },
+      "internal_thought": "I can't even explain how empty everything feels without her"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds like a significant loss. Losing daily contact with someone so important can feel overwhelming. What thoughts go through your mind when you think about this change?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I just... I keep thinking I should have been a better friend. Maybe if I was worth keeping around, she wouldn't have wanted to leave.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "I'm so pathetic, making her move about me when it was just her job"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I notice you're taking responsibility for her decision to move. Let's examine that thought - 'if I was worth keeping around, she wouldn't have wanted to leave.' What evidence do you have that supports this belief?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I don't want to talk about evidence. It's just how I feel.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "They're going to try to convince me I'm wrong but I know what I am"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I understand this feels very real and painful for you. Sometimes our feelings can feel like facts. Can you help me understand - did your friend mention anything about your friendship when she told you about the move?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "She said it was hard to leave me. But people say things.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "She was probably just being nice. Everyone leaves eventually."
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're dismissing what she said as just politeness. What if we considered the possibility that she meant it? How has this loss affected your day-to-day life at home and work?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Everything feels harder. Teaching, taking care of my kids... I just go through the motions.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "I can barely function. My family deserves better than this shell of a person."
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "That sounds incredibly draining. When you say you're going through the motions, I'm wondering - are there any small moments, even brief ones, where you feel a little more like yourself?",
+      "therapist_move": "behavioral activation suggestions"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I don't remember what myself feels like anymore. Even when I try to do things I used to enjoy, it feels fake.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "I'm just a fraud pretending to be a functional person"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "Thank you for sharing that with me - that takes courage. This feeling of disconnection from yourself is actually very common in depression. Let's try something small - can you think of one tiny thing you could do this week that used to bring you even a moment of peace?",
+      "therapist_move": "behavioral activation suggestions"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "What's the point? Even if I do something, it won't change how I feel inside.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "They don't understand that I'm broken in a way that can't be fixed"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I hear your skepticism, and that makes sense given how much pain you're in right now. Sometimes when we're depressed, our mind tells us nothing will help. What if we approached it as an experiment rather than expecting it to fix everything?",
+      "therapist_move": "psychoeducation about depression"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I guess I could try reading again. But I probably won't even be able to focus.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "I'm just saying this so they'll stop pushing, but I know it won't work"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Reading sounds like a gentle place to start. And you're right - concentration can be really difficult when we're depressed. Even reading a few pages would be meaningful. How does it feel to have that as a possibility for this week?",
+      "therapist_move": "behavioral activation suggestions"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I keep thinking about how I used to read with my friend. We'd text about books. Now that's just another reminder of what I lost.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "Everything connects back to how alone I am now"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "It makes sense that reading would bring up thoughts of your friend - that connection was important to you. As we wrap up today, I want you to know that the pain you're feeling is real and valid. We have more work to do together. Can we schedule our next session?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I guess. Though I'm not sure this is helping.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "Another week of pretending I might get better when I know I won't"
+    }
+  ],
+  "persona_id": "P007",
+  "severity": "severe",
+  "therapist_orientation": "cbt",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0115",
+  "method": "claude_generated"
+}

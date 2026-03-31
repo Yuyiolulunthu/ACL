@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Nadia. I'm glad you're here today. How are you feeling as we begin our session?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm... well, I suppose I'm here, which is something. Though honestly, I keep questioning whether this is just another thing I'm going to mess up. I mean, I can't even explain what's wrong with me half the time, so I'm not sure how helpful I can be in this process. But my daughter keeps insisting I need to talk to someone, and I guess she's probably tired of listening to me complain.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 5,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I shouldn't burden this therapist with my problems when I can't even articulate them properly"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're carrying a lot of self-doubt about being here, and yet you showed up. That takes courage. I hear that your daughter cares about you and wants you to have support. Can you tell me more about what's been happening for you lately?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Well, three months ago my relationship ended. Marcus just... left. Said he couldn't handle my 'emotional baggage' anymore. And honestly, I can't blame him - who wants to deal with someone who's constantly scattered and can't keep their life together? I've been trying to hold it together for my daughter's sake, but everything feels like it's just getting worse. Work is suffering, I can't focus on anything, and I feel like I'm failing everyone around me.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 4,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "See, even explaining this makes me sound pathetic and damaged"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That breakup sounds really painful, Nadia. When someone we care about leaves and uses words like 'emotional baggage,' that can feel deeply hurtful and validating of our worst fears about ourselves. I'm hearing how much you're trying to be strong for your daughter while you're hurting.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Yes, exactly. But the thing is, maybe he was right, you know? I mean, I do have a lot of issues - my ADHD makes me all over the place, I get overwhelmed easily, and I've never been good at relationships. Maybe I am just too much for people to handle. I keep thinking that if I was a better person, a more stable person, he wouldn't have left. And now I'm worried I'm going to mess up my daughter too, just by being who I am.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I'm probably proving his point right now by oversharing and being too intense"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I can hear how much pain you're in, and how you've internalized Marcus's words as truth about who you are. When we're hurting, it's common to blame ourselves. But I'm curious - when you think about your relationship with your daughter, what do you see there?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "My daughter... she's amazing, honestly. She's 16 and so much stronger than I ever was at her age. But I see her watching me sometimes, and I know she's worried. She shouldn't have to worry about her mother falling apart. I try to put on a brave face, but I'm sure she can see right through it. She's been asking me to get help because she probably realizes I'm a mess and she's scared I'm going to completely break down. I feel like I'm already failing her by not being the stable parent she deserves.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "Even my own daughter can see how broken I am"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It sounds like your daughter loves you very much and wants you to have support - that suggests she sees value in you that maybe you're having trouble seeing right now. What would it be like to consider that her concern comes from love rather than fear of who you are?",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I... I suppose that's possible, but it's hard to believe sometimes. I mean, I want to think she loves me despite my flaws, but what if I'm just fooling myself? What if she's just being kind because she's stuck with me? I keep thinking about all the times I've been distracted during conversations with her, or when my ADHD makes me forget important things, or when I'm too overwhelmed to be fully present. I worry that I'm setting her up to have the same relationship problems I have because I can't model what healthy looks like.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 4,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe I should consider what the therapist is saying, but it feels too risky to hope"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You're wrestling with so much uncertainty about yourself and your relationships. I can hear both your love for your daughter and your deep fears about not being enough. When you talk about your ADHD affecting your relationships, what has that experience been like for you?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "It's been... exhausting, honestly. People always tell me to just focus, or just organize my life better, like it's that simple. Marcus used to get so frustrated when I'd forget things or get overwhelmed by too much stimulation. He'd say I wasn't trying hard enough, and after a while, I started believing him. I feel like I'm constantly letting people down because my brain works differently, and no matter how hard I try, I can't seem to be the person everyone needs me to be. It's like I'm fundamentally flawed.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 8
+      },
+      "internal_thought": "Finally admitting how alone and misunderstood I feel, but it just confirms how broken I am"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "That sounds incredibly isolating and painful - to feel misunderstood and blamed for how your brain works. It makes sense that you'd internalize those messages over time. I'm wondering, has there ever been a time when someone truly understood and accepted your ADHD as just part of who you are?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I've been trying to think of that, and... maybe my daughter, actually. She's never made me feel bad about it. Sometimes she even helps me remember things without making it feel like a big deal. But then I think, maybe she's just learned to adapt to having a dysfunctional mother, you know? Maybe she's developed coping skills for dealing with me rather than actually accepting me. I don't want her to have to be the adult in our relationship, but I feel like my limitations force her into that role sometimes.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "Even the one positive example I can think of, I'm turning into evidence of my failure"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I notice how quickly you shift from recognizing your daughter's acceptance to finding ways to discount it. It seems like there's a part of you that's afraid to believe that you could be genuinely loved and accepted as you are. What would it mean if that acceptance was real?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "That's... that's a scary question, honestly. If I believed that she really accepts me, then I'd have to consider that maybe I'm not as terrible as I think I am. But what if I'm wrong? What if I let myself believe that and then get hurt again like I did with Marcus? It feels safer to assume the worst about myself because then I can't be disappointed when people leave. At least if I know I'm the problem, I have some control over the narrative, even if it's a painful one.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "This therapist is pushing me toward hope and that feels dangerous"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That makes so much sense, Nadia. Protecting yourself by expecting the worst feels safer than risking hope and potential hurt. It sounds like Marcus's leaving confirmed some of your deepest fears about yourself. I can understand why opening to the possibility of being loveable feels risky right now.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Exactly. And the thing is, this pattern keeps repeating itself. I get close to someone, I start to let my guard down, and then something happens that proves I was right to be cautious. With Marcus, it was my emotional needs being too much. Before him, it was my ex-husband who said I was too scattered and unreliable. I keep thinking that maybe if I could just fix myself, make myself more manageable, then people wouldn't leave. But I don't even know where to start, and honestly, I'm starting to think I'm just not meant for relationships.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 7
+      },
+      "internal_thought": "I'm just repeating the same cycle over and over, proving that I never learn"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "You're carrying so much pain from these experiences of feeling rejected for who you are. I hear how you're trying to make sense of these patterns and looking for ways to change yourself to prevent future hurt. As we begin to wrap up today, I'm wondering what it's been like to share these feelings here with me.",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "It's... strange, actually. I keep waiting for you to tell me what I need to fix or how I should change, but you haven't done that. Part of me appreciates it, but another part of me wonders if you're just being polite and you'll give me the real feedback later. I'm not used to just talking about these things without someone immediately trying to solve me, you know? Though I have to say, I don't feel any different than when I walked in here. I still feel like a burden and like things are only going to get worse.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "This feels different but I can't trust it, and I definitely don't feel better"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "Thank you for sharing that honest reflection with me. It sounds like this experience of not being immediately 'fixed' or judged is unfamiliar, and you're understandably cautious about trusting it. The feelings you came in with are still very real and valid. How would you feel about continuing to explore these patterns together?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I suppose I could try coming back, though I'm not sure what good it will do. I mean, talking about my problems doesn't magically make them go away, and I still have to go home and face the same issues - my loneliness, my work struggles, my worry about my daughter. I guess part of me hopes that maybe if I keep talking about it, something might shift, but honestly, I don't really believe that will happen. I've been stuck in these patterns for so long that they feel like just who I am now.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I'll go through the motions but I don't expect anything to actually change"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "I hear both your willingness to continue and your skepticism about whether anything can really change. That makes complete sense given what you've been through. There's no pressure to feel hopeful right now - just showing up is enough. Would you like to schedule our next session?",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "Yes, I'll schedule another appointment. My daughter will be happy to hear that, at least. I can't promise I'll be any more optimistic next time, and I still think this might be a waste of your time, but I suppose there's no harm in continuing to talk. Maybe eventually I'll figure out how to stop being such a burden to everyone around me, though I'm not holding my breath. At the very least, it's an hour where someone listens without immediately trying to fix me, even if nothing really changes.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "I'm going through the motions but I don't believe anything will actually improve"
+    }
+  ],
+  "persona_id": "P010",
+  "severity": "mild",
+  "therapist_orientation": "person_centered",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0206",
+  "method": "claude_generated"
+}

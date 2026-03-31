@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Keiko, please come in and have a seat wherever feels comfortable for you. I'm glad you decided to come in today. How are you feeling about being here?",
+      "therapist_move": "opening exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here because my mom keeps nagging me about it, honestly. She thinks talking to someone will magically fix everything, but I don't see how that's possible. I mean, what's the point of rehashing all this stuff when nothing's going to change anyway? My back still hurts, I still can't work, and I'm still a burden on everyone.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "They're going to judge me for being so negative right from the start"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like there's a lot of pressure from your mother to be here, and perhaps some skepticism on your part about whether this can help. I'm curious about this feeling of being a burden - that seems like a heavy weight you're carrying. Can you tell me more about when you first started feeling that way?",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "I've probably always felt that way, but it got so much worse after the diagnosis. Before, at least I was contributing something - I had my job, I was independent, I could take care of myself. Now I'm 29 and living with my parents like some kind of failure. Every day I wake up and think about how I used to be someone who got things done, and now I can barely get out of bed without wincing in pain.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "At least they're listening, but this just makes me feel more pathetic"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "There's such a profound sense of loss in what you're describing - the loss of your independence, your role, your sense of capability. It makes sense that this would feel overwhelming. I'm wondering, growing up, what messages did you receive about your worth being tied to what you could accomplish or contribute?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "My parents always emphasized being useful, being productive. My dad would say things like 'idle hands are the devil's workshop' and my mom was always busy with something. I guess I learned early that love meant being helpful and not causing problems. But now I'm the problem that can't be fixed, so where does that leave me? I'm just taking up space and using resources that could go to something worthwhile.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 2,
+        "engagement": 7
+      },
+      "internal_thought": "This is exactly why I knew therapy wouldn't work - it just confirms how screwed up I am"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "So you internalized this equation early on - that your value as a person depended on your productivity and not causing trouble. Now that chronic pain has limited your ability to work, it's as if you've lost not just your job, but your very reason for existing. I wonder if this pattern of tying your worth to your usefulness shows up in other relationships too?",
+      "therapist_move": "identifying patterns across relationships"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "You mean like how I don't really have any close relationships left? Yeah, I guess that makes sense. I used to be the one organizing everything, helping everyone with their problems, being the reliable friend. But when I got sick and couldn't do all that anymore, people just... drifted away. I tried to reach out a few times, but I felt like such a downer that I stopped. Who wants to be around someone who can't contribute anything positive?",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 2,
+        "engagement": 6
+      },
+      "internal_thought": "Even talking about this proves how pathetic my life has become"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It sounds like you've been operating under the assumption that people only valued you for what you could do for them, rather than who you are as a person. When the chronic pain made it harder to be the 'helpful one,' you interpreted their distance as confirmation of your worst fears about yourself. What do you imagine would have happened if you had allowed yourself to be vulnerable and ask for support instead?",
+      "therapist_move": "exploring unconscious motivations"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Are you kidding? If I had asked for help, they would have seen how needy and broken I really am. At least when I was useful, I had some value. But showing them that I'm just this mess of pain and problems? They would have run even faster. I mean, I can barely stand myself most days - why would anyone else want to deal with this? It's better to just accept that I'm meant to be alone.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "They're trying to make me believe in some fantasy where people actually care, but I know better"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I notice how quickly you move to protect yourself from the possibility of disappointment by assuming the worst outcome. It's almost as if allowing yourself to hope that someone might care about you - not for what you do, but for who you are - feels too dangerous. What do you think you're protecting yourself from by maintaining this belief that you're unlovable?",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I'm protecting myself from getting hurt again, obviously. Every time I've trusted someone or let myself believe they actually cared, I end up disappointed. My ex-boyfriend left when things got hard with my health, my best friend from college stopped calling when I couldn't go out as much. Even my parents - they love me, but I can see the frustration in their eyes when I have bad days. It's not protection, it's just reality.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "They think I'm being defensive, but I'm just being realistic about how the world works"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "Those experiences of abandonment and disappointment were real and painful. I can understand why you'd want to protect yourself from feeling that hurt again. But I'm curious - by deciding ahead of time that everyone will leave, do you think you might be unconsciously pushing people away before they have a chance to stay? Sometimes our attempts to protect ourselves can become self-fulfilling prophecies.",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Maybe I do push people away, but that doesn't change the fact that I'm damaged goods now. You can dress it up with psychology terms all you want, but the truth is that chronic pain has made me into someone who's hard to be around. I'm irritable, I cancel plans, I can't do the things I used to do. Even if I tried to be more open, what would I be offering people? A relationship with someone who's constantly struggling and can't give back equally?",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 7
+      },
+      "internal_thought": "Maybe they have a point about pushing people away, but that doesn't make me any less broken"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You're acknowledging that there might be some truth to what I'm saying about pushing people away, which takes courage. But then you immediately return to this harsh judgment of yourself as 'damaged goods.' I wonder if this critical voice you have internalized sounds familiar - like someone from your past who measured worth in terms of what you could provide rather than who you are.",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "It probably does sound like my parents, or maybe my own twisted version of their voices. But just because I can identify where it comes from doesn't make it less true, does it? I mean, the pain is real, the limitations are real, the impact on my relationships is real. Understanding the psychology behind my self-criticism doesn't magically make me less of a burden or more capable of being the person people want to be around.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Great, now I sound like a psychology textbook, but I still feel just as hopeless"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You're right that insight alone doesn't erase pain or instantly change circumstances. But what I'm hearing is this assumption that people only want to be around others who can give back 'equally' - as if relationships are purely transactional. Have you ever cared about someone not because of what they could do for you, but simply because of who they were, even during their difficult times?",
+      "therapist_move": "exploring unconscious motivations"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I guess... when my grandmother was sick, I spent time with her just because I loved her, not because she could do anything for me. And there have been friends going through rough patches that I've tried to support. But that feels different somehow - like I was choosing to be there for them. With me, people would be stuck dealing with someone who's become fundamentally different from who they signed up for. My pain isn't going away, so this is just who I am now.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "I can see their point, but my situation still feels hopeless and permanent"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I can hear both the love you've felt for others during their struggles and the pain of feeling like you've become someone different than who you were before. As we wrap up today, I'm struck by how much you've shared despite your skepticism about therapy. It seems like there's a part of you that's still fighting, even when another part feels hopeless. What's it like to sit with both of those feelings at once?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "It's exhausting, honestly. Part of me wants to believe that things could get better, but that part feels so small compared to everything else. I guess coming here today was that small part acting up, but I still don't know if it's worth the effort. The pain is still going to be there tomorrow, I'm still going to be unemployed and living with my parents, and I'm still going to feel like I'm not the person I used to be. But maybe... maybe that tiny part of me that showed up today is worth something.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I shared more than I expected to, but I still feel fundamentally stuck and hopeless about my future"
+    }
+  ],
+  "persona_id": "P013",
+  "severity": "mild",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0360",
+  "method": "claude_generated"
+}

@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Yuki, thank you for coming in today. I know this can feel overwhelming, especially when you're going through such a difficult time. How are you feeling right now, in this moment?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here. That's about all I can say.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "Why am I even bothering with this? It's not going to help."
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I can hear how much effort it took just to be here today. That speaks to something important about you, even when everything feels difficult. Can you tell me a little about what brought you to therapy?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My fianc\u00e9 made me come. Said I needed help or... I don't know.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 9,
+        "engagement": 2
+      },
+      "internal_thought": "He probably just wants me fixed so I stop being a burden."
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like your fianc\u00e9 is concerned about you, and perhaps you're feeling some pressure about being here. What's it like for you to be in this room right now, knowing that he encouraged you to come?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "It feels pointless. He thinks talking will magically fix whatever's broken in me.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "Nothing can fix this emptiness inside me."
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You use the word 'broken' - that feels like such a heavy word to carry about yourself. I'm wondering what's been happening in your life that's left you feeling this way?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "My kids left for college last year. The house is empty. I lost my job. Everything I was... it's gone.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "I was supposed to be their mother, and now I'm nothing."
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "Those are enormous changes all happening close together - your children growing up and leaving, losing your job, your whole sense of identity shifting. No wonder you're feeling so lost. What was it like when your children first left?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I keep going into their rooms and just... standing there. Everything's exactly how they left it but they don't need me anymore.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I built my whole life around being their mother and now I'm obsolete."
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You're standing in those rooms, surrounded by memories of who you were as their mother. It sounds like you're grieving not just their physical absence, but also grieving a part of yourself. What does it feel like to not be needed in the same way anymore?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Like I don't exist. Twenty-five years of my life was being their mom and now... what am I supposed to do with myself?",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I don't know who I am without them needing me."
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "It sounds like being their mother wasn't just what you did - it was who you were at your core. And now you're facing this profound question of identity, of who Yuki is beyond motherhood. That must feel terrifying and disorienting.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I was good at it. Being a mom. I messed up everything else but I was good at that.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "That was the only thing I ever did right and now it's over."
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You were good at being a mother - that's something precious and meaningful that you carry within you. When you say you messed up everything else, I hear such harsh judgment toward yourself. What makes you feel like you've failed in other areas?",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Lost my job because I couldn't focus after they left. Can't even manage basic things anymore.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "I'm falling apart and everyone can see it."
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You were going through one of the most significant transitions a parent can face, and your mind and heart were processing that enormous change. It makes complete sense that your focus would be affected. You weren't failing - you were human, dealing with profound loss.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "That's what everyone keeps saying but it doesn't change anything. I'm still unemployed. Still useless.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "Nice words don't pay bills or give me purpose."
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I can hear your frustration with words that feel empty when you're living with such real pain every day. You're right that understanding doesn't immediately change your circumstances. What would it mean to you to feel useful again?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I don't know anymore. I used to know exactly what I was supposed to do every day.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "I had a clear purpose and now I'm just drifting."
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "There was such clarity and purpose in your days when you knew your children needed you. Now you're in this space of not knowing, and that uncertainty can feel unbearable. As we wrap up today, I'm wondering what it was like to share some of these feelings here with me?",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I don't know if it helped. Talking about it doesn't make it hurt less.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "This is just another thing I'm failing at."
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "You're right that talking doesn't take the pain away, and I wouldn't want to promise you that it would. But you showed tremendous courage today in sharing your truth with me, even when it felt pointless. That matters, even if it doesn't feel like it right now.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I guess I'll see you next week. If I make it that long.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "Another week of this emptiness stretching ahead."
+    }
+  ],
+  "persona_id": "P003",
+  "severity": "severe",
+  "therapist_orientation": "person_centered",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0125",
+  "method": "claude_generated"
+}

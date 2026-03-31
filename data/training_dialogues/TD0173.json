@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hi James, thank you for coming in today. I know it can be difficult to take that first step. How are you feeling right now, coming into this session?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I guess. My ex-wife said I should try this, so here I am. Don't really know what to expect.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "Another person trying to fix me when nothing ever works"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like coming here wasn't entirely your idea. That's actually pretty common - sometimes others see we're struggling before we're ready to reach out ourselves. What's been going on for you lately that brought you to this point?",
+      "therapist_move": "exploring motivation"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Work's been slow, custody stuff is a mess, and I just... I don't know. Feel like I'm going through the motions. My ex says I'm not the same person anymore, that our kid notices I'm different.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Even my own kid can see something's wrong with me"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds really painful - feeling disconnected from yourself and worried about how it's affecting your relationship with your child. When you say you're 'going through the motions,' can you help me understand what that looks like day to day?",
+      "therapist_move": "clarifying experience"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I get up, go to work when there's work, come home, watch TV. Same thing every day. Everything feels gray, you know? Like I'm watching my life happen instead of living it.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "This is just how my life is now, nothing changes"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "That feeling of disconnection and everything seeming gray - those are common experiences with depression. You mentioned work being slow. How has that been affecting you, both practically and emotionally?",
+      "therapist_move": "psychoeducation and exploring triggers"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Money's tight, but it's more than that. I've been doing construction for eight years, and now with everything slowing down... I keep thinking maybe I should have gone to college, done something different. But I'm 26 now, it's too late for all that.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "I made the wrong choices and now I'm stuck"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I hear you saying 'it's too late' - that's a thought that seems to carry a lot of weight for you. Let's explore that a bit. What evidence do you have that 26 is too late to make changes or pursue different paths?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I don't know, it just feels that way. Everyone else my age already has their life figured out. And with the divorce and custody payments, I can't exactly quit my job to go back to school.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "She's going to try to convince me I'm wrong but she doesn't understand my situation"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You're dealing with real practical constraints, and those are important to acknowledge. At the same time, I'm curious about this idea that 'everyone else has their life figured out.' How do you know what's really going on in other people's lives?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I guess I don't really know. But look, I'm divorced at 26, barely seeing my kid, and I can't even keep steady work. Something's clearly wrong with me that other people don't have.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "I'm fundamentally flawed compared to everyone else"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I hear you making some pretty harsh judgments about yourself. When you say 'something's clearly wrong with me,' it sounds like you're taking full responsibility for circumstances that might have multiple contributing factors. What were some of the factors that led to your divorce?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "We grew apart, I guess. She said I withdrew from her, stopped talking about things that bothered me. But what's the point of complaining all the time? I thought I was being strong, handling things on my own.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe she has a point but it doesn't change anything now"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "So you were trying to be strong by keeping your struggles to yourself, but she experienced that as withdrawal. That sounds like a really difficult position - wanting to protect her from your problems but inadvertently creating distance. How do you think this pattern might be showing up in other areas of your life?",
+      "therapist_move": "identifying patterns"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I don't really talk to anyone about this stuff. My family, the guys at work... I just keep it to myself. But then I end up feeling like I'm carrying everything alone, and nothing ever gets better.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "This is just how I am, I can't change this about myself"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That pattern makes a lot of sense - trying to be strong by handling everything alone, but then feeling isolated and stuck. What do you think might happen if you started sharing some of these burdens, even in small ways?",
+      "therapist_move": "behavioral experiment suggestion"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "People would probably think I'm weak or needy. I mean, who wants to hear about someone else's problems? Everyone's got their own stuff to deal with.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "Opening up just makes things worse and pushes people away"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That's a really understandable fear. I wonder though - when a friend or family member has shared their struggles with you, how have you typically responded? Did you think less of them?",
+      "therapist_move": "perspective taking"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "No, I guess not. I usually try to help or at least listen. But that's different. I don't want to be a burden on people, and honestly, I don't think talking about it will change anything anyway.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Nothing I've tried has ever worked before, why would this be different"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I hear your skepticism about whether talking helps, and I understand that comes from feeling stuck for a while. As we wrap up today, what would you say is the most important thing you'd want to focus on between now and next week?",
+      "therapist_move": "session summary and planning"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I don't know, maybe just getting through the week. I've got my son this weekend, so I need to try to be present for him. But honestly, I'm not sure any of this is going to make a difference.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "I'll come back because I said I would, but I don't expect anything to change"
+    }
+  ],
+  "persona_id": "P014",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0173",
+  "method": "claude_generated"
+}

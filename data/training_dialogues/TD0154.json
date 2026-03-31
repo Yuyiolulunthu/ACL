@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hi Carmen, thank you for coming in today. I'm wondering how you've been feeling since we last spoke, and what's been on your mind lately.",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I've been okay, I guess. Same as always really. The kids are getting ready to leave for college soon and I keep thinking about how empty the house is going to be. It's like everything I've worked for is just... going away. I know other parents get excited about this phase, but I just feel like I'm going to be completely alone.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 6,
+        "hopefulness": 4,
+        "defensiveness": 3,
+        "engagement": 4
+      },
+      "internal_thought": "She's probably thinking I'm being dramatic, but she doesn't understand what it's like"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're anticipating a really difficult transition, and there's a lot of sadness around your children leaving. When you think about the house being empty, what does that feel like for you?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "It feels like proof that I'm not good enough to keep anyone around. First my ex-husband left, and now the kids are leaving too. I mean, I know they're supposed to go to college, but part of me wonders if they're also just ready to get away from me. Maybe I haven't been the mother they deserved. I've been working so much in construction, coming home tired and grumpy.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I'm probably oversharing but these thoughts won't stop coming"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "Carmen, I hear you questioning whether you've been good enough as a mother, and connecting your children's natural step toward independence with your own sense of worth. That sounds incredibly painful to carry.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Yeah, it is painful. And I know logically that kids are supposed to leave home, but I can't shake the feeling that this is just how my life goes. People leave. Even when things seem okay on the surface, there's always something waiting to fall apart. I've been trying to prepare myself for being alone again, but honestly, I don't think I'm very good at being by myself.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I'm being too vulnerable but I can't seem to stop talking about this"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You mention that people leave, and there's always something waiting to fall apart. It seems like you've experienced this pattern before. Can you tell me more about what that's been like for you?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Well, my marriage fell apart three years ago. I thought we were doing okay, you know? We had our problems but I was trying to make it work. Then one day he just said he wasn't happy and wanted out. I keep replaying it, wondering what I did wrong or what I could have done differently. Now with the kids leaving, it feels like the same thing all over again - like I'm not enough to make people want to stay.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 7
+      },
+      "internal_thought": "I shouldn't be dumping all this on her, but it hurts so much to keep it inside"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "The pain in your voice is very clear, Carmen. It sounds like your divorce left you with this deep question about your own worth, and now your children leaving for college is bringing up those same feelings of not being enough. That connection makes so much sense.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Exactly, and the worst part is I can see myself pushing people away even when I don't want to. At work, my coworkers invite me out sometimes, but I usually say no because I figure they're just being polite. Why would they really want to spend time with me? I'm not that interesting or fun to be around. It's easier to just keep to myself than risk finding out they don't actually like me.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I'm proving her point about pushing people away by isolating myself, but I can't help it"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "So there's this part of you that protects you from potential rejection by assuming people don't really want to be close to you. It sounds like that's both a way of protecting yourself and also something that keeps you feeling isolated.",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Yes, that's exactly it. It's like I'm stuck in this cycle where I expect people to leave, so I don't let them get too close, which probably makes them more likely to leave. But even knowing that, I can't seem to stop doing it. Every time I think about reaching out to someone or opening up more, this voice in my head says 'what's the point? They'll just disappoint you anyway.' It's exhausting, but it feels safer than getting hurt again.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "She seems to understand, but understanding doesn't make it easier to change"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "That voice you describe sounds so strong and protective, even though it's also keeping you from the connections you long for. I'm curious - when did you first start hearing that voice telling you people would disappoint you?",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I think it started when I was younger. My dad left when I was twelve, and my mom always said men couldn't be trusted. She meant well, but I think I learned that people who are supposed to love you will eventually leave. Then when my marriage ended, it felt like confirmation that she was right. Now I just assume that's how relationships work - they start okay but they always end with someone walking away.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I'm sharing too much family history, but maybe she needs to understand why I am the way I am"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "So these early experiences taught you something about relationships and what to expect from them. It makes complete sense that you would develop ways to protect yourself after learning those lessons so young. That twelve-year-old part of you was trying to make sense of something really painful.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I never thought about it that way, but yeah, maybe that's true. Though knowing where it comes from doesn't really change how I feel now. I still wake up most mornings feeling like I'm just going through the motions. Work, come home, take care of whatever needs doing, go to bed. And soon even that routine is going to change when the kids leave. I don't know what I'm supposed to do with myself then.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "She's trying to help me see things differently, but it doesn't make the emptiness go away"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Right now it sounds like your children leaving represents this huge unknown, and without that familiar routine and role as their day-to-day mom, you're not sure who you are or what your life will look like. That uncertainty feels really overwhelming.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "That's it exactly. Being their mom has been the one thing I felt like I was decent at, even if I wasn't perfect. But what am I without that? Just a divorced woman who works construction and comes home to an empty house. That doesn't feel like much of a life. I keep thinking about all the things I should have done differently, all the opportunities I missed. Maybe if I'd made different choices, I wouldn't be facing this alone.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I sound so pathetic, but this is really how I see my future"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Carmen, I hear how much pain you're in right now, and how scary this transition feels. You're carrying so much - grief about your children leaving, questions about your worth, and this deep loneliness. All of that makes perfect sense given what you've been through.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Thank you for saying that. Sometimes I wonder if I'm just being dramatic or if other people go through these things without falling apart. But it does feel overwhelming most of the time. I've tried to think about what I might want to do differently, but honestly, I can't imagine things really changing. This just seems to be who I am now - someone who expects the worst and usually gets it.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "She's being kind, but I don't think she really believes things can get better for me either"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I want to acknowledge how hard you're working just to be here today, talking about these painful feelings. That takes real courage, even when it feels like nothing will change. Your willingness to keep showing up, even in the midst of all this pain, says something important about who you are.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I appreciate you saying that, but honestly, I'm mostly here because I promised my kids I would try therapy. They worry about me, and I don't want to give them another reason to feel guilty about leaving. I go through the motions of taking care of myself, but it doesn't feel like it's making much difference. I still feel empty most of the time, like I'm just waiting for the next bad thing to happen.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "At least I'm being honest about why I'm here, even if it's not very hopeful"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "Even if you're here for your children initially, you're still here, and you're still sharing these deep, difficult feelings with me. That matters. As we wrap up today, I'm wondering what it's been like to talk about these things, and what you're taking with you as you leave.",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "It's been... I don't know, maybe a little helpful to put words to some of these feelings. But I'm not leaving here feeling hopeful or anything like that. I still have to go home to a house that's going to feel emptier every day, and I still don't know how to be okay with being alone. I guess I'll keep coming to these sessions because I said I would, but I'm not expecting any miracles.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 4
+      },
+      "internal_thought": "I should probably sound more positive, but I can't fake optimism I don't feel"
+    }
+  ],
+  "persona_id": "P026",
+  "severity": "mild",
+  "therapist_orientation": "person_centered",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0154",
+  "method": "claude_generated"
+}

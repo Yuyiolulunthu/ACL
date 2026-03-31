@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good afternoon, Robert. I appreciate you coming in today. How are you feeling about being here?",
+      "therapist_move": "opening assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know why I'm here. My wife made me come.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 1
+      },
+      "internal_thought": "This is pointless and I shouldn't have to be here"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like this wasn't entirely your choice. That can make it feel challenging to be here. What's been going on that led your wife to suggest therapy?",
+      "therapist_move": "exploring external pressure"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "She says I've been... different since the kids left for college. Like that's supposed to mean something.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "Why should I explain myself to this stranger"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "When children leave home, it can stir up many feelings that aren't always easy to make sense of. What has this transition been like for you?",
+      "therapist_move": "normalizing and exploring"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "It's fine. People do it all the time.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 1
+      },
+      "internal_thought": "I'm not going to let them see how much this hurts"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You say it's fine, but I notice there seems to be something more underneath that. Your wife saw changes in you - what do you think she might have been noticing?",
+      "therapist_move": "challenging defense mechanism"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Maybe I'm not sleeping much. So what? I'm getting older.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "They're trying to make me admit something's wrong"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "Sleep difficulties can be quite distressing. I'm wondering if there's a connection between the kids leaving and these changes in your sleep. What goes through your mind when you're lying awake?",
+      "therapist_move": "connecting symptoms to trigger"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Nothing important. Just... stupid thoughts that don't matter.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "These thoughts are too pathetic to share"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're dismissing your own experience as unimportant. I'm curious about that pattern - have you learned to minimize your feelings in other relationships as well?",
+      "therapist_move": "identifying patterns across relationships"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I don't know what you're talking about.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "They're trying to analyze me and I don't like it"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I notice that when I try to explore your inner world, you seem to pull back. That makes me wonder if showing vulnerability feels dangerous to you. What was it like growing up when you had strong feelings?",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "My father didn't have time for that kind of thing. You dealt with your problems yourself.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Maybe this is safer territory than talking about now"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "So you learned early that feelings weren't welcome, that you had to handle things alone. I'm wondering if that's part of what makes it so difficult to reach out now, even to your wife when you're struggling.",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "She has enough to worry about. I'm not going to burden her with my... issues.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "I'm already failing her by being like this"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "There's something protective in how you think about your wife, but also something punishing toward yourself. You seem to believe that your struggles would be a burden rather than something she might want to help with.",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Why would she want to deal with this? I'm just... a mess now.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "She'd be better off without having to see how broken I am"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I notice how quickly you move to condemning yourself, calling yourself a mess. It's as if you've already decided you're unworthy of care or support. Where do you think that harsh inner voice comes from?",
+      "therapist_move": "exploring unconscious motivations"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I don't know. It's just... true.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 3,
+        "engagement": 2
+      },
+      "internal_thought": "What's the point of questioning what I know about myself"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "We're nearing the end of our time today. I can see how much pain you're carrying, and how alone you've been with it. This pattern of isolation and self-criticism seems deeply ingrained, but understanding it is the first step.",
+      "therapist_move": "summarizing insights"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Understanding doesn't change anything though.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "This was just another waste of time like I knew it would be"
+    }
+  ],
+  "persona_id": "P032",
+  "severity": "severe",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0358",
+  "method": "claude_generated"
+}

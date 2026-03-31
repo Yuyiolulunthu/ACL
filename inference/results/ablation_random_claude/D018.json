@@ -1,0 +1,165 @@
+{
+  "method": "ablation_random",
+  "generator": "claude",
+  "dialogue_id": "D018",
+  "persona_id": "P016",
+  "severity": "mild",
+  "turns": [
+    {
+      "turn_id": 1,
+      "therapist_utterance": "Good afternoon, Rachel. Thank you for coming in today. I know we discussed over the phone that you've been struggling since your move to the city. How are you feeling right now, being here?",
+      "patient_response": "*shifts uncomfortably in chair, avoiding eye contact*\n\nFine, I guess. Look, I'm only here because my principal basically said I had to do something about... whatever this is. \n\n*glances around the room briefly*\n\nI've done therapy before, you know. Different city, different therapist, same problems. So I'm not exactly holding my breath that this will be any different. But here I am.\n\n*crosses arms*\n\nHow am I feeling? Tired. Always tired. And like I'm wasting both our time, honestly.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 3,
+      "therapist_utterance": "I appreciate you being honest about your skepticism - that takes courage. It sounds like you're here partly for your sister, but also maybe a small part of you is hoping this might help. Can you tell me a bit about what's been most difficult since the move?",
+      "patient_response": "*rolls eyes slightly*\n\nMy sister? I didn't mention my sister. My *principal* - you know, my boss - basically told me to get help or... well, let's just say it wasn't really a suggestion.\n\n*fidgets with sleeves*\n\nAnd I wouldn't say I'm \"hoping\" for anything. I'm here because I have to be here.\n\n*pauses, then speaks more quickly*\n\nBut whatever, the move was... fine. New city, new job, new apartment. Same me, same problems. The kids at school are loud, the other teachers do their little clique thing, and my apartment has thin walls so I get to hear my neighbors' drama all night. \n\n*shrugs defensively*\n\nNothing I can't handle. Just adjustment stuff, right? Happens to everyone. I don't see why it's such a big deal that I keep to myself and do my job.",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 7,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 5,
+      "therapist_utterance": "That sounds incredibly isolating and overwhelming. Moving to a new place is already challenging, and it sounds like you're being pretty hard on yourself about the adjustment process. When you say people 'tolerated' you back home, what makes you think that's how they felt?",
+      "patient_response": "*stares at hands, voice becoming quieter and more strained*\n\nI... I didn't say they tolerated me. But since you're asking...\n\n*long pause, then looks up briefly with pain visible in eyes*\n\nLook, it doesn't matter what I think. It's what always happens. People... they start out nice enough. Maybe they even seem to like me for a while. But then I... I don't know what I do exactly, but something shifts. \n\n*voice cracks slightly*\n\nThey stop inviting me places. Conversations get shorter. They find excuses not to hang out. Back home, I watched it happen with everyone - friends, dates, even my own family gets tired of me after a while.\n\n*wraps arms around herself*\n\nAnd you know what the worst part is? The empty feeling when you realize you're completely alone again. Like there's this... this hollow space inside where other people seem to have something that makes them worth keeping around. But I don't have that thing, whatever it is.\n\n*voice drops to almost a whisper*\n\nSo yeah, maybe they tolerated me. Maybe that's being generous. At least here nobody has to pretend yet.",
+      "strategy_selected": "emotional_expression",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 7,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 7,
+      "therapist_utterance": "I can see how those experiences would feel really painful and seem to confirm difficult thoughts about yourself. Let's explore this a bit more - when you moved, did you reach out to maintain those connections, or were you waiting for others to initiate contact?",
+      "patient_response": "*immediately stiffens and looks away*\n\nOh, so now it's my fault, right? That's... that's not what I meant.\n\n*voice becomes flat and defensive*\n\nLook, I don't really want to get into all that. It's ancient history anyway. I'm here, they're there, end of story.\n\n*shifts uncomfortably*\n\nBesides, what's the point of analyzing every little detail? People either want you around or they don't. Calling them up to beg for friendship isn't going to change anything.\n\n*changes subject abruptly*\n\nCan we talk about something else? Like, what am I supposed to be doing differently at work? Because that's the real issue here - my job. The principal thinks I'm not \"connecting\" with students or whatever that means. Maybe you can help me figure out how to fake being more... I don't know, peppy or something.\n\n*crosses arms tighter*\n\nThat's probably more useful than rehashing old relationships that were going to end anyway.",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 3,
+        "defensiveness": 7,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 9,
+      "therapist_utterance": "It sounds like there's a belief underneath this that reaching out would make you 'needy' or 'pathetic.' But I'm wondering - when friends have moved away from you in the past, how did you feel when they reached out to you?",
+      "patient_response": "*freezes for a moment, clearly caught off guard by the question*\n\nI... that's not...\n\n*voice becomes very quiet, almost vulnerable*\n\nNobody ever... I mean, when people move away from me, they don't usually...\n\n*stops abruptly, then voice hardens again*\n\nLook, this is exactly what I'm talking about. You're trying to get me to see some pattern or whatever, but it doesn't work that way. People don't reach out to me when they leave. They're probably relieved to have distance.\n\n*fidgets nervously*\n\nAnd even if... even if someone did call, it would just be out of guilt or politeness. Like a duty call, you know? \"Oh, I should probably check on Rachel.\" That's not real friendship.\n\n*pauses, then speaks more defensively*\n\nBesides, I wouldn't want pity contact anyway. If someone actually wanted to talk to me, they would. The fact that they don't tells me everything I need to know.\n\n*crosses arms tighter*\n\nSo no, I don't reach out because I already know how it ends. Why set myself up for that kind of... why make it worse than it already is?",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 3,
+        "defensiveness": 9,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 11,
+      "therapist_utterance": "Rachel, I notice you applied a very different standard to yourself than to your friends. You said when friends reached out, you were happy - but when you consider reaching out, you assume people would be relieved not to hear from you. What do you think about that difference?",
+      "patient_response": "*face flushes slightly, looks caught*\n\nThat's... that's not the same thing at all.\n\n*voice becomes more agitated*\n\nYou're twisting what I said. When people reached out to me, I was probably just... I don't know, desperate for any contact. That doesn't mean I was actually good company or that they enjoyed it.\n\n*shifts uncomfortably*\n\nAnd it's different because... because I'm different. Other people have lives, friends, things going on. When they call someone, it's because they genuinely want to. When I would call, it's because I'm... \n\n*trails off, then voice becomes bitter*\n\nLook, you're doing that therapist thing where you point out \"contradictions\" to make me see some big revelation, right? But it's not a contradiction - it's reality. Some people are worth missing, and some people aren't.\n\n*wraps arms around herself defensively*\n\nI know which category I fall into. I've had enough evidence over the years. So yeah, maybe I hold myself to a \"different standard\" because the standard fits.\n\n*voice drops*\n\nJust because you can poke holes in my logic doesn't mean you're going to change how the world actually works.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 3,
+        "defensiveness": 10,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 13,
+      "therapist_utterance": "I believe those experiences happened and that they were painful. I'm not suggesting you imagined them. What I'm curious about is whether there might be other explanations for some of those situations, beyond the conclusion that people don't want you around. What else could explain why conversations died or plans weren't shared?",
+      "patient_response": "*rolls eyes and lets out an exasperated sigh*\n\nOh come on. Really? We're going to do the \"maybe they were just busy\" thing?\n\n*voice becomes sarcastic*\n\nLet me guess - maybe they forgot to call back. Maybe they had family stuff going on. Maybe their dog was sick or they were stressed about work or... what else? Their phone broke? They moved to a place with no internet?\n\n*shakes head*\n\nLook, I've heard all this before. From other therapists, from self-help books, from well-meaning people who want to make me feel better. And you know what? It doesn't change anything.\n\n*voice becomes more frustrated*\n\nEven if some of those times it was just bad timing or whatever - that doesn't explain the pattern. It doesn't explain why it happens over and over again. You can make excuses for one situation, maybe two, but when it's your entire life?\n\n*crosses arms defensively*\n\nI'm not stupid. I can tell when someone is genuinely disappointed they can't make plans versus when they're relieved to have an out. I can feel the difference between a real conversation and someone just being polite.\n\n*voice drops, sounding tired*\n\nSo yeah, maybe sometimes there were \"other explanations.\" But that doesn't mean I'm wrong about the big picture.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 3,
+        "defensiveness": 10,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 15,
+      "therapist_utterance": "That's a really harsh way to describe yourself - 'socially defective.' I'm wondering, do you have any evidence of positive social interactions, times when people seemed to genuinely enjoy your company or seek you out?",
+      "patient_response": "*stiffens and looks defensive*\n\nI didn't say \"socially defective\" - you're putting words in my mouth.\n\n*pauses, clearly struggling with the question*\n\nLook, I... there might be some... I mean, occasionally...\n\n*voice becomes frustrated*\n\nThis is exactly what I hate about therapy. You ask these loaded questions to try to get me to admit that maybe everything isn't as bad as I think. But cherry-picking a few random moments doesn't change the overall pattern.\n\n*shifts uncomfortably*\n\nFine. Sometimes students laugh at my jokes. Sometimes a coworker will ask me about weekend plans. Sarah from down the hall brought me coffee once when I was having a rough day.\n\n*immediately becomes defensive again*\n\nBut that doesn't mean anything! Students laugh because they have to - I'm the teacher. Coworkers ask about weekends because it's small talk. And Sarah probably just felt sorry for me.\n\n*voice becomes bitter*\n\nYou can find isolated incidents if you look hard enough, but that doesn't prove I'm wrong about who I am. It just proves that people can be polite, or that they pity me, or that they're just... I don't know, going through the motions of being nice.\n\n*crosses arms tighter*\n\nOne coffee doesn't erase years of evidence to the contrary.",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 3,
+        "defensiveness": 10,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 17,
+      "therapist_utterance": "I notice you're quick to dismiss the positive interactions by finding alternative explanations - students 'have to be there,' your colleague 'felt sorry for you.' But earlier you were certain that negative interactions proved people don't like you. What if we applied the same skepticism to the negative experiences?",
+      "patient_response": "*face flushes with irritation*\n\nOh, that's... that's clever. Real clever.\n\n*voice becomes more agitated*\n\nBut it's not the same thing at all! When someone avoids you or cuts a conversation short or \"forgets\" to invite you - that takes effort. That's a choice. Being polite to someone's face? That's just... that's what decent people do even when they don't want to be there.\n\n*shifts in chair, clearly uncomfortable*\n\nAnd you know what? I've tried that. I've tried telling myself \"maybe they were just having a bad day\" or \"maybe they didn't mean it that way.\" You know where that got me? More disappointment. More times getting my hopes up just to have them crushed.\n\n*voice becomes defensive but slightly less certain*\n\nLook, when someone actively chooses not to spend time with you, that says something real. When they're nice to your face but never follow through? That says something too.\n\n*pauses, then speaks more quietly but still resistant*\n\nI'm not... I'm not just making this up. I've lived this for twenty-eight years. And every time I've tried to give people the benefit of the doubt, every time I've thought \"maybe this time will be different\"...\n\n*trails off, then voice hardens again*\n\nIt wasn't. So yeah, maybe I",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 3,
+        "defensiveness": 10,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 19,
+      "therapist_utterance": "That's a really insightful observation, Rachel - that the negative experiences feel more 'real' or 'true' to you. This is actually very common in depression. Our minds can develop a filter that lets negative information in easily while dismissing positive information. What would it be like to experiment with giving positive interactions the same weight as negative ones?",
+      "patient_response": "*face crumples slightly, then hardens again*\n\nDon't... don't call it a \"filter\" like it's some kind of malfunction. Like I'm just... broken and seeing things wrong.\n\n*voice wavers slightly*\n\nYou want to know what it would be like? It would be torture. Because every time I've tried to believe something good about myself, every time I've let myself think maybe someone actually cared...\n\n*stops, looking away*\n\nDo you know what it feels like when a kid you thought liked you transfers out of your class and you find out later they complained to the guidance counselor that I was \"weird\"? Or when you think you're making a real friend and then you hear them laughing with someone else about how \"needy\" you are?\n\n*voice breaks slightly*\n\nI can't... I can't keep doing that. I can't keep setting myself up to get hurt over and over again. At least when I expect nothing, when I know what I am, I'm... I'm safe.\n\n*wipes eyes quickly, angry at herself*\n\nGod, this is stupid. I hate that you're making me...\n\n*voice becomes small and defeated*\n\nIt hurts too much to hope. It hurts too much to think maybe things could be different. Because they're not. They never are. And every time I forget that, every time I let myself believe",
+      "strategy_selected": "emotional_expression",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 3,
+        "defensiveness": 10,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 21,
+      "therapist_utterance": "That makes sense - hope can feel scary when you've been hurt before. You're essentially saying that expecting the worst protects you from disappointment. But I'm curious, how is that protection working for you right now? Is it helping you feel better or connect with others?",
+      "patient_response": "*looks trapped and frustrated, fidgets with hands*\n\nI... that's not... you're trying to make this about something else.\n\n*voice becomes defensive*\n\nLook, we were talking about whether people like me or not. Now you're asking about... about how I \"feel\" and whether I'm \"connecting.\" That's different.\n\n*shifts uncomfortably, clearly not wanting to go down this path*\n\nAnd anyway, feeling better isn't really the point, is it? The point is being realistic. The point is not setting yourself up for constant disappointment.\n\n*voice becomes more agitated*\n\nYou know what? I don't want to talk about this anymore. This whole conversation is just... it's making me feel worse. Can we talk about something else? Like... I don't know, my lesson plans or the weather or literally anything else?\n\n*crosses arms tightly*\n\nI came here because my principal said I had to, not to dissect every interaction I've ever had or analyze my \"protection strategies\" or whatever this is. \n\n*looks away*\n\nMaybe we could just... I don't know, work on stress management or something practical? Something that doesn't require me to... to examine every painful thing in my life under a microscope?\n\n*voice becomes quieter but still resistant*\n\nI just... I can't do this right now.",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 3,
+        "defensiveness": 10,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 23,
+      "therapist_utterance": "I really appreciate your honesty about how you're managing right now. It sounds like you've found a way to cope that feels predictable, even though it keeps you stuck in sadness. As we continue working together, we might explore small, safe ways to test whether that protection is still serving you. For now, what feels most important for you to focus on between now and our next session?",
+      "patient_response": "*looks surprised by the shift, some tension leaving shoulders*\n\nI... okay. That's... better.\n\n*pauses, seeming to consider the question seriously for the first time*\n\nI guess... I don't know. School's been hard. The kids are more disruptive than usual, and I feel like I'm barely keeping my head above water with grading and lesson planning.\n\n*voice becomes slightly more genuine but still guarded*\n\nMaybe... maybe just getting through the week without completely falling apart? I've been staying up too late because I can't turn my brain off, and then I'm exhausted the next day, which makes everything harder.\n\n*hesitates*\n\nI mean, I know you probably want me to say something about \"challenging my thoughts\" or whatever, but honestly? I just need to not feel like I'm drowning every single day.\n\n*looks down*\n\nAnd maybe... I don't know, maybe try to eat actual meals instead of just coffee and whatever's in the vending machine. My mom keeps texting me about taking care of myself, and I keep lying and saying I'm fine.\n\n*voice becomes smaller*\n\nI'm just... really tired. Of everything. So maybe just... surviving until next week feels like enough of a goal right now.\n\n*looks up briefly*\n\nIs that... is that okay? As a goal, I mean?",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 3,
+        "defensiveness": 10,
+        "engagement": 4
+      }
+    }
+  ]
+}

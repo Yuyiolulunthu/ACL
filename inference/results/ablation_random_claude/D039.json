@@ -1,0 +1,152 @@
+{
+  "method": "ablation_random",
+  "generator": "claude",
+  "dialogue_id": "D039",
+  "persona_id": "P045",
+  "severity": "severe",
+  "turns": [
+    {
+      "turn_id": 1,
+      "therapist_utterance": "Hello Maria, thank you for coming in today. I know it took some effort to be here. How are you feeling right now, in this moment?",
+      "patient_response": "*stares at the floor, barely audible*\n\nI'm here because I have to be. \n\n*long pause*\n\nHow am I feeling? Like this is pointless. You're just going to ask me questions, pretend to care for an hour, then I'll leave and nothing will be different. \n\n*shifts uncomfortably*\n\nI feel... tired. Empty. Like I'm wasting your time and mine.\n\n*brief glance up, then back down*\n\nYou said it took effort to be here like that's some kind of achievement. It's not. I just... showed up. That's all.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 3,
+      "therapist_utterance": "That exhaustion sounds overwhelming. When you say 'always tired,' I'm wondering if this goes beyond physical fatigue - perhaps there's something deeper weighing on you?",
+      "patient_response": "*lets out a bitter, quiet laugh*\n\nSomething deeper? Of course there's something deeper. There's always something deeper, isn't there? That's what you people always say.\n\n*voice gets flatter, more distant*\n\nYou want me to dig into all the ways I'm broken so you can... what? Fix me? We both know that's not happening.\n\n*fidgets with hands*\n\nThe \"exhaustion\" isn't some mystery. It's from dragging myself through every single day knowing I'm just... taking up space. Knowing that eventually you'll get tired of me too, just like everyone else does.\n\n*looks up briefly with hollow eyes*\n\nSo yeah, there's something deeper. It's the fact that this is who I am. This is all I am. And sitting here talking about it just makes it more real.\n\n*voice drops to almost a whisper*\n\nI shouldn't have come.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 5,
+      "therapist_utterance": "The emptiness you're describing - it sounds like it emerged when your children left for college. I'm curious about what that transition has meant for you, beyond just the practical changes.",
+      "patient_response": "*freezes, jaw tightens*\n\nFine.\n\n*long silence, staring at hands*\n\nThey left. That's what happens. Kids grow up and leave.\n\n*voice gets quieter, more distant*\n\nI don't know what you want me to say about it.",
+      "strategy_selected": "minimal_response",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 7,
+      "therapist_utterance": "You mention what you're 'supposed to' feel as a good mother. I notice there's a lot of judgment in how you're speaking about yourself. Where do you think these expectations about how mothers should feel come from?",
+      "patient_response": "*shifts uncomfortably, looks toward the window*\n\nI don't... we don't need to get into all that.\n\n*fidgets with sleeve*\n\nLook, can we talk about something else? My medication or... I don't know, my sleep schedule or whatever. \n\n*voice becomes more clipped*\n\nEveryone has expectations. That's just life. I failed to meet them. End of story.\n\n*glances at clock on wall*\n\nHow much time is left in this session anyway? I have... things to do.\n\n*pause, then quietly*\n\nThis isn't helping. Talking about... that stuff just makes everything worse.",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 9,
+      "therapist_utterance": "So you learned early that showing vulnerability or sadness wasn't acceptable. When you lost your husband, and now with your children leaving, these feelings you're having might feel particularly forbidden or shameful.",
+      "patient_response": "*body language becomes more closed off, arms crossed*\n\nYou don't know what you're talking about.\n\n*voice becomes sharper, defensive*\n\nI'm not... this isn't about being \"forbidden\" to feel things. This is about reality. About how things actually are.\n\n*looks away completely*\n\nMy husband died. My kids left. That's what happens - people leave. They die or they move on and you're... you're just left behind.\n\n*voice cracks slightly, then hardens again*\n\nAnd now you're trying to make it sound like it's because I have some kind of... childhood issues or whatever. Like that changes anything.\n\n*stands up abruptly, then sits back down*\n\nIt doesn't matter why I feel this way. It doesn't matter where it came from. What matters is that everyone I care about ends up gone, and maybe... maybe that's because there's something fundamentally wrong with me.\n\n*quietly, bitterly*\n\nSo no, I don't think these feelings are \"forbidden.\" I think they're just... true.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 11,
+      "therapist_utterance": "I hear you saying 'what's the point' - and I wonder if that's become your way of protecting yourself from hoping for anything, because hope feels too risky right now.",
+      "patient_response": "*looks up sharply, then away just as quickly*\n\nHope feels too risky? \n\n*lets out a hollow laugh*\n\nHope feels stupid. Hope is what got me here in the first place.\n\n*voice becomes more bitter*\n\nI hoped my marriage would last. I hoped I'd be a good mother. I hoped my kids would... I don't know, want me around more than they do.\n\n*shakes head*\n\nEvery time I've hoped for something, it's just... it falls apart. Or I ruin it somehow. So yeah, maybe I've stopped hoping. Maybe that's just... smart.\n\n*long pause, stares at floor*\n\nYou keep trying to make this about protection or coping or whatever psychological term you want to use. But what if it's not that complicated? What if some people just... aren't meant to have good things?\n\n*voice gets quieter, more defeated*\n\nWhat if this is just who I am? Someone who destroys everything she touches?\n\n*glances at therapist briefly*\n\nHow is hope supposed to help with that?",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 13,
+      "therapist_utterance": "That belief that people will inevitably leave - I'm wondering if that started before your husband died, perhaps even in childhood. What was it like for you as a child when people you cared about weren't available?",
+      "patient_response": "*entire body tenses, hands clench*\n\nNo.\n\n*voice becomes flat, shut down*\n\nWe're not doing this. We're not going there.\n\n*stands up, paces to the window*\n\nI told you I don't want to talk about... that. My childhood has nothing to do with this.\n\n*turns back, voice getting more agitated*\n\nYou therapists are all the same. Everything has to go back to childhood, doesn't it? Like that's some magic key that's going to fix everything.\n\n*sits back down heavily*\n\nMy problems are right here, right now. My husband is dead. My kids barely call. I can't get out of bed most days. That's what we should be talking about.\n\n*voice becomes warning tone*\n\nNot... whatever you think happened when I was a kid. That's off limits.\n\n*crosses arms tightly*\n\nCan we please just... talk about something else? Anything else. My work. The weather. I don't care.\n\n*quietly, but firmly*\n\nSome things are better left alone.",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 15,
+      "therapist_utterance": "I notice how quickly you moved away from that topic. Even here with me, you're protecting yourself from going to painful places. That makes sense - you've learned to survive by not letting anyone too close.",
+      "patient_response": "*freezes for a moment, then looks down at hands*\n\nI'm not...\n\n*voice falters, then becomes quieter*\n\nI'm not protecting myself. I'm just... \n\n*long pause, fidgets with wedding ring*\n\nLook, maybe... maybe you're not completely wrong. About the protecting thing.\n\n*glances up briefly, then away*\n\nBut what's the point of going to those places? What's the point of... of opening up all that stuff when it just makes everything hurt more?\n\n*voice becomes smaller*\n\nEven if I wanted to talk about it - which I don't - what would it change? It's not going to bring him back. It's not going to make my kids want to be around me.\n\n*pause, then more defensively*\n\nAnd you're wrong about not letting people close. I let people close. That's the problem. I let them close and then they... they see who I really am and they leave.\n\n*voice cracks slightly*\n\nSo maybe keeping people at a distance isn't protection. Maybe it's just... being realistic about what happens when people get to know me.\n\n*whispers*\n\nMaybe some of us just aren't meant to be close to people.",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 17,
+      "therapist_utterance": "You're right that talking won't bring them back. But I'm wondering if always expecting loss might be keeping you from experiencing whatever connection might be available to you now, even in small ways.",
+      "patient_response": "*shifts uncomfortably, looks conflicted*\n\nI... I don't know.\n\n*voice becomes tentative, uncertain*\n\nMaybe. Maybe I do... expect it. The loss.\n\n*pauses, seems to be wrestling with something internally*\n\nSometimes when my daughter calls, I find myself thinking 'when is she going to stop calling?' Not if. When. Like I'm just... waiting for it to happen.\n\n*looks up briefly, then down again*\n\nBut that's not... that's not me creating it, right? That's just me being prepared for what always happens.\n\n*voice gets smaller, more vulnerable*\n\nI mean, what if I tried to... I don't know, believe things could be different, and then they weren't? What if I opened up and then...\n\n*trails off, shakes head*\n\nI can't go through that again. Losing someone else. I barely survived it the first time.\n\n*pause, then quietly*\n\nSo even if there are... small connections or whatever... isn't it safer to just expect nothing? That way when it ends, it doesn't... it doesn't destroy me?\n\n*looks at therapist with genuine uncertainty*\n\nBut you're saying that might be stopping me from... from having anything at all?",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 19,
+      "therapist_utterance": "Right here, right now, you're not alone - you're here with me. But I sense that even that feels dangerous or meaningless to you. What would it mean if you let this relationship matter, even a little?",
+      "patient_response": "*looks away quickly, jaw tightens*\n\nDon't.\n\n*voice becomes flat again*\n\nJust... don't do that.\n\n*shifts uncomfortably in chair*\n\nYou're my therapist. You're paid to sit here. That's not... that's not the same thing.\n\n*pause, then more quietly*\n\nAnd even if it was, you don't really know me. Not the real me. You just see me for an hour a week and I tell you... pieces. The parts I can stand to say out loud.\n\n*voice becomes more withdrawn*\n\nIf you actually had to live with me every day, deal with my moods, my... my mess... you'd understand why people leave.\n\n*long silence*\n\nFine.\n\n*voice barely audible*\n\nWhatever.",
+      "strategy_selected": "minimal_response",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 9,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 21,
+      "therapist_utterance": "So you're already preparing for me to leave, just like you've learned to expect. We'll need to explore this pattern more, because I think it's keeping you trapped in that emptiness you described. Can you come back next week?",
+      "patient_response": "*long pause, stares at the floor*\n\n*voice barely above a whisper*\n\nYou don't get it. I'm not preparing for you to leave because I'm scared or because it's some... pattern.\n\n*looks up, eyes filling with tears*\n\nI'm preparing because that's what happens to me. That's what I do to people.\n\n*voice breaks slightly*\n\nMy husband... he loved me for twenty-three years. Twenty-three years. And by the end, I could see it in his eyes - how tired he was. How worn down. From dealing with me, with my darkness, with how I just... suck the life out of everything.\n\n*tears start falling*\n\nMy kids... they used to call every day after he died. Every day. And now it's once a week if I'm lucky. Because I'm too much. I'm always sad, always negative, always...\n\n*voice becomes raw*\n\nSo yes, I'll come back next week. But not because I think this matters or because I think you won't get tired of me too. I'll come back because I don't know what else to do.\n\n*wipes eyes with back of hand*\n\nI'll come back because this hour is the only time all week someone has to listen to me, even if it's just because you're getting paid.\n\n*quietly*\n\nThat's all I have left.",
+      "strategy_selected": "emotional_expression",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 1,
+        "defensiveness": 9,
+        "engagement": 4
+      }
+    }
+  ]
+}

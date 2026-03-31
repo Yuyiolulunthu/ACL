@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Maria, thank you for coming in today. I know it's been a few weeks since we last met. How have things been for you since our last session?",
+      "therapist_move": "opening assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Things have been pretty much the same, I guess. Still no job, still struggling to keep everything together. I keep telling myself I should be doing more, but then I just end up feeling worse about myself. It's like I'm stuck in this cycle where nothing I do makes any difference.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 4
+      },
+      "internal_thought": "Here I am again, complaining about the same things. She probably thinks I'm pathetic."
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear you describing this sense of being stuck in a cycle, and there's something painful about feeling like your efforts don't lead anywhere. When you say you should be doing more, I'm curious about where that voice comes from - whose expectations are you carrying?",
+      "therapist_move": "exploring unconscious motivations"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "I don't know, probably my own I guess. But it feels like everyone around me has their life figured out while I'm just... failing at everything. Even my daughter asks me why I'm always sad, and I don't know what to tell her. I used to be the person people came to for help, and now I can't even help myself.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I'm supposed to be strong for her, but I'm just letting everyone down."
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "There's something striking about how you describe yourself as someone who used to help others, and now you feel like you can't even help yourself. It sounds like being needed and competent was an important part of how you saw yourself. What was it like when people came to you for help?",
+      "therapist_move": "exploring past relationships"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "It felt good, I suppose. Like I had value, like I mattered to someone. But looking back, maybe that's all I was good for - solving other people's problems while my own life was falling apart behind the scenes. Maybe they only kept me around because I was useful, not because they actually cared about me as a person.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Even the good memories feel tainted now. Was any of it real?"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I notice how quickly you moved from describing something that felt good - having value and mattering - to questioning whether those relationships were genuine. It's almost as if allowing yourself to feel good about those connections feels dangerous somehow. What happens inside when you let yourself believe that people might have actually cared?",
+      "therapist_move": "exploring defense mechanisms"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "It feels... scary, I guess. Like if I believe that, then it makes it hurt more when they inevitably leave or stop caring. And they always do, eventually. My ex-husband, my former coworkers, even some friends who just stopped calling after I lost my job. It's easier to just assume the worst from the beginning.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "I hate feeling this vulnerable. But maybe she needs to understand why I can't just 'think positive' like everyone tells me to."
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "So assuming the worst becomes a kind of protection - if you expect people to leave, then it doesn't hurt as much when they do. But I'm wondering about the cost of that protection. When you assume people only value you for what you can do for them, how does that affect your ability to let them get close?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I suppose it makes me keep people at a distance. Even when someone tries to help me now, part of me wonders what they want in return, or when they're going to get tired of dealing with my problems. It's exhausting always being on guard like that, but I don't know how to turn it off.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "She's making sense, but acknowledging this doesn't make it feel any less true."
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "It sounds like you developed this vigilance early on, this sense that you needed to prove your worth or risk being abandoned. I'm curious about your childhood - were there important relationships where you learned that love was conditional on what you could provide?",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "My mother was always stressed, always working multiple jobs after my father left when I was eight. I learned pretty quickly that the way to not be a burden was to take care of myself and help with my younger brother. When I did well in school or helped around the house, she'd smile and tell me I was her 'little helper.' But when I needed something or caused problems, she'd get this look like I was just another thing she had to deal with.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "I never really thought about it this way before, but saying it out loud makes it feel so obvious."
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "So you learned very early that being helpful and not needing too much was the way to earn your mother's approval and avoid that look that suggested you were a burden. That eight-year-old girl figured out how to survive by becoming indispensable. But what happened to the parts of you that just wanted to be loved for who you were, not what you could do?",
+      "therapist_move": "identifying patterns across relationships"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I guess those parts just... got buried. It became automatic to always be thinking about what others needed from me. Even in my marriage, I was always trying to anticipate what would make him happy, what would keep him from getting frustrated with me. But it never worked - he still left, said I was too needy and anxious all the time.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Even when I tried so hard to be what he wanted, it wasn't enough. Nothing I do is ever enough."
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "There's such a painful contradiction there - you learned to survive by not being needy, but then your husband experienced you as too needy. It's almost as if no matter what you do, you can't win. I wonder if that impossible bind is part of what keeps you feeling so stuck now?",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Yes, exactly. It's like I'm damned if I do and damned if I don't. If I try to be independent and not ask for help, then I'm cold and distant. But if I show that I'm struggling or need support, then I'm too much, too broken. So I just end up not knowing how to be with people anymore.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "At least she gets it. But understanding doesn't change the fact that I'm still alone and unemployed."
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I can see how exhausting and lonely that must be, to feel like there's no safe way to exist in relationships. As we start to wrap up today, I'm wondering what it's been like to talk about these patterns - to see how your childhood survival strategies are still operating in your adult relationships?",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "It's... I don't know, enlightening I guess? But also kind of depressing to realize how long I've been living this way. Like, even sitting here talking to you, part of me is worried about taking up too much time or saying the wrong thing. It makes me wonder if I'll ever be able to change these patterns, or if I'm just destined to repeat them forever.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "Great, now I understand my problems but I still don't know how to fix them. Just more proof that I'm hopeless."
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Even right now, you're demonstrating what we've been talking about - worrying about taking up too much time, saying the wrong thing. These patterns are so deeply ingrained because they once served an important purpose. The question isn't whether you'll ever change them, but rather how we can begin to understand them so you have more choice in how you respond.",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I suppose that makes sense intellectually, but it's hard to imagine actually feeling different. These patterns feel like they're just part of who I am now. Even if I understand where they came from, I still wake up every day feeling like a failure who can't provide for her daughter or find a job or maintain a relationship.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "She's trying to give me hope, but hope just feels dangerous right now. What if I try to change and nothing happens?"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I hear you saying that understanding feels separate from actually feeling different, and that makes sense. These patterns have been with you for twenty years - they won't shift overnight. What we're doing here is beginning to create some space between you and these automatic responses. That's where our work together will continue to focus.",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I guess we'll see. I mean, I'll keep coming because I said I would, but I can't say I'm feeling particularly optimistic about it. Maybe understanding is better than not understanding, but it doesn't change the fact that I'm still unemployed and still struggling to get through each day. But I'll be here next week.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "At least she doesn't seem to be judging me for being stuck. But I still don't see how talking about childhood stuff is going to help me pay rent."
+    }
+  ],
+  "persona_id": "P041",
+  "severity": "mild",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0247",
+  "method": "claude_generated"
+}

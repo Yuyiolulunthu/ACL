@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Yuki. How are you feeling today as we start our session?",
+      "therapist_move": "opening and assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here. That's about all I can say.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 4
+      },
+      "internal_thought": "Another hour of pretending this matters"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like just being here took effort today. Can you tell me what this week has been like for you?",
+      "therapist_move": "empathic reflection and exploration"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Same as always. Empty house, empty days. My kids called once but they're busy with their real lives now, as they should be.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "They don't need their broken mother anymore"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "I hear you saying the house feels empty without your children. That's a significant transition. How are you and your fianc\u00e9 managing this change together?",
+      "therapist_move": "exploring relationships and support"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "He tries to help but I'm just... I'm not the person he fell in love with anymore. He deserves better than this shell of a person.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "He'll realize eventually and leave like everyone does"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "When you say you're 'not the person he fell in love with,' what specific thoughts go through your mind? What evidence do you have that supports this belief?",
+      "therapist_move": "Socratic questioning and examining evidence"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I used to be organized, capable... I managed an office for fifteen years. Now I can't even manage to get dressed most days. What's there to love in that?",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "They want me to find evidence but the evidence is clear - I'm useless now"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I notice you're comparing your current state during depression to how you functioned before. Depression can significantly impact daily functioning. What would your fianc\u00e9 say about what he loves about you beyond your organizational skills?",
+      "therapist_move": "cognitive restructuring and perspective taking"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "He'd probably say nice things because that's what you're supposed to do. But actions speak louder, don't they?",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "They're trying to get me to see something that isn't there"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're discounting his words as just politeness. Let's examine this thought pattern. Can you think of any specific actions he's taken recently that might contradict the idea that he doesn't truly care?",
+      "therapist_move": "challenging cognitive distortions"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "He still makes dinner sometimes. Brings me tea. But that's just... that's just being decent to someone you live with.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "These are just obligations, not love"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I'm curious about something. If a friend told you their partner was making them dinner and bringing them tea during a difficult time, would you interpret those actions as 'just being decent' or as signs of care and love?",
+      "therapist_move": "Socratic questioning and perspective shift"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "That's different though. My friend wouldn't be as much of a burden as I am.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "They're trying to trick me into seeing something positive but I know the truth"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "What makes you believe you're more of a burden than other people going through difficult times? What's the difference between you and this hypothetical friend?",
+      "therapist_move": "examining double standards and core beliefs"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Because... because I should be better by now. It's been months since they left for college. Normal people adjust. I just keep getting worse.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "There's no timeline excuse left - I'm just broken"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "It sounds like you have a very specific timeline in mind for how grief and adjustment 'should' work. Where did this rule about how quickly someone should recover come from?",
+      "therapist_move": "exploring shoulds and unrealistic expectations"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I don't know... everywhere, I guess. People move on. They don't just... stop.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "I don't want to dig into where these thoughts come from"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "As we wrap up today, I'd like you to consider keeping a simple daily log this week - just noting one small thing you accomplished each day, even if it's getting dressed or making a cup of tea. Would you be willing to try that?",
+      "therapist_move": "behavioral activation homework assignment"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I can try, but I don't see how writing down my failures will help anything.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "Another pointless exercise that won't change anything"
+    }
+  ],
+  "persona_id": "P003",
+  "severity": "severe",
+  "therapist_orientation": "cbt",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0238",
+  "method": "claude_generated"
+}

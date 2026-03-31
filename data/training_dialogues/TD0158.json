@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Victor. I'm glad you could make it in today. How are you feeling as we start our session?",
+      "therapist_move": "opening inquiry"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I suppose. My ex-wife thinks this will help, though I doubt it. I've been thinking about retirement a lot lately and honestly, it just feels like I'm staring into a void. What's the point of having all this free time when there's nothing meaningful to fill it with?",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "She's probably already judging me for being another middle-aged man who can't handle his life"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like retirement has brought up some deep questions about meaning and purpose for you. When you say you're staring into a void, I'm wondering what that void represents to you - what do you imagine might be missing?",
+      "therapist_move": "exploring symbolic meaning"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "I guess it's that work was the only thing that made me feel like I mattered. I was good with numbers, organized, reliable. Now what am I? Just another divorced guy with nothing to show for his life except a 401k that I won't even get to enjoy because I'll probably die alone anyway. My kids see me every other weekend, and even then I can tell they'd rather be somewhere else.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I sound pathetic. She must hear this sob story from every middle-aged client"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "There's real pain in what you're sharing, Victor. It seems like work provided you with a sense of identity and worth, and now without it, you're questioning your value. I'm curious about this pattern - have there been other times in your life when you've tied your worth to external achievements or roles?",
+      "therapist_move": "identifying patterns"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Well, yeah, I suppose. I mean, when I was married, I thought being a good provider made me a good husband. Turns out that wasn't enough either. Sarah left anyway, said I was emotionally unavailable. Maybe she was right, maybe I am just fundamentally flawed. Even as a kid, I remember my parents only seemed proud when I brought home good grades. Nothing I ever did was just good enough on its own.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "Great, now I'm just confirming what everyone already knows - I'm broken"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I'm struck by how you describe yourself as 'fundamentally flawed.' It sounds like from a very early age, you learned that love and approval were conditional on performance. Tell me more about your relationship with your parents - what was it like to be a child in that household?",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "My dad was never around much, always working. When he was home, he was either tired or critical. My mom tried to be supportive, but she was overwhelmed with three kids. I learned early that if I just kept quiet and did well in school, I wouldn't be a burden. But looking back, I realize I was always performing, never just being myself. Though I'm not even sure who that is anymore. Maybe there isn't anything underneath all the roles I've played.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I'm just confirming what I've always suspected - there's nothing authentic about me"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "Victor, I notice how quickly you move from recognizing a painful pattern to concluding that there's 'nothing underneath' - as if the very act of awareness threatens your sense of self. What would it mean to you if there were parts of yourself that existed independent of these roles and performances?",
+      "therapist_move": "examining defense mechanisms"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I don't know. Honestly, that sounds terrifying. What if I looked underneath and found nothing? What if all those people who left me were right, and I really am just an empty shell going through the motions? At least when I was working, I had a clear purpose. Now I'm supposed to figure out who I am at 45? That ship has sailed. Other people figured this out decades ago.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "She's pushing me toward something I'm not ready for and probably can't handle anyway"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I hear how frightening the prospect of self-discovery feels to you. It's interesting that you frame it as being 'too late' - as if there's a deadline for becoming authentic. I'm wondering if this belief about timing might be another way of protecting yourself from the vulnerability of truly being seen and known.",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Maybe you're right, but what's the alternative? Open myself up just to confirm what I already know - that I'm not enough? I've tried being vulnerable before. I opened up to Sarah, told her about my fears and insecurities, and she still left. If the person who was supposed to love me unconditionally couldn't handle the real me, why would anyone else? It's safer to just accept that some people are meant to be alone.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 4
+      },
+      "internal_thought": "I'm just setting myself up for more disappointment if I believe her"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "Victor, I notice that when you speak about Sarah leaving, you frame it as evidence that the 'real you' is unlovable. But what if her leaving had more to do with her own struggles and limitations than with your worth? What if the story you've been telling yourself about what her departure means is actually keeping you trapped in this cycle of isolation?",
+      "therapist_move": "challenging cognitive distortions"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I want to believe that, I really do. But the evidence is pretty overwhelming, isn't it? First my parents who only valued performance, then Sarah who said I was emotionally unavailable, now my kids who seem relieved when our weekends are over. Maybe the common denominator isn't bad luck - maybe it's me. And even if you're right about Sarah, it doesn't change the fact that I'm 45 and starting over with nothing but regret and wasted potential.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "Part of me wants to hope she's right, but the rational part knows better"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I can see you wrestling with this - part of you wants to consider a different perspective, while another part holds tightly to the familiar narrative of being fundamentally flawed. This internal struggle itself tells me something important about you - that despite all the pain, there's still a part fighting for the possibility of something different.",
+      "therapist_move": "reflecting internal conflict"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "That fighting part feels pretty weak these days. Most of the time I just feel tired, like I'm going through the motions because that's what you're supposed to do. People ask how retirement is going, and I smile and say it's great, but inside I'm thinking about how pointless it all feels. Even sitting here talking to you, part of me wonders if I'm just wasting both our time. Nothing ever really changes, does it?",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I'm just confirming what I already knew - this is hopeless"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Victor, even in expressing that hopelessness, you're showing me something real and authentic about your experience. The fact that you can articulate this internal world, this conflict between going through the motions and the deeper fatigue - that itself is a form of connection. You're not just performing right now; you're sharing something genuine.",
+      "therapist_move": "reframing authenticity"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I suppose that's something. Though it's ironic that the most authentic thing about me might be my depression. I keep thinking about all the years I spent building this life - the career, the marriage, the whole suburban dream - and it all fell apart anyway. Now I'm supposed to rebuild at 45? Most people my age are hitting their stride, and I'm back at square one. The kids will be grown soon, and then what? Just me and my regrets.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Even when she tries to find something positive, I just circle back to the same dark thoughts"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "As we wrap up today, I want to acknowledge the courage it took to share these deeply painful thoughts with me. While you see only the ruins of what was built before, I see someone who's survived significant losses and is still here, still questioning, still capable of connection. That's not nothing, Victor. Same time next week?",
+      "therapist_move": "validation and scheduling"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Yeah, I'll be here. Though I can't promise I'll be any different next week. This pattern feels pretty entrenched, and I'm not sure talking about it changes anything fundamental. But I suppose it's better than sitting alone with these thoughts. At least someone else knows how pathetic this all is now. Same time next week works for me.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I'll keep coming, but I don't expect miracles"
+    }
+  ],
+  "persona_id": "P035",
+  "severity": "mild",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0158",
+  "method": "claude_generated"
+}

@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Ahmed. I appreciate you coming in today. How are you feeling right now, and what brought you here today?",
+      "therapist_move": "opening assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here because my sister made the appointment. I don't really know what I'm supposed to say. Everything feels pretty pointless right now.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "She's going to ask me to open up and I'm not ready for this"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're feeling pretty low right now, and it makes sense that you might feel uncertain about being here. Can you tell me a bit about what's been going on in your life recently that's contributing to these feelings?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My wife left me three months ago. The anniversary of my father's death was last week. Work is the same boring routine every day. Everything just confirms that my life is going nowhere and never will.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Even saying it out loud proves how cursed I am"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That's a lot of significant losses and stressful events happening close together. The anniversary of your father's death and your separation - those are both major life changes that would be difficult for anyone to handle. How are you coping with all of this?",
+      "therapist_move": "validation and assessment"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I'm not coping. I just go through the motions at work, come home, and sit there. I keep thinking about everything I did wrong, how I pushed her away just like I always do. It's like I'm trapped in this cycle and there's no way out.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I keep going over the same things but I can't stop myself"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I notice you mentioned that you 'always' push people away and that you're 'trapped in a cycle.' These sound like some pretty strong thoughts about yourself and your relationships. When you think about your marriage ending, what specific thoughts go through your mind?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I think about how I'm just broken somehow. Like there's something fundamentally wrong with me that makes people leave. My father died when I needed him most, my wife couldn't stand being around me anymore. It's proof that I'm meant to be alone.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Finally saying what I really believe about myself"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "Those are really painful thoughts, Ahmed. I can hear how much hurt you're carrying. Let's examine that thought about being 'meant to be alone.' What evidence do you see that supports this belief, and what evidence might challenge it?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Well, my sister still calls me sometimes, I guess. But that's just because she feels obligated. The real evidence is that everyone important leaves eventually. You're probably going to suggest I look at it differently, but I've lived this pattern for 47 years.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "They're going to try to convince me I'm wrong but they don't know my life"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I hear your skepticism, and that makes sense given your experiences. I'm not here to convince you of anything, but rather to help you explore these thoughts. You mentioned your sister calls - even if you think it's obligation, she's choosing to maintain contact. What do you think that might say about you as a person?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I don't know. Maybe she pities me. Or maybe she just hasn't figured out yet how exhausting I am to be around. Even at work, I see how my coworkers interact with each other versus how they are with me. It's different. Distant.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Even when I try to see something positive, the truth comes through"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I'm noticing a pattern in how you interpret social interactions - you tend to assume the most negative explanation. This is something we call 'mind reading' - assuming we know what others are thinking. What if we tried a small experiment this week to test some of these assumptions?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "What kind of experiment? I mean, I'm willing to try something, but I don't see how it's going to change the basic facts of my situation. I'm still separated, I'm still alone most of the time, and I still feel like this every day.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe I should try but I don't want to get my hopes up"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I appreciate your willingness to consider it, even with your doubts. How about this - when you notice yourself assuming someone is thinking something negative about you, could you write down what you think they're thinking, and then consider one alternative explanation? Just as an observation, not trying to force yourself to believe it.",
+      "therapist_move": "behavioral experiment"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I suppose I could try writing things down. I already spend so much time going over these thoughts anyway, might as well put them on paper. But honestly, I think I'll just end up with a list that confirms what I already know about how people see me.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "I'll do it but it's just going to prove my point"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That's a very honest response, and I respect that you're willing to try despite your doubts. Sometimes the goal isn't to feel better immediately, but just to become more aware of our thought patterns. Can you tell me more about those repetitive thoughts you mentioned - when do they tend to be strongest?",
+      "therapist_move": "psychoeducation"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Usually at night when I'm trying to sleep, or during slow periods at work. I'll start thinking about something my wife said before she left, or I'll remember my father's funeral, and then I'm stuck there for hours. It's like my brain won't let me move on from anything.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "It feels slightly better to describe what actually happens"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Those quiet moments can definitely be when our minds are most active with difficult thoughts. It sounds like you're dealing with grief from multiple losses. As we wrap up today, what feels most important for you to focus on between now and next week?",
+      "therapist_move": "session summary"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess I should try that writing thing you mentioned. Though I'm not sure it matters what I focus on - the feelings are going to be there regardless. Maybe I'll try to notice when I'm doing that mind reading thing, but I doubt it'll make much difference.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I should say I'll try but I don't want to commit to feeling hopeful"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "That sounds like a reasonable starting point - just noticing, without pressure to change anything dramatically. The fact that you're here today and willing to try something new, even with doubts, says something about your strength. How does it feel to consider meeting again next week?",
+      "therapist_move": "treatment planning"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I'll come back, I suppose. My sister will ask how it went anyway. I can't say talking about it made me feel worse, which is something. But I don't want to get my hopes up that this will actually help long-term. I've been disappointed before.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "I should manage expectations so I don't get hurt again"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "That's completely understandable, Ahmed. Managing expectations after disappointment is a natural protective response. I appreciate your honesty about your doubts, and I think it's actually helpful that you can express them. We'll take this one session at a time, no pressure for dramatic changes.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "Okay. One session at a time sounds manageable. I'll try the writing exercise, but I'm not promising I'll have any breakthroughs. I just... I don't know if anything can really change at this point, but I guess I'm here, so that's something.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "At least I got through this without falling apart completely"
+    }
+  ],
+  "persona_id": "P011",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0429",
+  "method": "claude_generated"
+}

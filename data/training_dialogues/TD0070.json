@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Ahmed, thank you for coming in today. I know it's been a difficult time for you with the separation and everything else that's been happening. How are you feeling right now, being here?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I guess. Not sure what else to say about it. My sister made me promise I'd come, but I don't really see the point.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "This is just going to be another person who doesn't get it"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're here more for your sister than for yourself right now, and that's okay. Sometimes we start somewhere we didn't choose. Can you tell me what's been going on that led your sister to be concerned about you?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Everything's falling apart, that's what. The separation, work's been hell, and this week... it's been exactly two years since dad died. I can't stop thinking about how I wasn't there when he needed me most.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Why am I even talking about this? It just makes it worse"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That's a lot of pain you're carrying, Ahmed. Losing your father, going through a separation, and having the anniversary come up - that would be overwhelming for anyone. When you say you weren't there when he needed you most, what thoughts go through your mind about that?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "That I'm a failure as a son. I was working that stupid coffee shop job when I should have been with him. If I had been there, maybe things would have been different. But I'm always in the wrong place at the wrong time.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "She's going to tell me it's not my fault, but she doesn't know the whole story"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I can hear how much guilt you're carrying about not being there. Let's examine this thought that you're 'always in the wrong place at the wrong time.' Can you think of other times in your life when you were exactly where someone needed you to be?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I don't know... maybe. But those don't matter because when it really counted, I failed. That's the pattern of my life - I let people down when they need me most. My wife figured that out too, that's why she left.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Even if there were good times, they don't erase the failures"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You're connecting your father's death to your separation, suggesting there's a pattern of letting people down. What evidence do you have that your wife left because you let her down, versus other possible reasons relationships end?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "She said I was always distant, always stuck in my own head. She's right - I kept thinking about dad, about work stress, about everything that was wrong. I couldn't be present for her either. See? Same pattern.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I keep proving my own point - I really am destined to be alone"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "It sounds like you were dealing with grief and stress, which naturally affects how present we can be with others. Rather than a character flaw, could this be a normal human response to loss and pressure? What would you tell a friend going through the same thing?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I'd probably tell them it's understandable, but that's different. They wouldn't have made the same mistakes I did. I should have been stronger, handled it better. That's what people expect from a 47-year-old man.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "She's trying to make me feel better but I know the truth about myself"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I notice you apply a different standard to yourself than you would to a friend. What do you think would happen if you showed yourself the same compassion you'd show others? Would that change anything about how you're processing these experiences?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Maybe it would help temporarily, but it wouldn't change reality. I still failed my dad, I still couldn't save my marriage. Being nice to myself won't bring either of them back or fix what I broke.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "This is exactly what I expected - empty reassurances that don't change anything"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You're right that self-compassion won't change the past. But it might change how the past affects your present and future. What small thing could you do this week that might help you feel slightly more connected to others, rather than more isolated?",
+      "therapist_move": "behavioral activation suggestions"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I don't know. Call my sister back, I guess? But what's the point? I'll just end up disappointing her too when she realizes I'm not getting better. This is who I am now.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Maybe I should try, but I know how this ends"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I hear you considering calling your sister, even while your mind is already predicting disappointment. What if we approached it as an experiment - not to prove you can get better, but just to see what happens when you reach out? No pressure for a specific outcome.",
+      "therapist_move": "behavioral experiments"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "An experiment... I suppose I could try that. Though I'm pretty sure I already know how it will go. She'll ask how I'm doing, I'll lie and say I'm fine, and we'll both pretend everything's normal.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Why am I even considering this when I know it won't help?"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "What if instead of lying about being fine, you told her one true thing about how you're doing? It doesn't have to be everything, just something real. We can explore what that might look like and what you're afraid might happen.",
+      "therapist_move": "behavioral experiments"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess I could tell her I'm struggling with the anniversary. She'd understand that part. But I still don't see how talking about it changes anything. The damage is already done.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Maybe I'll try calling her, but I'm not expecting miracles"
+    }
+  ],
+  "persona_id": "P011",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0070",
+  "method": "claude_generated"
+}

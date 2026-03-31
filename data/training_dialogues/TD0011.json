@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Olivia. Thank you for coming in today. I can see this might not be easy for you. How are you feeling right now, being here?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Fine, I guess. Don't really know why I'm here.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "This is pointless, nothing's going to change"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you have some uncertainty about being here today. That's completely understandable - sometimes it's hard to know what to expect. What brought you to make this appointment?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My husband made me come. Said I needed to talk to someone.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "He thinks there's something wrong with me too"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "So your husband was concerned about you and suggested therapy. It can feel overwhelming when someone else initiates this step for us. What do you think he was noticing that made him feel concerned?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I don't know... maybe because I've been tired all the time. But everyone gets tired.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "I don't want to get into this"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "Being tired all the time can be really draining, both physically and emotionally. It sounds like this has been going on for a while. Can you tell me more about what that tiredness feels like for you?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Like there's no point getting up. Everything's just... hard.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Why am I even saying this out loud"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "That sounds incredibly heavy - feeling like there's no point and that everything is hard. Those are really difficult feelings to carry. You mentioned being tired, and it sounds like there might be more going on underneath that tiredness.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I just mess everything up anyway. We're behind on bills, can't keep up with anything.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "See, I'm already complaining and being a burden"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're carrying a lot of responsibility and blame on your shoulders, especially around the financial difficulties. That must feel overwhelming. When you say you mess everything up, what goes through your mind?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "That I'm not good enough. Never have been.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "There, I said it. Now they know the truth"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "Those words - 'not good enough, never have been' - they sound like they carry so much pain. It seems like this belief about yourself runs very deep. I'm wondering when you first started feeling this way about yourself.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Always, I think. Nothing I do matters anyway.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Why are we talking about this, it won't change anything"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "That feeling of 'nothing I do matters' must be so isolating and exhausting to live with day after day. I can hear how deeply you believe this about yourself. Right now, in this moment, what's it like to share these feelings with me?",
+      "therapist_move": "sitting with silence"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I don't know why you'd want to hear this. You probably have better things to do.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "I'm wasting their time with my problems"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Olivia, I want you to know that I'm here because I choose to be, and your feelings and experiences matter to me. There's nothing you could share that would be a waste of my time. It takes courage to open up about such painful feelings.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "That's just what you're supposed to say though.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "They're just being professional, they don't really care"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I can understand why it might feel like I'm just saying what I'm supposed to say. Trust doesn't come easily, especially when you're carrying so much pain. What would it mean for you if someone genuinely cared about what you're going through?",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I don't know... probably wouldn't believe it anyway.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "People don't really care about me"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "That makes sense given how deeply you feel that you're not good enough. It's hard to imagine someone caring when that belief is so strong. As we wrap up today, I'm wondering what this conversation has been like for you.",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I guess... the same as always. Nothing changes.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "See, I knew this wouldn't help"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "I hear that feeling of 'nothing changes' - that must feel so discouraging. Even though it might not feel different right now, you did share some very personal and painful things with me today. That took strength, even if it doesn't feel that way to you.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I suppose. I don't really feel any different though.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "Same old me, same old problems"
+    }
+  ],
+  "persona_id": "P027",
+  "severity": "severe",
+  "therapist_orientation": "person_centered",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0011",
+  "method": "claude_generated"
+}

@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hannah, I'm glad you decided to come in today. I know it takes courage to be here, especially given everything you've been going through. How are you feeling right now, in this moment?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know why I'm here. This isn't going to help.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "I shouldn't have come here today"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like part of you feels skeptical about therapy, and yet you're here. I'm curious about that conflict - what brought you to my office today, even with those doubts?",
+      "therapist_move": "exploring unconscious motivations"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My sister made the appointment. Said I needed help after... everything fell apart.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "Even if I try, it won't make a difference"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "So your sister is concerned about you. When you say everything fell apart, I sense there's a lot of pain behind those words. Can you help me understand what that experience has been like for you?",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Lost my job. My relationship ended. Everything I touch turns to garbage.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Nothing good lasts in my life"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "That phrase - 'everything I touch turns to garbage' - sounds like something you might have felt before in your life. Does this pattern of loss and disappointment feel familiar to you from earlier experiences?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "It's always been this way. I mess up everything eventually. People leave.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "Here we go again, I'm going to mess this up"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You say 'people leave' with such certainty. I wonder if there were early relationships where you learned that people leaving was inevitable. Can you tell me about the first time you remember feeling that way?",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "My dad left when I was seven. Mom said it was because I was too much trouble.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "I am impossible to love"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "A seven-year-old being told she's 'too much trouble' and that's why her father left... that must have been devastating. I notice how you protect yourself from that pain by expecting people to leave first. It's a defense that makes sense.",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "What's the point of talking about it? It's not like it changes anything.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "This is a waste of their time"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "Right now you're pushing me away, just like you might push others away before they can hurt you. I wonder if that's what happened with your recent relationship - did you find yourself waiting for them to leave too?",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I... maybe. I kept checking their phone. Couldn't stop. They got tired of it.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I can't even explain what's wrong with me"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "The checking sounds compulsive, almost like you were trying to control when the inevitable would happen. But Hannah, what if the leaving isn't inevitable? What if that seven-year-old's understanding of why her father left wasn't the whole truth?",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "You don't understand. Some people are just... broken. That's me.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "I am impossible to love"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Calling yourself 'broken' is another way of protecting yourself - if you're already broken, then no one can break you further. But I see someone who's been deeply hurt, not someone who's fundamentally flawed.",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "That's what therapists have to say. It's your job.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "This is a waste of their time"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "You're testing me now, seeing if I'll give up on you like others have. That's understandable - trusting has been dangerous for you. We're going to need to go slowly, and I'm prepared for that. Can we meet again next week?",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess. But don't expect miracles.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "Even if I try, it won't make a difference"
+    }
+  ],
+  "persona_id": "P005",
+  "severity": "severe",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0260",
+  "method": "claude_generated"
+}

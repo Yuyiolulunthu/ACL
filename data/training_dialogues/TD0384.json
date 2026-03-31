@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Michael. I'm glad you decided to come in today. How are you feeling right now, in this moment?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I guess. My wife said I should come. I don't really know what I'm supposed to say or if this is going to help anything.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 4,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "They're probably going to judge me like everyone else does"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like there's some uncertainty about being here, and that's completely understandable. It takes courage to walk through that door, even when someone else suggests it. What's been going on for you lately?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Everything's just... falling apart. I failed this certification exam that I needed for work, and now I feel like everyone can see what a fraud I am. My back's been killing me too, which doesn't help.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "They can probably see right through me"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sounds like you're carrying a lot right now - the disappointment from the exam, physical pain, and these feelings about how others might see you. When you say everyone can see you as a fraud, what does that feel like inside?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "It feels like... like I'm just pretending to be competent when really I'm not. Like eventually everyone's going to figure out that I don't belong in nursing, that I can't handle the responsibility.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I shouldn't be admitting this weakness"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "It sounds like this exam result has stirred up some deep fears about your abilities and your place in your profession. You mentioned feeling like you don't belong - how long have these feelings been with you?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Probably forever, honestly. But the exam just confirmed what I already suspected. I mean, other people in my program passed it on their first try. What does that say about me?",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "They're going to tell me I'm being irrational, but they don't understand"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I hear you comparing yourself to others and drawing some painful conclusions about what this exam means about you. It sounds like you're really hurting. What would you say to a colleague who came to you with this same situation?",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I'd probably tell them that one exam doesn't define them, that they can retake it. But that's different - they would actually deserve that encouragement. I don't know if I do.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 3,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "I can see the logic but it doesn't apply to me"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I notice something interesting there - you can offer compassion and understanding to others, but when it comes to yourself, those same truths somehow don't apply. What makes you different from your colleagues?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I don't know, maybe I'm just not cut out for this. My back pain makes everything harder, I'm exhausted all the time, and now this exam failure. Maybe I should just accept that I'm not good enough.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "They're trying to help but they don't understand how deep this goes"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "Michael, I can hear the pain in your voice and how overwhelming everything feels right now. You're dealing with physical pain, work stress, and these harsh judgments about yourself. That's an enormous burden for anyone to carry.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Yeah, well, everyone has problems, right? I just feel like I should be handling this better. My wife and kids are counting on me, and here I am falling apart over one stupid exam.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "I'm being weak and they can probably see it"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're holding yourself to incredibly high standards - that you should handle everything perfectly without struggle. What would it mean if you allowed yourself to be human, to have difficult moments?",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I guess... I don't know. It feels dangerous to not be strong. Like if I admit I'm struggling, everything will fall apart even more than it already has.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Maybe they have a point, but I can't risk being vulnerable"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That fear makes a lot of sense - that showing struggle might lead to everything crumbling. It sounds like you've learned that strength means never letting your guard down. How has that worked for you over the years?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Well, I'm sitting here talking to a therapist, so I'd say not great. But I don't know any other way to be. What if I let people down? What if they see I'm not who they think I am?",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "Even this conversation proves I'm weak"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Those are really important questions you're asking, and I can feel how scary it is to even consider letting people see your struggles. You've been carrying so much alone. What's it been like to share some of this today?",
+      "therapist_move": "sitting with silence"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Honestly? Terrifying. But also... I don't know, maybe slightly less heavy? Though I'm sure I'll regret opening up like this later.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I shouldn't have said so much"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "Thank you for sharing so openly today, Michael. I can see how much courage it took. As we wrap up, I'm wondering what it might be like to carry just a small piece of the compassion you'd show a colleague with you this week.",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I can try, I guess. Though knowing me, I'll probably forget about this conversation and go right back to beating myself up. But maybe... maybe I'll try to remember what you said about being human.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "I doubt anything will really change, but maybe I can pretend to try"
+    }
+  ],
+  "persona_id": "P039",
+  "severity": "moderate",
+  "therapist_orientation": "person_centered",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0384",
+  "method": "claude_generated"
+}

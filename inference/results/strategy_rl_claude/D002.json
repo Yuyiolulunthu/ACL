@@ -1,0 +1,165 @@
+{
+  "method": "strategy_rl",
+  "generator": "claude",
+  "dialogue_id": "D002",
+  "persona_id": "P039",
+  "severity": "moderate",
+  "turns": [
+    {
+      "turn_id": 1,
+      "therapist_utterance": "Good morning, Michael. Thank you for coming in today. I know it took some effort to get here. How are you feeling right now, in this moment?",
+      "patient_response": "*shifts slightly in chair, glances around the room before making brief eye contact*\n\nWell, I... I suppose I'm here, which is something. *exhales slowly* Honestly, I'm not entirely sure why I came today. Part of me knows I probably should be doing this - the logical part that understands therapy is supposed to help people. But another part of me keeps thinking this is just... another thing that won't really change anything.\n\n*runs hand through hair*\n\nI mean, I've read about cognitive behavioral therapy, about how it's evidence-based and all that. The research is there. But knowing something intellectually and actually... *trails off* I guess I'm feeling kind of detached right now. Like I'm observing myself sitting here rather than actually being present, if that makes sense.\n\n*looks down at hands*\n\nI told myself I'd at least try to engage today, but I can't shake this feeling that I'm just going through the motions. That in a few weeks or months, I'll be right back where I started, maybe worse. But... *hesitates* maybe there's some small part of me that hopes I'm wrong about that. Even though experience tells me otherwise.",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 4,
+        "defensiveness": 7,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 3,
+      "therapist_utterance": "It sounds like you're dealing with physical pain on top of everything else, and that can make things feel even more overwhelming. You mentioned thinking about staying home - what brought you here despite feeling that way?",
+      "patient_response": "*looks up with a slightly confused expression*\n\nPhysical pain? I... I'm not sure what you mean. *pauses, frowning slightly* I mean, there's the usual fatigue - I feel like I'm carrying around extra weight all the time, and everything just feels... heavy. But I wouldn't really call it physical pain, exactly.\n\n*shifts in chair again*\n\nAs for what brought me here... *sighs* I suppose it was a combination of things. My supervisor at the hospital has been asking if I'm okay - apparently I've been more withdrawn lately, though I thought I was hiding it better than that. And my roommate kept suggesting I \"talk to someone,\" which is his polite way of saying he's tired of my mood affecting the apartment dynamic.\n\n*rubs temples*\n\nBut honestly? I think part of me came because I know what the research says about untreated depression. I've seen patients who've been struggling for years, and intellectually I understand that early intervention typically yields better outcomes. So there's this... clinical part of my brain that recognizes I should probably address this before it gets worse.\n\n*voice becomes quieter*\n\nThough I keep wondering if it's already too far gone for anything to really help. I mean, what if this is just... who I am now? But I figured I should at least try to prove that wrong, even if I don't really believe",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 4,
+        "defensiveness": 7,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 5,
+      "therapist_utterance": "I can hear that you're feeling doubtful about whether therapy can help, and that's completely understandable. Many people feel that way initially. Can you tell me more about this exam - what it meant to you and what's been going through your mind since?",
+      "patient_response": "*looks confused and tilts head slightly*\n\nExam? I'm... I'm not sure what exam you're referring to. *pauses, searching* Are you maybe thinking of someone else? I haven't mentioned taking any exams recently.\n\n*shifts uncomfortably in chair*\n\nI mean, we do continuing education requirements at the hospital, but nothing major coming up. And I finished my nursing degree a couple years ago, so... *trails off*\n\n*looks away toward the window*\n\nMaybe we could focus on something else? I feel like we're getting off track here. I came because people think I should be here, but honestly, talking about specifics just makes me feel more... I don't know. Exposed, I guess.\n\n*runs hand through hair again*\n\nCan we just... maybe talk about something more general? Like, I know depression affects work performance, and I've noticed some changes there. That seems more relevant than trying to dig into particular events. I'd rather keep things at a surface level today, if that's okay.\n\n*voice becomes slightly defensive*\n\nI mean, isn't it enough that I showed up? Do we really need to dive into every detail right away?",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 4,
+        "defensiveness": 6,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 7,
+      "therapist_utterance": "That must have been incredibly disappointing, especially after all that preparation and sacrifice. When you say it 'proves what you've always suspected about yourself,' what specifically does failing this exam mean to you about who you are?",
+      "patient_response": "*looks increasingly uncomfortable and pulls back slightly*\n\nI... I really don't know what exam you're talking about. *voice becomes a bit firmer* I haven't failed any exam recently. Are you sure you have the right file? Maybe you're thinking of another patient?\n\n*crosses arms defensively*\n\nLook, I know therapists are supposed to dig deep or whatever, but I'm not comfortable with this line of questioning when it doesn't even apply to me. It feels like you're trying to get me to talk about something that didn't happen.\n\n*looks toward the door briefly*\n\nMaybe we should just stick to why I'm actually here - the general mood stuff, work issues, that kind of thing. I'm not really in the mood to analyze hypothetical failures or get into heavy emotional territory today. I already feel exposed enough just being in this chair.\n\n*shifts restlessly*\n\nCan we please just... talk about something else? Like I said, I showed up, which is more than I usually do. But if we're going to keep pushing into areas that don't make sense or feel too intense, I might as well have stayed home. \n\n*voice becomes quieter but still guarded*\n\nI thought this was supposed to start slowly.",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 4,
+        "defensiveness": 6,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 9,
+      "therapist_utterance": "I notice you mentioned that 'logically' you know you can retake it, but emotionally it feels like proof of something deeper. That's a really important distinction. How long have you been working as a nurse, and how would you describe your performance in that role?",
+      "patient_response": "*stares at you with growing frustration*\n\nOkay, I'm... I'm really confused now. You keep talking about retaking something, and exams, and I've told you multiple times that I don't know what you're referring to. *voice rises slightly* Are you even listening to me?\n\n*stands up abruptly, then sits back down*\n\nLook, I've been working as a nurse for about two years now, since I graduated. And yes, my performance has been... adequate, I guess. I do my job, I don't make major mistakes, but I'm certainly not winning any awards. I'm probably just average at best.\n\n*rubs face with both hands*\n\nBut I came here to talk about feeling depressed, not to be interrogated about some exam that I never took. This is exactly why I don't like opening up to people - it turns into this confusing mess where no one's actually hearing what I'm saying.\n\n*looks directly at you with a mix of frustration and defeat*\n\nCan we please just... reset this conversation? Or maybe I should just go. I'm starting to feel like this was a mistake. I thought therapy was supposed to make you feel better, not more confused and frustrated than when you walked in.\n\n*voice becomes quieter, more withdrawn*\n\nMaybe my roommate was wrong about this helping.",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 4,
+        "defensiveness": 8,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 11,
+      "therapist_utterance": "So you're telling me that your supervisors give you positive evaluations, but you're interpreting that as them just being polite or having low standards. What evidence do you have that they're not being genuine in their assessments?",
+      "patient_response": "*pauses, looking frustrated but slightly deflated*\n\nI... *sighs heavily* Look, yes, my evaluations have been fine. Actually better than fine, I guess. But that doesn't really mean anything.\n\n*shifts uncomfortably*\n\nI mean, think about it logically - nursing is understaffed everywhere. They need bodies on the floor. Of course they're going to give decent reviews to anyone who shows up and doesn't actively harm patients. The bar isn't exactly high.\n\n*looks down at hands*\n\nAnd my charge nurse, she's... she's nice. Too nice, probably. The kind of person who sees the best in everyone, even when it's not really there. When she says I'm doing well, it's because she doesn't want to hurt my feelings, not because I'm actually exceptional at anything.\n\n*voice becomes quieter, more self-deprecating*\n\nI see the other nurses - the ones who've been there longer, who patients specifically ask for, who actually know what they're doing instinctively. I'm just... adequate. I follow protocols, I don't screw up too badly, but I'm not someone you'd want taking care of your family member if it really mattered.\n\n*rubs temples*\n\nThe positive evaluations just prove that the standards are low enough that even someone like me can meet them. It's not exactly a ringing endorsement",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 4,
+        "defensiveness": 10,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 13,
+      "therapist_utterance": "I'm hearing you compare yourself to others quite a bit. It's interesting that you acknowledge not having concrete evidence for your supervisors being insincere, yet the feeling persists. What do you think might happen if we looked at some specific examples of your nursing work?",
+      "patient_response": "*shifts uncomfortably and looks away*\n\nI... I don't really want to get into specific examples. That feels too... exposed. Like you're trying to pick apart everything I do to find the flaws I already know are there.\n\n*crosses arms defensively*\n\nLook, I can analyze this all I want intellectually - I know cognitive distortions exist, I know depression makes you interpret things negatively. I'm not stupid. But knowing that doesn't change how it feels, or make the thoughts go away.\n\n*voice becomes quieter, more tired*\n\nAnd honestly? Even if we looked at specific examples, what would that prove? That I managed to do my job correctly a few times? That doesn't erase all the times I've felt lost, or had to double-check everything because I don't trust my own judgment, or watched other nurses handle situations with confidence I'll never have.\n\n*looks directly at you briefly, then away*\n\nI came here because people said I should, but I'm starting to remember why I usually keep this stuff to myself. Talking about it just makes me feel more broken, more... examined. Like I'm some kind of case study.\n\n*rubs face with hands*\n\nMaybe we could just... talk about something else? This whole direction is making me want to leave, and I probably should have listened to that instinct in the first place.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 4,
+        "defensiveness": 10,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 15,
+      "therapist_utterance": "You keep returning to this comparison with others and the idea that one exam result defines your worth as a healthcare professional. I'm curious - have you always been this hard on yourself, or did this pattern develop over time?",
+      "patient_response": "*looks up sharply with visible irritation*\n\nYou're doing it again. I have told you multiple times that I don't know what exam you're talking about. There was no exam. There was no result. I don't understand why you keep bringing this up when I've been clear that it didn't happen.\n\n*voice becomes strained*\n\nAre you even in the right session? Do you have my chart mixed up with someone else's? Because this is getting really frustrating and honestly kind of insulting that you're not listening to what I'm actually saying.\n\n*stands up again, more agitated*\n\nAnd yes, to answer your other question - I've always been hard on myself. That's just... that's just who I am. I see things clearly. I don't sugarcoat or make excuses. When you're not good enough, you know it.\n\n*voice cracks slightly*\n\nBut I didn't come here to be repeatedly asked about some fictional exam failure. I came because I feel like garbage most days and my roommate threatened to find me a therapist himself if I didn't do it. \n\n*sits back down heavily*\n\nIf we can't even get on the same page about basic facts, how is this supposed to help with anything? I already feel worthless enough without having to sit here and be confused and frustrated on top of it.\n\n*looks toward the door*\n\nMaybe",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 4,
+        "defensiveness": 10,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 17,
+      "therapist_utterance": "You mentioned chronic back pain affecting your sleep and concentration, then immediately dismissed it as potentially 'making excuses.' That's a pattern I'm noticing - you acknowledge real challenges but then minimize their impact. How do you think chronic pain might actually affect someone's cognitive performance?",
+      "patient_response": "*pauses, looking confused again*\n\nI... when did I mention back pain? I don't have chronic back pain. I mean, yeah, nursing is physically demanding and my feet hurt after long shifts, but I never said anything about back pain or sleep issues from pain.\n\n*rubs temples, looking increasingly frustrated*\n\nThis is exactly what I'm talking about. You keep bringing up things I never said - first some exam, now back pain. Are you sure you have the right file? Because I'm starting to feel like I'm in some kind of twilight zone.\n\n*voice becomes more strained*\n\nLook, I get what you're trying to do. You want me to see that I'm being too hard on myself, that there are external factors, that I'm minimizing legitimate challenges. It's Therapy 101. But you can't just... make up symptoms I don't have to prove your point.\n\n*leans back in chair, looking defeated*\n\nI came here feeling depressed and worthless, and now I also feel confused and like no one's actually listening to me. This is exactly why I don't open up to people. It just becomes this mess where nothing makes sense.\n\n*voice gets quieter*\n\nMaybe I should just stick to what I know - showing up, doing the minimum, and keeping my problems to myself. At least that way I don't have to sit through conversations about things that",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 4,
+        "defensiveness": 10,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 19,
+      "therapist_utterance": "Michael, I want to highlight something important. You just demonstrated sophisticated clinical knowledge about pain and cognition, yet you immediately used that same intelligence to dismiss your own experience. What would you tell a patient who was struggling with chronic pain and academic performance?",
+      "patient_response": "*looks at you with a mix of confusion and growing irritation*\n\nWhat are you talking about? I didn't demonstrate any knowledge about pain and cognition - I told you I don't have chronic back pain. You keep insisting I said things I never said.\n\n*voice becomes sharper*\n\nAnd now you're asking me what I'd tell a patient with chronic pain and academic performance issues? I'm a nurse, not a student. I don't have academic performance issues because I'm not in school. \n\n*stands up, clearly agitated*\n\nThis is getting ridiculous. Either you have me confused with someone else, or you're not paying attention at all. I came here talking about feeling worthless at work and comparing myself to other nurses, and somehow you've invented an entire narrative about exams and back pain and academic struggles that have nothing to do with me.\n\n*voice cracks slightly with frustration*\n\nYou want to know what I'd tell a patient? I'd tell them their therapist should actually listen to what they're saying instead of making up symptoms and asking hypothetical questions about problems they don't have.\n\n*sits back down heavily*\n\nThis is exactly why I knew therapy wouldn't work. I can't even get through one session without feeling more confused and frustrated than when I walked in. At least when I keep my problems to myself, I don't have to deal with... whatever this is.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 4,
+        "defensiveness": 10,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 21,
+      "therapist_utterance": "That's a powerful double standard you've just identified. You'd offer compassion to patients but demand superhuman strength from yourself. As we wrap up today, I'd like you to consider keeping track of these moments when you apply different standards to yourself versus others. How does that sound?",
+      "patient_response": "*lets out a frustrated sigh and shakes head*\n\nYou're still doing it. I didn't identify any double standard because we weren't even talking about the same things. You keep putting words in my mouth and then acting like I had some profound realization.\n\n*looks directly at you with obvious skepticism*\n\nAnd honestly? I've tried that kind of homework before. \"Notice your thoughts,\" \"track your patterns,\" \"be mindful of self-talk.\" I've read the self-help books, I've done the journaling exercises my previous therapist suggested. It doesn't change anything. I just end up with a written record of how pathetic my thinking is.\n\n*voice becomes flat and tired*\n\nYou want me to notice when I'm harder on myself than others? Fine. I already know I do that. I know I have different standards. But knowing it doesn't make it stop, and writing it down just makes me feel more like a case study.\n\n*stands up and reaches for jacket*\n\nLook, I'll think about it, okay? But don't expect some breakthrough. I've been thinking about this stuff for years and I'm still the same person who walked in here today - just more tired and confused now.\n\n*pauses at the door*\n\nSame time next week, I guess? Assuming you can keep track of which patient you're actually talking to.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 4,
+        "defensiveness": 10,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 23,
+      "therapist_utterance": "I can hear your skepticism, and that's okay. Change often feels unlikely when we're in the thick of depression. For now, just noticing these patterns is enough - even if it feels purely intellectual at first. When would you like to schedule our next session?",
+      "patient_response": "*pauses with hand on door handle, shoulders sagging slightly*\n\nYeah, well... skepticism is probably too generous a word for it. More like resignation.\n\n*turns back briefly, voice quieter but still guarded*\n\nLook, I get that you're trying to be patient with me or whatever, but I've been \"noticing patterns\" for years. My brain loves analyzing everything to death - it's probably the only thing I'm actually good at. But intellectual understanding doesn't translate to feeling any different when I wake up tomorrow morning.\n\n*checks phone for the time*\n\nNext week... I guess same time works. Tuesday at 3? I've got that day off anyway, and it's not like I have anything better to do with my time.\n\n*voice becomes almost inaudible*\n\nJust... maybe next session we can stick to what I actually said instead of whatever notes you have from someone else's file. It's hard enough being here without feeling like I'm living in an alternate reality.\n\n*opens door but doesn't leave yet*\n\nAnd don't get your hopes up about the homework thing. I'll probably forget to do it, or do it and then feel worse about myself for having such predictably negative thoughts. That's usually how these things go.\n\n*finally steps toward the door*\n\nSee you Tuesday, I guess.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 4,
+        "defensiveness": 10,
+        "engagement": 3
+      }
+    }
+  ]
+}

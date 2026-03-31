@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hi Nadia, thank you for coming in today. I know it can be difficult to take that first step. How are you feeling right now, in this moment?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know. Tired, I guess.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 1
+      },
+      "internal_thought": "I shouldn't even be here wasting their time"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "That tiredness sounds really heavy. Can you tell me a little bit about what brought you here today? What's been going on that made you decide to reach out?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My husband said I should come. I don't really see the point.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 1
+      },
+      "internal_thought": "He's probably just tired of dealing with me"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like your husband is concerned about you, and maybe you're not entirely convinced that therapy will help. That's actually pretty common - many people feel uncertain when they first start. What would need to happen for you to feel like this time was worthwhile?",
+      "therapist_move": "validating resistance"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I don't know. Nothing really helps anymore.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "Even if they try, it won't make a difference"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "That feeling of hopelessness sounds overwhelming. When you say nothing helps anymore, I'm wondering - has there been a particular change or event recently that's made things feel more difficult?",
+      "therapist_move": "exploring triggers"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "My best friend moved across the country last month. But that's stupid to be this upset about.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "I'm pathetic for falling apart over something so normal"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "Losing someone important to us isn't stupid at all - it's actually one of life's most difficult experiences. It sounds like this friend meant a lot to you. Can you tell me about what that relationship was like?",
+      "therapist_move": "challenging cognitive distortion"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "She was... the only person who really got me. Now I have nobody.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "I sound so needy and pathetic"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "That sounds incredibly painful - to lose someone who truly understood you. When you say you have nobody now, I notice you mentioned your husband earlier. I'm wondering what thoughts go through your mind about the relationships you do have?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "He doesn't really know me. Nobody does.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "If he knew the real me, he'd leave too"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "That belief that nobody really knows you - that sounds really isolating. I'm curious about the thought 'he doesn't really know me.' What evidence supports that idea, and what evidence might challenge it?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I can't think of any evidence against it. I don't want to talk about this anymore.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "This is getting too close to things I can't handle"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I can see this is bringing up some difficult feelings. That's understandable. Sometimes when we're in a lot of pain, it's hard to see things clearly. Would it be okay if we took a step back and looked at some of the thoughts that seem to be causing you the most distress?",
+      "therapist_move": "psychoeducation about depression"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I guess. But my thoughts aren't wrong.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "They're going to try to convince me I'm wrong about everything"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I'm not here to tell you your thoughts are wrong. What I'd like to explore with you is whether some of these thoughts might be adding to your pain unnecessarily. You mentioned earlier that even trying won't make a difference. That's a thought that would make anyone feel hopeless. How do you think holding onto that belief affects your daily life?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "It makes me not want to do anything. But what's the point if it won't work anyway?",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "I already know this won't help"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That's exactly what depression does - it convinces us that nothing will work, so we stop trying, which then reinforces the feeling that nothing works. It's like a cycle. For our next session, would you be willing to try a small experiment - maybe just notice when that thought 'it won't work anyway' comes up?",
+      "therapist_move": "behavioral activation suggestion"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I suppose I could try. But I don't think it will change anything.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "This is a waste of their time"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I appreciate your willingness to try, even while feeling doubtful. That actually takes courage. We'll start there - just noticing, no pressure to change anything yet. How are you feeling as we wrap up today?",
+      "therapist_move": "summarizing and planning"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "The same as when I came in. Empty.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "I should just keep quiet and not bother anyone"
+    }
+  ],
+  "persona_id": "P007",
+  "severity": "severe",
+  "therapist_orientation": "cbt",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0420",
+  "method": "claude_generated"
+}

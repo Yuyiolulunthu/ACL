@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Marcus. I'm glad you were able to make it in today. How are you feeling right now, being here?",
+      "therapist_move": "rapport building"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, aren't I? Though I'm not sure why I keep coming back. Nothing really changes week after week.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Another session where we'll talk in circles and I'll leave feeling exactly the same"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're feeling discouraged about the progress in therapy. That's actually pretty common, and I appreciate you being honest about it. Can you tell me what's been on your mind since we last met?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "The anniversary is coming up again next week. Same date, same memories flooding back like they always do. I keep thinking about how I failed everyone that day, how I should have done more.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "Here I go again, rehashing the same painful memories that never seem to fade"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "The anniversary is clearly weighing heavily on you. When you say you 'failed everyone,' what specific thoughts go through your mind about that day?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I was supposed to be the one helping people, you know? That's what social workers do. But when it mattered most, I froze up. I let people down when they needed me most.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I'm just a fraud who couldn't do his job when it counted"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I can hear how much pain you're carrying about this. Let's examine that thought - 'I let people down when they needed me most.' What evidence do you have that supports this belief?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "What do you mean, evidence? People got hurt. I was there, I was supposed to help, and I didn't do enough. That's pretty clear evidence to me.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "Why are they trying to make this complicated when it's so obvious what happened?"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I understand it feels very clear to you. Sometimes when we're in emotional pain, our minds can present us with what feels like absolute facts. Can you walk me through exactly what happened that day, step by step?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Do we really have to go through this again? I've told this story so many times to so many people. Nothing changes by talking about it over and over.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "I can't bear to relive those details again, it just makes everything worse"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You're right that we've discussed this before, and I can see how exhausting it must feel to revisit it. I'm wondering though - when you tell yourself 'nothing changes,' is that thought helping you or making things harder?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "It's not about helping or not helping. It's just the truth. Look around - I'm still here, still feeling the same way, still carrying this guilt. My family still tiptoes around me like I'm made of glass.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "They can see it too - I'm damaged goods and everyone knows it"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're interpreting your family's behavior as evidence that you're fragile or broken. What if there might be other explanations for why they're being gentle with you?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I suppose... maybe they care about me or something. But honestly, I think they just feel obligated. Who wants to deal with someone who's stuck in the past like this? They'd probably be better off without me bringing everyone down.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Even if they care, I'm still a burden they have to manage"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I notice you were able to consider that they might care, but then you quickly shifted to thinking they'd be better off without you. That's a pretty harsh conclusion about yourself. What would you tell a client if they said the same thing to you?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "That's different. My clients have real problems they can work through. I'm supposed to be the one with answers, not the one falling apart. I can't even follow my own advice anymore.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "I'm a hypocrite - I tell people things will get better when I don't believe it myself"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're holding yourself to a different, much harsher standard than you would hold your clients. As we wrap up today, I'm curious - what would it be like to treat yourself with even half the compassion you show your clients?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I don't know. Maybe impossible. I've tried being easier on myself before, but then I just feel like I'm making excuses or being weak. The guilt comes right back anyway.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "Every time I try to feel better, my mind drags me right back to that day"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "The guilt seems to have a very strong pull for you. For this week, would you be willing to notice when that 'I'm making excuses' thought comes up, and just write it down? No need to change it, just observe it.",
+      "therapist_move": "homework assignment"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess I can try that. Though I'm not sure what good it'll do. I already know I have these thoughts - writing them down won't make them go away.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "Another homework assignment that probably won't change anything, but I'll go through the motions"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "You're right that writing them down won't make them disappear. Sometimes the first step is just becoming aware of patterns before we can work with them. I'll see you next week, Marcus.",
+      "therapist_move": "psychoeducation"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Yeah, I'll be here. Same time, same problems, I'm sure. Thanks for listening, I guess.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "Another week, another session where nothing really changes but I keep showing up anyway"
+    }
+  ],
+  "persona_id": "P034",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0041",
+  "method": "claude_generated"
+}

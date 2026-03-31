@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, David. I'm glad you decided to come in today. How are you feeling right now?",
+      "therapist_move": "open-ended assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I guess. Don't really know why though.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 8,
+        "engagement": 1
+      },
+      "internal_thought": "This is pointless, just like I thought it would be"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you have some doubts about being here. That's completely understandable - starting therapy can feel uncertain. Can you tell me what prompted you to schedule this appointment?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My girlfriend made me. Said I needed help.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "She's probably tired of dealing with me too"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "So your girlfriend is concerned about you. What do you think she's noticing that made her suggest therapy?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Probably that I'm a mess. Can't even function properly anymore.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "At least I'm being honest about what I am"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "When you say you can't function properly, what specific things have been difficult for you lately?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Everything. Work, sleep, just... everything feels impossible.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "Why bother explaining when nothing will change anyway"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "That sounds overwhelming. Has there been anything specific that happened recently that might have triggered these feelings getting worse?",
+      "therapist_move": "exploring precipitating factors"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "My best friend moved across the country last month. Twenty years of friendship, gone.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 0,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "Now I really am alone, just like I always knew I'd end up"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "Losing a close friend like that must be really painful. Twenty years is a significant relationship. What has that loss meant to you?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "It means I was right. Everyone leaves eventually. Should've seen it coming.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "This just proves what I've always known about people"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I'm hearing you say that everyone leaves eventually. Can we examine that thought? Are there people in your life who haven't left?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "My girlfriend's still here, but that's just temporary. She'll figure out I'm not worth it soon enough.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "I'm just waiting for her to leave too"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "What evidence do you have that she thinks you're not worth it? Has she said or done anything specific that suggests she's planning to leave?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "She hasn't said it directly, but... why would she stay with someone like me? I'm just bringing her down.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "She deserves better than a burden like me"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're making an assumption about how she feels without direct evidence. What if we tried a small experiment - maybe checking in with her about how she actually feels about your relationship?",
+      "therapist_move": "behavioral experiment suggestion"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "That won't work. I already know what she'd say - she'd just lie to make me feel better.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "These therapy tricks won't change reality"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I notice you seem certain about the outcome before trying. What makes you so sure she would lie rather than tell you the truth?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Because that's what people do. They say what you want to hear until they can't stand it anymore.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "I've learned this lesson too many times already"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "As we wrap up today, I'm wondering if you'd be willing to keep track of some of these thoughts we've discussed - when you notice yourself predicting that people will leave or let you down. Just observing them for now.",
+      "therapist_move": "homework assignment"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I suppose I could try that. But it won't change anything.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "At least it's not asking me to actually do anything with people"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "I appreciate your willingness to try, even with your doubts. That takes courage. Let's schedule another session for next week to see how things go.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "Fine. Same time next week.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "Another week of the same problems waiting for me"
+    }
+  ],
+  "persona_id": "P036",
+  "severity": "severe",
+  "therapist_orientation": "cbt",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "D011",
+  "method": "claude_generated"
+}

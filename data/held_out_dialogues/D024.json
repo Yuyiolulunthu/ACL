@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Wei. I'm glad you're here today. How are you feeling right now, in this moment?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here. That's about it.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 9,
+        "engagement": 4
+      },
+      "internal_thought": "This is pointless but I have to be here"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "Just being here takes effort, and I can hear how difficult it feels for you right now. What brought you in today?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My sister made me come. Said I needed help.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "Everyone thinks they know what's best for me"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "So your sister is concerned about you. It sounds like you might have some mixed feelings about being here - that this wasn't entirely your choice.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Yeah. Whatever.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "They're just going through the motions"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I hear a lot of exhaustion in your voice, Wei. Can you tell me what's been going on that has your sister worried?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Everything's falling apart. Lost my job, my best friend moved across the country. I'm a mess.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "I can't even keep my life together"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "That sounds like so much loss all at once - your job, your closest friend. Those are really significant changes. How long has it been since your friend moved?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Three months. Might as well be forever.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Nothing good ever stays in my life"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "Three months can feel like an eternity when you're dealing with that kind of emptiness. It sounds like your friend meant a lot to you.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "He was the only person who got me. Now he's gone and I'm just... stuck.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I shouldn't be dumping this on a stranger"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "That connection sounds incredibly precious - having someone who truly understood you. Losing that must feel devastating, especially when you're already dealing with unemployment.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "What's the point of talking about it? He's not coming back. I screwed up my job. This won't fix anything.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "Talking doesn't change reality"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You're right that talking can't bring your friend back or undo what happened with your job. And yet here you are, sharing something deeply painful with me. That takes courage.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Courage? I'm too weak to handle basic life stuff. That's not courage.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "I'm pathetic compared to everyone else"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I hear you saying you feel weak, but I'm sitting here with someone who's raising a child, dealing with unemployment, grieving a friendship - and still showing up. That doesn't sound weak to me.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "My kid deserves better than this. Better than me failing at everything.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I'm ruining my child's life too"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Your love for your child comes through so clearly, Wei. Even in your pain, you're thinking about what they need. That caring is part of who you are.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Caring doesn't pay bills or make me a decent parent.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Good intentions don't matter when you're failing"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "The practical challenges are real - unemployment is incredibly stressful. And I wonder if sometimes we can lose sight of our worth when we're struggling with circumstances beyond our control.",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I don't know. Maybe. I just feel tired all the time.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I don't have energy to argue anymore"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "That exhaustion makes so much sense given everything you're carrying. As we wrap up today, I want you to know that what you've shared matters, and so do you.",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I guess. Same time next week?",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "At least it's over for now"
+    }
+  ],
+  "persona_id": "P047",
+  "severity": "severe",
+  "therapist_orientation": "person_centered",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "D024",
+  "method": "claude_generated"
+}

@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Kevin. I'm glad you decided to come in today. How are you feeling about being here?",
+      "therapist_move": "opening rapport building"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm not really sure this is going to help. I mean, I'm here because my wife insisted, but I don't know what you can do that doctors haven't already tried.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "She made me come here but this feels pointless"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're feeling some pressure from your wife to be here, and maybe some doubt about whether therapy can be helpful. That's understandable - it takes courage to even walk through that door.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "I wouldn't call it courage. More like I ran out of excuses to avoid it. Ever since the diagnosis, I've been... different. Useless, really.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I can't even function like a normal person anymore"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "You mentioned a diagnosis - that sounds like it's been a significant turning point for you. Can you tell me more about what that experience has been like?",
+      "therapist_move": "exploring precipitating event"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "It's this chronic condition that just... changes everything. I used to manage the household, take care of things, but now some days I can barely get out of bed. My wife has to work and then come home to take care of me too.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I'm such a burden on everyone"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "It sounds like this illness has disrupted not just your physical health, but your sense of role and identity in your marriage. You mentioned feeling useless - I wonder if that connects to how you see your worth in relationships?",
+      "therapist_move": "connecting symptoms to deeper patterns"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I've always been the one who handled things, you know? Without kids, I took pride in managing our home, being reliable. Now I'm just... dead weight. She deserves better than having to carry me.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I don't deserve her patience and care"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I'm hearing that your value in the relationship was very tied to what you could do, what you could provide. When that changed, it seems like you began questioning your worth as a person. Has this pattern of tying your worth to performance shown up in other relationships?",
+      "therapist_move": "exploring historical patterns"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Maybe... I guess I've always felt like I had to earn people's love. My parents were always busy with work, and I learned early that being helpful got me attention. But what happens when you can't be helpful anymore?",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "This feels too close to home"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "That's a profound question, Kevin. It sounds like you learned very young that love was conditional on what you could give. Now, facing limitations, that old fear is activated - that without performance, you're not worthy of love or care.",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "But isn't that just reality? I mean, everyone else manages their problems fine. Why can't I? There must be something fundamentally wrong with me if I can't even handle getting sick properly.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Everyone else is stronger than me"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I notice how quickly you moved from exploring that childhood pattern to attacking yourself. It's almost like when we get close to understanding something vulnerable, part of you rushes to confirm you're defective instead. What do you make of that?",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I don't know... maybe because it's easier? If I'm already broken, then at least I know where I stand. False hope just makes the disappointment worse when people inevitably give up on me.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "Better to expect nothing than be disappointed again"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "So there's a kind of protection in staying hopeless - it guards against the risk of being let down again. I'm curious about those times when people have given up on you. Can you tell me about one that really shaped this belief?",
+      "therapist_move": "exploring formative experiences"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "When I was twelve, I got really sick with pneumonia and missed a lot of school. My dad said I was being dramatic, that I needed to toughen up. Even when the doctor confirmed how sick I was, he never apologized. Just acted like I was inconveniencing everyone by being weak.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "That still hurts after all these years"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That must have been devastating - to be genuinely suffering and have your father dismiss your pain as weakness or drama. I can see how that experience might make it terrifying to be vulnerable about illness now, especially with someone you love.",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Yeah, and now here I am again, sick and dependent. Part of me keeps waiting for my wife to get fed up and leave. I keep thinking I should just keep quiet about how bad things are so I don't burden her more.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "History is repeating itself"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "So that twelve-year-old boy who learned that being sick made him a burden is still very much alive in you. He's trying to protect you from abandonment by staying quiet and small. But I wonder what it costs you to carry that fear alone?",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "It's exhausting. I spend so much energy pretending I'm okay when I'm not, or hiding how scared I am. But I can't seem to stop. What if I let her see how broken I really am and she realizes she made a mistake marrying me?",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I'm so tired of pretending but so afraid to stop"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "Kevin, what we've explored today shows how deeply those early experiences shaped your relationship with vulnerability and worth. The fear that authentic need leads to abandonment is powerful, but it's also keeping you isolated from the very support you need. This is important work we've begun.",
+      "therapist_move": "summarizing insights"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I guess it makes sense when you put it that way, but knowing where it comes from doesn't make it feel any less true. I still feel like damaged goods. I don't know if I can change something this deep.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Understanding doesn't fix anything"
+    }
+  ],
+  "persona_id": "P029",
+  "severity": "moderate",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0337",
+  "method": "claude_generated"
+}

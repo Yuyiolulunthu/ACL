@@ -1,0 +1,139 @@
+{
+  "method": "strategy_rl",
+  "generator": "claude",
+  "dialogue_id": "D016",
+  "persona_id": "P016",
+  "severity": "mild",
+  "turns": [
+    {
+      "turn_id": 1,
+      "therapist_utterance": "Hello Rachel, thank you for coming in today. I know you mentioned on the phone that you've been struggling since your move to the city. How are you feeling right now, being here?",
+      "patient_response": "*shifts uncomfortably in chair, avoiding direct eye contact*\n\nWell... I'm here, aren't I? *lets out a bitter laugh* Though I'm not really sure why I bothered. I mean, everyone keeps saying I should \"talk to someone\" but... *shrugs* \n\n*fidgets with sleeves*\n\nI guess... I guess maybe there's some tiny part of me that thinks maybe this could help? But honestly, I've tried things before and they never work out. People always say they want to help until they actually see what a mess I am, then they're gone just like everyone else.\n\n*glances up briefly then looks away*\n\nThe move has been... hard. Really hard. But everything's hard for me, so I don't know if that even means anything. I just... I don't know. Maybe I'm just wasting your time like I waste everyone else's.\n\n*voice gets quieter*\n\nBut I'm here. For whatever that's worth.",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 3,
+      "therapist_utterance": "I hear some uncertainty in your voice about being here, and also perhaps some disappointment from past experiences. That makes sense - it takes courage to try again. Can you tell me a bit about what's been most difficult since your move?",
+      "patient_response": "*looks down at hands, picking at fingernails*\n\nCourage... right. *scoffs softly* More like desperation, probably.\n\n*pauses, seeming to wrestle with whether to say more*\n\nThe move... God, where do I even start? I left everything behind - my old job, the few people who could still tolerate me. Thought maybe a fresh start would help, you know? *laughs humorlessly* What a joke that was.\n\n*voice becomes more strained*\n\nI'm teaching at this new school and the other teachers... they try to be friendly at first. Invite me to happy hours, ask me to join their little groups. But then they see how I really am - how I just... bring everything down. I watch them start avoiding me, making excuses. Same story, different place.\n\n*glances up briefly*\n\nMaybe... maybe I thought if I could just get somewhere new, I could pretend to be normal. Be one of those people who actually fits in. But you can't outrun yourself, can you? I'm still the same person who ruins everything.\n\n*voice gets quieter*\n\nI don't even know why I'm telling you this. You'll probably get tired of me too.",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 5,
+      "therapist_utterance": "When you say 'the problem is me' and that you're 'fundamentally broken,' those are very harsh judgments about yourself. I'm curious - have you always carried these feelings about yourself, or did they emerge more strongly with the move?",
+      "patient_response": "*stiffens noticeably, crosses arms defensively*\n\nI... *pauses, looks uncomfortable*\n\nLook, I don't really want to dig into all that ancient history stuff, okay? *waves hand dismissively* What's the point? Whether I've always been this way or not doesn't change anything now.\n\n*shifts in chair, avoiding eye contact*\n\nCan we just... focus on practical things? Like how to get through the day without wanting to crawl back into bed? I mean, that's what I really need help with - not some deep dive into my childhood or whatever.\n\n*voice becomes more clipped*\n\nBesides, I've got papers to grade tonight and lesson plans to write. I can't afford to fall apart in here and then be useless at work tomorrow. The kids already think I'm weird enough as it is.\n\n*glances at the clock*\n\nMaybe we could talk about... I don't know, coping strategies or something? Something actually useful?\n\n*fidgets with sleeves again*\n\nI just... I don't see how talking about the past is going to fix anything. It's not like I can change any of it anyway.",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 7,
+      "therapist_utterance": "It sounds like you've developed some very effective ways of managing difficult feelings - routines, familiar environments. But you're describing them as 'defenses' and 'pretending.' I wonder what it was like for you growing up - did you often feel like you had to hide parts of yourself?",
+      "patient_response": "*immediately tenses up, jaw clenches*\n\nI... no. We're not doing this. *shakes head firmly*\n\n*stands up abruptly, then sits back down, clearly agitated*\n\nLook, I came here to talk about now. About work stress and... and not being able to sleep and whatever. Not to psychoanalyze my whole life story.\n\n*voice becomes sharp and defensive*\n\nYou know what? This is exactly what I was afraid of. Everyone always wants to dig and pry and make it about... about things that don't matter anymore. \n\n*crosses arms tightly*\n\nMaybe I should just... maybe this was a mistake. I knew I shouldn't have come here. I should probably just go.\n\n*starts gathering her things but doesn't actually leave*\n\nCan't we just talk about something else? Like... like how to deal with difficult students or something? That's actually affecting my life right now. Not whatever happened when I was a kid.\n\n*voice cracks slightly despite her defensive posture*\n\nI don't... I can't... just, please. Can we talk about literally anything else?",
+      "strategy_selected": "avoidance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 7,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 9,
+      "therapist_utterance": "I notice you're questioning whether exploring your past has value, and I can understand that frustration. But I'm struck by how you learned as a child that showing vulnerability 'made things worse.' That sounds like a very painful lesson for a young person to learn.",
+      "patient_response": "*face flushes, looks angry*\n\nStop. Just... stop doing that thing where you repeat back what I said like it means something profound. I didn't even... \n\n*trails off, realizes she revealed something*\n\n*voice becomes cold and distant*\n\nYou know what? You're just like everyone else. I try to set a boundary and you just push right through it anyway. This is exactly why I don't trust therapists.\n\n*stands up again, more aggressively this time*\n\nI said I don't want to talk about that stuff and you keep pushing. Do you think that's helping? Because it's not. It's making me want to walk out of here and never come back.\n\n*paces a few steps, then stops*\n\nAnd you know what the really sick part is? Part of me actually thought maybe... maybe you'd be different. But you're not. You're going to keep digging until I break down completely, and then what? Then you'll see what a complete disaster I really am and you'll give up on me too.\n\n*voice becomes bitter*\n\nAt least the other people in my life have the decency to just avoid me instead of pretending they can fix me first.\n\n*glares directly for the first time*\n\nIs this what you wanted? Me falling apart? Congratulations.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 8,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 11,
+      "therapist_utterance": "That's such a poignant way to describe it - trapped in a shell you built for protection. It makes me wonder if perhaps what you're experiencing with your colleagues and in your new city might be connected to this pattern of self-protection you developed so early.",
+      "patient_response": "*stops pacing abruptly, whirls around*\n\nAre you even listening to me?! I just told you to STOP and you're still... still doing this armchair psychology bullshit!\n\n*voice rises, shaking with anger*\n\nYou think you're so clever, don't you? Making these little connections, drawing these neat little lines between my past and present like I'm some kind of case study. Well congratulations, you figured it out - I'm damaged goods. Is that what you wanted to hear?\n\n*laughs bitterly*\n\nYeah, maybe I am trapped in a shell. Maybe everything is connected. So what? What's your brilliant solution? Just... what, acknowledge it and suddenly I'll be magically healed?\n\n*voice becomes venomous*\n\nHere's the thing you don't get - some people are just broken. Some people don't get to have normal relationships or be happy. Some of us are meant to be alone because we destroy everything we touch.\n\n*sits back down heavily*\n\nAnd the worst part is, I knew this would happen. I knew if I came here, you'd pick me apart until there was nothing left but all the ugly, damaged pieces. \n\n*looks directly at therapist with pain and rage*\n\nAre you satisfied now? Is this what good therapy looks like to you?",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 3,
+        "defensiveness": 8,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 13,
+      "therapist_utterance": "I can hear how discovering these patterns feels like a death sentence to you - as if understanding them means you're stuck with them forever. But I'm curious about something you said - that you 'push people away without meaning to.' What do you think that looks like in practice?",
+      "patient_response": "*slams hand on the arm of the chair*\n\nSTOP! Just STOP! \n\n*voice breaks with frustration and pain*\n\nYou're not listening! You're not hearing me at all! I just told you - I told you exactly what this feels like and you're still... still picking at it like some kind of vulture!\n\n*stands up, grabs her bag*\n\nThis is exactly what I'm talking about! This right here! I try to tell you something real and you just... you use it against me to dig deeper. You want to know what pushing people away looks like? THIS! This is what it looks like!\n\n*voice becomes raw*\n\nI get angry because people won't respect my boundaries, and then they leave because I'm \"too difficult\" or \"too negative\" or whatever. And then I'm alone again, which just proves I was right all along - I'm poison.\n\n*turns toward the door*\n\nYou know what? This was stupid. I'm stupid for thinking... for hoping that maybe someone could actually help without making everything worse.\n\n*pauses at the door, doesn't turn around*\n\nCongratulations. You got your answer. I push people away by being exactly who I am - angry, broken, impossible to deal with. Just like I'm doing right now.\n\n*voice becomes quiet and defeated*\n\nJust like I always do.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 3,
+        "defensiveness": 9,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 15,
+      "therapist_utterance": "You're describing a very painful cycle - protecting yourself from rejection by rejecting others first, but then feeling alone as a result. I wonder if you've noticed this pattern playing out here too, between us? Sometimes the very patterns we discuss can show up in the therapy relationship itself.",
+      "patient_response": "*freezes at the door, hand on the handle*\n\n*turns around slowly, face flushed with anger and something that looks like shame*\n\nOh, you think you're SO smart, don't you? \n\n*voice dripping with sarcasm*\n\nWow, what an insight! The broken girl is acting broken in therapy too! Alert the psychology journals!\n\n*takes a few angry steps back toward the chair but doesn't sit*\n\nYou know what? Fine. FINE. You want me to see the pattern? I see it. I'm doing exactly what you said - I'm rejecting you before you can reject me. There. Happy now?\n\n*voice becomes increasingly agitated*\n\nBut here's what you don't get - seeing it doesn't change anything! I've been in therapy before, okay? I've had this same conversation with other therapists who thought they were being so clever pointing out my \"patterns.\"\n\n*gestures wildly*\n\nAnd you know what happened? They all gave up on me eventually. They all got tired of dealing with my anger and my resistance and my... my everything. So yeah, maybe I am doing it here too, but it's not some breakthrough - it's just inevitable.\n\n*voice cracks*\n\nAt least when I push you away now, I won't have to sit here in six months wondering when you're going to decide I'm too much work.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 3,
+        "defensiveness": 10,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 17,
+      "therapist_utterance": "That's such an honest observation about what's happening between us. You're waiting for me to confirm your worst fears about yourself, and there's even a part of you that would find relief in that confirmation. It sounds exhausting to live with that constant anticipation of rejection.",
+      "patient_response": "*face contorts with frustration and pain*\n\nOh my GOD, will you just... STOP with the validation voice! \n\n*mimics therapist's tone mockingly*\n\n\"That's such an honest observation, Rachel. You're so insightful, Rachel.\" \n\n*drops the act, voice becomes sharp*\n\nI've heard this script before, okay? The empathetic responses, the gentle reflections, the way you make it sound like I'm some brave hero for just... existing in my own misery.\n\n*sits down hard in the chair*\n\nYou want to know what's exhausting? This. Sitting here listening to you act like you actually care when we both know you're just doing your job. You're paid to sit there and nod and say supportive things no matter how awful I am.\n\n*looks away*\n\nAnd yeah, maybe it would be a relief if you just admitted I'm a lost cause. At least then I could stop pretending there's hope. At least then I wouldn't have to keep disappointing people when nothing changes.\n\n*voice becomes bitter*\n\nBut you won't do that, will you? You'll keep being professional and patient until your shift ends, and then you'll go home to your normal life and forget all about the angry teacher who can't figure out how to be human.\n\n*glances back briefly*\n\nSo don't sit there and",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 3,
+        "defensiveness": 10,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 19,
+      "therapist_utterance": "That longing you describe - it tells me something important about you. Despite all the pain and disappointment, there's still a part of you that wants connection, that hasn't given up completely. We're going to need to end for today, but I'd like to continue exploring these patterns and that part of you that still hopes.",
+      "patient_response": "*face hardens immediately*\n\nOh, you've GOT to be kidding me.\n\n*stands up abruptly*\n\n\"That part of you that still hopes\"? Seriously? That's your big takeaway from me telling you how fake this all feels?\n\n*voice becomes cold and mocking*\n\nLet me save you some time for next week - there IS no part of me that hopes. That died a long time ago. What you're seeing isn't hope, it's just... pathetic desperation. Like a dog that keeps coming back to the owner who kicks it.\n\n*grabs her bag roughly*\n\nAnd of course we're ending right when I'm finally being honest about how useless this is. Perfect timing. Very therapeutic.\n\n*heads toward the door, then stops and turns back*\n\nYou know what? Don't bother scheduling me for next week. I've played this game before with other therapists, and it always ends the same way. Might as well skip to the part where you refer me to someone else because I'm \"not making progress.\"\n\n*voice becomes flat and defeated*\n\nAt least then we can both stop pretending this means anything.\n\n*opens the door*\n\nThanks for confirming exactly what I already knew about myself.",
+      "strategy_selected": "resistance",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 3,
+        "defensiveness": 10,
+        "engagement": 4
+      }
+    }
+  ]
+}

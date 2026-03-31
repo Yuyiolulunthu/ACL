@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hi Olivia, thank you for coming in today. I know it can feel difficult to be here. How are you feeling right now in this moment?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Fine. Just tired.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "Why am I even here, this won't help anything"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "Tired... that sounds like it's been a heavy feeling for you. I can see that just being here takes energy. What's been weighing on you lately?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Nothing new. Same stuff.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "She's going to keep pushing and I don't want to talk about it"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "The same stuff... it sounds like you're carrying things that feel familiar and persistent. I'm here with you, and there's no pressure to share more than what feels right for you.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Money problems. Bills keep coming.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "Might as well say something or she'll keep staring at me"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "Money problems and bills that keep coming... that sounds overwhelming and relentless. It makes sense that you'd feel tired carrying that weight. What's that like for you day to day?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "What do you think it's like? It's awful. Can't sleep, can't think about anything else.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 4
+      },
+      "internal_thought": "Stupid question, of course it's terrible"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You're right, that was a question that might have felt obvious. Your pain is real, and it sounds like it's consuming your thoughts and affecting your sleep. That must be exhausting.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Everyone else manages fine. I'm just weak.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "I shouldn't even be complaining, other people have real problems"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I hear you saying that others manage fine and calling yourself weak. That sounds like a really harsh judgment you're placing on yourself. What would it be like to consider that maybe you're dealing with something genuinely difficult?",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Nothing's going to change anyway. Same problems tomorrow.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "Why pretend things will get better when they never do"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're feeling stuck and hopeless, like no matter what you do, things will stay the same. That's a heavy place to be sitting in. I'm wondering what it's like to carry that feeling every day.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I just... I can't handle it anymore. But I have to.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I shouldn't be falling apart like this in front of her"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "Thank you for sharing that with me. It takes courage to say 'I can't handle it anymore' - that's such an honest and vulnerable thing to express. You feel like you have to keep going even when it feels impossible.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "My husband... he doesn't need this on top of everything else.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "He already works so hard, I'm just another burden"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're trying to protect your husband from your pain, maybe feeling like your struggles would be a burden to him. What would it mean to you if he knew how much you're hurting right now?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "He'd just worry. Nothing he can do about it anyway.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "Why make him feel as miserable as I do"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "You're trying to spare him from worry, even while you're carrying all of this alone. That shows how much you care about him. I'm wondering if there's a part of you that feels like you don't deserve support, even from someone who loves you.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I should probably go. This isn't helping anything.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "This is too much, I need to get out of here"
+    }
+  ],
+  "persona_id": "P027",
+  "severity": "severe",
+  "therapist_orientation": "person_centered",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "D047",
+  "method": "claude_generated"
+}

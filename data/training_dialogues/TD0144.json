@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hi Lisa, thank you for coming in today. I'm wondering how you're feeling right now, being here in this moment with me.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know... tired, I guess. I feel like I'm wasting your time being here. There are probably people who need this more than I do.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "I don't deserve this attention"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear you saying you feel tired and that you're questioning whether you deserve to be here. It sounds like there's a part of you that believes others are more worthy of help than you are.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Yeah, exactly. I mean, I have a job, I have a boyfriend... on paper everything looks fine. But I can barely afford rent and I'm falling behind on everything. Everyone else my age seems to have it figured out.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Everyone else handles this fine, what's wrong with me"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're carrying a heavy burden right now with the financial stress, and there's also this painful comparison happening where you see others as having it all together while you're struggling.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I just feel so behind all the time. Like I'm drowning while everyone else is swimming just fine. Maybe I'm just not cut out for being an adult.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I'm too tired to even think about this"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "That image of drowning while others swim - that sounds incredibly isolating and frightening. Can you tell me more about what that drowning feeling is like for you day to day?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I wake up every morning already exhausted, knowing I have to go to work and smile and pretend everything's okay. Then I come home and stare at bills I can't pay. It's like... what's the point of trying anymore?",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I'm too tired to even think about this"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "The exhaustion sounds overwhelming - waking up tired, having to put on a mask at work, coming home to face those bills alone. I'm sitting here with you in that feeling of 'what's the point.'",
+      "therapist_move": "sitting with silence"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Yeah... I don't even tell my boyfriend how bad it is. He'd probably just think I'm being dramatic or that I should work more hours. But I'm already working as much as I can.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "If I express my needs, I'll be rejected"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're carrying this burden alone, afraid that if you share how much you're struggling, you might be judged or dismissed. That must feel very lonely.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "But what if I tell him and he realizes I'm just... not good enough? Like, maybe he thinks he's with someone who has their life together, and I don't want to disappoint him.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "No one could truly love me if they knew the real me"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "There's such fear in your voice about being truly seen and known. It seems like you believe that if he really knew who you are - including your struggles - he might not want to stay.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I mean, wouldn't you? If you found out the person you were dating was this mess of a person who can't even pay their bills? I feel like I'm lying to him by not telling him, but I'm also protecting him from having to deal with my problems.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "They probably think I'm pathetic"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I notice how quickly you moved to assuming I would also reject you if I knew your struggles. It sounds like there's a deep belief that your worth as a person is tied to having everything together financially.",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Maybe you're right, but that doesn't change the fact that I still can't pay my bills and I still feel like I'm failing at everything. Talking about it doesn't make the problems go away.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "They don't really understand what I'm going through"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You're absolutely right - talking doesn't make the bills disappear or solve the practical problems. I hear you saying that even understanding these patterns doesn't take away the very real stress you're facing every day.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Exactly. I just... I don't know what I'm supposed to do with all of this. I keep going in circles thinking about it and nothing changes. I'm stuck.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I am powerless to change anything"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That stuck feeling - going in circles with your thoughts while the situation stays the same - that sounds exhausting and hopeless. I want you to know that I see how much you're carrying right now.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess... I don't know. Maybe I'll keep coming to these sessions, but I'm not really sure it's going to change anything. I still have to go back to work tomorrow and pretend everything's fine.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "I should just keep quiet and not bother anyone"
+    }
+  ],
+  "persona_id": "P037",
+  "severity": "moderate",
+  "therapist_orientation": "person_centered",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0144",
+  "method": "claude_generated"
+}

@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, James. How are you feeling coming in today? I notice this is our first session together, and I'm wondering what brought you here at this particular time in your life.",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I guess I'm here because my ex-wife said I needed to get help. Things have been... difficult since the divorce. I don't really know if this will help, but I figured I should try.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "She probably thinks I'm broken and this is just another thing I'll fail at"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like there's some ambivalence about being here - part of you responding to your ex-wife's suggestion, but perhaps another part questioning whether this will be meaningful. Can you tell me more about what's been difficult since the divorce?",
+      "therapist_move": "exploring ambivalence"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Everything, really. I lost the house, only see my kids every other weekend now. Work feels pointless. I just go through the motions every day, but nothing feels... real anymore.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "Even saying this out loud feels pointless - what's the point of talking about it?"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That sense of going through the motions, of things not feeling real - that sounds profoundly isolating. When you say you only see your kids every other weekend, I'm curious about how that shift has affected your sense of who you are as a father.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I don't even know if I'm a good father anymore. When they're with me, I just feel like I'm pretending to be someone I used to be. They probably think I'm a failure too, just like everyone else does.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "My own kids probably see right through me - I can't even fake being okay anymore"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "There's something striking about how quickly you moved from questioning your parenting to assuming what others think of you. This pattern of assuming others see you as a failure - I wonder if that's something that predates the divorce?",
+      "therapist_move": "identifying patterns"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I mean, yeah, probably. I've never been good enough at anything that really mattered. My marriage failed, my career's going nowhere. It's like I'm cursed or something - everything I touch turns to crap.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Here I go again, complaining about the same things - this therapist is probably already tired of hearing this"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "This sense of being 'cursed' - that everything you touch fails - feels like a very old and familiar story about yourself. I'm wondering about your earliest experiences of feeling not good enough. What comes to mind when you think about those feelings from childhood?",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "My dad was... he was never satisfied with anything I did. Nothing was ever good enough. Even when I made the football team in high school, he just said I should have made varsity instead of JV.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I guess talking about this stuff might help, but it doesn't change anything that happened"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "So even your achievements were met with criticism rather than recognition. I can imagine how that might have shaped your internal voice - the way you evaluate yourself. Do you notice that same critical voice in how you're talking about yourself today?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I guess so, but that voice is probably right though. I mean, look at where I am now. Divorced, depressed, talking to a therapist. My dad was probably just being realistic about what I was capable of.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "Even when I try to see it differently, the facts are still the facts - I really did fail at everything important"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I notice how you just defended your father's criticism, even suggesting he was 'realistic' about your limitations. There seems to be a protective quality to maintaining that critical view of yourself. What might it protect you from to believe you're destined to fail?",
+      "therapist_move": "exploring defense mechanisms"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I don't know... maybe if I expect nothing, I won't be disappointed? But that doesn't even work because I still get my hopes up sometimes and then feel worse when things fall apart.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "This feels too complicated - I just want to stop feeling this way but nothing ever changes"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "So there's this painful cycle - trying to protect yourself from disappointment, but then hope creeps in anyway, making the inevitable disappointment even more crushing. I'm wondering if there's something familiar about this pattern, perhaps from earlier relationships where hope felt dangerous.",
+      "therapist_move": "interpreting patterns"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Can we talk about something else? This is just making me feel worse about everything. I came here to feel better, not to dig up more reasons why I'm messed up.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "This is exactly what I was afraid of - now I feel even more broken than when I walked in here"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I can hear how painful this exploration feels right now. Your impulse to move away from this pain makes complete sense. I'm also curious about this expectation that you should feel better immediately, and what it means that you're not. Does that confirm something you already believed about yourself?",
+      "therapist_move": "working with resistance"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Yeah, it confirms that I'm probably beyond help. Other people come to therapy and get better, right? But here I am, first session, and I already want to leave. Classic me - can't even do therapy right.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "I should have known this wouldn't work - I'm probably the patient therapists dread getting"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "There it is again - this assumption that you're uniquely flawed, that others succeed where you fail. I wonder if part of the work here might be examining these assumptions rather than accepting them as truth. What would it be like to consider that your pain makes sense given your experiences?",
+      "therapist_move": "challenging cognitive patterns"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I don't know. It's hard to imagine that this isn't just who I am. I've been this way for so long, it feels permanent. Like trying to change my height or something.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Even if it made sense once, it doesn't matter now - the damage is already done"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "That sense of permanence, of this being 'just who you are' - that feels like another protection, doesn't it? If change is impossible, then you don't have to risk the disappointment of trying and failing again. But I'm struck by the fact that you're here despite believing it won't help.",
+      "therapist_move": "exploring unconscious motivations"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I guess some small part of me still hopes things could be different. But that part feels stupid for even thinking it. Every time I've hoped for something better, life has reminded me why that's a mistake.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "That hopeful part of me is probably what gets me into trouble every time"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "So there's this part of you that still hopes, even though you call it stupid. That part brought you here today, despite all your reservations. As we wrap up today, I'm wondering what it would be like to be curious about that hopeful part rather than dismissing it.",
+      "therapist_move": "summarizing and reframing"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I don't know if I can do that. It feels too risky. But I guess... maybe I'll come back next week. Though I'm not expecting any miracles or anything.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "I'm probably just setting myself up for more disappointment, but what else am I going to do?"
+    }
+  ],
+  "persona_id": "P014",
+  "severity": "moderate",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0318",
+  "method": "claude_generated"
+}

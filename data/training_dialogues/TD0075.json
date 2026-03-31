@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Diana. I'm glad you decided to come in today. How are you feeling as we begin our session?",
+      "therapist_move": "opening engagement"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, aren't I? Though I'm not sure why I'm bothering. This whole thing feels pointless, like I'm just going through the motions because everyone keeps telling me I should talk to someone.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 6,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "They probably think I'm just another broken person wasting their time"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like there's some ambivalence about being here - part of you came, but another part questions whether it's worth it. I'm curious about what's been happening that led others to suggest you talk to someone.",
+      "therapist_move": "exploring ambivalence"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My friend Sarah moved to Portland last month. Everyone acts like it's this huge tragedy that I'm struggling with it, but they don't understand - she was the only person who really got me. Now I'm back to being completely alone, and apparently that's concerning enough that people think I need professional help.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "They'll probably just tell me to make new friends like it's that simple"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "Losing someone who truly understood you feels devastating. It sounds like Sarah held a very special place in your life. Can you tell me more about what made that connection so meaningful?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "She was the first person since my husband died who didn't make me feel like I was too much or too broken. With everyone else, I have to pretend I'm doing better than I am. But now she's gone too, and I'm supposed to what - start over again? Find someone new to pretend with until they inevitably leave?",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 7
+      },
+      "internal_thought": "This therapist will probably tell me I'm catastrophizing, but they don't know how this always ends"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I notice you mentioned your husband's death and now Sarah's departure - both significant losses. There seems to be a pattern you're describing where people leave, and you expect that to continue happening. When did this sense of inevitable abandonment begin for you?",
+      "therapist_move": "identifying patterns across relationships"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Are you seriously going to make this about my childhood or something? Look, people leave - that's just reality. My husband didn't choose to die, but the result is the same. I'm alone. Sarah chose to leave for a job opportunity, and here I am alone again. It's not some deep psychological pattern, it's just life being consistently cruel.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 6,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "They're going to try to analyze me like I'm some textbook case"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I can hear your frustration with what might feel like oversimplification. You're right that loss is part of life, and the pain you're experiencing is real. I'm wondering though, if we look at how you related to both your husband and Sarah - what allowed you to be authentic with them when you feel you have to pretend with others?",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "They both saw through my act, I guess. My husband knew me before I became this anxious mess after we got married. And Sarah... she was going through her own stuff when we met, so we could just be disasters together without judgment. But that's not exactly a sustainable friendship model, is it?",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "I'm just proving their point that I'm broken and can only connect through shared misery"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You describe yourself as 'becoming an anxious mess' and being 'disasters together' - but what I hear is two relationships where you felt genuinely accepted. What do you think it means that you can only see these connections through the lens of being broken rather than being human?",
+      "therapist_move": "examining defense mechanisms"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Because that's what I am - broken. You can dress it up with fancy therapeutic language all you want, but some of us are just damaged goods. My husband got the better version of me before life knocked me down. Sarah got the wreckage. And now there's even less left for anyone else.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 7
+      },
+      "internal_thought": "At least I'm being honest about what I am instead of pretending there's hope"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "There's something powerful happening here - you're protecting yourself by claiming the identity of 'broken' before anyone else can hurt or reject you. It's almost as if being 'damaged goods' gives you some control over the inevitable pain. What would it mean to consider that this might be a defense rather than the truth about who you are?",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "So now my self-awareness is just another defense mechanism? That's convenient. Maybe I call myself broken because that's what I see when I look in the mirror. Maybe it's not some elaborate psychological protection - maybe it's just accurate. You want me to pretend I'm whole when every relationship I've ever had ends in loss?",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 6
+      },
+      "internal_thought": "They're trying to take away the one thing I know for certain about myself"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I notice how quickly you moved to defend this view of yourself as broken, almost as if I was threatening something essential. What would happen if you weren't broken? What would you have to face then?",
+      "therapist_move": "exploring unconscious motivations"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "If I'm not broken, then I have to accept that people choose to leave me anyway. If I'm not fundamentally damaged, then Sarah moving away wasn't about her career opportunity - it was about me not being worth staying for. Being broken gives me an excuse. Without it, I'm just... not enough.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 8
+      },
+      "internal_thought": "God, saying that out loud makes it even worse"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That's incredibly painful - the fear that you're simply not worth staying for. It sounds like being 'broken' feels safer than risking the possibility that you might be loveable but still chosen against. How long have you carried this belief about not being enough?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Forever, probably. I mean, my parents were always so busy with their own drama that I learned early not to need too much. Then my husband dies, Sarah leaves... it's just the same story over and over. I'm tired of hoping things will be different when they never are.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "Even in therapy, I'm just confirming what I already know about myself"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "It makes sense that you'd be exhausted by hope when your experience has been one of loss. I'm struck by how even here, in this room, you're preparing for me to eventually leave or disappoint you too. What's it like to be talking about this with someone who is, inevitably, also temporary in your life?",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Exactly. You'll listen to my problems for fifty minutes, take my money, and send me back out into the world unchanged. In a few months or years, I'll stop coming, or you'll move practices, or something will end this too. So what's the point of getting invested in this process when it's just another relationship with an expiration date?",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "At least with therapy I know upfront that it's transactional and temporary"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "You're absolutely right that this relationship, like all relationships, will have limits and an ending. And yet you're here, engaged in this conversation, sharing these deep truths about your fear of not being enough. What do you make of that contradiction?",
+      "therapist_move": "exploring ambivalence"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I guess some small, stupid part of me still wants to believe that talking about it might help, even though I know better. Maybe I'm here because the alternative - just accepting that this is how I'll feel forever - is somehow worse than disappointing myself again. But I'm not holding my breath for any miracles.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "Even admitting that tiny bit of hope feels like setting myself up for more pain"
+    }
+  ],
+  "persona_id": "P043",
+  "severity": "mild",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0075",
+  "method": "claude_generated"
+}

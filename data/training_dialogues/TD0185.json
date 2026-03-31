@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Aaliyah. I'm glad you could make it in today. How are you feeling right now, in this moment?",
+      "therapist_move": "establishing rapport"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I suppose that's something. Honestly, I'm not really sure what I'm supposed to say or how this is supposed to help. I keep thinking I'm probably just wasting your time and mine. But my mom keeps insisting I need to talk to someone, so here I am.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "I don't really believe this will help, but I have to try something"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear that there's a part of you that's uncertain about being here, and yet you chose to come. That suggests something in you is reaching out, even if it feels ambivalent. Tell me about what's been weighing on you lately.",
+      "therapist_move": "exploring ambivalence"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "It's been over a year since my dad died, and everyone keeps saying I should be 'moving on' or 'getting better.' But I feel like I'm stuck in this dark place and can't find my way out. I wake up every morning and think about how he's not here anymore, how I'll never get to tell him things or hear his voice. It feels like nothing will ever be good again.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "Maybe if I tell them how bad it really is, they'll understand why I can't just 'get over it'"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "The loss of your father sounds profound and devastating. It makes sense that you're still grieving deeply. I'm curious about your relationship with him - what was he like for you? What did he represent in your life?",
+      "therapist_move": "exploring past relationships"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "He was... he was the one person who really seemed to get me, you know? I've always been awkward around people, never really fit in anywhere. But with him, I didn't have to pretend to be someone else. Now that he's gone, I feel like I lost the only person who truly accepted me. I'm back to being the weird girl who can't connect with anyone.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I really was only lovable to one person, and now he's gone"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "It sounds like your father provided something very precious - unconditional acceptance. When you describe yourself as 'the weird girl who can't connect,' I wonder if that's a voice you've carried for a long time, perhaps from childhood experiences with others?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Yeah, I guess I've always felt different. In school, other kids seemed to know how to be normal, how to talk to each other easily. I was always on the outside looking in. Even now at work, I do my job and go home. I don't really have friends there or anywhere else. Sometimes I think there's just something fundamentally wrong with me that makes me repulsive to other people.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I'm proving their point - I really am defective in some way"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You use such harsh language about yourself - 'fundamentally wrong,' 'repulsive.' I'm struck by how certain you seem that others see you negatively. What do you imagine would happen if someone at work or elsewhere actually got to know you?",
+      "therapist_move": "examining defense mechanisms"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "They'd probably realize what my dad somehow missed - that I'm boring, that I don't have much to offer. I mean, look at me. I'm 38, living with my mom, working at a warehouse, never been married. I can't even keep a conversation going without feeling like I'm saying something stupid. Why would anyone want to get close to someone like that?",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "The evidence is pretty clear - I'm not someone people choose to be around"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I notice how quickly you move to convince me of your unworthiness, as if you need to protect both of us from the disappointment of discovering who you really are. What would it mean if I - or someone else - saw value in you that you can't see in yourself?",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "That's... that would probably mean you don't really know me yet. Or maybe you're just being nice because it's your job. I've learned not to trust when people seem interested because it never lasts. Eventually they realize I'm not worth the effort and they drift away. It's better to just accept that now than get my hopes up.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "They're trying to make me believe something that isn't true, which will only hurt more later"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "So there's a part of you that's developed a strategy - expect rejection before it happens, don't hope for connection. It sounds like this protects you from disappointment, but I wonder what it costs you. When did you first learn that hoping for connection was dangerous?",
+      "therapist_move": "exploring unconscious motivations"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I don't know... maybe in middle school? I remember trying to join groups, thinking maybe this time would be different. But I'd always end up eating lunch alone or being picked last for everything. After a while, you stop trying because the rejection hurts less when you expect it. My dad tried to tell me those kids were just mean, but I could see he was worried about me too.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Even dad knew something was wrong with me, even if he tried to hide it"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "That young girl who kept trying to connect, despite the pain - she sounds brave to me, not defective. Yet you learned to see her attempts as proof of something wrong rather than something courageous. How do you think your father really saw those struggles?",
+      "therapist_move": "reframing childhood experiences"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Maybe he... I don't know. He used to say I was special, that I saw things differently than other people. But that just felt like a nice way of saying I was weird. I mean, 'different' is usually not a good thing when you're a kid. And now look where it got me - alone except for my mom who feels sorry for me.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Even his love was probably just pity disguised as acceptance"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I'm hearing you turn your father's love into pity, your mother's concern into obligation, my interest into professional duty. It's as if there's a part of you working very hard to ensure that no genuine care can reach you. What would happen if you allowed yourself to believe, even for a moment, that you are truly cared for?",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "If I believed that? I guess I'd get attached, start depending on it. And then when it goes away - because good things always do in my life - I'd be devastated all over again. It's like my dad's death proved what I always suspected: that even the best things don't last. So why set myself up for that kind of pain again?",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "The pattern is clear - anything good gets taken away eventually"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Your father's death seems to have confirmed a deep fear you've carried - that love and connection are temporary, that loss is inevitable. Yet here you are, still coming to therapy, still living, still caring for your mother. Something in you continues to reach toward life, even while expecting disappointment.",
+      "therapist_move": "identifying patterns across relationships"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess I keep going because I don't really have a choice. My mom needs me, and I can't just give up completely. But it feels more like going through the motions than actually living. I do my job, I come home, I exist. I'm not really reaching toward anything - I'm just surviving each day until I don't have to anymore.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "I'm just here because I have obligations, not because I want to be"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "Even survival takes a kind of courage, Aaliyah. And the fact that you honor your commitment to your mother, that you show up here despite your doubts - these don't sound like the actions of someone who's given up entirely. What would it look like to explore whether there might be other ways to understand your story?",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I don't know if I can see it differently. This is just who I am - the person who gets left behind, who loses the people she loves, who can't figure out how to connect with others. Maybe talking about it helps a little, but I don't think the fundamental truth changes. I'm still going to go home to the same empty life.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "They want me to believe I can change, but some things are just facts about who you are"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "I hear your conviction about these truths, and I also hear the pain in them. Perhaps for now, it's enough that you're willing to sit with these difficult feelings and share them with me. We don't have to change anything today - just notice what it's like to not be alone with these thoughts, even briefly.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "Yeah, I suppose it is something different, talking about it out loud instead of just thinking it over and over in my head. I still don't think anything will really change, but maybe... maybe it's okay to just say these things to someone who won't run away immediately. Even if it's just because you're paid to listen.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "At least I can say these things without being completely alone with them, even if nothing else changes"
+    }
+  ],
+  "persona_id": "P046",
+  "severity": "mild",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0185",
+  "method": "claude_generated"
+}

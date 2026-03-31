@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hi Ian, it's good to see you again. How are you feeling today as we start our session?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I guess I'm okay. I mean, I'm here, right? That's something. Though I'm not really sure what I'm supposed to say or if this is even helping. I feel like I'm just going through the motions most days.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 6,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I should try to engage but I don't really believe this will make a difference"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear that you're questioning whether this is helping, and that feeling of going through the motions sounds really difficult. It takes courage to keep showing up even when you're not sure about the value.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Courage? I don't know about that. I think I'm just doing what I'm supposed to do. My wife keeps asking how therapy is going and I don't know what to tell her. I feel like I'm failing at this too, just like everything else that matters.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Even in therapy I'm not good enough - I can't even do this right"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like there's a lot of pressure you're putting on yourself - pressure to succeed in therapy, pressure to have answers for your wife. That sense of failing at everything that matters must feel overwhelming.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Yeah, it really is overwhelming. Ever since Marcus moved to Portland, I feel like I've been spiraling. He was the one person I could really talk to, you know? Now I just feel so alone, even with my family around. I can't shake this feeling that everyone's going to leave eventually.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "It hurts to admit how much I miss him and how scared I am of being abandoned again"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "Losing Marcus has left such a deep wound. That fear of everyone leaving - it makes sense that you'd feel alone even when surrounded by people who care about you. What was it about your friendship with Marcus that felt so special?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "He just got me, you know? I never had to pretend to be okay around him. But now I realize maybe I was too dependent on him. Maybe that's why he left - maybe I was too much, too needy. I should have been stronger, should have been able to handle my own problems.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I probably drove him away by being too clingy and weak"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I'm hearing you blame yourself for Marcus's move, wondering if somehow your need for connection drove him away. That sounds like such a painful way to make sense of his leaving.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Well, what else am I supposed to think? Good people don't just leave unless there's a reason. And I know I can be a lot to deal with. My wife tries to be supportive but I can see it wearing on her too. I'm like this black cloud that follows everyone around.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I'm poison to everyone I care about - they'd all be better off without me"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You're describing yourself as a burden, a black cloud. I wonder what it's like to carry that belief about yourself - that you're too much for the people you love.",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "It's exhausting. I'm constantly monitoring myself, trying to be less sad, less anxious, less everything. But then I just feel fake and disconnected. I can't win either way. At work I put on this professional mask, but inside I'm falling apart. Sometimes I wonder if anyone would even notice if I just disappeared.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "I'm so tired of pretending to be okay when everything feels hopeless"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "That exhaustion from constantly monitoring yourself, feeling fake and disconnected - and then that thought about disappearing. Ian, I'm really glad you're here and sharing these difficult feelings with me. You're not invisible to me.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "You have to say that though, right? I mean, that's your job. I appreciate it, but I just can't shake this feeling that I'm fundamentally broken somehow. My kids deserve a better father, my wife deserves a better husband. I keep trying to fix myself but nothing works.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "They're just being professional - they don't really care about me specifically"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You're questioning whether my care is genuine, and I understand that skepticism. When you're feeling fundamentally broken, it's hard to believe that anyone could see value in you. What would it mean if you weren't broken?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I don't even know anymore. I used to think I knew who I was, but without Marcus around to reflect back the good parts of me, I just see all the flaws. Maybe I was never actually okay - maybe he was just good at hiding how pathetic I really am. I feel like I'm discovering the real me and it's terrible.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Without Marcus's friendship, I'm seeing myself clearly for the first time and I'm horrified"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "So Marcus's friendship helped you see positive qualities in yourself, and without that mirror, you're left with only the critical voice. That loss has shaken your sense of who you are at your core.",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Exactly. And I don't know how to get that back. I keep waiting for someone else to tell me I'm worth something, but that feels so pathetic. A grown man shouldn't need that kind of validation. I should be able to stand on my own, but I just can't seem to do it.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I'm so weak for needing other people to make me feel okay about myself"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "There's such harsh judgment toward yourself for having normal human needs for connection and validation. We all need others to help us see our worth sometimes. That doesn't make you weak or pathetic.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I want to believe that, I really do. But it's hard when everything feels so heavy all the time. I go to work, come home to my family, and I'm just going through the motions. They deserve someone who's actually present, not this shell of a person I've become.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Maybe they're right but I can't feel it - I'm too far gone"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I hear how much pain you're in, Ian, and how much you love your family even while you're struggling. The fact that you care about being present for them, even when it feels impossible, tells me something important about who you are.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I do love them. That's the worst part - I love them so much but I feel like I'm failing them every day. I guess I'll keep trying, keep coming here, even though I don't know if it's going to help. I just don't want to give up completely, even if I feel hopeless most of the time.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I love them enough to keep trying even though I don't believe anything will change"
+    }
+  ],
+  "persona_id": "P008",
+  "severity": "mild",
+  "therapist_orientation": "person_centered",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0301",
+  "method": "claude_generated"
+}

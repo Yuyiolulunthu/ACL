@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Daniel, thank you for coming in today. I'm glad you're here. How are you feeling right now, in this moment?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I don't know... tired, I guess. Haven't been sleeping much since the move.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "Here we go again, another person trying to fix me"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "The move has been affecting your sleep. That sounds really difficult - not getting the rest you need can make everything feel so much harder.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Yeah, it's just... everything feels different here. I thought I could handle it, but clearly I was wrong about that too. Same old Daniel, can't cope with basic life changes.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I'm such a failure, can't even handle moving cities"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "I hear you being really hard on yourself right now. Moving to a new city is actually one of life's major stressors - it's completely understandable that you're struggling with it.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Maybe for other people, but I should be stronger than this. I'm 26, not some kid. My girlfriend seems to be adjusting just fine.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Everyone else can handle this except me"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're comparing yourself to your girlfriend and finding yourself lacking. Can you tell me more about what this adjustment has been like for you specifically?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I keep thinking about how I used to have my photography clients back home, people who knew my work. Here, I'm starting from nothing again. What if I can't build that back up? What if I'm not as good as I thought I was?",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I'm going to fail here just like I always do"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "Those thoughts about your photography and starting over sound really frightening. It takes courage to share those fears with me. What's it like to sit with that uncertainty about your abilities?",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "It's... overwhelming, honestly. I lie awake at night going through all the ways this could go wrong. Maybe I should just give up on photography altogether and find some regular job.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I'm so tired of feeling this scared all the time"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "The overwhelm is keeping you up at night, and you're even considering walking away from something that's been important to you. That sounds like you're in a lot of pain right now.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I don't know if talking about this is really going to help. I've tried therapy before and nothing really changed. Why would this time be different?",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "They'll probably give up on me like everyone else"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You've had experiences with therapy before that left you feeling like nothing changed. That disappointment makes complete sense, and it's okay to feel skeptical about being here.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I guess I'm here because my girlfriend keeps saying I should talk to someone. But honestly, I don't see the point. I know what my problems are - I'm just too weak to do anything about them.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Even she probably thinks I'm pathetic"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "Your girlfriend cares about you and suggested this, but you're here too - even with all those doubts. There's something in you that chose to walk through that door today.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Maybe... I don't know. Sometimes I think about how things used to be easier, back home. But then I remember that wasn't really true either. I was struggling there too, just in different ways.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Nothing ever really gets better for me"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "So the struggles weren't just about the move - they were there before too. It sounds like you're carrying some pain that goes deeper than just this recent change.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Yeah, I guess that's the pattern. Something good happens, like getting to move here with my girlfriend, and I find a way to mess it up or feel miserable about it. It's like I can't just be happy about anything.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Here we go again, I'm going to mess this up"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "You notice this pattern where even positive things become sources of pain for you. That awareness itself shows a lot of insight, Daniel.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Insight doesn't really help though, does it? I can see the pattern but I can't stop it. It's like watching myself mess up in slow motion.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "What's the point of seeing it if I can't change it"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "It feels frustrating to see the pattern but feel powerless to change it. Like you're trapped watching yourself struggle. That sounds incredibly lonely.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Can we... maybe not talk about this anymore today? I'm starting to feel like I did when I couldn't sleep last night. Just... stuck.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "This is too much, I need to get out of here"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "Of course, Daniel. You get to decide what feels manageable right now. It takes a lot of courage to even sit with these feelings for as long as you have today.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "Thanks, I guess. I don't know if I'll be back next week. This whole thing just feels... pointless. But maybe my girlfriend will ask about it.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 2
+      },
+      "internal_thought": "They probably think I'm pathetic for giving up so easily"
+    }
+  ],
+  "persona_id": "P023",
+  "severity": "moderate",
+  "therapist_orientation": "person_centered",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0010",
+  "method": "claude_generated"
+}

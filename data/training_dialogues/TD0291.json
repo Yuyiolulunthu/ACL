@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Michael, thank you for coming in today. I know it can be difficult to take that first step. How are you feeling about being here right now?",
+      "therapist_move": "establishing rapport"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Honestly? I'm not sure this is going to help. I mean, I know you're supposed to say the right things, but I keep thinking you probably have better ways to spend your time than listening to someone complain about failing a test.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 4,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "They're just being professional, they don't really care about my problems"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear you questioning whether I genuinely want to be here with you. That strikes me as perhaps reflecting something deeper - maybe a pattern of feeling like you're a burden to others?",
+      "therapist_move": "exploring patterns"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "I suppose that makes sense from a textbook perspective. Look, I'm a nurse, I understand the psychology behind what you're doing. But knowing the theory doesn't make the feelings go away, does it?",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 8,
+        "engagement": 4
+      },
+      "internal_thought": "They're trying to analyze me but they don't understand what it's really like"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "You're right - intellectual understanding and emotional experience are quite different. I'm curious about this need to maintain some distance, to keep me at arm's length. What do you imagine might happen if you let your guard down here?",
+      "therapist_move": "examining defense mechanisms"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Maybe because every time I've opened up to someone, it's backfired. My wife keeps telling me to 'just get over it' about the exam. My supervisor acts like I'm making excuses when my back pain affects my work.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Why am I telling them this? They'll probably think I'm weak too"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "So you've learned that showing vulnerability leads to dismissal or criticism. That must feel quite isolating. Tell me more about this exam failure - what did that mean to you beyond just not passing a test?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "It meant I'm not cut out for advancement. It meant all those late nights studying while my kids were asking for daddy time were pointless. It confirmed what I've always suspected - that I'm just mediocre.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "See? I am a failure, even saying it out loud proves it"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "The word 'mediocre' carries such weight for you. I'm wondering where this harsh inner critic developed. Can you think back to earlier times in your life when you first learned that not being exceptional meant being worthless?",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "My father was... demanding. Nothing was ever good enough. B+ meant 'why wasn't it an A?' Second place meant 'you should have tried harder.' I guess I learned early that love was conditional on performance.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "This feels too vulnerable, but maybe they need to understand where this comes from"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "That little boy who could never quite measure up is still very much alive in you, isn't he? And now when you face setbacks like this exam, it's not just Michael the adult dealing with disappointment - it's that child experiencing the familiar sting of not being good enough.",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "That's... that actually makes sense. But knowing that doesn't change anything, does it? I still failed the exam. I still disappoint my family when I'm too tired from pain to be present. Understanding the 'why' doesn't fix the reality.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Even if they're right, I'm still stuck with being a disappointment"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You seem to be expecting that insight should immediately transform your life, and when it doesn't, you dismiss its value entirely. This all-or-nothing thinking - does it remind you of anyone?",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "My father again, right? Everything was black or white with him too. But what's the alternative? Accepting mediocrity? Pretending that failing doesn't matter? That feels like giving up.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "They want me to lower my standards, but that feels like admitting defeat"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I notice how quickly you jump to 'giving up' when we talk about being gentler with yourself. What would it mean to your sense of identity if you weren't constantly pushing yourself to prove your worth?",
+      "therapist_move": "exploring unconscious motivations"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I don't know who I'd be without that drive. Even if it's exhausting, at least it's... me. Without it, I'm just another person taking up space, disappointing the people who depend on me.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "If I stop pushing, I'll just confirm that I'm worthless"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "So this relentless self-criticism, painful as it is, feels like your only protection against being truly worthless. It's almost as if the harsh inner voice is trying to save you from something even worse - complete rejection.",
+      "therapist_move": "exploring unconscious motivations"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Maybe. But look where it's gotten me - sitting in therapy because I can't handle a setback like a normal person. My wife thinks I'm being dramatic, my kids see me struggling, and I can't even do my job properly when my back flares up.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Even therapy isn't helping - I'm still the same broken person I was when I walked in"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I'm struck by how you describe yourself as 'not normal' for struggling with chronic pain and a significant disappointment. This seems to be another way you isolate yourself - by believing your pain shouldn't affect you the way it does.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Well, other people manage. Other nurses work through pain, other people bounce back from failures. I see them every day at work, functioning normally while I'm falling apart over something that should be manageable.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "Everyone else is stronger than me - that's just a fact"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "Our time is almost up for today. I want you to know that what you've shared takes courage, and this struggle you're experiencing - it's not a character flaw. We've begun to understand how deeply these patterns run. Would you be willing to continue this exploration next week?",
+      "therapist_move": "summarizing and planning"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I suppose. Though I'm not sure how much more there is to explore. I failed, I'm struggling, and talking about my father doesn't change that reality. But... I'll come back. Maybe something will eventually click.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "I doubt anything will really change, but at least someone listened today"
+    }
+  ],
+  "persona_id": "P039",
+  "severity": "moderate",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0291",
+  "method": "claude_generated"
+}

@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Wei. I'm glad you could make it in today. I can see this might feel difficult right now. How are you doing in this moment?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here. That's about it.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 9,
+        "engagement": 4
+      },
+      "internal_thought": "Why am I even here? This won't help anything."
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like just being here took some effort today. That's something. I'm wondering what brought you in - what's been happening for you lately?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My friend left. Now everything's... I don't know.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "I can barely get the words out. This is pointless."
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "Your friend left, and that's left you feeling... uncertain about things. That must be really hard, especially when you're already carrying so much. Can you tell me a little more about what this friend meant to you?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "He was... the only one who got it. Now he's gone and I'm stuck with my mess.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "Of course he left. Everyone leaves when they see what I really am."
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "He was someone who really understood you, and losing that connection feels devastating. When you say 'your mess' - it sounds like you're carrying some heavy feelings about yourself right now.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I lost my job. Can't take care of my kid properly. I'm just... broken.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "See? I can't even keep it together long enough to explain why I'm a failure."
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You're facing some really significant challenges - losing your job, worrying about caring for your child, and now losing this important friendship. That's an enormous amount of pain to carry. When you say you're broken, what does that feel like inside?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Like there's nothing left. Like I'm just... empty.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I shouldn't have said that. Now they'll think I'm really pathetic."
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "That emptiness sounds so painful, Wei. You're describing something that feels like a deep void inside. Even in this emptiness, you're still here, still fighting to take care of your child. I'm wondering what that's like for you day to day.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I just go through the motions. My kid deserves better than me.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "Even my own child would be better off without me around."
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You're still showing up for your child every day, even when you feel this empty inside. That takes incredible strength, even if it doesn't feel that way to you right now. What's it like being a parent when you're struggling so much yourself?",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "You don't understand. I'm failing them. They need stability and I can't even get out of bed some days.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 8,
+        "engagement": 4
+      },
+      "internal_thought": "They're trying to make me feel better but they don't see how bad I really am."
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You're right - I don't fully understand your experience, and I hear that it feels like you're failing your child. Those days when you can barely get out of bed must be terrifying when you have someone depending on you. That sounds overwhelming.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "It is. And talking about it won't change anything.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "This is exactly why I didn't want to come here. Words don't fix broken people."
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "It feels pointless to talk about it when the pain is still there, when the problems are still there. I hear your doubt about whether this can help. That makes sense when you're carrying this much.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Yeah. Nothing changes. People leave, jobs disappear... I'm still the same mess.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "This is just how life is for people like me. Nothing ever gets better."
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "You've experienced so much loss - your friend, your job, and it reinforces this feeling that you're fundamentally flawed somehow. That pattern of loss must feel like evidence that something's wrong with you at your core.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Maybe it is evidence. Maybe that's just who I am.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "At least they're not trying to convince me I'm wrong about myself."
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I can hear how much pain you're in, Wei, and how alone you feel with all of this. We're coming to the end of our time today. I'm wondering if you'd be willing to meet again next week, even if it feels pointless right now.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I guess. Nothing else to do anyway.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "At least they're not pretending this helped. Maybe that's something."
+    }
+  ],
+  "persona_id": "P047",
+  "severity": "severe",
+  "therapist_orientation": "person_centered",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0135",
+  "method": "claude_generated"
+}

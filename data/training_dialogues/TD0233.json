@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Wei, thank you for coming in today. I know it can be difficult to take that first step. How are you feeling right now?",
+      "therapist_move": "opening and rapport building"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here. That's about it.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 9,
+        "engagement": 3
+      },
+      "internal_thought": "I don't know why I'm even bothering with this"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I can hear that just being here took effort. Can you tell me what brought you to seek therapy at this time?",
+      "therapist_move": "gentle exploration"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My kid's school said I should. They think something's wrong with me.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 4
+      },
+      "internal_thought": "Everyone thinks they know what's best for me"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like others have expressed concern about you. What's your own sense of how things have been going lately?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Everything's falling apart. I can't even keep a job.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "I'm just proving their point that I'm a failure"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You mentioned losing your job. That must have been really challenging, especially as a single parent. Can you tell me more about what's been happening?",
+      "therapist_move": "empathic reflection and exploration"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I just... I can't focus anymore. My friend moved away and everything went to hell.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe they need to know about Marcus leaving"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It sounds like your friend moving away was a significant loss for you. How important was this friendship to you?",
+      "therapist_move": "exploring triggering event"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "He was the only person who... forget it. Doesn't matter now.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 4
+      },
+      "internal_thought": "I can't even talk about Marcus without falling apart"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I notice you started to share something important about your friend but then pulled back. What thoughts are going through your mind right now?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "That this is pointless. You can't bring him back.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 9,
+        "engagement": 3
+      },
+      "internal_thought": "Nothing can fix this emptiness"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You're right, I can't bring your friend back. But I'm wondering what the thought 'this is pointless' does to your motivation to work on feeling better in other ways?",
+      "therapist_move": "examining evidence and cognitive restructuring"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "There's no point in feeling better. Good things don't stick around anyway.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "Every good thing in my life disappears eventually"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "That's a really painful belief - that good things don't last. Can you think of any examples that might challenge that thought, even small ones?",
+      "therapist_move": "cognitive restructuring and examining evidence"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "My kid, I guess. But I'm probably screwing that up too.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Even when I try to think of something good, I just see how I'm failing"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You mentioned your child - that's actually something that has lasted in your life. What evidence do you have that you're 'screwing that up'?",
+      "therapist_move": "Socratic questioning and examining evidence"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I can barely get out of bed. How is that good parenting?",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "I keep thinking about how I'm failing my kid every single day"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "Depression can make basic tasks feel overwhelming. But you're here today, which shows you're trying to get help. For our next session, would you be willing to keep track of moments when you do care for your child, even small ones?",
+      "therapist_move": "psychoeducation and homework assignment"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I don't know if I'll remember. Or if there will be any.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 0,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "They're asking me to prove something that isn't true"
+    }
+  ],
+  "persona_id": "P047",
+  "severity": "severe",
+  "therapist_orientation": "cbt",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0233",
+  "method": "claude_generated"
+}

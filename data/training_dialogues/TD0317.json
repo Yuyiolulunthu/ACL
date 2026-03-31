@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Keiko. I'm glad you decided to come in today. How are you feeling right now, and what's been on your mind since we last spoke?",
+      "therapist_move": "open-ended assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Honestly, I don't know why I keep coming here. Nothing ever changes, and I just feel like I'm wasting your time and my parents' money. The pain in my back has been worse this week, and it just reminds me how everything in my life is falling apart. I can barely get out of bed most days.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Here I go again, complaining about the same things. She probably thinks I'm pathetic."
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear that you're struggling with both the physical pain and feeling discouraged about therapy. It sounds like you're having thoughts that you're wasting time or that nothing changes. Can you tell me more about what makes you feel like things aren't changing?",
+      "therapist_move": "empathic reflection with Socratic questioning"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Well, I'm still unemployed, still living with my parents like some failure, and my back still hurts every single day. I thought maybe talking would help, but I just end up feeling worse about myself after these sessions. It's like seeing all my problems laid out just makes me realize how hopeless everything really is. I keep thinking maybe I should just accept that this is my life now.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Every time I talk about my problems, they just seem bigger and more impossible to fix."
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're noticing some all-or-nothing thinking patterns - that because some big things haven't changed yet, nothing has changed at all. I'm wondering if we might explore some smaller changes or moments that might be different, even if they feel insignificant right now.",
+      "therapist_move": "identifying cognitive distortions"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I mean, I guess I'm here talking to you instead of just hiding in my room, but that doesn't really count for much. Maybe I complained less to my parents this week, but that's probably just because I've given up trying to get any support from them. They're probably relieved I'm not bothering them as much with my problems.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "She wants me to find positives, but even the good things have negative reasons behind them."
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I notice you acknowledged coming here as something different, but then you quickly minimized it. You also mentioned complaining less to your parents, but interpreted that as giving up rather than perhaps managing your distress differently. What evidence do you have that your parents are relieved rather than concerned about you?",
+      "therapist_move": "examining evidence for beliefs"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I don't know, they just seem... quieter around me lately. Less asking how I'm doing, which honestly feels like they've stopped caring. When I first got diagnosed with this back condition, they were always checking on me, but now it's like they've accepted I'm just going to be this burden forever. I can see it in their eyes when they look at me - disappointment, maybe even regret that they're stuck with me.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "It hurts so much to think that even my own parents have given up on me."
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "That sounds really painful, feeling like your parents have given up on you. I'm hearing you interpret their quieter behavior as evidence they don't care, but I wonder if there might be other explanations. Could their behavior reflect something else, like not knowing how to help or trying to give you space?",
+      "therapist_move": "Socratic questioning about alternative explanations"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Maybe, but that still means I'm a problem they don't know how to handle. Either way, I'm making their lives harder. I see how my mom looks tired all the time now, and my dad works longer hours - probably to avoid being home with me. I used to have my own place, my own job, my own life, and now I'm just this... weight dragging everyone down.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 2,
+        "engagement": 7
+      },
+      "internal_thought": "No matter how I look at it, I'm the problem. I'm ruining everyone's life just by existing."
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "Keiko, I can hear how much pain you're in thinking about this. Let's look at this thought that you're 'dragging everyone down.' If a close friend came to you with a chronic health condition and had to move back home, would you see them as a burden or a weight?",
+      "therapist_move": "cognitive restructuring through perspective-taking"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "That's different though. I'd want to help them because I care about them, but that doesn't change the fact that it would still be hard and stressful. And my situation is worse - I'm not just dealing with health issues, I'm completely falling apart. A friend would probably get better and move on with their life, but I just keep getting worse and more pathetic.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "She's trying to make me feel better with these comparisons, but she doesn't understand how uniquely awful my situation is."
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I notice you said 'that's different' and that you keep getting worse and more pathetic. Can you help me understand what makes your situation fundamentally different from someone else's struggle with chronic illness? What specific evidence tells you that you're getting worse?",
+      "therapist_move": "challenging cognitive distortions with evidence examination"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Because other people don't let it completely destroy their lives like I have. They find ways to cope, they get treatment that works, they don't lose everything. I've been dealing with this for months now and I'm worse than when it started - more depressed, more isolated, more useless. I used to be independent and capable, and now I can't even handle basic adulting without falling apart.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "I keep going over and over how much I've lost and how I'm not strong enough to handle what others can."
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're comparing yourself to some idealized version of how others cope, and using that to conclude you're failing. Let's try a behavioral experiment - this week, could you keep track of one small thing you do each day, even if it seems insignificant? Just to gather some actual data about your daily functioning.",
+      "therapist_move": "behavioral activation suggestion"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I guess I could try, but I already know what it's going to show. That I barely do anything worthwhile. Maybe I'll brush my teeth or eat something, but that's just basic survival stuff that doesn't count as functioning. I'm not going to suddenly discover I'm accomplishing meaningful things when I feel like I'm barely holding on.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "This exercise is just going to prove how little I actually do with my days."
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "I hear that you're already predicting the outcome and dismissing self-care activities as 'not counting.' What would it mean if we found that taking care of your basic needs during a difficult time actually does require strength and counts as functioning?",
+      "therapist_move": "challenging minimization of achievements"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I don't know... maybe it would mean I'm not completely falling apart, but it still doesn't change the big picture. I'm still unemployed, still in pain, still living with my parents. Brushing my teeth doesn't make me any less of a failure at life. It just means I have basic hygiene, which is like the bare minimum of human existence.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe she has a tiny point, but it doesn't fix the real problems in my life."
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I want to acknowledge how hard you're working right now, even in this conversation. You're here, you're engaging with difficult topics, and you're trying to make sense of your experience. As we wrap up today, what feels most important to focus on between now and our next session?",
+      "therapist_move": "validation and session closure planning"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess I'll try that tracking thing you mentioned, even though I'm pretty sure it won't change anything. Maybe I'll also try to notice if my parents really are avoiding me or if I'm just imagining it. But honestly, I don't expect any big revelations. I'll probably just end up with more evidence of how stuck I am in this miserable situation.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "I'll go through the motions of trying, but I don't really believe anything will change."
+    }
+  ],
+  "persona_id": "P013",
+  "severity": "mild",
+  "therapist_orientation": "cbt",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0317",
+  "method": "claude_generated"
+}

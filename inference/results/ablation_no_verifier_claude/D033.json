@@ -1,0 +1,165 @@
+{
+  "method": "ablation_no_verifier",
+  "generator": "claude",
+  "dialogue_id": "D033",
+  "persona_id": "P037",
+  "severity": "moderate",
+  "turns": [
+    {
+      "turn_id": 1,
+      "therapist_utterance": "Good morning, Lisa. I'm glad you could make it in today. How are you feeling as we start our session?",
+      "patient_response": "*sits slumped in chair, barely making eye contact*\n\nHow do you think I'm feeling? I'm here, aren't I? That's probably more than you expected.\n\n*fidgets with sleeves*\n\nI almost didn't come. What's the point anyway? You're just going to ask me a bunch of questions, pretend to care for an hour, then I'll leave and nothing will be different. \n\n*glances up briefly then looks away*\n\nSo yeah... I'm here. That's about all I've got.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 3,
+      "therapist_utterance": "That uncertainty about how this might help - that's actually quite common and understandable. I'm curious about what brought you to decide to come in, even with those doubts?",
+      "patient_response": "*shifts uncomfortably, voice flat*\n\nMy manager at work said I had to. Said I was \"bringing down the mood\" of the other servers and customers were complaining. So it's either this or find a new job.\n\n*lets out a bitter laugh*\n\nAnd of course I can't afford to lose this job, so here I am. Playing along with whatever this is supposed to be.\n\n*stares at the floor*\n\nYou say it's \"common\" but that's just therapist-speak for \"you're broken like everyone else who ends up here.\" At least you're not pretending I actually have a choice in this.\n\n*voice gets quieter*\n\nSo no, I didn't really \"decide\" anything. I'm just doing what I have to do so I don't end up completely screwed.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 5,
+      "therapist_utterance": "It sounds like the financial stress has been weighing heavily on you, and your boyfriend has noticed changes in how you've been. Can you tell me more about what 'different' has looked like for you?",
+      "patient_response": "*looks confused for a moment*\n\nBoyfriend? I don't... I don't have a boyfriend. \n\n*voice gets flatter, more bitter*\n\nOf course you'd assume someone like me would have someone. But no, it's just me. Always just me. Who would want to be with someone who can barely function at a restaurant job?\n\n*wraps arms around self*\n\nThe \"different\" is just... I can't fake being okay anymore. I used to be able to put on this smile, pretend everything was fine. But now customers can tell something's wrong with me. I mess up orders, I can't remember things, I probably look as dead inside as I feel.\n\n*voice drops to almost a whisper*\n\nMy manager's right. I am bringing everyone down. I ruin everything I touch. The other servers have to pick up my slack because I can't even handle taking someone's order without screwing it up somehow.\n\n*shrugs*\n\nSo yeah, that's what \"different\" looks like. Me finally showing everyone what a mess I really am.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 7,
+      "therapist_utterance": "That image of drowning while others swim - that speaks to feeling very alone in your struggle. I wonder if this pattern of feeling overwhelmed while believing others handle things effortlessly is familiar to you from other times in your life?",
+      "patient_response": "*looks up sharply, eyes narrowing*\n\nI never said anything about drowning or swimming. Are you even listening to me, or are you just running through some script in your head?\n\n*voice becomes more agitated*\n\nAnd now you're trying to make this about my whole life, like you're going to dig up all my other failures too. Great. That's exactly what I need - to relive every other time I've been a disappointment.\n\n*hunches shoulders defensively*\n\nOf course it's \"familiar.\" Everything's always been hard for me while everyone else just... gets it. School, friends, work, life - I've always been the one struggling while watching everyone else succeed. \n\n*voice gets bitter*\n\nBut I guess that's what you want to hear, right? That I'm some kind of lifelong victim? That this is just who I am - someone who can't handle what normal people handle easily?\n\n*looks away*\n\nYou're probably already planning how many sessions this is going to take, calculating how much money you'll make off my pathetic life story.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 9,
+      "therapist_utterance": "So there's this long-standing sense of being the one who struggles while everyone else appears to manage effortlessly. What was it like for you as a child when you felt like you couldn't keep up?",
+      "patient_response": "*face hardens, voice gets colder*\n\nOh great, now we're doing the childhood trauma thing. Let me guess - you think if we dig around in my past enough, we'll find the magic reason why I'm so screwed up, right?\n\n*shifts away in chair*\n\nWhat's the point of talking about being a kid? It's not like anything I say is going to change what happened or fix what's wrong with me now.\n\n*voice becomes more bitter*\n\nYou want to know what it was like? It was like being broken from the start. While other kids were making friends and doing normal kid things, I was the weird one. The one who couldn't figure out what everyone else just knew instinctively.\n\n*wraps arms tighter around self*\n\nAnd talking about it here isn't going to magically make me not weird anymore. It's just going to remind me of all the ways I've always been defective.\n\n*looks directly at therapist for a moment, then away*\n\nYou're probably thinking \"classic case\" or something. Just another messed up person whose problems started early. That's all this is to you - another broken person to analyze.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 11,
+      "therapist_utterance": "That sounds incredibly painful - to be struggling and then to be met with the message that your struggles themselves were the problem. How do you think that experience might be showing up in how you're handling the current financial stress?",
+      "patient_response": "*stares at the floor, voice getting smaller*\n\nOf course you're connecting it. Of course my stupid childhood issues are making everything worse now too.\n\n*voice becomes self-loathing*\n\nI can't even handle basic adult responsibilities without falling apart. Can't pay my bills, can't do my job right, can't... can't do anything without screwing it up somehow.\n\n*fidgets with sleeves*\n\nThe financial stress... it's just proof that I'm exactly as useless as I always suspected. Other people my age are figuring their lives out, maybe going to college or getting better jobs. And here I am, barely keeping my head above water serving tables.\n\n*voice cracks slightly*\n\nEvery bill that comes in, every time I have to count out exact change for groceries... it's like the world reminding me that I'm not capable of taking care of myself. That I'm still that same broken kid who couldn't figure out what everyone else just knew.\n\n*looks up briefly, then back down*\n\nAnd now I'm sitting here whining about it to someone who's probably thinking \"wow, she really is as pathetic as she seems.\" The financial stuff is just... it's just another way I'm failing at being a normal person.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 13,
+      "therapist_utterance": "You're right that financial stress is very real and concrete. And yet, notice how even now you're telling yourself you 'should' be handling it better. That voice that says you should manage better than you are - does it sound familiar?",
+      "patient_response": "*freezes for a moment, then voice gets defensive and angry*\n\nStop trying to... to therapize me like that. Of course it sounds familiar - it's MY voice. It's the truth.\n\n*shifts uncomfortably*\n\nYou're trying to make it sound like there's some other voice or something, like I'm being too hard on myself. But what if I'm not? What if I really am just not handling things that other people would handle fine?\n\n*voice becomes more strained*\n\nI SHOULD be able to pay my rent without having panic attacks. I SHOULD be able to work a simple job without messing everything up. These aren't unreasonable expectations - they're basic adult things.\n\n*wraps arms around self tighter*\n\nAnd yeah, maybe I've always had this voice telling me I'm not good enough, but... what if it's right? What if it's not some childhood trauma thing, but just... reality? What if I really am someone who can't handle normal life?\n\n*looks away*\n\nYou want me to think there's something wrong with expecting myself to function like a normal person. But maybe the problem isn't the voice - maybe the problem is just me. Maybe I really am as inadequate as I think I am.",
+      "strategy_selected": "self_deprecation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 15,
+      "therapist_utterance": "I'm struck by how quickly you move to agreeing that you're 'not as capable' rather than questioning whether that critical voice might be wrong. What would it be like to consider that your struggles don't mean you're less capable, but perhaps that you learned early on to see yourself that way?",
+      "patient_response": "*jaw tightens, voice becomes sharp*\n\nOh, so now you're saying I'm just... what, imagining it? That I'm making up my own incompetence?\n\n*leans back, crossing arms defensively*\n\nThat's rich. So all those times I couldn't keep up, couldn't figure things out, couldn't do what everyone else was doing - that was just me \"seeing myself wrong\"? \n\n*voice gets more agitated*\n\nYou think I CHOSE to believe I was worthless? Like I woke up one day and decided, \"Hey, I think I'll spend my whole life feeling like garbage about myself for no reason\"?\n\n*shakes head bitterly*\n\nThis is exactly what I knew would happen. You're going to sit there and tell me my feelings aren't real, that I'm just \"perceiving things wrong.\" That somehow magically, if I just change how I think about myself, I'll suddenly be competent.\n\n*voice becomes quieter but more venomous*\n\nBut you know what? The bills are still unpaid. I still mess up orders at work. I still can't handle basic life stuff. So even if this \"critical voice\" thing is real, it doesn't change the fact that I actually AM failing at everything.\n\n*looks directly at therapist with hostility*\n\nYou're asking me to question reality itself. And that",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 8,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 17,
+      "therapist_utterance": "You're presenting what feels like evidence, but I notice how you interpret each piece. Being 19 and struggling with rent in today's economy, feeling exhausted when you're depressed - these could be understood differently. But you seem to consistently interpret them as proof of your inadequacy. What makes that interpretation feel so certain?",
+      "patient_response": "*voice becomes cold and dismissive*\n\nBecause it IS certain. You think I haven't tried to see it differently? You think I want to feel like this?\n\n*shifts in chair, agitation building*\n\n\"Today's economy\" - right. Plenty of other 19-year-olds are managing just fine. They're not sitting in therapy talking about how they can't handle life. They're not having breakdowns over paying rent.\n\n*voice gets sharper*\n\nAnd you keep doing this thing where you act like my \"interpretation\" is the problem. Like I'm choosing to see myself as inadequate instead of... I don't know, what? Seeing myself as some misunderstood success story?\n\n*leans forward, more confrontational*\n\nThe certainty comes from YEARS of evidence. Every time I've tried, I've failed. Every time I thought maybe things would be different, they weren't. At some point, you have to accept the pattern.\n\n*voice becomes bitter*\n\nYou want me to question why I \"interpret\" messing up orders as incompetence? Why I \"interpret\" not being able to afford basic living expenses as failure? What else would you call it?\n\n*sits back, arms crossed*\n\nThis is what therapists do, isn't it? Try to convince people their reality isn't real. Tell them their problems are just \"perception issues.\" Well, my",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 10,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 19,
+      "therapist_utterance": "",
+      "patient_response": "[API ERROR]",
+      "strategy_selected": "minimal_response",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 10,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 21,
+      "therapist_utterance": "That exhaustion makes sense - we've been looking at some deeply held beliefs about yourself. And you're right that the external circumstances haven't changed. But I'm curious about your comment about going home to 'the same person who can't handle them' - there seems to be such certainty in how you define yourself.",
+      "patient_response": "[API ERROR]",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 10,
+        "engagement": 4
+      }
+    },
+    {
+      "turn_id": 23,
+      "therapist_utterance": "I hear that you don't want to be false with yourself - that's actually quite important. Perhaps there's something between 'having it all figured out' and 'being someone who can't handle things.' But I can see this feels challenging to consider right now. How are you feeling about continuing to explore these patterns in future sessions?",
+      "patient_response": "[API ERROR]",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 0,
+        "hopefulness": 2,
+        "defensiveness": 10,
+        "engagement": 4
+      }
+    }
+  ]
+}

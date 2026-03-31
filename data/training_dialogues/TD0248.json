@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good afternoon, Victor. Thank you for coming in today. I know we've talked about how the move to this new city has been affecting you. How have things been going for you this week?",
+      "therapist_move": "open-ended assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Oh, you know, same as usual I suppose. I've been trying to settle in at the new store, but honestly I feel like I'm just making things harder for everyone. My manager has to keep explaining the same procedures to me, and I can see the other employees getting frustrated when I ask questions. I should probably just figure it out on my own instead of being such a burden.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I'm already failing at this new job and bothering people with my incompetence"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear you saying that you feel like a burden when you ask questions at work. That sounds really difficult. Can you tell me more about what makes you think your coworkers are frustrated with you? What specific signs are you noticing?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Well, I mean, they don't say anything directly, but I can tell. Like yesterday, when I asked Sarah about the inventory system, she kind of sighed before answering, and she didn't make eye contact. And when I was struggling with the register, I noticed Mike rolling his eyes when he thought I wasn't looking. I'm sure they're all talking about how slow I am when I'm not around. It's probably just a matter of time before they complain to management about me.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 7
+      },
+      "internal_thought": "They definitely think I'm incompetent and are just waiting for me to fail"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're interpreting these behaviors as signs that your coworkers are frustrated with you. I'm wondering if we might explore some other possible explanations for what you observed. For instance, when Sarah sighed, what else might have been going on for her in that moment?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I guess she could have been tired or stressed about something else, but honestly, that seems like I'm just making excuses for myself. The most logical explanation is that she's getting annoyed with having to train the new guy who can't seem to catch on. I mean, I've been there three weeks now and I still feel completely lost most of the time. At my old job, I at least knew what I was doing, but here I feel like I'm starting from zero again.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "Even if there are other explanations, the obvious one is that I'm failing"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You mentioned feeling like you're starting from zero, and that must be really overwhelming. It's interesting that you acknowledged Sarah might have been tired or stressed, but then you dismissed that possibility. What evidence would you need to see to believe that your coworkers aren't actually frustrated with you?",
+      "therapist_move": "examining evidence"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I don't know, maybe if they actually seemed happy to see me or if they invited me to lunch or something. But that's never going to happen because I'm not the kind of person people want to be around. Even back home, I didn't really have close friends at work. My wife says I'm too negative and that I push people away, and she's probably right. I've always been this way, and moving here has just made it more obvious how bad I am at connecting with people.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "Even my wife thinks I'm too negative - this is just who I am"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You're sharing some really painful thoughts about yourself, Victor. I notice you said 'I've always been this way' - that sounds like a core belief about who you are as a person. Can you help me understand when you first started thinking of yourself as someone who pushes people away?",
+      "therapist_move": "identifying core beliefs"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I think it goes way back, probably to when I was a kid. My parents were always busy with work and my older brother, who was this star athlete. I learned pretty early that it was easier to just stay quiet and not ask for anything than to risk bothering them. And then in high school and college, I'd try to make friends but I'd always say the wrong thing or be too awkward, so people would just drift away. The pattern has pretty much continued my whole life.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 8
+      },
+      "internal_thought": "This is just who I've always been - there's no changing it now"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "Thank you for sharing that with me. It takes courage to look at those early experiences. It sounds like you developed some strategies as a child to protect yourself - staying quiet, not asking for things. I'm wondering how those same strategies might be affecting your current situation at work and in this new city.",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Yeah, I can see the connection. I mean, at work I definitely try to keep my head down and figure things out on my own rather than asking for help, even when I really need it. And since we moved here, I haven't really tried to meet neighbors or join any groups or anything. I just assume people won't be interested in getting to know me, so why bother? But even knowing that doesn't really change anything - it still feels safer to just stay invisible.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 7
+      },
+      "internal_thought": "Understanding it doesn't make it easier to change - I'm still going to end up alone"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You're making some important connections between your past experiences and current patterns. When you say 'it still feels safer to stay invisible,' I hear that there's a part of you that wants to connect but also a part that's protecting you from potential rejection. What do you think would happen if you took a small risk, like asking a coworker one question tomorrow?",
+      "therapist_move": "behavioral experiment suggestion"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Honestly? I think they'd probably answer me, but they'd be annoyed about it and think even less of me than they already do. And then I'd spend the rest of the day analyzing their tone and facial expression, convincing myself that I shouldn't have asked. It's like I set myself up to feel worse no matter what happens. Even if they were perfectly nice about it, I'd probably think they were just being polite and didn't really want to help.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 7
+      },
+      "internal_thought": "No matter what happens, I'll find a way to make it confirm that people don't like me"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "That's a really insightful observation, Victor. You're recognizing that you might interpret even positive responses negatively. This kind of thinking pattern is something we call a cognitive distortion - specifically, 'mind reading' and 'discounting the positive.' What would it look like to consider that a coworker might genuinely want to help you succeed?",
+      "therapist_move": "psychoeducation about cognitive distortions"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I mean, logically I can see that some people might actually want to help, especially since training new employees is probably part of their job anyway. But it's hard to really believe that when everything in my experience tells me otherwise. Maybe I'm just too damaged from all the years of being overlooked and rejected. I feel like I'm wasting your time trying to change something that's probably just hardwired into who I am at this point.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 6
+      },
+      "internal_thought": "Even the therapist is going to realize I'm a lost cause eventually"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Victor, I want to address something you just said - that you're wasting my time and that you might be 'too damaged' to change. Those thoughts themselves are part of the pattern we've been discussing. You're not wasting my time, and change is possible even when it feels impossible. What small step might you be willing to try this week, even if you don't fully believe it will work?",
+      "therapist_move": "challenging hopelessness"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I suppose I could try asking one question at work, like you suggested. Maybe something simple about the schedule or procedures. I don't expect it to go well, and I'll probably regret it afterward, but I guess it can't make things much worse than they already are. Though knowing me, I'll probably find a way to mess even that up somehow. I'll try to write down what actually happens instead of just assuming the worst, but I'm not very optimistic about it.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I'll try this but I already know how it's going to end up"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I appreciate your willingness to try, even when you're feeling pessimistic about it. Writing down what actually happens is a great idea - that's what we call a thought record, and it can help us separate facts from interpretations. Would you also be willing to notice what thoughts go through your mind right before and after you ask the question?",
+      "therapist_move": "homework assignment"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Yeah, I can try to pay attention to my thoughts, though I'm pretty sure I already know what they'll be - something along the lines of 'this is a bad idea' beforehand and 'I knew this would be awkward' afterward. But I'll write it all down if you think it might help. I just don't want to get my hopes up that this is actually going to change anything fundamental about how I interact with people or how they see me.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I'll go through the motions but nothing is really going to change"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I understand your skepticism, Victor, and that's completely normal at this stage. Change often happens gradually and in small steps. We don't need to change everything fundamental right away - we're just gathering information about your thought patterns. How are you feeling about continuing to work on these patterns in our next session?",
+      "therapist_move": "normalizing resistance"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I'll keep coming, I guess. I mean, I told my wife I'd give this a real try, and she's already doing so much to support me through this move and everything. I don't want to let her down too. I just wish I felt more hopeful that any of this is actually going to make a difference in the long run. But I'll do the homework and we can talk about whatever happens, even if it's just more evidence that I'm not cut out for normal social interactions.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I'll keep trying for her sake, but I don't really believe anything will change"
+    }
+  ],
+  "persona_id": "P044",
+  "severity": "mild",
+  "therapist_orientation": "cbt",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0248",
+  "method": "claude_generated"
+}

@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Jennifer. I'm glad you decided to come in today. I know it's been a difficult time since your diagnosis. How are you feeling about being here?",
+      "therapist_move": "opening engagement"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here because my doctor said I should be. I don't really see the point.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 2
+      },
+      "internal_thought": "This is just another thing I have to do that won't help"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like there's some reluctance, which is completely understandable. Sometimes it's hard to imagine that talking can help when everything feels overwhelming. Can you tell me what's been the hardest part of your days lately?",
+      "therapist_move": "exploring resistance"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Everything. Getting up, going to work... I can barely function.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "Why do they need details? It's all terrible"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That exhaustion sounds profound. When you say you can barely function, it reminds me of how people sometimes feel when they're carrying too much weight alone. You mentioned your doctor referred you - has anyone else in your life noticed you're struggling?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Nobody really cares enough to notice. And why would they? I'm just... broken now.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "I'm damaged goods and everyone can see it"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You describe yourself as 'broken' - that's such a harsh word. I'm curious about this feeling that nobody cares. When you lost your husband, did you experience something similar - that sense of being alone with your pain?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "That's different. He's gone. People expect you to grieve and then... move on.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 2
+      },
+      "internal_thought": "I don't want to talk about him, it hurts too much"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I notice you shifted away from talking about your husband. Sometimes when we've been deeply hurt by loss, it becomes harder to trust that anyone will stay or care. What was it like for you when people expected you to 'move on'?",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "They all disappeared eventually. Just like they will now that I'm sick.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "Everyone leaves when things get hard"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "So there's this pattern you're seeing - that when life gets difficult, people leave. It sounds like your illness feels like another test that you're certain you'll face alone. What do you make of the fact that you're protecting yourself by expecting the worst?",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I'm not protecting myself. I'm just being realistic. This is how it always goes.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "They're trying to make this my fault somehow"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You're right that your experiences have taught you this pattern. I'm wondering though, what it was like growing up when you needed support? Were there people you could count on then, or did you learn early that you had to handle things yourself?",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "My parents were... busy. I learned not to ask for much.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "I don't want to get into all that old stuff"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "Not asking for much - that sounds like a survival strategy you developed as a child. And now, facing this illness, that same part of you is saying 'don't expect anything from anyone.' But I'm curious about the cost of that protection.",
+      "therapist_move": "identifying patterns across relationships"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "The cost? I end up alone either way. At least this way I'm not surprised when it happens.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "See? Even they can see I'm going to end up alone"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "There's something almost determined about the way you expect to be alone - as if you're working hard to make sure that happens before anyone else can decide to leave. Even here with me, I can feel you keeping distance.",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Because you'll leave too. When your hour is up, when I can't pay, when I get too sick... it's all temporary.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "They're just doing their job, this isn't real"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "You're absolutely right that our time has boundaries, and that must feel familiar and painful. But I wonder if we can explore what happens in the space between - what it might mean to have some connection, even if it's not permanent. We'll continue working on this next week.",
+      "therapist_move": "working with transference"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "If I'm still here next week. If I don't just... give up completely.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "Maybe it would be easier to just stop trying"
+    }
+  ],
+  "persona_id": "P002",
+  "severity": "severe",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0059",
+  "method": "claude_generated"
+}

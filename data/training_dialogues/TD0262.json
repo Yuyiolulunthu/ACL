@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, James. I'm glad you decided to come in today. How are you feeling right now, in this moment?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I guess that's something. Though honestly, I'm not sure what I expected from this. I keep telling myself I should try, but part of me already knows it won't make a difference.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I'm already doubting this will help, but I said I'd try"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I can hear that you're feeling conflicted - part of you brought you here today, and another part is questioning whether this will be helpful. That tension between hope and doubt makes complete sense given what you might be going through.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Yeah, well, I've tried things before and they don't work out. My wife keeps saying I should get help, but I think she just wants me to be different than I am. Maybe the problem is just me - I can't even figure out what's wrong, let alone fix it.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "I'm already failing at explaining myself properly"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're carrying a lot of weight right now - feeling pressure from your wife to change, and also being hard on yourself for not knowing exactly what's happening inside. That's a heavy burden to bear.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I just... I feel like I'm failing everyone. My kids, my wife. I work hard, I try to provide, but it's never enough. When I come home, I'm tired and they want me to be present, but I feel like I have nothing left to give them.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 2,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe if I explain it, they'll understand why I can't be better"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You're describing what sounds like an exhausting cycle - working hard to provide for your family, then feeling depleted when they need you emotionally. It makes sense that you'd feel pulled in different directions.",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Exactly, but when I try to explain that to my wife, she just says I need to try harder. She doesn't understand that I am trying. But maybe she's right - maybe other husbands and fathers don't struggle like this. Maybe I'm just weak.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "Even when I explain it, I sound like I'm making excuses"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I'm hearing you compare yourself to other fathers and find yourself lacking. When you say 'maybe I'm just weak,' what does that word 'weak' mean to you?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Weak means... not being able to handle what normal people handle. Like, I see other guys at work who seem fine, they joke around, go home and coach their kids' teams. I go home and just want to sit in silence. That's not normal, is it?",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I'm proving my own point about being different and broken"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You're noticing differences between yourself and others, and interpreting those differences as evidence that something is wrong with you. I wonder if there might be other ways to understand why you need that quiet time when you get home.",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I mean, I suppose everyone processes stress differently. But that sounds like therapy talk, doesn't it? The reality is my family needs me to be present, and I'm not giving them what they need. That's the bottom line.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "They're trying to make excuses for me, but facts are facts"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You're quick to dismiss the idea that you might have legitimate needs too. It seems like you hold yourself to a standard where your family's needs matter, but yours don't. Does that resonate with you?",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Well, that's how it should be, isn't it? I'm the father, the provider. My job is to take care of them, not the other way around. When I start thinking about my own needs, that's when everything falls apart. That's selfish.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Having needs is what got me into this mess in the first place"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You've learned somewhere along the way that having needs makes you selfish. That's a heavy rule to live by - always giving, never receiving. How long have you carried that belief?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I guess... probably since I was a kid. My dad worked two jobs, never complained. My mom was always stressed about money. I learned early that my problems weren't important compared to what they were dealing with. But maybe that's just how families work.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I'm starting to see patterns but I don't want to blame my parents"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You learned very young that your needs didn't matter as much as others', and you're still living by that rule today. That little boy who learned to be invisible is still protecting your family the only way he knew how.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I never thought about it like that, but... I keep going back to the same problem. Even if I understand why I am the way I am, it doesn't change the fact that my family is suffering because of it. Understanding doesn't fix anything.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "This insight feels meaningless when my real life problems remain"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "You're worried that understanding alone isn't enough - that your family is still hurting regardless of why you struggle. That concern for them shows how much you care, even when you're in pain yourself.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I do care about them, more than anything. I just... I don't know if I can be what they need me to be. Maybe some people just aren't cut out for this. I'll keep trying, I suppose, but I'm not optimistic about changing after all these years.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 4
+      },
+      "internal_thought": "I want to believe things can change but history suggests otherwise"
+    }
+  ],
+  "persona_id": "P021",
+  "severity": "moderate",
+  "therapist_orientation": "person_centered",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0262",
+  "method": "claude_generated"
+}

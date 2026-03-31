@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Alex. I'm glad you decided to come in today. How are you feeling right now, being here in this moment?",
+      "therapist_move": "opening and assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Honestly? I'm not sure why I'm here. I keep telling myself I should be able to handle this on my own, especially given my medical background. I mean, I help other people deal with health crises all day long, but when it comes to my own situation, I feel completely useless. Maybe I'm just wasting your time.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 6,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I shouldn't have come here today"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like there's a part of you that's quite critical - this voice that says you should be handling everything perfectly. I'm curious about what it means to you to be here, despite that critical voice telling you that you should manage alone.",
+      "therapist_move": "exploring defense mechanisms"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "I suppose it means I'm failing, doesn't it? I've always prided myself on being the one who has it together, the one people can rely on. But ever since the diagnosis, everything feels like it's falling apart. My ex-wife was right when she said I'd eventually crack under pressure. I guess this chronic illness thing is just proving that I'm not as strong as I pretended to be.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "She knew I would fail at what matters most"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "You mention your ex-wife's words about cracking under pressure. It seems like her voice has become quite powerful in how you view yourself. Can you tell me more about what that relationship was like and how it ended?",
+      "therapist_move": "exploring past relationships"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Sarah always said I was too intense, too controlling about little things. Looking back, she was probably right about the OCD stuff making me difficult to live with. When we had our son, I became obsessed with keeping everything sterile and perfect, constantly checking on him at night. She said it was suffocating her and that I was more worried about my routines than about actually connecting with our family. The divorce was inevitable - I just drive everyone away eventually.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "I drive everyone away eventually"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I notice a pattern in how you describe yourself - as someone who drives people away, who fails under pressure. These seem to be deeply held beliefs about who you are. I wonder if we can explore where these beliefs might have originated, perhaps earlier in your life?",
+      "therapist_move": "identifying patterns across relationships"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "My parents were both perfectionists, especially my mother. Nothing I did was ever quite good enough. When I got into nursing school, she said it was 'settling' compared to medical school. When Sarah and I got married, she made comments about how I'd probably mess it up somehow. I used to think I was proving her wrong by becoming successful, but maybe she just saw something in me that I couldn't see. Maybe I really am just destined to disappoint everyone who gets close to me.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 2,
+        "engagement": 8
+      },
+      "internal_thought": "Nothing good lasts in my life"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It sounds like your mother's critical voice has become internalized - that harsh judge that tells you you're not good enough. Now, facing this health diagnosis, that same voice is telling you that you're failing again. What's it like to carry that voice with you every day?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "It's exhausting, honestly. Every decision I make, every interaction with my son during our custody visits, every day at work - there's this constant commentary running in my head about how I'm screwing up. The chronic illness diagnosis just confirmed what I already suspected deep down. My body is failing me now too, just like everything else. I can't even trust my own health anymore, so how can I expect anyone else to trust me or rely on me?",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 2,
+        "engagement": 7
+      },
+      "internal_thought": "I will always fail at what matters most"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "Alex, I'm struck by how you've learned to anticipate rejection and failure as a way to protect yourself. It's almost as if by expecting the worst, you're trying to avoid the pain of disappointment. But I wonder what the cost of that protection might be?",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I suppose the cost is that I push people away before they can leave me first. With Sarah, I became so focused on control and perfection that I forgot how to just be present with her. And now with my son, I find myself holding back sometimes, not wanting to get too attached in case I lose custody or mess up his life somehow. But isn't it better to be realistic about my limitations? At least this way, people aren't disappointed when I inevitably let them down.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "If I trust someone, they will inevitably let me down"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You're describing a kind of emotional insurance policy - if you don't invest fully, the loss won't hurt as much. But I'm curious about what you might be missing by keeping that distance, especially with your son. What do you think he experiences when you hold back?",
+      "therapist_move": "exploring unconscious motivations"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "God, that's a terrible thought. He probably thinks I don't love him enough, or that I'm just like every other adult who's let him down. The divorce was already hard on him, and now I'm probably making it worse by being emotionally unavailable. I see it at work too - I'm competent with patients, but I don't really connect with my colleagues anymore. It's like I've built this wall around myself, and now I don't know how to tear it down, even if I wanted to.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 8
+      },
+      "internal_thought": "I can't even explain what's wrong with me"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "The wall you've built - it sounds like it was constructed with good intentions, to protect you from pain. But now it's also keeping out the very connections you long for. I wonder if part of what's happening between us right now mirrors that pattern - are you holding back here too?",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Probably, yeah. I mean, I'm talking to you, but there's still this voice in my head saying this won't work, that therapy is just another thing I'll fail at. I want to believe that things could be different, but honestly, I've been disappointed so many times before. What if we spend months working on this and nothing changes? What if I'm just fundamentally broken in a way that can't be fixed?",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "Nothing ever changes no matter what I do"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Even in expressing your doubt about therapy, you're showing me something important - that despite all the disappointments, some part of you is still here, still hoping. That takes courage. What would it mean to you if you could begin to trust that process, even a little?",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I guess it would mean taking another risk, wouldn't it? Opening myself up to the possibility of more disappointment. But maybe also opening myself up to... I don't know, something different? It's hard to imagine what that would even look like. The chronic illness isn't going away, my marriage is still over, and I still have to figure out how to be a better father. Those realities don't change just because I talk about them.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "If things go wrong, it's because I'm repulsive"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "You're right that the external circumstances may not change, but perhaps how you experience them and yourself within them could shift. As we wrap up today, I'm wondering what it was like for you to share these thoughts and feelings with me, particularly the more vulnerable parts?",
+      "therapist_move": "summarizing and processing the session"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "It was... scary, I guess. I'm not used to talking about this stuff so openly. Part of me feels like I've said too much, like you probably think I'm just another whiny patient who can't get his life together. But there's also this tiny part of me that feels maybe slightly lighter, though I'm probably just imagining that. I don't want to get my hopes up only to have them crushed again when nothing really changes.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I shouldn't have come here today"
+    }
+  ],
+  "persona_id": "P038",
+  "severity": "mild",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0039",
+  "method": "claude_generated"
+}

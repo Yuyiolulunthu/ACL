@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hello Mei, thank you for coming in today. I know it takes courage to be here. How are you feeling right now, in this moment?",
+      "therapist_move": "empathic opening"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Fine, I guess. Just tired.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 9,
+        "engagement": 4
+      },
+      "internal_thought": "Here we go again with the feelings talk"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "Tired... that makes sense. Can you tell me what brought you here today? What's been happening in your life recently?",
+      "therapist_move": "gentle exploration"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "I failed my certification exam. Again. Third time now.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "They probably think I'm an idiot"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That must be incredibly disappointing and frustrating. This certification seems important to you. What does failing mean to you, beyond just the practical aspects?",
+      "therapist_move": "exploring deeper meaning"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "It means I'm worthless. Can't even do the one thing I'm supposed to be good at.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "Why am I even saying this out loud"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I hear you describing yourself as worthless. That's a powerful word. When you think about your worth as a person, where do you think those feelings first began? Can you remember feeling this way before?",
+      "therapist_move": "exploring origins of self-concept"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I don't know... maybe always? My ex used to say I never finished anything I started.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "Great, now I'm thinking about Mark again"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "Your ex-husband's voice seems to still carry weight with you. I'm curious about what it was like growing up - did anyone else give you messages about not finishing things or not being good enough?",
+      "therapist_move": "connecting past relationships to present"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "My dad, I guess. He'd start projects with me and then... just lose interest when I couldn't keep up.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Why am I talking about this"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "So you experienced your father losing interest when you couldn't keep up, and then your ex-husband telling you that you don't finish things. I wonder if there's a pattern here - how you might expect people to give up on you?",
+      "therapist_move": "identifying relationship patterns"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "People always give up on me eventually. That's just how it is.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "Including you, probably"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I notice you say that with such certainty, as if it's an unchangeable fact. What would it mean if someone didn't give up on you? How would that feel?",
+      "therapist_move": "exploring defensive beliefs"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "It won't happen, so why think about it?",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 9,
+        "engagement": 3
+      },
+      "internal_thought": "This is pointless fantasy"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I understand it feels safer to not hope. But I'm wondering if your certainty that people will leave protects you from something - perhaps from the risk of being disappointed again?",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Maybe. But disappointment always comes anyway.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 4
+      },
+      "internal_thought": "Like this therapy will disappoint me too"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You seem to be waiting for me to disappoint you too, Mei. I wonder if that's what's happening between us right now - if you're already preparing for me to give up on you like the others did?",
+      "therapist_move": "exploring transference"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Aren't you? This is just your job.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 9,
+        "engagement": 3
+      },
+      "internal_thought": "At least I'm being honest"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "It is my job, and I also genuinely care about what happens to you. Those two things can exist together. What we've talked about today - these patterns of expecting abandonment - they didn't develop overnight.",
+      "therapist_move": "therapeutic holding and summarizing"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "So what? Talking about it won't change anything.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "Nothing ever changes"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I hear your skepticism, and that makes sense given your experiences. Change is slow and difficult work. For now, just showing up here today took courage, even when everything in you says it won't help.",
+      "therapist_move": "validating resistance while maintaining hope"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I guess I showed up. That's something, right?",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "Though it probably doesn't matter"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "Yes, it absolutely is something. And I hope you'll consider coming back next week. We can continue exploring these patterns at whatever pace feels manageable for you.",
+      "therapist_move": "planning next steps with gentle encouragement"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I'll probably be here. Don't have anywhere else to go.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 4
+      },
+      "internal_thought": "Same time next week to feel like this again"
+    }
+  ],
+  "persona_id": "P049",
+  "severity": "severe",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0098",
+  "method": "claude_generated"
+}

@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Amara. Thank you for coming in today. I'm wondering how you're feeling right now, in this moment.",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I guess. My mom basically forced me to come, said I needed to talk to someone. I don't really know what I'm supposed to say or if this will even help. I've been feeling pretty lost lately, especially since my younger siblings went off to college last month.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 5,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I should try to participate but I doubt this will change anything"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like there's a part of you that's here and willing to try, even though you're feeling uncertain about whether it will help. You mentioned feeling lost since your siblings left for college - that sounds like a significant change for you.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Yeah, it's been really hard. I mean, I know it's pathetic that I'm 28 and still living at home, but I was actually close with them. Now the house feels so empty and quiet. I keep thinking about how I should have my own life figured out by now, but instead I'm just this failure still depending on my parents.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 4,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I sound so pathetic admitting this out loud"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "I hear you describing yourself with some really harsh words - 'pathetic' and 'failure.' It sounds like losing that connection with your siblings has left you feeling alone and also judging yourself quite severely. The love you had for them comes through clearly.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I do love them, but that almost makes it worse somehow. Like, I was the big sister who was supposed to have things together, be someone they could look up to. Instead, they're out there starting their real lives while I'm stuck in the same place I've been for years. My freelance work is barely paying the bills, and I feel like such a disappointment.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "At least someone is listening to how much this hurts"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "There's so much pain in what you're sharing - the love you have for your siblings, the expectations you had for yourself as their big sister, and now feeling like you've let them down. Can you tell me more about what being 'stuck' means to you?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "It means I'm in the same bedroom I had in high school, taking whatever design projects I can get, watching everyone else move forward while I just... don't. My friends are getting married, buying houses, having careers. And here I am, scrolling through social media seeing their success stories while I can barely motivate myself to work on the projects I do have.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Everyone else has it figured out except me"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're measuring your worth against others' achievements and finding yourself lacking. That comparison seems to be adding to your pain. You mentioned struggling to motivate yourself with work - what's that like for you?",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "It's like I sit at my computer and just stare at the screen. I used to actually enjoy design work, but now everything feels pointless. Why put effort into something when I'll probably just mess it up anyway? I've lost a few clients recently because I missed deadlines or delivered subpar work. It's just proving what I already know about myself.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I'm just confirming that I really am as worthless as I thought"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "You're describing a cycle where it's hard to find motivation, which affects your work, which then seems to confirm negative beliefs about yourself. It sounds exhausting. You mentioned you used to enjoy design work - what was that like when you did enjoy it?",
+      "therapist_move": "summarizing and paraphrasing"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I guess there were times when I felt... capable. When I'd finish a project and the client was happy, or when I'd solve a design problem creatively. But that feels like a lifetime ago. Now when I do manage to complete something, I just focus on everything wrong with it. Even if clients say they're satisfied, I assume they're just being polite and won't hire me again.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "Those good feelings were probably just flukes anyway"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "So even when there's external validation or positive feedback, you find ways to dismiss it or assume it's not genuine. It's like you've developed a filter that lets the negative through but blocks out anything positive. What do you make of that pattern?",
+      "therapist_move": "gentle encouragement to elaborate"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I mean, it makes sense though, doesn't it? People are generally polite, they don't want to hurt your feelings by being honest about bad work. And when something does go well, it's probably just luck or because the project was easy. I've learned not to get my hopes up because disappointment always follows. It's safer to just expect the worst.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "They're trying to challenge my thinking but they don't understand how things really work"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "It sounds like this way of thinking has become a kind of protection for you - if you expect the worst, maybe it won't hurt as much when things go wrong. But I'm hearing that it's also keeping you from experiencing any joy or satisfaction when things do go well. How does that feel?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "It feels... empty, I guess. Like I'm going through the motions but not really living. Sometimes I wonder what the point is if I can't even enjoy the few things that go right. But then I think that's just more evidence of how broken I am - normal people can be happy, but I've somehow lost that ability.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Even admitting I want to feel better shows how messed up I am"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "You're describing feeling disconnected from joy and then judging yourself harshly for that disconnection. There's a deep sadness in what you're sharing, and also a longing for something different. That longing tells me something important about who you are underneath all this pain.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I want to believe that, but it's hard. Sometimes I catch glimpses of wanting more, wanting to feel alive again, but then reality sets in. Like, what if I try to change and just fail again? What if this is just who I am now? Maybe some people are meant to struggle and I should just accept that instead of fighting it.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "Part of me wants to hope but it feels too risky"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I hear both sides of you - the part that's scared to hope and the part that still longs for something more. That internal struggle makes so much sense given how much pain you've been carrying. What would it be like to just sit with both of those parts without needing to resolve it right now?",
+      "therapist_move": "sitting with silence"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I don't know. It feels uncomfortable, like I should have an answer or a plan. But maybe... maybe it's okay to not know right now. Though I keep thinking that this whole session has just been me complaining and not actually getting anywhere. I'll probably leave here feeling exactly the same as when I came in.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "I'm just wasting both our time going in circles"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're already anticipating disappointment from our time together, which fits with that pattern of expecting things not to work out. But I want you to know that sharing your pain isn't complaining - it's being honest about your experience, and that takes courage.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I appreciate you saying that, even though part of me doesn't believe it. I guess... I guess it did feel somewhat relieving to say some of this stuff out loud. But I'm worried that once I leave here, I'll just fall back into the same patterns. Nothing really changes, does it? I'll still be living in my childhood bedroom tomorrow morning.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "Maybe talking helped a tiny bit but my real life is still the same mess"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "You're right that you'll still be in the same bedroom tomorrow, and that the external circumstances haven't changed in this hour. But you've also just spent this time being deeply honest about your experience, and you noticed that it felt somewhat relieving. That's not nothing, even if it feels small.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "Maybe. I mean, I guess it's something that I actually showed up today instead of canceling like I almost did. And I did talk about things I usually just keep to myself. But I still feel pretty hopeless about everything changing. I suppose... I suppose I could try coming back next week, though I'm not sure what good it will do.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "I'll probably come back but I doubt anything will really be different"
+    }
+  ],
+  "persona_id": "P050",
+  "severity": "mild",
+  "therapist_orientation": "person_centered",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0099",
+  "method": "claude_generated"
+}

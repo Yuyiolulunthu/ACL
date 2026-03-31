@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hi Carmen, thank you for coming in today. I can see this might feel a bit overwhelming, and I want you to know there's no pressure here. How are you feeling right now, in this moment?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm... I don't know, tired I guess. My kids just left for college last month and everyone keeps telling me I should be proud, that this is a good thing. But honestly, it just feels like another thing I've failed at. Like I didn't prepare them well enough or give them what they needed at home.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "She's going to tell me the same things everyone else does about being proud"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're carrying a lot of weight right now, Carmen. The house must feel so different with them gone. I hear you questioning whether you did enough for them, and that sounds really painful.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "Yeah, it's like this echo in the house now. I keep making dinner for four people out of habit, then realizing it's just me. And the worst part is, they seem fine. They're calling less and less, which I know is normal, but it just confirms what I already knew - they don't really need me anymore. Maybe they never did.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "Of course they're better off without me weighing them down"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That transition from being so needed to feeling like maybe you're not... that sounds incredibly difficult. When you say they don't need you anymore, I wonder what that brings up for you about your own sense of purpose and identity.",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I mean, what am I now? For eighteen years I was 'mom' first, everything else second. Work was just something I did to pay the bills, but being their mom was who I was. Now I'm just... Carmen who works construction and goes home to an empty house. That's not much of a life, is it?",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 6,
+        "hopefulness": 2,
+        "defensiveness": 2,
+        "engagement": 7
+      },
+      "internal_thought": "She can see how pathetic my life really is"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I can feel the loss in your words, Carmen. Eighteen years of your identity being so wrapped up in motherhood, and now that's shifted so dramatically. It makes complete sense that you'd be struggling to figure out who you are in this new chapter.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "The thing is, I should be used to people leaving by now. My ex-husband left when the kids were in middle school, said I was too negative, too draining to be around. And now my kids are doing the same thing, just in a different way. I keep thinking maybe if I'd been different, happier, more fun to be around, people would want to stay.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "There's clearly something wrong with me that drives everyone away"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "Carmen, I hear you connecting these experiences - your divorce, your children growing up and moving away - and blaming yourself for both. That must be such a heavy burden to carry, feeling responsible for people's natural life transitions.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "But what if it's not natural? What if other moms have kids who call them every day and visit on weekends? I see posts on social media of families who seem so close, so happy together. Maybe the problem really is me. Maybe I just don't know how to make people want to be around me.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "Those families probably have something I'll never have"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "Social media can be such a painful comparison trap, can't it? Those curated glimpses into other people's lives... I'm wondering what it's like for you to be so hard on yourself, to automatically assume you're the problem when relationships change or when people move forward in their lives.",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I don't know if I'm being hard on myself or just realistic. I mean, look at the pattern - my marriage failed, my kids can't wait to get away from home, I don't really have close friends. At some point, you have to look at the common denominator, right? And that's me. I just don't think I'm the type of person who gets to have lasting, happy relationships.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "She's going to try to convince me I'm wrong, but the evidence is right there"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I hear how much pain you're in, Carmen, and how convinced you are that you're fundamentally flawed somehow. That belief about yourself - that you're not the type of person who gets to have lasting relationships - that sounds like something you've carried for a long time.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Yeah, maybe since I was a kid. My parents divorced when I was young too, and my mom always said it was because she couldn't make anyone happy. I guess I learned that lesson well. Sometimes I wonder if I'm just destined to repeat the same patterns, you know? Like maybe some people are just meant to be alone.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "Maybe I'm just wired wrong, like my mom was"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "That's such a profound connection you're making, Carmen. Learning as a child that love might not last, that you might not be worthy of staying power in relationships. It sounds like that little girl's pain is still very much alive in you today.",
+      "therapist_move": "validation of feelings"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I try not to think about it most of the time, but yeah, it's there. And now with my own kids gone, I keep thinking about how I probably messed them up too. They'll probably struggle with relationships because of me, just like I struggle because of my mom. It's like this awful cycle that just keeps going.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "I've probably damaged them the same way I was damaged"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "The weight of that worry - that you might have passed on your own pain to your children - I can see how that would be almost unbearable. You're not just grieving their departure, you're also carrying guilt about the kind of mother you feel you were.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "Exactly. And the terrible part is, even if someone told me I was a good mom, I wouldn't believe them. My ex used to say nice things about my parenting sometimes, but then he'd turn around and criticize me for being too sad, too pessimistic. So even when people say positive things, I just assume they're being polite or they don't really mean it.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "People say nice things but they don't really know the real me"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "It sounds like it's become almost impossible for you to let in any positive feedback or validation. That protective wall makes sense given how much hurt you've experienced, but I imagine it also feels quite isolating.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "It is isolating. But it's also safer, you know? If I don't expect good things or believe nice things people say, then I can't be disappointed when they inevitably leave or change their minds about me. I've gotten pretty good at just assuming the worst and being right about it.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "At least when I expect nothing, I'm not surprised by the pain"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "That makes so much sense, Carmen. You've found a way to protect yourself from the crushing disappointment of hope. But as you sit here talking about it, I'm wondering what it costs you to live with that expectation that everything good will end.",
+      "therapist_move": "open-ended exploration"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "It costs me everything, I think. I mean, what kind of life is it when you're just waiting for the other shoe to drop? But I don't know how to live any other way. Even sitting here talking to you, part of me is thinking that you'll eventually get tired of hearing about my problems and suggest I see someone else.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "She's probably already thinking about how to refer me to someone else"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "Even here, in this space, you're expecting that I'll eventually leave or give up on you too. Carmen, I want you to know that what you're sharing with me isn't too much or too heavy. This is exactly where we need to start - with this pain and these beliefs you carry about yourself.",
+      "therapist_move": "unconditional positive regard"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I want to believe that, but honestly, I've heard similar things before and they didn't last. I guess I'm willing to keep coming though, even if I don't really think it'll change anything. Maybe that's something, even if it's not much. I just don't want to get my hopes up and be wrong again.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I'll go through the motions but I won't let myself believe it could actually help"
+    }
+  ],
+  "persona_id": "P026",
+  "severity": "mild",
+  "therapist_orientation": "person_centered",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0072",
+  "method": "claude_generated"
+}

@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good afternoon, Jerome. I'm glad you decided to come in today. How are you feeling about being here?",
+      "therapist_move": "open-ended inquiry"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Honestly? I'm not sure this is going to help. I mean, I'm here because my ex-wife thinks I need to talk to someone about the diagnosis, but talking doesn't change the fact that my body is failing me. I keep thinking maybe she's right that I need help, but then I wonder if I'm just wasting both our time.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 7,
+        "engagement": 5
+      },
+      "internal_thought": "She probably thinks I'm just being dramatic about this whole thing"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like there's a part of you that's skeptical about therapy, and another part that recognizes something brought you here today. Can you tell me more about what it's been like for you since receiving your diagnosis?",
+      "therapist_move": "exploring ambivalence"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "It's been... overwhelming, I guess. I keep going over and over it in my head - the doctor's words, the test results, what this means for my future. I can't stop thinking about how I'm going to manage the kids when I can barely manage myself some days. Every morning I wake up and for just a second I forget, and then it all comes crashing back.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 6
+      },
+      "internal_thought": "I shouldn't be dumping all this on a stranger"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "That repetitive cycle of thoughts sounds exhausting. You mentioned your children - it seems like your role as a father is very important to you, and now you're questioning your ability to fulfill that role?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "They deserve better than a sick father who can't even guarantee he'll be around for their high school graduations. I look at other divorced dads who seem to have it all together, taking their kids on adventures, being strong for them. Meanwhile, I'm the guy who has to cancel weekend plans because I'm too tired to function.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I'm already failing them and the disease hasn't even progressed much yet"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You're comparing yourself to these other fathers and finding yourself lacking. I'm curious about this pattern - has comparing yourself to others and feeling 'less than' been something you've experienced before in your life?",
+      "therapist_move": "identifying patterns"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I suppose... yeah, I mean, growing up I was never the athletic kid or the popular one. My parents always seemed disappointed that I preferred books to sports. Even in my marriage, Sarah would talk about her friends' husbands who were more successful, more social, more everything really. I guess I've always felt like I don't quite measure up.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "Why am I telling her this? This just proves how pathetic I really am"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "So this feeling of not measuring up has deep roots - from childhood with your parents' disappointment, through your marriage with Sarah's comparisons, and now as a father facing illness. What do you think it was like for the young Jerome who just loved books but felt his parents wanted someone different?",
+      "therapist_move": "exploring childhood experiences"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "He was... lonely, I guess. I remember spending hours in my room reading because it was easier than facing their disapproval. But even now, talking about this feels pointless. I mean, understanding why I feel inadequate doesn't change the fact that I actually am inadequate now. I have a chronic illness, I'm divorced, and I'm probably going to let my kids down no matter what insights I gain here.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "She's trying to make me feel better about my childhood but it doesn't fix anything"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I notice how quickly you moved from connecting with that lonely boy to dismissing the value of understanding him. It's almost as if allowing yourself to feel compassion for that child threatens something. What would it mean to you if you weren't inadequate?",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I... that's a strange question. I don't know, I've never really considered that possibility. If I weren't inadequate, maybe I'd have to actually try harder, expect more of myself. Maybe people would expect more of me. It's almost safer to assume I'll fail - at least then I'm not disappointed when I do. But that sounds terrible when I say it out loud.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 4,
+        "defensiveness": 4,
+        "engagement": 7
+      },
+      "internal_thought": "This is getting too close to something I don't want to look at"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "It doesn't sound terrible - it sounds like a protective strategy that made sense for a boy who felt chronically disappointing to his parents. But I wonder what the cost of that protection has been in your adult relationships, including with your children?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "The cost... well, I suppose I never really fought for my marriage. When Sarah complained, I just accepted that she was right about my shortcomings. And with the kids, I probably hold myself back from fully engaging because I'm so afraid of disappointing them. But this illness isn't something I chose - it's not a character flaw, it's just bad luck.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "She's making this about my personality when it's really about being sick"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "You're absolutely right that the illness isn't a character flaw or something you chose. And I notice how you just shifted our focus from your relationships to the illness. What do you make of that shift?",
+      "therapist_move": "examining transference dynamics"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I don't know, maybe because the illness is what's real and immediate. All this talk about childhood and patterns feels abstract when I'm facing something concrete and scary. I keep coming back to the same thoughts - what if I get sicker? What if I can't work? What if my kids watch me deteriorate? These aren't childhood issues, they're real adult problems.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "She's trying to make this about psychology when it's about survival"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "Those fears about your future and your children's wellbeing are absolutely real and valid. I'm wondering though - when you imagine your children watching you face this illness, what do you most fear they would see in you?",
+      "therapist_move": "exploring unconscious motivations"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I guess... weakness. Failure. A man who can't protect them or provide for them the way he should. I don't want them to see me as someone who gave up or couldn't handle what life threw at him. But the truth is, some days I feel exactly like that person. Some days I don't want to get out of bed, and that's not the father they need.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "I really am as weak as I think I am"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "So there's this deep fear that your children will see you the way you learned to see yourself - as inadequate, weak, a disappointment. But what if your children's experience of their father is quite different from your experience of yourself?",
+      "therapist_move": "working with resistance as meaningful"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Maybe, but I can't take that risk. What if I let them down? What if I promise to be there and then I can't because I'm too sick? I'd rather they expect less and not be disappointed than expect more and watch me fail them. At least that way I'm protecting them from the inevitable letdown that seems to follow me around.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "It's better to disappoint them now than devastate them later"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I can hear how much you love your children in your desire to protect them, even if that protection involves distancing yourself. As we think about wrapping up today, I'm curious what this conversation has stirred up for you?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Honestly? I feel more confused than when I came in. Part of me wonders if there's something to what you're saying about patterns and protection, but mostly I just feel tired. Tired of thinking about all of this, tired of trying to figure out how to be a good father when I feel like such a mess myself. I'm not sure talking about my childhood is going to change any of that.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "I shouldn't have opened up so much - now I just feel exposed and nothing's different"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "That tiredness makes complete sense - you're carrying so much right now. The confusion you're feeling might actually be a sign that we've touched on something important, even if it doesn't feel immediately helpful. What would it be like for you to continue exploring these themes in our next session?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "I suppose I could come back, though I'm not convinced it will make much difference. I keep thinking that no amount of understanding is going to change the basic facts - I'm sick, I'm alone, and I'm probably going to disappoint the people I care about most. But maybe... maybe there's a small chance I'm wrong about some of it. I guess that's something.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I want to hope she's right but I can't afford to be disappointed again"
+    }
+  ],
+  "persona_id": "P030",
+  "severity": "moderate",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0171",
+  "method": "claude_generated"
+}

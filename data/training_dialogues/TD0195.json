@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hi Sarah, thank you for coming in today. I know it can be difficult to take that first step. How are you feeling right now, and what brought you to seek therapy at this time?",
+      "therapist_move": "rapport building and assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "Well, I'm here because my partner keeps saying I should talk to someone, and honestly, I'm just so tired of feeling this way all the time. The money situation has been really rough lately - construction work isn't what it used to be, and I feel like I'm failing at everything. I keep thinking maybe if I was different, stronger somehow, none of this would be happening.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 6,
+        "hopefulness": 4,
+        "defensiveness": 3,
+        "engagement": 4
+      },
+      "internal_thought": "I'm already explaining too much, they probably think I'm just making excuses"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "It sounds like you're carrying a heavy burden right now, dealing with both financial stress and these feelings about yourself. I can hear how exhausted you are. When you say you feel like you're failing at everything, can you tell me more about what that looks like in your daily life?",
+      "therapist_move": "empathic reflection and Socratic questioning"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "It's like no matter what I do, it's never enough. I've been in construction for over thirty years, and now I can barely get consistent work. When I do get jobs, I second-guess every decision I make. I look around at other people my age and they seem to have their lives together, nice houses, retirement savings. Meanwhile, I'm worried about paying rent next month. I just keep thinking there must be something fundamentally wrong with me that I can't figure out what everyone else seems to know naturally.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "See, I'm already comparing myself to others again - they're going to think I'm pathetic"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "I notice you're making some comparisons between yourself and others, and drawing conclusions about what that means about you as a person. The economic challenges in construction are very real - it's not just you experiencing this. Before we go further, can you help me understand what your mood has been like day to day? How long have you been feeling this way?",
+      "therapist_move": "identifying cognitive distortions and assessment"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Honestly, it feels like it's been forever, but I guess it really got bad about six months ago when the work started drying up consistently. I wake up every morning with this heavy feeling in my chest, like dread about the day ahead. I used to love working with my hands, building things, but now even when I get a job, I just feel anxious the whole time that I'm going to mess something up. My partner tries to be supportive, but I can see the worry in their eyes, and I know they're wondering how much longer they can put up with this version of me.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "I'm probably overwhelming them with all this negativity already"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "That sounds incredibly difficult - dealing with both the practical stress of work uncertainty and these intense feelings of dread and anxiety. You mentioned worrying that your partner might not be able to put up with 'this version' of you. What thoughts go through your mind when you think about your relationship and how you're showing up in it?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "I keep thinking that they're going to wake up one day and realize they can do so much better than me. I mean, who wants to be with someone who can't even keep a steady job at 66? I've become this anxious, worried person who just brings problems to the relationship instead of solutions. Sometimes I catch myself thinking that maybe they'd be happier without me dragging them down. I know that sounds dramatic, but when you're struggling to contribute financially and emotionally, it's hard not to feel like a burden.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 2,
+        "engagement": 6
+      },
+      "internal_thought": "Now I sound like I'm fishing for sympathy - they probably think I'm being manipulative"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "Those are some very painful thoughts you're having about yourself and your relationship. I want to explore this idea that you're a 'burden' - that's a strong word. When you think about your relationship over the years, has your partner given you specific reasons to believe they see you this way, or are these conclusions you're drawing?",
+      "therapist_move": "examining evidence for beliefs"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "Well, they haven't said anything directly, but I can just tell. They've been working extra hours lately, probably to make up for what I'm not bringing in. And when I try to talk about how worried I am about money, I can see them getting frustrated, even though they try to hide it. I mean, they've been dealing with my problems for months now - how long can someone be expected to carry that weight? Even if they say supportive things, I can't shake the feeling that deep down they must be wondering what happened to the person they fell in love with.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I'm probably reading too much into things, but what if I'm right and they are getting tired of this?"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I'm hearing you interpret their working extra hours and their facial expressions as evidence that they're frustrated with you. Let's examine this together - are there other possible explanations for these behaviors? For instance, what might be some other reasons your partner is working extra hours right now?",
+      "therapist_move": "cognitive restructuring through Socratic questioning"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I suppose they could be working more because they're worried about our financial situation too, not necessarily because they blame me for it. Maybe they're just trying to help however they can. But even if that's true, it doesn't change the fact that I'm the one who's supposed to be contributing and I'm failing at that. I've always prided myself on being self-sufficient, and now I feel like I'm becoming dependent on them in a way that just doesn't feel right. It's like I'm losing who I am, and I don't know how to get back to being the person I was before all this started.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 5,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "Even when I try to see other perspectives, I still come back to feeling like a failure"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "You're showing some flexibility in considering other explanations for your partner's behavior, which is really important. But I notice you quickly returned to the idea that you're 'failing' and 'supposed to be' contributing in a certain way. These sound like rules or standards you have for yourself. Where do you think these expectations come from?",
+      "therapist_move": "identifying underlying beliefs and rules"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I guess it comes from how I was raised - you work hard, you take care of yourself and your family, you don't ask for help unless you absolutely have to. My father always said that a person's worth is measured by what they contribute, and I've lived by that my whole life. But now I feel like I'm failing at the most basic level of being a functional adult. Maybe those rules made sense when the world was different, but they don't seem to be working for me anymore. Still, I can't just turn off forty-plus years of thinking that way, and honestly, I'm not sure I should. What kind of person would I be if I just gave up on trying to contribute?",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "Now I'm questioning everything I believe about myself - this is probably making things worse"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "Those values about hard work and contribution clearly run deep for you, and they've likely served you well in many ways over the years. But I'm wondering if we might explore whether there are different ways to think about contribution and worth, especially during challenging times like these. What would you say to a friend your age who was going through exactly what you're going through?",
+      "therapist_move": "cognitive restructuring through perspective-taking"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I'd probably tell them that it's not their fault, that the economy is tough and construction has changed a lot. I'd say they shouldn't be so hard on themselves. But somehow when it comes to me, those same words just feel like empty platitudes. I know logically that what you're getting at makes sense, but I can't seem to apply that kind of compassion to myself. It's like I have one set of rules for everyone else and a much harsher set for me. I want to believe that I'm not worthless just because I'm struggling, but that belief feels so foreign to me right now.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "I can see what they're trying to do, but it still doesn't change how I feel about myself"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "That's a really important insight - recognizing that you have different standards for yourself than for others. This kind of self-awareness is actually a strength. For our remaining time today, I'm wondering if we could start with something small - just noticing when these harsh self-judgments come up this week. Would you be willing to try keeping track of when you have thoughts like 'I'm failing' or 'I'm worthless'?",
+      "therapist_move": "behavioral activation and homework assignment"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I can try to keep track, though honestly, those thoughts are pretty much constant these days, so it might be a long list. I'm willing to do it, but I have to say I'm skeptical about whether just noticing them will make any difference. I've been aware that I think these things about myself - knowing it and changing it seem like very different problems. But I suppose if I'm here, I might as well try whatever you suggest. I just don't want to get my hopes up that this will actually help anything change.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "I'm agreeing to do this, but I already know it's not going to make me feel any less worthless"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I appreciate your honesty about feeling skeptical - that's completely understandable given how you're feeling right now. The goal isn't to change anything yet, just to start noticing patterns. Sometimes awareness is the first step, but you're right that it's just one piece. Let's plan to meet again next week and see what you discovered. How does that sound?",
+      "therapist_move": "normalizing resistance and planning follow-up"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "Next week sounds fine. I'll do the tracking thing, though like I said, I'm not expecting any revelations. At least my partner will be happy that I'm trying something, even if I don't think it's going to change how fundamentally stuck I feel. I suppose there's no harm in coming back and talking more about this, even if nothing really changes. Maybe that's the best I can hope for right now - just going through the motions until something shifts, if it ever does.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 4
+      },
+      "internal_thought": "At least I showed up and tried - maybe that counts for something, though probably not much"
+    }
+  ],
+  "persona_id": "P001",
+  "severity": "mild",
+  "therapist_orientation": "cbt",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0195",
+  "method": "claude_generated"
+}

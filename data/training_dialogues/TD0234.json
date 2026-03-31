@@ -1,0 +1,201 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "James, I'm glad you're here today. I know it took some effort to come in. How are you feeling right now, in this moment?",
+      "therapist_move": "establishing rapport"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I guess I'm okay. I mean, I'm here, right? Though I'm not really sure what good it's going to do.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "I'm here but this probably won't work like everything else"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I hear some doubt in your voice about whether this will help. That's understandable - it can be hard to feel hopeful when you're struggling. What brought you here today specifically?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "My ex-wife said I need to get my act together for our daughter's sake. She's probably right - I've been a mess since the divorce.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Even my ex knows I'm a failure as a father"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like your daughter is important to you, and that your relationship with your ex-wife has been difficult. When you say you've been 'a mess' - what does that look like for you day to day?",
+      "therapist_move": "exploring current functioning"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I don't sleep well, can't focus at work. Everything feels like I'm just going through the motions. Even when I have my daughter for the weekend, I feel like I'm failing her somehow.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I can't even be present for the one person who matters most"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "The feeling of 'going through the motions' - that sense of disconnection from your life - it sounds like it's affecting your most important relationships. Tell me about your relationship with your ex-wife. What was that like before things fell apart?",
+      "therapist_move": "exploring past relationships"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "We were good for a while, I thought. But looking back, I probably wasn't emotionally available even then. I worked long hours, came home tired. Same pattern I had with everyone else, I guess.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "Here we go again, another relationship I destroyed the same way"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "You mention this being a 'same pattern' - that suggests you've noticed this way of relating in other relationships too. What do you think might be underneath that pattern of working long hours and coming home emotionally distant?",
+      "therapist_move": "identifying patterns"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I don't know. Maybe I'm just not good at the relationship stuff. My dad was the same way - worked all the time, never really talked to us kids.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 3
+      },
+      "internal_thought": "I'm just like him - destined to mess up every relationship"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "So you learned early that men work hard and stay emotionally distant. It sounds like that might have felt like the 'right' way to be a man, even if it cost you connection. What was it like for you as a child when your father was distant?",
+      "therapist_move": "connecting past to present"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "Lonely, I guess. But that's just how it was. I learned not to expect much from him. Maybe that's why I don't expect much from anyone, including myself.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 5,
+        "engagement": 6
+      },
+      "internal_thought": "This actually makes some sense, but it doesn't change anything"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "That's a profound connection you just made - learning not to expect much as a way of protecting yourself from disappointment. But I wonder if that protection also keeps you from fully engaging with the people who matter to you, like your daughter.",
+      "therapist_move": "interpreting defense mechanisms"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Maybe, but what's the point? Even if I tried to change, nothing ever really changes. I always end up disappointing people anyway.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 3
+      },
+      "internal_thought": "Why get my hopes up when I'll just fail again"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I notice how quickly you moved from that moment of insight back to 'nothing ever changes.' It's almost like there's a part of you that doesn't want to hope, maybe because hoping has led to pain before.",
+      "therapist_move": "working with resistance"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "Yeah, well, hope is overrated. Look where it got me - divorced, barely seeing my kid, feeling like crap most of the time.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 8,
+        "engagement": 2
+      },
+      "internal_thought": "Hope is just another way to set myself up for failure"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "The pain in your voice when you talk about barely seeing your daughter - that tells me she means everything to you. Even if hope feels dangerous, your love for her is real and present. That's something worth holding onto.",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "She does mean everything to me. But that's exactly why I can't mess this up. What if I try to be different and I just end up hurting her more?",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 7,
+        "engagement": 4
+      },
+      "internal_thought": "I can't risk damaging the one relationship that matters most"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That fear of hurting her more - it's keeping you stuck in patterns that already aren't working. We have some important work to do together, exploring these patterns and finding new ways to connect. Can you commit to continuing this exploration, even when it feels scary?",
+      "therapist_move": "therapeutic commitment"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "I guess I have to try something. I don't know if it'll work, but I can't keep going like this. For her sake, if not mine.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 3,
+        "defensiveness": 6,
+        "engagement": 5
+      },
+      "internal_thought": "Maybe I owe it to my daughter to at least try, even though I'll probably fail"
+    }
+  ],
+  "persona_id": "P014",
+  "severity": "moderate",
+  "therapist_orientation": "psychodynamic",
+  "n_turns": 20,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0234",
+  "method": "claude_generated"
+}

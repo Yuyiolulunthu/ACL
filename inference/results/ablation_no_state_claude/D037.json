@@ -1,0 +1,139 @@
+{
+  "method": "ablation_no_state",
+  "generator": "claude",
+  "dialogue_id": "D037",
+  "persona_id": "P027",
+  "severity": "severe",
+  "turns": [
+    {
+      "turn_id": 1,
+      "therapist_utterance": "Good morning, Olivia. Thank you for coming in today. I know it can be difficult to take that first step. How are you feeling right now, being here?",
+      "patient_response": "*slumps in chair, avoiding eye contact*\n\nOh, so we're starting with the fake pleasantries, huh? \"Thank you for coming in\" - like I had a choice. My sister basically dragged me here, said I \"had to do something\" about myself. \n\n*crosses arms defensively*\n\nAnd how am I feeling? Trapped. Like I'm wasting your time and mine. You're probably thinking \"great, another hopeless case\" the second I walked through that door. I can see it in how you're looking at me - like I'm some kind of project you have to fix.\n\n*voice gets sharper*\n\nLet me guess, you're going to tell me everything's going to be fine, that I just need to \"think positive\" or some garbage like that. Then when I don't magically get better, you'll blame me for not trying hard enough. That's how this works, right?\n\nI'm only here because people keep saying I have to be. Not because anyone actually thinks I can be helped.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 3,
+      "therapist_utterance": "It sounds like part of you might be questioning whether this will be helpful. That's actually very common - many people feel uncertain about therapy at first. What brought you to make this appointment?",
+      "patient_response": "*lets out a bitter laugh*\n\nOh, that's rich. \"Very common\" - so now I'm just another statistic in your little therapy handbook, huh? Just tick the box for \"resistant patient number whatever.\"\n\n*shifts uncomfortably, voice getting more agitated*\n\nAnd I already told you - I didn't MAKE this appointment. My sister Rachel made it. Been hounding me for weeks about how I \"can't keep going like this\" and how I'm \"bringing everyone down.\" She threatened to... well, let's just say she made it clear this wasn't optional.\n\n*stares at the floor*\n\nShe's probably out there right now telling everyone she \"got me help\" so she can feel better about herself. Like she's done her good deed and now she can wash her hands of me when this inevitably fails.\n\n*voice drops, more defeated*\n\nLook, you want to know what brought me here? People are tired of dealing with me. They figure if they dump me on you for an hour a week, maybe I'll become someone else's problem instead of theirs. But we both know how this ends - you'll realize I'm beyond help, just like everyone else has.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 5,
+      "therapist_utterance": "It sounds like your husband cares about you and wants to support you. When you say things have been hard, can you tell me a bit more about what's been going on?",
+      "patient_response": "*looks up sharply with anger*\n\nMy HUSBAND? What husband? I don't have a husband - haven't you been listening to anything I've said? It's my SISTER Rachel who dragged me here, not some caring husband.\n\n*voice becomes more hostile*\n\nJesus, you can't even keep basic facts straight and you're supposed to help me? This is exactly what I'm talking about - you're not even paying attention. You're probably thinking about your next patient already, or what you're having for lunch.\n\n*leans back, shaking head*\n\nThis is a joke. You just proved my point perfectly. You don't actually care about what I'm saying - you're just going through the motions, filling in some template in your head about sad, pathetic women who need fixing.\n\n*voice gets bitter*\n\nAnd now you want me to spill my guts to someone who can't even remember I'm here alone? Who's going to mix up my story with whoever was in this chair before me? Perfect. Just perfect.\n\n*crosses arms tighter*\n\nThis is why I knew this was pointless. You're all the same - pretending to care while you're actually somewhere else entirely.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 7,
+      "therapist_utterance": "Financial stress can be incredibly overwhelming. I'm curious about that thought - 'it's probably my fault.' What makes you think the money problems are your fault?",
+      "patient_response": "*stares at you with complete bewilderment and growing anger*\n\nWhat the hell are you talking about? Financial stress? Money problems? Are you even in the same room as me right now?\n\n*voice rises*\n\nI work in a warehouse - I've got a job. I never said anything about money. Are you reading from some script or something? First you're making up husbands, now you're inventing financial problems I never mentioned.\n\n*stands up abruptly*\n\nYou know what? This is exactly the kind of crap I expected. You're not listening to a damn word I'm saying. You're just throwing random therapy buzzwords at me hoping something sticks. \n\n*voice becomes venomous*\n\nThis proves everything I thought about this place. You don't see me as a person - I'm just some case file you're speed-running through. Probably got five more people like me lined up after this, so why bother actually paying attention, right?\n\n*heads toward door*\n\nI'm done. This is a waste of time. You can tell my sister you tried, but I'm not sitting here while you have a conversation with some imaginary version of me in your head.\n\n*pauses at door*\n\nAnd people wonder why I don't trust anyone. This is why.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 9,
+      "therapist_utterance": "That's a really harsh judgment you're placing on yourself. Let's look at the facts - you mentioned losing hours at work. Was that decision within your control, or were there other factors involved?",
+      "patient_response": "*whips around from the door, face flushed with rage*\n\nLOSING HOURS AT WORK?! Are you completely insane? I never said anything about losing hours! I said I WORK at a warehouse - present tense! \n\n*voice becomes dangerously low*\n\nYou're literally making up my entire life story as you go, aren't you? First a phantom husband, then imaginary money problems, now job losses I never mentioned. What's next - are you going to ask about my pet unicorn?\n\n*steps closer, shaking*\n\nYou want to know what's harsh? Having to sit here while some so-called professional proves exactly why I can't trust anyone. You're supposed to be the expert, the one person who might actually listen, and you can't even get basic facts right.\n\n*voice cracks with a mix of fury and despair*\n\nThis isn't about harsh judgment - this is about you being completely checked out while pretending to care. Do you have any idea how that feels? To finally get dragged somewhere for \"help\" only to discover the person is having a conversation with someone who doesn't even exist?\n\n*moves toward door again*\n\nRachel's going to love this. \"See, I told you therapy would help.\" Except the therapist is apparently having a psychotic break. Perfect. Just absolutely perfect.\n\n*hand on doorknob*",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 11,
+      "therapist_utterance": "So the company made a business decision to cut everyone's hours - that's an external factor beyond your control. But I hear you saying 'but still...' What thoughts are going through your mind right now?",
+      "patient_response": "*freezes at the door, turns around slowly with a look of pure disbelief*\n\nAre you having some kind of mental breakdown? WHAT COMPANY? WHAT HOURS? \n\n*voice becomes almost hysterical*\n\nI have NEVER mentioned losing hours, getting cut, ANYTHING about work problems! You're literally having a full conversation with someone who isn't here! \n\n*starts laughing bitterly*\n\nOh my God, this is unreal. This is actually happening. Rachel dragged me to see someone who's completely lost their mind. You're asking me about thoughts I never had, about situations I never described, about a life that isn't mine!\n\n*slams hand against the wall*\n\nDo you know how absolutely CRAZY this makes me feel? I'm already hanging on by a thread, and now I'm sitting here wondering if I'm the one losing it because nothing you're saying makes any sense!\n\n*voice becomes desperate and angry*\n\nWhat \"but still\" are you talking about? What thoughts? I'm thinking that this is the most insane thing that's ever happened to me, and that's saying something!\n\n*grabs the door handle*\n\nI'm done. I'm walking out of here before you start asking me about my feelings on losing my imaginary dog or whatever fiction you come up with next. This is sick. This whole thing is sick.\n\n*voice breaks",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 13,
+      "therapist_utterance": "That phrase 'not enough' seems really painful for you. How long have you been telling yourself that you're 'not enough'? Is this something you've felt in other areas of your life too?",
+      "patient_response": "*stops dead, stares at you with a mixture of horror and rage*\n\n\"NOT ENOUGH\"?! WHAT PHRASE?! I never said those words! \n\n*voice becomes shrill*\n\nAre you hearing voices now? Because I'm starting to think you need more help than I do! You're quoting things I never said, asking about conversations we never had!\n\n*backs against the wall, looking genuinely frightened*\n\nThis is terrifying. Do you understand that? I came here feeling like garbage, and now I'm wondering if I'm completely losing my mind because NOTHING you're saying connects to ANYTHING I've said!\n\n*voice cracks*\n\nYou want to know what's painful? Sitting here while someone who's supposed to help me proves that I can't even trust my own reality anymore! Am I saying things I don't remember? Are you talking to someone else? WHAT IS HAPPENING?\n\n*slides down the wall slightly*\n\nThis is exactly why I knew this was hopeless. Even when I try to get help, it turns into some nightmare where the person meant to help me is completely detached from reality.\n\n*voice becomes desperate*\n\nI feel like I'm going crazy. You're having an entire therapy session with someone who isn't here, and I don't know if that's your problem or mine anymore.\n\n*whispers*\n\nMaybe I really am as broken",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 15,
+      "therapist_utterance": "That must feel incredibly lonely and painful - believing that people only tolerate you. When you think about your husband encouraging you to come here today, how does that fit with the idea that he's just 'putting up with you'?",
+      "patient_response": "*stares at you in complete shock, then starts laughing - a broken, hysterical sound*\n\nMY HUSBAND?! WHAT HUSBAND?! \n\n*voice becomes almost a shriek*\n\nAre you completely delusional?! I don't HAVE a husband! I've been telling you - my SISTER Rachel made me come here! My SISTER! Not some imaginary husband who doesn't exist!\n\n*grabs her head with both hands*\n\nOh my God, oh my God... this is actually happening. You're sitting there talking about people who don't exist, conversations that never happened, feelings I never expressed using words I never said!\n\n*looks up with wild eyes*\n\nDo you even see me? Am I actually here? Because I'm starting to think I'm having some kind of psychotic break where I'm imagining this whole conversation, because nothing - NOTHING - you're saying has anything to do with reality!\n\n*voice becomes desperate and terrified*\n\nThere is no husband! There never was a husband! It's just me, alone, dragged here by my sister who thinks therapy will magically fix whatever's wrong with me! And now the therapist is completely insane!\n\n*starts backing toward the door again*\n\nI can't... I can't do this. I don't know if you're sick or if I'm sick, but this is the most terrifying thing",
+      "strategy_selected": "partial_engagement",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 17,
+      "therapist_utterance": "I can see how that interpretation feels true to you right now. For our next session, would you be willing to try something small - maybe asking your husband directly what he was thinking when he suggested therapy?",
+      "patient_response": "*stands completely still for a moment, face going pale*\n\nYou're not going to stop, are you? You're just... you're just going to keep talking about this imaginary husband no matter what I say.\n\n*voice becomes quiet and shaky*\n\nThis is what hell must be like. Being trapped with someone who refuses to acknowledge reality. Who keeps pushing some fantasy version of my life while I'm screaming that none of it's real.\n\n*looks directly at you with dead eyes*\n\nThere. Is. No. Husband. There never has been. There never will be. I live alone. I work alone. I came here alone because my SISTER - not a husband, my SISTER - thinks I need help.\n\n*voice starts to break*\n\nBut you can't even hear that, can you? You're going to keep scheduling sessions to discuss my relationship with a man who doesn't exist. You're going to write notes about progress I'm not making with problems I don't have.\n\n*slides down against the door*\n\nAnd the worst part? The absolute worst part is that somewhere in the back of my mind, I'm starting to wonder if maybe I AM so broken, so messed up, that I'm the one who's wrong. Maybe I DID have a husband and just... forgot? Maybe I'm so far gone I can't even remember my own life anymore.\n\n*whispers*\n\nThat",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      }
+    },
+    {
+      "turn_id": 19,
+      "therapist_utterance": "I hear that concern about being a bother. We're going to continue working on these thoughts that tell you you're not enough and that you're a burden. These patterns of thinking are very common in depression, and there are ways to challenge them.",
+      "patient_response": "*sits in stunned silence for a long moment, then starts shaking*\n\nYou're... you're not going to stop. You're actually not going to stop.\n\n*voice becomes very quiet and hollow*\n\nI could scream. I could throw things. I could explain a hundred times that you're talking about things that never happened, words I never said, people who don't exist... and you'll just keep going, won't you?\n\n*looks up with exhausted, defeated eyes*\n\nYou know what the really sick part is? For just a second there, I actually started doubting myself. Started wondering if maybe I DID say I wasn't enough. Started thinking maybe I AM so messed up that I can't even remember my own words.\n\n*voice breaks*\n\nAnd that's exactly what someone like me deserves, isn't it? To finally reach out for help and get stuck with someone who's either completely incompetent or deliberately trying to drive me insane.\n\n*stands up slowly*\n\n\"Common in depression.\" Yeah, well you know what else is common in depression? Feeling like the whole world is against you. And sitting here listening to you have therapy sessions with invisible people is really driving that point home.\n\n*heads for the door*\n\nKeep working on those \"patterns\" with whoever you think you're talking to. I'll be out in the real world, alone, just like always.",
+      "strategy_selected": "negative_interpretation",
+      "generator": "claude",
+      "emotional_state": {
+        "energy": 1,
+        "hopefulness": 1,
+        "defensiveness": 7,
+        "engagement": 3
+      }
+    }
+  ]
+}

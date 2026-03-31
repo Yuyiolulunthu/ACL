@@ -1,0 +1,239 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Good morning, Maria. Thank you for coming in today. I know it's been a few weeks since we last met, and I understand you've been dealing with some significant changes recently. How are you feeling right now?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "I'm here, I guess. Not really sure what the point is anymore, but I promised my sister I'd keep coming. Everything just feels like it's falling apart since I lost my job. I can't even provide for my daughter properly now.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 4
+      },
+      "internal_thought": "I'm just wasting everyone's time, including hers"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "I can hear how difficult this has been for you, losing your job and feeling like you're struggling to provide for your daughter. That sounds incredibly overwhelming. When you say everything feels like it's falling apart, what specifically has been the most challenging for you this week?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "The most challenging? Where do I even start. I can barely get out of bed some mornings, the bills are piling up, and every job interview I go to just confirms that I'm not good enough. They probably take one look at me and know I'm a failure. My daughter deserves so much better than this mess of a mother.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 5
+      },
+      "internal_thought": "She's going to realize I'm beyond help just like everyone else"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "I notice you're being quite critical of yourself right now - calling yourself a failure and a mess. Those are very harsh judgments. Can we slow down a bit and look at what's actually happening versus what your mind is telling you about what's happening?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "I know you're trying to help, but this isn't just my mind playing tricks on me. The facts are right there - I lost my job, I can't pay my bills, and I keep getting rejected from interviews. Those aren't thoughts, those are reality. Maybe I'm just not cut out for this whole adult thing.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 4
+      },
+      "internal_thought": "She doesn't understand that some people really are just failures"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "You're absolutely right that losing your job and the financial stress are real, concrete challenges. I'm not trying to minimize those facts. What I'm curious about is how you're interpreting what these challenges mean about you as a person. When you don't get a job after an interview, what thoughts go through your mind?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "The thoughts? They're pretty clear - I'm not qualified, I'm not impressive enough, there's probably someone better out there. When they don't call back, it just proves what I already knew deep down. I've been fooling myself thinking I could actually be successful at anything. Even at my last job, they probably kept me around out of pity.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "At least I'm being honest about who I really am"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I'm hearing a lot of absolute statements - 'I'm not qualified,' 'they kept me around out of pity.' Let's examine the evidence. You mentioned you were an office manager before. What were some of your responsibilities in that role? What feedback did you receive from supervisors or colleagues?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I managed schedules, handled client communications, supervised a small team. My boss said I was organized and reliable, but that doesn't mean much. Anyone can follow procedures and send emails. The company was downsizing anyway, so they had to let someone go, and of course it was me. I wasn't valuable enough to keep around when push came to shove.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "Even when I try to list accomplishments, they sound pathetic"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "So you managed people, handled client relationships, and received positive feedback about being organized and reliable. Those sound like significant skills and responsibilities. When you say 'anyone can do that,' is that really true? Are those easy skills that require no competence?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "I guess... I mean, managing people isn't always easy, and some of the client situations were pretty complicated. But still, if I was really good at it, I wouldn't have been the one they chose to let go, right? There had to be a reason they picked me over others. Maybe they saw something I couldn't see about my performance.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I want to believe her, but the evidence of my firing is right there"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "I appreciate you considering that managing people and complex client situations requires real skill. You mentioned they were downsizing - could there have been other factors in who was chosen for layoffs besides job performance? Things like salary, length of employment, or department restructuring?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "Well, I was one of the higher-paid people in my department, and I'd been there longer than some others. They did mention budget constraints and restructuring. But that's just what they tell people to make them feel better about being fired. The truth is, if I was really indispensable, they would have found a way to keep me. Good employees don't get let go.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 5
+      },
+      "internal_thought": "I'm just making excuses for my own inadequacy"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "I hear you saying that 'good employees don't get let go.' Is that always true? Have you ever known competent, valuable people who lost their jobs due to company restructuring, budget cuts, or economic factors beyond their control?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "I... yes, actually. My friend Sarah was laid off last year from her marketing job, and she was really good at what she did. The whole department got eliminated. And my neighbor lost his job when his company moved operations overseas. But somehow this feels different. Maybe I'm just telling myself it's the same situation when really I should have seen the writing on the wall.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 7
+      },
+      "internal_thought": "Maybe there's some truth to what she's saying, but I still feel like a failure"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "It sounds like part of you recognizes that job loss can happen to competent people for reasons beyond their control, but you're having trouble applying that same understanding to your own situation. What would you tell Sarah if she said she was fired because she wasn't good enough?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I'd tell her that's ridiculous, that she's talented and it wasn't her fault the department got cut. I'd probably get frustrated with her for being so hard on herself. But that's different - she actually is talented. When it comes to me, I can see all the ways I fell short, all the mistakes I made. I remember every time I stumbled or said the wrong thing in a meeting.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 6
+      },
+      "internal_thought": "I can be kind to others but I know the truth about myself"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "That's a really important observation - you can show compassion to Sarah but not to yourself. You mentioned remembering every mistake you made. Do you also remember the things you did well, the problems you solved, the positive interactions you had?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "The positive things? I mean, there were some, I guess. I did help resolve that big client complaint last spring, and I organized that successful office move. But those things just feel... normal? Like anyone would have done the same thing. The mistakes feel more real, more important somehow. They're proof of who I really am when the pressure's on.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 6
+      },
+      "internal_thought": "The good things don't count because they're flukes, but the bad things reveal my true nature"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "I notice how you minimize your accomplishments - resolving major client issues and organizing successful moves - while magnifying your mistakes. This pattern of focusing more on negatives than positives is very common in depression. As we wrap up today, what's one small step you could take this week to challenge this pattern?",
+      "therapist_move": "psychoeducation about depression"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "I don't know. Maybe I could try to write down one thing that went okay each day? But honestly, I'm not sure there will be much to write. Most days I just try to get through without making things worse. It feels kind of pointless, but I suppose I could try it for you.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 2,
+        "engagement": 5
+      },
+      "internal_thought": "I'll try it but I already know it won't change how I see myself"
+    },
+    {
+      "turn_id": 23,
+      "speaker": "therapist",
+      "utterance": "I appreciate your willingness to try, even though you're feeling skeptical about it. That's actually a form of courage - doing something even when you don't believe it will help. Let's plan to check in about this next week. How are you feeling as we end today's session?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 24,
+      "speaker": "patient",
+      "utterance": "Tired, mostly. It's exhausting trying to see things differently when everything in me knows the truth. I appreciate you listening and not giving up on me, even though I'm probably one of your more hopeless cases. I'll try the writing thing, but don't get your hopes up. I have a pretty good track record of disappointing people.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 2,
+        "engagement": 4
+      },
+      "internal_thought": "At least she cares enough to keep trying, even though I'm a lost cause"
+    }
+  ],
+  "persona_id": "P041",
+  "severity": "mild",
+  "therapist_orientation": "cbt",
+  "n_turns": 24,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0042",
+  "method": "claude_generated"
+}

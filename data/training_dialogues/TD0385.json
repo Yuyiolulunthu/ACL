@@ -1,0 +1,220 @@
+{
+  "turns": [
+    {
+      "turn_id": 1,
+      "speaker": "therapist",
+      "utterance": "Hi Daniel, thank you for coming in today. I know this is our first session since you moved to the city. How have you been adjusting to the change?",
+      "therapist_move": "opening assessment"
+    },
+    {
+      "turn_id": 2,
+      "speaker": "patient",
+      "utterance": "It's been rough. Everything feels different and I don't really know anyone here. I keep thinking this was a mistake.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 4
+      },
+      "internal_thought": "They're going to think I can't handle basic life changes"
+    },
+    {
+      "turn_id": 3,
+      "speaker": "therapist",
+      "utterance": "Moving to a new city is one of life's major stressors, so it makes sense that you're finding it challenging. Can you tell me more about what specifically feels most difficult right now?",
+      "therapist_move": "empathic reflection"
+    },
+    {
+      "turn_id": 4,
+      "speaker": "patient",
+      "utterance": "I can't sleep. My mind just races at night thinking about how I left everything behind. My photography work isn't going well either - I just feel like I'm failing at everything.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "Here I go again, complaining about the same things over and over"
+    },
+    {
+      "turn_id": 5,
+      "speaker": "therapist",
+      "utterance": "It sounds like the insomnia and the racing thoughts are really taking a toll on you. When you say your mind races, what kinds of thoughts typically come up during those sleepless nights?",
+      "therapist_move": "identifying automatic thoughts"
+    },
+    {
+      "turn_id": 6,
+      "speaker": "patient",
+      "utterance": "Just... that I'm weak for not being able to handle this. That maybe my girlfriend was right to stay behind, that I'm not strong enough to make it on my own.",
+      "strategy": "self_deprecation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 1,
+        "defensiveness": 2,
+        "engagement": 4
+      },
+      "internal_thought": "I'm just proving how pathetic I really am"
+    },
+    {
+      "turn_id": 7,
+      "speaker": "therapist",
+      "utterance": "I'm hearing some very harsh self-judgments there - calling yourself weak, questioning your strength. Let's examine that thought about being 'too weak to handle this.' What evidence do you have that supports this belief about yourself?",
+      "therapist_move": "Socratic questioning"
+    },
+    {
+      "turn_id": 8,
+      "speaker": "patient",
+      "utterance": "Well, I'm here talking to a therapist, aren't I? And I can barely function day to day. I mean, look at me - I can't even sleep properly.",
+      "strategy": "resistance",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 6,
+        "engagement": 3
+      },
+      "internal_thought": "They're trying to make me feel better but they don't understand how bad this really is"
+    },
+    {
+      "turn_id": 9,
+      "speaker": "therapist",
+      "utterance": "I understand that coming to therapy and struggling with sleep feels like evidence of weakness to you. But let me ask this - what evidence might contradict that belief? What does it actually take to pack up your life and move to a new city?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 10,
+      "speaker": "patient",
+      "utterance": "I guess... I mean, logistically it was a lot of work. But anyone could have done that. The real test is making it work, and I'm clearly not.",
+      "strategy": "negative_interpretation",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 5,
+        "engagement": 4
+      },
+      "internal_thought": "They're trying to make this sound like an accomplishment but it's not"
+    },
+    {
+      "turn_id": 11,
+      "speaker": "therapist",
+      "utterance": "I notice you quickly dismissed the significant effort it took to move. That's a pattern I'm seeing - you seem to minimize your accomplishments while magnifying your struggles. How long have you been in the new city?",
+      "therapist_move": "cognitive restructuring"
+    },
+    {
+      "turn_id": 12,
+      "speaker": "patient",
+      "utterance": "About two months. But that's long enough, isn't it? I should have figured things out by now. Other people would have.",
+      "strategy": "rumination",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "Two months and I'm still a mess - that says everything"
+    },
+    {
+      "turn_id": 13,
+      "speaker": "therapist",
+      "utterance": "Two months is actually quite a short time for such a major life transition. Research shows it typically takes 6-12 months to fully adjust to a move like this. What small steps have you taken to build connections or establish routines in your new city?",
+      "therapist_move": "psychoeducation about depression"
+    },
+    {
+      "turn_id": 14,
+      "speaker": "patient",
+      "utterance": "I've tried a few photography meetups, but I just felt awkward and out of place. People seemed nice enough, but I kept thinking they could tell I don't belong there.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 4,
+        "hopefulness": 3,
+        "defensiveness": 3,
+        "engagement": 5
+      },
+      "internal_thought": "Maybe I should give them some credit for trying, but it didn't really work"
+    },
+    {
+      "turn_id": 15,
+      "speaker": "therapist",
+      "utterance": "So you did take some concrete action by going to those meetups, even though it felt uncomfortable. That took courage. When you thought 'they could tell I don't belong,' what specifically made you think that? Did anyone actually say or do something that indicated that?",
+      "therapist_move": "examining evidence for/against beliefs"
+    },
+    {
+      "turn_id": 16,
+      "speaker": "patient",
+      "utterance": "No, nothing specific happened. I just... I could feel it, you know? The way they looked at me, how the conversations would die when I joined. Maybe I'm imagining it, but it felt real.",
+      "strategy": "emotional_expression",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 2,
+        "engagement": 6
+      },
+      "internal_thought": "Am I being crazy or were they really judging me?"
+    },
+    {
+      "turn_id": 17,
+      "speaker": "therapist",
+      "utterance": "It's important that you're recognizing the difference between what you felt and what actually happened. These thoughts about not belonging - they sound like they might be connected to your core belief about being too weak. For homework this week, would you be willing to try attending one more meetup and writing down the actual facts of what happens versus your interpretations?",
+      "therapist_move": "homework assignments"
+    },
+    {
+      "turn_id": 18,
+      "speaker": "patient",
+      "utterance": "I don't know. What if I go and it's just as bad? I'll just be proving myself right that I can't handle social situations.",
+      "strategy": "avoidance",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 1,
+        "defensiveness": 5,
+        "engagement": 3
+      },
+      "internal_thought": "This sounds like setting myself up for more failure"
+    },
+    {
+      "turn_id": 19,
+      "speaker": "therapist",
+      "utterance": "I understand your hesitation. What if we reframe this not as a test of whether you can 'handle' social situations, but as an experiment to gather information about your thought patterns? Even if it feels uncomfortable, that would still be valuable data for our work together.",
+      "therapist_move": "behavioral activation suggestions"
+    },
+    {
+      "turn_id": 20,
+      "speaker": "patient",
+      "utterance": "An experiment... I guess that makes it sound less like I'm setting myself up to fail. Maybe I could try one more meetup. But I'm not expecting much to change.",
+      "strategy": "partial_engagement",
+      "emotional_state": {
+        "energy": 3,
+        "hopefulness": 2,
+        "defensiveness": 3,
+        "engagement": 4
+      },
+      "internal_thought": "They probably think I'm making progress but I know how this will go"
+    },
+    {
+      "turn_id": 21,
+      "speaker": "therapist",
+      "utterance": "That's a reasonable approach - not expecting dramatic changes but being willing to observe what happens. We'll also work on some sleep hygiene techniques to help with the insomnia. How does it feel to have some concrete steps to focus on this week?",
+      "therapist_move": "behavioral activation suggestions"
+    },
+    {
+      "turn_id": 22,
+      "speaker": "patient",
+      "utterance": "Honestly? I'm not sure it will help much. But I guess it's something to do. At least if it doesn't work, I'll have more evidence that I was right about this whole situation being hopeless.",
+      "strategy": "minimal_response",
+      "emotional_state": {
+        "energy": 2,
+        "hopefulness": 2,
+        "defensiveness": 4,
+        "engagement": 3
+      },
+      "internal_thought": "Same old cycle - try something, fail, prove I'm not capable of change"
+    }
+  ],
+  "persona_id": "P023",
+  "severity": "moderate",
+  "therapist_orientation": "cbt",
+  "n_turns": 22,
+  "model": "claude-sonnet-4-20250514",
+  "dialogue_id": "TD0385",
+  "method": "claude_generated"
+}
